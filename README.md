@@ -18,7 +18,6 @@ The `docs/` directory contains in-depth technical documentation built alongside 
 | [`docs/memory-layout.md`](docs/memory-layout.md) | WRAM variables, GBC address space |
 | [`docs/macros-and-constants.md`](docs/macros-and-constants.md) | Enum system, constant values, `farcall`/`predef` |
 | [`docs/debug-mode.md`](docs/debug-mode.md) | In-game debug menus, `DEBUG_MODE` build flag |
-| [`docs/code-conventions.md`](docs/code-conventions.md) | Coding conventions |
 
 ## Developer Tools
 

@@ -83,5 +83,6 @@ $RECYCLE.BIN/
 **/.venv
 
 # Claude
+CLAUDE.md
 **/.claude-flow/
 **/.claude/

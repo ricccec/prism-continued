@@ -291,7 +291,7 @@ The convention worth internalising: **macros that emit data are named like nouns
 
 ## Coding Conventions in Practice
 
-The project's code-conventions document (read `docs/code-conventions.md`) is brief by design. The conventions are:
+The project has a single explicit code convention:
 
 - **Comments that document a label, macro, or function must appear on the line immediately before the definition**, not inline on the same line. This is consistently followed across `home/` and `engine/`.
 
