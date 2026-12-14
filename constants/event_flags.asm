@@ -1371,7 +1371,7 @@
 	const skip
 	const skip
 	const skip
-	const EVENT_TALKED_TO_CELIO
+	const EVENT_MET_CELIO
 	const EVENT_GOT_MASTERBALL
 	const skip
 	const skip

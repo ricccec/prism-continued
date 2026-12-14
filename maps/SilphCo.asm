@@ -185,7 +185,7 @@ SilphCoBlue:
 	checkevent EVENT_WON_AGAINST_BLUE
 	sif true
 		jumptext .already_battled_text
-	checkevent EVENT_TALKED_TO_CELIO
+	checkevent EVENT_MET_CELIO
 	sif false
 		jumptext .please_find_guy_text
 	writetext .want_to_battle_text
