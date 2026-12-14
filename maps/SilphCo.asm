@@ -23,7 +23,6 @@ SilphCoReceptionist:
 	checkevent EVENT_MET_BLUE
 	sif true
 		jumptext .generic_welcome_text
-	setevent EVENT_SILPH_WORKER_NOT_UPSTAIRS
 	setevent EVENT_MET_BLUE
 	showtext .first_welcome_text
 	spriteface PLAYER, RIGHT
@@ -40,7 +39,7 @@ SilphCoReceptionist:
 	showtext .master_ball_project_explanation_text
 	showemote EMOTE_QUESTION, 4, 32
 	setevent EVENT_BLUE_NOT_ON_FIRST_FLOOR
-	setevent EVENT_SEEKING_OUT_SILPH_WORKER
+	setevent KINDLE_ROAD_UNLOCKED
 	spriteface PLAYER, LEFT
 	spriteface 4, RIGHT
 	jumptext .after_employee_runs_away_text
@@ -157,25 +156,27 @@ SilphCoReceptionist:
 	line "right."
 
 	para "It's missing a"
-	line "chip<...> the guy in"
-	para "charge of that"
-	line "said he had done"
-	cont "this already!"
+	line "chip<...>"
 
 	para "<PLAYER>, is it?"
 
-	para "I'm sorry, but, can"
-	line "you please go look"
-	cont "for him?"
+	para "I'm sorry, but<...>"
 
-	para "He's probably"
-	line "somewhere in"
-	cont "Saffron City."
+	para "Well, the person in"
+	line "charge of the"
+	para "project is a friend"
+	cont "of mine."
 
-	para "Thank you. If you"
-	line "find him, I might"
-	para "make it worth your"
-	line "while."
+	para "He lives in One"
+	line "Island, south of "
+	cont "Mt. Ember."
+
+	para "Can you please help"
+	line "us with this?"
+
+	para "If you find him, I"
+	line "might make it woth"
+	cont "your while."
 	done
 
 SilphCoBlue:
@@ -184,7 +185,7 @@ SilphCoBlue:
 	checkevent EVENT_WON_AGAINST_BLUE
 	sif true
 		jumptext .already_battled_text
-	checkevent EVENT_APPROACHED_SILPH_WORKER
+	checkevent EVENT_TALKED_TO_CELIO
 	sif false
 		jumptext .please_find_guy_text
 	writetext .want_to_battle_text
@@ -295,7 +296,7 @@ SilphCo_MapEventHeader:
 
 	;people-events
 	db 7
-	person_event SPRITE_YOUNGSTER, 39, 8, $7, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoWorker, EVENT_SILPH_WORKER_NOT_UPSTAIRS
+	person_event SPRITE_YOUNGSTER, 39, 8, $7, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoWorker, -1
 	person_event SPRITE_OFFICER, 32, 13, $3, 0, 0, -1, -1, 8 + PAL_OW_BLUE, PERSONTYPE_TEXTFP, 0, SilphCoSecurityOfficer, -1
 	person_event SPRITE_BLUE, 39, 6, $7, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, SilphCoBlue, -1
 	person_event SPRITE_RECEPTIONIST, 2, 3, $6, 0, 0, -1, -1, 8 + PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, SilphCoReceptionist, -1

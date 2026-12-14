@@ -278,9 +278,9 @@
 	const EVENT_BOTAN_SHINY_BALL
 	const EVENT_PHANCERO_BOULDER
 	const EVENT_PHANCERO
-	const EVENT_SEEKING_OUT_SILPH_WORKER
+	const skip
 	const EVENT_CREATED_MASTERBALL
-	const EVENT_APPROACHED_SILPH_WORKER
+	const skip
 	const EVENT_MR_PSYCHIC
 	const EVENT_BLUE_NOT_ON_FIRST_FLOOR
 	const EVENT_MET_BLUE
@@ -1370,9 +1370,9 @@
 	const skip
 	const skip
 	const skip
-	const skip
-	const skip
-	const skip
+	const EVENT_KINDLE_ROAD_UNLOCKED
+	const EVENT_TALKED_TO_CELIO
+	const EVENT_GOT_MASTERBALL
 	const skip
 	const skip
 	const skip
