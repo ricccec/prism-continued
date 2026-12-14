@@ -1343,7 +1343,7 @@
 	const skip
 	; ***** PRISM CONTINUED *****
 	const EVENT_EMBER_DYNAMITE_GUY						; 1344
-	const EVENT_KINDLE_ROAD_OPEN
+	const EVENT_KINDLE_ROAD_UNLOCKED
 	const EVENT_EMBER_DYNAMITE_GUY_LEFT
 	const EVENT_MT_EMBER_WEST_TRAINER_1
 	const EVENT_MT_EMBER_WEST_TRAINER_2
@@ -1370,7 +1370,7 @@
 	const skip
 	const skip
 	const skip
-	const EVENT_KINDLE_ROAD_UNLOCKED
+	const skip
 	const EVENT_TALKED_TO_CELIO
 	const EVENT_GOT_MASTERBALL
 	const skip

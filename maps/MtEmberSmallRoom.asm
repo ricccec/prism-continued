@@ -8,13 +8,13 @@ MtEmberSmallRoom_MapScriptHeader:
 
 ; ***** Map callbacks *****
 .remove_stones
-	checkevent EVENT_KINDLE_ROAD_OPEN
+	checkevent EVENT_KINDLE_ROAD_UNLOCKED
 	sif true
 		changeblock 2, 2, $6
 	return
 
 MtEmberSmallRoomNPC:
-	checkevent EVENT_KINDLE_ROAD_OPEN
+	checkevent EVENT_KINDLE_ROAD_UNLOCKED
 	; Dynamite guy fight
 	sif true, then
 		opentext
@@ -77,7 +77,7 @@ MtEmberSmallRoomNPC:
 	playsound SFX_EGG_BOMB
 	earthquake 24
 	changeblock 2, 2, $6	; Remove stone
-	setevent EVENT_KINDLE_ROAD_OPEN
+	setevent EVENT_KINDLE_ROAD_UNLOCKED
 	end
 
 .r_u_ready

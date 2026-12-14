@@ -39,7 +39,7 @@ SilphCoReceptionist:
 	showtext .master_ball_project_explanation_text
 	showemote EMOTE_QUESTION, 4, 32
 	setevent EVENT_BLUE_NOT_ON_FIRST_FLOOR
-	setevent KINDLE_ROAD_UNLOCKED
+	setevent EVENT_KINDLE_ROAD_UNLOCKED
 	spriteface PLAYER, LEFT
 	spriteface 4, RIGHT
 	jumptext .after_employee_runs_away_text
