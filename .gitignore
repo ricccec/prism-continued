@@ -86,3 +86,6 @@ $RECYCLE.BIN/
 CLAUDE.md
 **/.claude-flow/
 **/.claude/
+
+# Misc
+*.local
