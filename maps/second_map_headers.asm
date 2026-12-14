@@ -546,12 +546,14 @@ SECTION "Second Map Headers", ROMX
 	map_header_2 MtEmberWest, MT_EMBER_WEST, $28, SOUTH
 	connection south, MT_EMBER_SOUTH, MrEmberSouth, 0, 0, 13, MT_EMBER_WEST
 	
-	map_header_2 MtEmberSouth, MT_EMBER_SOUTH, $43, NORTH | SOUTH
+	map_header_2 MtEmberSouth, MT_EMBER_SOUTH, $43, NORTH | EAST
 	connection north, MT_EMBER_WEST, MtEmberWest, 0, 0, 13, MT_EMBER_SOUTH
-	connection south, KINDLE_ROAD, KindleRoad, 41, 0, 12, MT_EMBER_SOUTH
+	connection east, MT_EMBER_GATEWAY, MtEmberGateway, 5, 0, 13, MT_EMBER_SOUTH
 
-	map_header_2 KindleRoad, KINDLE_ROAD, $43, NORTH | WEST
-	connection north, MT_EMBER_SOUTH, MrEmberSouth, 0, 41, 12, KINDLE_ROAD
+	map_header_2 MtEmberGateway, MT_EMBER_GATEWAY, $43, WEST
+	connection west, MT_EMBER_SOUTH, MtEmberSouth, -3, 2, 13, MT_EMBER_GATEWAY
+
+	map_header_2 KindleRoad, KINDLE_ROAD, $43, WEST
 	connection west, ONE_ISLAND, OneIsland, 51, 0, 14, KINDLE_ROAD
 
 	map_header_2 OneIsland, ONE_ISLAND, $43, SOUTH | EAST

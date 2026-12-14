@@ -635,7 +635,8 @@
 	newgroup ; 95
 	mapgroup MT_EMBER_SMALL_ROOM, 9, 10
 	mapgroup MT_EMBER_WEST, 40, 13
-	mapgroup MT_EMBER_SOUTH, 15, 52
+	mapgroup MT_EMBER_SOUTH, 15, 40
+	mapgroup MT_EMBER_GATEWAY, 14, 19
 	mapgroup KINDLE_ROAD, 64, 12
 	; mapgroup SEVII_ISLAND_1, 60, 21
 	; mapgroup SEVII_ISLAND_2, 20, 20

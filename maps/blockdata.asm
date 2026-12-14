@@ -840,6 +840,8 @@ MtEmberWest_BlockData:
 	INCBIN "maps/blk/MtEmberWest.blk.lz"
 MtEmberSouth_BlockData:
 	INCBIN "maps/blk/MtEmberSouth.blk.lz"
+MtEmberGateway_BlockData:
+	INCBIN "maps/blk/MtEmberGateway.blk.lz"
 KindleRoad_BlockData:
 	INCBIN "maps/blk/KindleRoad.blk.lz"
 OneIsland_BlockData:

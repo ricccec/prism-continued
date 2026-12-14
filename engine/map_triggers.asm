@@ -51,4 +51,5 @@ ENDM
 	trigger_def LAUREL_FOREST_POKEMON_ONLY, wLaurelForestPokemonOnlyTrigger
 	trigger_def ROUTE_34_GATE, wRoute34GateTrigger
 	trigger_def ROUTE_50_GATE, wRoute50GateTrigger
+	trigger_def MT_EMBER_GATEWAY, wMtEmberGatewayTrigger
 	db -1

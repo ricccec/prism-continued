@@ -447,6 +447,7 @@ INCLUDE "maps/BattleArcadeLobby.asm"
 SECTION "Map Scripts 17", ROMX
 INCLUDE "maps/MtEmberWest.asm"
 INCLUDE "maps/MtEmberSouth.asm"
+INCLUDE "maps/MtEmberGateway.asm"
 INCLUDE "maps/KindleRoad.asm"
 INCLUDE "maps/OneIsland.asm"
 INCLUDE "maps/TreasureBeach.asm"

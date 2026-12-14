@@ -2657,7 +2657,8 @@ wHeathGateTrigger::                          ds 1 ; d9c6
 wLaurelForestPokemonOnlyTrigger::            ds 1 ; d9c7
 wRoute34GateTrigger::                        ds 1 ; d9c8
 wRoute50GateTrigger::                        ds 1 ; d9c9
-	ds 49 ; free space
+wMtEmberGatewayTrigger::                     ds 1
+	ds 48 ; free space
 
 wMovesObtained::
 	ds 32
