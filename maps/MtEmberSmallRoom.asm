@@ -15,8 +15,8 @@ MtEmberSmallRoom_MapScriptHeader:
 
 MtEmberSmallRoomNPC:
 	checkevent EVENT_KINDLE_ROAD_UNLOCKED
-	; Dynamite guy fight
 	sif true, then
+		; Dynamite guy fight
 		opentext
 		writetext .dynamite_fight
 		loadtrainer MINER, 7
@@ -30,17 +30,21 @@ MtEmberSmallRoomNPC:
 		end
 	sendif
 	; Dynamite guy blocks path
-	opentext
 	checkevent EVENT_EMBER_DYNAMITE_GUY
 	sif false, then
+		; First encounter
+		opentext
 		writetext .intro_text
 		setevent EVENT_EMBER_DYNAMITE_GUY
-	selse
-		writetext .bedge_check_text
+		closetext
+		spriteface 2, LEFT
+		pause 32
+		spriteface 2, RIGHT
 	sendif
-	checkflag ENGINE_HIVEBADGE
+	opentext
+	writetext .road_is_blocked_text
+	checkevent EVENT_MET_BLUE
 	sif false, then
-		writetext .no_bedge_text
 		closetextend
 	sendif
 	writetext .lit_the_fuse_text
@@ -119,32 +123,35 @@ MtEmberSmallRoomNPC:
 
 	para "This rock is very"
 	line "hard, though."
-
-	para "If the devs help"
-	line "me, you'll be able"
-	para "to travel to"
-	line "Kindle Road, and"
-	cont "other places too!"
 	sdone
 
-.bedge_check_text
-	ctxt "So<...>"
+.road_is_blocked_text
+	ctxt "I'm sorry, kid"
+	line "there's no way"
 
-	para "Have you beaten"
-	line "Bugsy?"
-	sdone
-
-.no_bedge_text
-	ctxt "<...>"
-
-	para "Nope, can't let"
-	line "you pass, kid!"
+	para "to get to the"
+	line "other side."
 	sdone
 
 .lit_the_fuse_text
-	ctxt "Great!"
+	ctxt "<...>"
 
-	para "Let's blew this"
+	para "So you're on a"
+	line "special mission"
+	cont "to get to One"
+	cont "Island?"
+
+	para "Well, I guess this"
+	line "changes things<...>"
+
+	para "Matter of fact, I"
+	line "still have one"
+
+	para "dynamite stick from"
+	line "the last time we"
+	cont "met."
+
+	para "Let's blow this"
 	line "place out!"
 	sdone
 

@@ -39,7 +39,6 @@ SilphCoReceptionist:
 	showtext .master_ball_project_explanation_text
 	showemote EMOTE_QUESTION, 4, 32
 	setevent EVENT_BLUE_NOT_ON_FIRST_FLOOR
-	setevent EVENT_KINDLE_ROAD_UNLOCKED
 	spriteface PLAYER, LEFT
 	spriteface 4, RIGHT
 	jumptext .after_employee_runs_away_text
@@ -175,7 +174,7 @@ SilphCoReceptionist:
 	line "us with this?"
 
 	para "If you find him, I"
-	line "might make it woth"
+	line "might make it worth"
 	cont "your while."
 	done
 
@@ -301,5 +300,5 @@ SilphCo_MapEventHeader:
 	person_event SPRITE_BLUE, 39, 6, $7, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, SilphCoBlue, -1
 	person_event SPRITE_RECEPTIONIST, 2, 3, $6, 0, 0, -1, -1, 8 + PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, SilphCoReceptionist, -1
 	person_event SPRITE_BLUE, 3, 8, $6, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_BLUE_NOT_ON_FIRST_FLOOR
-	person_event SPRITE_OFFICER,  1, 14, $2, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoSecurityOfficer, EVENT_SEEKING_OUT_SILPH_WORKER
+	person_event SPRITE_OFFICER,  1, 14, $2, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoSecurityOfficer, EVENT_MET_BLUE
 	person_event SPRITE_OFFICER, 6, 15, $2, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoBasementGuard, EVENT_WON_AGAINST_BLUE
