@@ -16,6 +16,9 @@ MACRO roam_map
 	db 0 ; end
 ENDM
 
+; Syntactic sugar to invert a person's visibility flag
+DEF EVENT_NOT EQU $8000
+
 ; Args: sprite, y, x, movement, palette, type, text, function, [std/mart_type, [mart_id,]] flag
 MACRO person_event
 	db \1 ; sprite
