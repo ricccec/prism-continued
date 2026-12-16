@@ -6,16 +6,16 @@ SaxifrageGym_MapScriptHeader:
 	dbw MAPCALLBACK_TILES, .set_lights
 
 .set_lights
-	checkevent EVENT_SAXIFRAGE_LIGHT_OFF_1
-	sif true
+	checkevent EVENT_SAXIFRAGE_LIGHT_ON_1
+	sif false
 		return
 	scall SaxifrageGym_LightsOn1
-	checkevent EVENT_SAXIFRAGE_LIGHT_OFF_2
-	sif true
+	checkevent EVENT_SAXIFRAGE_LIGHT_ON_2
+	sif false
 		return
 	scall SaxifrageGym_LightsOn2
-	checkevent EVENT_SAXIFRAGE_LIGHT_OFF_3
-	sif true
+	checkevent EVENT_SAXIFRAGE_LIGHT_ON_3
+	sif false
 		return
 	scall SaxifrageGym_LightsOn3
 	return
@@ -45,14 +45,14 @@ SaxifrageGym_Trainer_1:
 	trainer EVENT_SAXIFRAGE_GYM_TRAINER_1, GUITARISTF, 1, .before_battle_text, .battle_won_text, NULL, .Script
 
 .Script
-	checkevent EVENT_SAXIFRAGE_LIGHT_OFF_3
-	sif false
+	checkevent EVENT_SAXIFRAGE_LIGHT_ON_3
+	sif true
 		jumptext .after_battle_text
 	opentext
 	writetext .turn_lights_on_text
 	playsound SFX_ENTER_DOOR
 	scall SaxifrageGym_LightsOn3
-	clearevent EVENT_SAXIFRAGE_LIGHT_OFF_3
+	setevent EVENT_SAXIFRAGE_LIGHT_ON_3
 	reloadmappart
 	appear 2
 	closetextend
@@ -86,15 +86,15 @@ SaxifrageGym_Trainer_2:
 	trainer EVENT_SAXIFRAGE_GYM_TRAINER_2, GUITARISTF, 2, .before_battle_text, .battle_won_text, NULL, .Script
 
 .Script
-	checkevent EVENT_SAXIFRAGE_LIGHT_OFF_2
-	sif false
+	checkevent EVENT_SAXIFRAGE_LIGHT_ON_2
+	sif true
 		jumptext .after_battle_text
 	opentext
 	writetext .turn_lights_on_text
 	playsound SFX_ENTER_DOOR
 	scall SaxifrageGym_LightsOn2
 	reloadmappart
-	clearevent EVENT_SAXIFRAGE_LIGHT_OFF_2
+	setevent EVENT_SAXIFRAGE_LIGHT_ON_2
 	appear 3
 	closetextend
 
@@ -133,15 +133,15 @@ SaxifrageGym_Trainer_3:
 	trainer EVENT_SAXIFRAGE_GYM_TRAINER_3, GUITARIST, 1, .before_battle_text, .battle_won_text, NULL, .Script
 
 .Script:
-	checkevent EVENT_SAXIFRAGE_LIGHT_OFF_1
-	sif false
+	checkevent EVENT_SAXIFRAGE_LIGHT_ON_1
+	sif true
 		jumptext .after_battle_text
 	opentext
 	writetext .turn_lights_on_text
 	playsound SFX_ENTER_DOOR
 	scall SaxifrageGym_LightsOn1
 	reloadmappart
-	clearevent EVENT_SAXIFRAGE_LIGHT_OFF_1
+	setevent EVENT_SAXIFRAGE_LIGHT_ON_1
 	appear 4
 	closetextend
 
@@ -309,8 +309,8 @@ SaxifrageGym_MapEventHeader:
 
 	;people-events
 	db 5
-	person_event SPRITE_CADENCE, 1, 4, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_SCRIPT, 0, SaxifrageGymLeader, EVENT_SAXIFRAGE_LIGHT_OFF_3
-	person_event SPRITE_GUITARISTF, 5, 5, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TRAINER, 0, SaxifrageGym_Trainer_1, EVENT_SAXIFRAGE_LIGHT_OFF_2
-	person_event SPRITE_GUITARISTF, 7, 7, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TRAINER, 0, SaxifrageGym_Trainer_2, EVENT_SAXIFRAGE_LIGHT_OFF_1
+	person_event SPRITE_CADENCE, 1, 4, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_SCRIPT, 0, SaxifrageGymLeader, EVENT_NOT | EVENT_SAXIFRAGE_LIGHT_ON_3
+	person_event SPRITE_GUITARISTF, 5, 5, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TRAINER, 0, SaxifrageGym_Trainer_1, EVENT_NOT | EVENT_SAXIFRAGE_LIGHT_ON_2
+	person_event SPRITE_GUITARISTF, 7, 7, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TRAINER, 0, SaxifrageGym_Trainer_2, EVENT_NOT | EVENT_SAXIFRAGE_LIGHT_ON_1
 	person_event SPRITE_ROCKER, 9, 3, SPRITEMOVEDATA_SPINCLOCKWISE, 0, 0, -1, -1, PAL_OW_YELLOW, PERSONTYPE_TRAINER, 0, SaxifrageGym_Trainer_3, -1
 	person_event SPRITE_GYM_GUY, 10, 7, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, SaxifrageGymGuide, -1

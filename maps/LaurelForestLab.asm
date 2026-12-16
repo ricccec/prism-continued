@@ -50,7 +50,7 @@ LaurelForestLab_Trainer_2:
 
 LaurelForestLab_Totodile:
 	setevent EVENT_POKEONLY_TOTODILE
-	clearevent EVENT_BROOKLYN_NOT_IN_FOREST
+	setevent EVENT_BROOKLYN_IN_FOREST
 	callasm RemoveSecondPartyMember
 	opentext
 	writetext .totodile_text
@@ -66,7 +66,7 @@ LaurelForestLab_Totodile:
 	showtext .brooklyn_gets_totodile_text
 	applymovement 4, .brooklyn_moves_back
 	disappear 4
-	setevent EVENT_BROOKLYN_NOT_IN_FOREST
+	clearevent EVENT_BROOKLYN_IN_FOREST
 	end
 
 .brooklyn_approaches
