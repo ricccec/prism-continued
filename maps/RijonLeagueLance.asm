@@ -38,26 +38,12 @@ RijonLeagueLance_Lance:
 	sendif
 	showtext .family_gathering_text_end
 	special FadeOutPalettes
-	;reset legendary spawns
 	checkcode VAR_BADGES
+	;reset un-caught legendary spawns if player has all badges
 	sif =, 20, then
-		;birds
 		writebyte EVENTMONRESPAWN_ARTICUNO
 .loop
-		pushvar
-		callasmf DoRespawnableEventMonFlagActionFromScript
-		sif false, then
-			pullvar
-			sif =, EVENTMONRESPAWN_VARANEOUS, then
-				special InitRoamMons
-			selse
-				addvar -1
-				loadarray .EventMonRespawnEventFlagArray
-				readarrayhalfword 0
-				clearevent -1
-			sendif
-		sendif
-		popvar
+		callasm RespawnMonFromScript
 		addvar 1
 		if_less_than NUM_EVENTMONRESPAWNS, .loop
 	sendif
@@ -72,17 +58,6 @@ RijonLeagueLance_Lance:
 	special HealMachineAnim
 	callasm RunHallOfFameFromScript
 	end
-
-.EventMonRespawnEventFlagArray:
-	dw EVENT_PHANCERO
-.EventMonRespawnEventFlagArrayEntrySizeEnd:
-	dw EVENT_ARTICUNO
-	dw EVENT_ZAPDOS
-	dw EVENT_MOLTRES
-	dw EVENT_FAMBACO
-	dw EVENT_LIBABEEL
-	dw EVENT_RAIWATO
-	dw EVENT_MEW
 
 .lanceWalksUp
 	step_up
