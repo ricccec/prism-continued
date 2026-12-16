@@ -100,7 +100,7 @@ FirelightPalletPath1FCutscene:
 	playsound SFX_ENTER_DOOR
 	waitsfx
 	warp ROUTE_80_NOBU, 5, 4
-	special InitRoamMons
+	special InitRoamVaraneous
 	setevent EVENT_VARANEOUS_REVIVED
 	setevent EVENT_FIRELIGHT_POLICE
 	writebyte VARANEOUS

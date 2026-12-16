@@ -30,7 +30,7 @@ RespawnMonFromScript::
 	ldh a, [hScriptVar]
 	cp EVENTMONRESPAWN_VARANEOUS
 	jp nz, .has_sprite
-	jpba InitRoamMons
+	jpba InitRoamVaraneous
 .has_sprite
 ; Respawn non-roaming mons
 	ld c, a

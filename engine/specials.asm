@@ -92,7 +92,7 @@ SpecialsPointers::
 	add_special LoadMapPalettes
 	add_special Special_YoungerHaircutBrother
 	add_special Special_OlderHaircutBrother
-	add_special InitRoamMons
+	add_special InitRoamVaraneous
 	add_special PlayCurMonCry ; 58
 	add_special MoveRelearner
 	add_special ConvertDayToText

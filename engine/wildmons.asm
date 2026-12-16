@@ -549,6 +549,9 @@ LookUpWildmonsForMapDE:
 	ret
 
 InitRoamMons:
+	jr InitRoamVaraneous
+
+InitRoamVaraneous:
 	ld hl, wRoamMon1HP + 1
 	ld a, [hld]
 	or [hl]
