@@ -151,7 +151,6 @@ MagnetTrainSignScript:
 ;PRISM: This needs a couple
 InitializeEventsScript:
 	wildoff
-	setevent EVENT_FAMBACO
 	setevent EVENT_INITIALIZED_EVENTS
 	variablesprite SPRITE_CASTRO_GYM_1, SPRITE_KOJI
 	variablesprite SPRITE_CASTRO_GYM_2, SPRITE_KOJI

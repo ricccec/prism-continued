@@ -2,7 +2,14 @@ Route82Monkey_MapScriptHeader:
  ;trigger count
 	db 0
  ;callback count
-	db 0
+	db 1
+	dbw MAPCALLBACK_OBJECTS, Route82HideFambacoUntilEscaped
+
+Route82HideFambacoUntilEscaped:
+	checkevent EVENT_FAMBACO_ESCAPED
+	sif false
+		setevent EVENT_FAMBACO_HIDDEN
+	return
 
 Route82MonkeyFambaco:
 	faceplayer
@@ -15,7 +22,7 @@ Route82MonkeyFambaco:
 	loadwildmon FAMBACO, 50
 	startbattle
 	reloadmapafterbattle
-	setevent EVENT_FAMBACO
+	setevent EVENT_FAMBACO_HIDDEN
 	disappear 2
 	end
 
@@ -37,4 +44,4 @@ Route82Monkey_MapEventHeader:: db 0, 0
 
 .ObjectEvents
 	db 1
-	person_event SPRITE_FAMBACO, 5, 5, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_SCRIPT, 0, Route82MonkeyFambaco, EVENT_FAMBACO
+	person_event SPRITE_FAMBACO, 5, 5, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_SCRIPT, 0, Route82MonkeyFambaco, EVENT_FAMBACO_HIDDEN
