@@ -38,4 +38,4 @@ AcquaPhloxEntrance_MapEventHeader:: db 0, 0
 .ObjectEvents
 	db 2
 	person_event SPRITE_HIKER, 5, 5, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_TEXTFP, 0, AcquaPhloxEntranceBlockingHiker, EVENT_0
-	person_event SPRITE_HIKER, 5, 4, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_TEXTFP, 0, AcquaPhloxEntranceBlockingHiker, EVENT_0 | $8000
+	person_event SPRITE_HIKER, 5, 4, SPRITEMOVEDATA_STANDING_RIGHT, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_TEXTFP, 0, AcquaPhloxEntranceBlockingHiker, EVENT_NOT | EVENT_0
