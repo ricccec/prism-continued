@@ -79,7 +79,6 @@ IlksLabProfIlk:
 		playwaitsfx SFX_DEX_FANFARE_230_PLUS
 		waitbutton
 		setevent EVENT_MET_ILK
-		clearevent EVENT_NO_POKEDEX_YET
 		jumptext .pokedex_explanation_text
 	sendif
 	; if no Electron Badge, the player does not have Fly either, so the Electron Badge check is redundant
@@ -451,5 +450,5 @@ IlksLab_MapEventHeader:: db 0, 0
 .ObjectEvents
 	db 3
 	person_event SPRITE_ILK, 2, 6, SPRITEMOVEDATA_STANDING_UP, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_SCRIPT, 0, IlksLabProfIlk, EVENT_MET_ILK
-	person_event SPRITE_ILK, 3, 6, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_SCRIPT, 0, IlksLabProfIlk, EVENT_NO_POKEDEX_YET
+	person_event SPRITE_ILK, 3, 6, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_SCRIPT, 0, IlksLabProfIlk, EVENT_NOT | EVENT_MET_ILK
 	person_event SPRITE_R_TAMER,  9,  1, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, IlksLabPhillip, -1

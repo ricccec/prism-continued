@@ -151,7 +151,6 @@ MagnetTrainSignScript:
 ;PRISM: This needs a couple
 InitializeEventsScript:
 	wildoff
-	setevent EVENT_NO_POKEDEX_YET
 	setevent EVENT_LAUREL_CITY_HIDDEN_TOTODILE
 	setevent EVENT_BROOKLYN_NOT_IN_FOREST
 	setevent EVENT_AGGRON_NOT_IN_FIRELIGHT
