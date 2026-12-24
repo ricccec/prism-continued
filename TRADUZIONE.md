@@ -56,13 +56,15 @@ aggiorna `gfx/font/vwf_2.png` + `VWFPosList2` in `engine/vwf.asm`.
 - [x] Charset + font + apostrofo corto
 - [x] engine/main_menu.asm (menu principale)
 - [x] engine/intro_menu.asm (discorso introduttivo)
-- [ ] text/common.asm, text/battle.asm, text/stdtext.asm, text/judge.asm, text/battle_tower.asm
-- [ ] items/item_names.asm + item_descriptions.asm
-- [ ] battle/moves/move_names.asm (+ descrizioni se presenti)
-- [ ] data/landmarks (nomi luoghi — ATTENZIONE VWF)
-- [ ] engine/*.asm stringhe inline (menu, opzioni, PC, ecc.)
-- [ ] data/pokedex/entries (voci dex)
-- [ ] maps/*.asm — 513 file, il grosso dei dialoghi
-- [ ] trainers/ (nomi classi)
-- [ ] event/*.asm
-- [ ] VWF accentate (se servono)
+- [x] text/common.asm, text/battle.asm, text/stdtext.asm, text/judge.asm, text/battle_tower.asm
+- [x] items/item_names.asm + item_descriptions.asm
+- [x] battle/moves/move_names.asm + move_descriptions.asm
+- [x] battle/ability_names.asm + ability_descriptions.asm + battle/menu.asm
+- [x] engine/landmarks.asm (nomi luoghi, senza accentate per il VWF)
+- [x] engine/*.asm stringhe inline (menu, opzioni, PC, Pokédex UI, pensione, data/ora, crediti, diploma, reset...)
+- [x] data/pokedex/entries (254 voci)
+- [x] maps/*.asm — 513 file
+- [x] trainers/class_names.asm (80 classi) + Grunt→Recluta
+- [x] event/*.asm (tutti)
+- [ ] VWF accentate (solo se si vogliono accenti nei nomi item/luoghi: gfx/font/vwf_2.png + VWFPosList2)
+- [ ] QA giocando: rifinire «Dubbi aperti» del GLOSSARIO (nomi ufficiali da verificare su Pokémon Central), larghezze menu modificate da controllare a vista (fusione minerali, Scambia/Annulla link, menu lotta Squadra/Difesa, distributore F6)

@@ -5,30 +5,31 @@ Route72Gate_MapScriptHeader:
 	db 0
 
 Route72GateNPC1:
-	ctxt "Route 72 is ahead."
+	ctxt "Più avanti c'è il"
+	line "Percorso 72."
 
-	para "It is full of"
-	line "eager Trainers"
-	cont "waiting to battle."
+	para "È pieno di"
+	line "Allenatori ansiosi"
+	cont "di lottare."
 
-	para "Frankly<...>"
+	para "Francamente<...>"
 
-	para "What losers."
+	para "Che sfigati."
 	done
 
 Route72GateNPC2:
-	ctxt "I need to do some"
-	line "thinking<...>"
+	ctxt "Devo riflettere"
+	line "un po'<...>"
 
-	para "My #mon hates"
-	line "me, and I don't"
-	cont "know why<...>"
+	para "Il mio #mon mi"
+	line "odia e non so"
+	cont "perché<...>"
 	done
 
 Route72GateNPC3:
-	ctxt "The stairs lead"
-	line "down to a cave, so"
-	cont "be careful."
+	ctxt "Le scale portano"
+	line "giù in una grotta:"
+	cont "fai attenzione."
 	done
 
 Route72GateOldMan:
@@ -55,70 +56,72 @@ Route72GateOldMan:
 	jumptext .gave_shiny_balls_text
 
 .gave_shiny_balls_text
-	ctxt "These special"
-	line "balls make any"
-	cont "#mon shiny!"
+	ctxt "Queste Ball rare"
+	line "rendono cromatico"
+	cont "ogni #mon!"
 
-	para "They have a weird"
-	line "side effect on"
-	cont "certain species."
+	para "Hanno uno strano"
+	line "effetto su alcune"
+	cont "specie."
 
-	para "But I've never seen"
-	line "it happen myself."
+	para "Ma io non l'ho mai"
+	line "visto coi miei"
+	cont "occhi."
 
-	para "Make sure you use"
-	line "these wisely!"
+	para "Usale con"
+	line "saggezza!"
 	done
 
 .before_giving_pokeballs_text
-	ctxt "Hello there."
+	ctxt "Salve."
 
-	para "You're interested"
-	line "in completing the"
-	cont "#dex someday?"
+	para "Ti piacerebbe"
+	line "completare il"
+	cont "#dex un giorno?"
 
-	para "If so, perhaps I"
-	line "can help you out!"
+	para "Se sì, forse"
+	line "posso darti una"
+	cont "mano!"
 
-	para "This isn't much,"
-	line "but it will be of"
-	cont "some assistance."
+	para "Non è granché, ma"
+	line "un piccolo aiuto"
+	cont "lo darà."
 	prompt
 
 .after_giving_pokeballs_text
-	ctxt "I'm eager to see a"
-	line "complete Naljo"
-	cont "region #dex."
+	ctxt "Sogno di vedere un"
+	line "#dex di Naljo"
+	cont "completo."
 
-	para "Come back when"
-	line "you're done!"
+	para "Torna quando ce"
+	line "l'hai fatta!"
 	done
 
 .show_all_pokemon_text
-	ctxt "What's this?!"
+	ctxt "Ma cosa vedo?!"
 
 	para "253 #mon!"
 
-	para "Simply amazing!"
+	para "Straordinario!"
 
-	para "An impressive deed"
-	line "such as this must"
-	cont "be rewarded!"
+	para "Un'impresa simile"
+	line "va assolutamente"
+	cont "premiata!"
 
-	para "Oh, I know!"
+	para "Oh, ci sono!"
 
-	para "Please take good"
-	line "care of these."
+	para "Abbine cura, mi"
+	line "raccomando."
 	sdone
 
 .after_giving_shiny_balls_text
-	ctxt "You should be very"
-	line "proud of what you"
-	cont "accomplished."
+	ctxt "La tua impresa è"
+	line "motivo di grande"
+	cont "orgoglio."
 
-	para "Completing the"
-	line "Naljo Dex is no"
-	cont "easy feat!"
+	para "Completare il"
+	line "#dex di Naljo"
+	cont "non è da tutti!"
 	done
 
 Route72Gate_MapEventHeader:

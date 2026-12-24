@@ -5,42 +5,41 @@ SoutherlyPokecenter_MapScriptHeader:
 	db 0
 
 SoutherlyPokecenterNPC1:
-	ctxt "Ernest used to be"
-	line "a firefighter!"
+	ctxt "Ernest un tempo"
+	line "era un pompiere!"
 
-	para "That experience"
-	line "has taught him how"
-	para "to protect his"
-	line "fire #mon!"
+	para "L'esperienza gli"
+	line "ha insegnato a"
+	para "proteggere i suoi"
+	line "#mon di fuoco!"
 	done
 
 SoutherlyPokecenterNPC2:
-	ctxt "I don't know much"
-	line "about Naljo."
+	ctxt "Non so molto di"
+	line "Naljo."
 
-	para "There used to be a"
-	line "bridge to it in"
+	para "Una volta c'era"
+	line "un ponte al"
 	para "Palmtree Resort,"
-	line "but a bad storm"
-	para "destroyed it a few"
-	line "years back."
+	line "ma una tempesta"
+	para "lo distrusse anni"
+	line "fa."
 
-	para "Since then, no one"
-	line "can agree on who"
-	para "pays for the"
-	line "reconstruction."
+	para "Da allora nessuno"
+	line "si mette d'accordo"
+	para "su chi paga la"
+	line "ricostruzione."
 	done
 
 SoutherlyPokecenterNPC3:
-	ctxt "You surfed that"
-	line "long path?"
+	ctxt "Hai surfato tutto"
+	line "quel tragitto?"
 
-	para "Your #mon must"
-	line "be really tired!"
+	para "I tuoi #mon"
+	line "saranno sfiniti!"
 
-	para "Thank goodness you"
-	line "are at the right"
-	cont "place!"
+	para "Meno male che sei"
+	line "nel posto giusto!"
 	done
 
 SoutherlyPokecenter_MapEventHeader:

@@ -13,82 +13,90 @@ SeashoreGymHiddenItem_2:
 	db GOLD_TOKEN
 
 SeashoreGymGuide:
-	ctxt "Heya!"
+	ctxt "Ehilà!"
 
-	para "This is Sheryl's"
-	line "Gym."
+	para "Questa è la"
+	line "Palestra di"
+	cont "Sheryl."
 
-	para "Don't be fooled by"
-	line "her mind tricks."
-	cont "You're in the Gym!"
+	para "Non farti ingan-"
+	line "nare dai suoi"
+	para "trucchi mentali:"
+	line "sei in Palestra!"
 
-	para "She uses psychic"
-	line "#mon, so"
-	para "approach with"
-	line "caution."
+	para "Usa #mon di"
+	line "tipo Psico, quindi"
+	cont "vacci con cautela."
 	done
 
 SeashoreGym_Trainer_1:
 	trainer EVENT_SEASHORE_GYM_TRAINER_1, MEDIUM, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Set a spell for"
-	line "once!"
+	ctxt "Riposati un"
+	line "attimo, per una"
+	cont "volta!"
 	done
 
 .before_battle_text
 	ctxt "Shh<...>"
-	line "Quiet down, child<...>"
+	line "Silenzio, piccolo"
+	cont "mio<...>"
 	done
 
 .battle_won_text
-	ctxt "Strong<...>"
-	line "Far too strong<...>"
+	ctxt "Che forza<...>"
+	line "Troppa forza<...>"
 	done
 
 SeashoreGym_Trainer_2:
 	trainer EVENT_SEASHORE_GYM_TRAINER_2, PSYCHIC_T, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Stress only makes"
-	line "us humans weaker."
+	ctxt "Lo stress rende"
+	line "noi umani solo più"
+	cont "deboli."
 	done
 
 .before_battle_text
-	ctxt "You need to clear"
-	line "your mind, dude!"
+	ctxt "Devi liberare la"
+	line "mente, amico!"
 	done
 
 .battle_won_text
-	ctxt "Maybe I should<...>!"
+	ctxt "Forse dovrei farlo"
+	line "io<...>!"
 	done
 
 SeashoreGym_Trainer_3:
 	trainer EVENT_SEASHORE_GYM_TRAINER_3, MEDIUM, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Please, let me be!"
+	ctxt "Lasciami in pace,"
+	line "ti prego!"
 	done
 
 .before_battle_text
-	ctxt "Demons, begone!"
+	ctxt "Demoni, sparite!"
 	done
 
 .battle_won_text
-	ctxt "The demons won!"
+	ctxt "Hanno vinto i"
+	line "demoni!"
 	done
 
 SeashoreGym_Trainer_4:
 	trainer EVENT_SEASHORE_GYM_TRAINER_4, PSYCHIC_T, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Huh, why didn't"
-	line "that work?"
+	ctxt "Eh, perché non ha"
+	line "funzionato?"
 	done
 
 .before_battle_text
-	ctxt "Alright, let's kick"
-	line "it up a notch!"
+	ctxt "Bene, alziamo il"
+	line "livello!"
 	done
 
 .battle_won_text
-	ctxt "I was no match<...>"
+	ctxt "Non c'era"
+	line "partita<...>"
 	done
 
 SeashoreGymLeader:
@@ -111,54 +119,57 @@ SeashoreGymLeader:
 	jumptext .after_badge_text
 
 .before_battle_text
-	ctxt "Sheryl: Once"
-	line "again, another"
-	para "Trainer seeking my"
+	ctxt "Sheryl: Ecco di"
+	line "nuovo qualcuno in"
+	para "cerca della mia"
 	line "Psi Badge."
 
-	para "I feel that you"
-	line "have the heart and"
-	cont "soul of a Trainer."
+	para "Sento che hai il"
+	line "cuore e l'animo di"
+	para "un vero"
+	line "Allenatore."
 
-	para "A soul like"
-	line "Brown's, the one I"
-	para "fought many years"
-	line "ago<...>"
+	para "Un animo come"
+	line "quello di Brown,"
+	para "che affrontai"
+	line "molti anni fa<...>"
 
-	para "This will be fun,"
-	line "indeed<...>"
+	para "Sarà proprio un"
+	line "bel divertimento<...>"
 	sdone
 
 .battle_won_text
-	ctxt "Sheryl: Just as I"
-	line "thought!"
+	ctxt "Sheryl: Proprio"
+	line "come pensavo!"
 
-	para "Thank you for the"
-	line "battle; go ahead"
-	para "and take my Psi"
+	para "Grazie per la"
+	line "lotta; prendi pure"
+	para "la mia Psi"
 	line "Badge!"
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> riceve la"
 	line "Psi Badge."
 	done
 
 .after_badge_text
-	ctxt "Sheryl: I have a"
-	line "feeling your badge"
-	para "scavenger hunt"
-	line "will never end."
+	ctxt "Sheryl: Ho come"
+	line "l'impressione che"
+	para "la tua caccia alle"
+	line "Medaglie non"
+	para "finirà mai."
 
-	para "I will support"
-	line "your quest. Never"
-	cont "give up!"
+	para "Sosterrò la tua"
+	line "impresa. Non"
+	cont "mollare mai!"
 	done
 
 .already_battled_text
-	ctxt "Never give up!"
-	line "Show the world how"
-	cont "well you train!"
+	ctxt "Non mollare mai!"
+	line "Mostra al mondo"
+	para "quanto sai"
+	line "allenare!"
 	done
 
 SeashoreGym_MapEventHeader:

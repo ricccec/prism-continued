@@ -106,392 +106,392 @@ UnknownDescription:
 	ctxt "?@"
 
 TorrentDescription:
-	ctxt "Boosts water moves"
-	next "in a pinch.@"
+	ctxt "Potenzia le mosse"
+	next "Acqua se in crisi.@"
 
 OvergrowDescription:
-	ctxt "Boosts grass moves"
-	next "in a pinch.@"
+	ctxt "Potenzia le mosse"
+	next "Erba se in crisi.@"
 
 BlazeDescription:
-	ctxt "Boosts fire moves"
-	next "in a pinch.@"
+	ctxt "Potenzia le mosse"
+	next "Fuoco se in crisi.@"
 
 PressureDescription:
-	ctxt "Doubles the foe's"
-	next "PP consumption.@"
+	ctxt "Il nemico consuma"
+	next "il doppio dei PP.@"
 
 StaticDescription:
-	ctxt "May paralyze foe"
-	next "on contact.@"
+	ctxt "Può paralizzare"
+	next "chi lo tocca.@"
 
 LevitateDescription:
-	ctxt "Makes foe's ground"
-	next "moves miss.@"
+	ctxt "Le mosse Terra"
+	next "non lo colpiscono.@"
 
 SoundproofDescription:
-	ctxt "Makes foe's sound"
-	next "moves miss.@"
+	ctxt "Le mosse sonore"
+	next "non lo colpiscono.@"
 
 PoisonPointDescription:
-	ctxt "May poison foe"
-	next "on contact.@"
+	ctxt "Può avvelenare"
+	next "chi lo tocca.@"
 
 EffectSporeDescription:
-	ctxt "May inflict status"
-	next "on contact.@"
+	ctxt "Può dare uno stato"
+	next "a chi lo tocca.@"
 
 SwarmDescription:
-	ctxt "Boosts bug moves"
-	next "in a pinch.@"
+	ctxt "Mosse Coleottero"
+	next "forti se in crisi.@"
 
 ShieldDustDescription:
-	ctxt "Protects against"
-	next "added effects.@"
+	ctxt "Blocca gli effetti"
+	next "secondari.@"
 
 LimberDescription:
-	ctxt "Protection from"
-	next "paralysis.@"
+	ctxt "Non può essere"
+	next "paralizzato.@"
 
 LiquidOozeDescription:
-	ctxt "Leech moves hurt"
-	next "the foe.@"
+	ctxt "Chi gli ruba PS"
+	next "si fa male.@"
 
 GutsDescription:
-	ctxt "Ups attack when"
-	next "statused.@"
+	ctxt "Più attacco se ha"
+	next "problemi di stato.@"
 
 CuteCharmDescription:
-	ctxt "May infatuate foe"
-	next "on contact.@"
+	ctxt "Può infatuare"
+	next "chi lo tocca.@"
 
 FlameBodyDescription:
-	ctxt "May burn foe"
-	next "on contact.@"
+	ctxt "Può scottare"
+	next "chi lo tocca.@"
 
 HyperCutterDescription:
-	ctxt "Prevents attack"
-	next "drops.@"
+	ctxt "L'attacco non può"
+	next "essere ridotto.@"
 
 IntimidateDescription:
-	ctxt "Lowers foe's attack"
-	next "on entrance.@"
+	ctxt "Cala l'attacco del"
+	next "nemico entrando.@"
 
 
 WhiteSmokeDescription:
 ClearBodyDescription:
-	ctxt "Prevents any stat"
-	next "drops.@"
+	ctxt "Le statistiche non"
+	next "possono calare.@"
 
 ArenaTrapDescription:
-	ctxt "Grounded foes are"
-	next "trapped.@"
+	ctxt "Intrappola i"
+	next "nemici a terra.@"
 
 DroughtDescription:
-	ctxt "Starts harsh sun"
-	next "on entrance.@"
+	ctxt "Crea sole intenso"
+	next "quando entra.@"
 
 DrizzleDescription:
-	ctxt "Starts downpour"
-	next "on entrance.@"
+	ctxt "Fa piovere quando"
+	next "entra in campo.@"
 
 SandStreamDescription:
-	ctxt "Starts sandstorm"
-	next "on entrance.@"
+	ctxt "Crea tempeste di"
+	next "sabbia entrando.@"
 
 SnowWarningDescription:
-	ctxt "Starts hailstorm"
-	next "on entrance.@"
+	ctxt "Fa grandinare se"
+	next "entra in campo.@"
 
 SynchronizeDescription:
-	ctxt "Copies status onto"
-	next "foe.@"
+	ctxt "Passa al nemico i"
+	next "problemi di stato.@"
 
 RunAwayDescription:
-	ctxt "Makes it easier"
-	next "to flee battle.@"
+	ctxt "Rende più facile"
+	next "la fuga.@"
 
 MoodyDescription:
-	ctxt "Randomly raises"
-	next "and lowers stats.@"
+	ctxt "Alza e abbassa le"
+	next "stat a caso.@"
 
 SpeedBoostDescription:
-	ctxt "Increases speed"
-	next "every turn.@"
+	ctxt "La velocità sale"
+	next "a ogni turno.@"
 
 RivalryDescription:
-	ctxt "Same-gender foe"
-	next "boosts strength.@"
+	ctxt "Più forte contro"
+	next "lo stesso sesso.@"
 
 TraceDescription:
-	ctxt "Copies the foe's"
-	next "ability.@"
+	ctxt "Copia l'abilità"
+	next "del nemico.@"
 
 KlutzDescription:
-	ctxt "The #mon cannot"
-	next "use items.@"
+	ctxt "Non può usare gli"
+	next "strumenti.@"
 
 EarlyBirdDescription:
-	ctxt "Wakes up from"
-	next "sleep faster.@"
+	ctxt "Si sveglia prima"
+	next "dal sonno.@"
 
 ShedSkinDescription:
-	ctxt "May recover from"
-	next "status.@"
+	ctxt "Può guarire dai"
+	next "problemi di stato.@"
 
 SturdyDescription:
-	ctxt "Survives a fatal"
-	next "blow from full HP.@"
+	ctxt "Coi PS pieni regge"
+	next "un colpo fatale.@"
 
 MagmaArmorDescription:
-	ctxt "The #mon cannot"
-	next "be frozen.@"
+	ctxt "Non può essere"
+	next "congelato.@"
 
 StenchDescription:
-	ctxt "Lowers the chance"
-	next "of encounters.@"
+	ctxt "Meno incontri coi"
+	next "#mon selvatici.@"
 
 IlluminateDescription:
-	ctxt "Ups the chance"
-	next "of encounters.@"
+	ctxt "Più incontri coi"
+	next "#mon selvatici.@"
 
 NoGuardDescription:
-	ctxt "Neither battler"
-	next "checks accuracy.@"
+	ctxt "Tutte le mosse"
+	next "vanno a segno.@"
 
 VitalSpiritDescription:
 InsomniaDescription:
-	ctxt "The #mon cannot"
-	next "fall asleep.@"
+	ctxt "Non può addormen-"
+	next "tarsi.@"
 
 SnowCloakDescription:
-	ctxt "More evasive in"
-	next "hail.@"
+	ctxt "Più elusivo nella"
+	next "grandine.@"
 
 SandVeilDescription:
-	ctxt "More evasive in"
-	next "sandstorms.@"
+	ctxt "Più elusivo nella"
+	next "sabbia.@"
 
 LightningrodDescription:
-	ctxt "Draws all electric"
-	next "moves towards it.@"
+	ctxt "Attira su di sé le"
+	next "mosse Elettro.@"
 
 InnerFocusDescription:
-	ctxt "The #mon cannot"
-	next "flinch.@"
+	ctxt "Non può mai"
+	next "tentennare.@"
 
 SteadfastDescription:
-	ctxt "Ups speed when the"
-	next "#mon flinches.@"
+	ctxt "Più veloce se"
+	next "tentenna.@"
 
 IceBodyDescription:
-	ctxt "Restores HP during"
-	next "hail.@"
+	ctxt "Recupera PS nella"
+	next "grandine.@"
 
 FlashFireDescription:
-	ctxt "Fire moves fuel"
-	next "its own fire.@"
+	ctxt "Le mosse Fuoco lo"
+	next "potenziano.@"
 
 RockHeadDescription:
-	ctxt "Does not take"
-	next "recoil from moves.@"
+	ctxt "Non subisce il"
+	next "contraccolpo.@"
 
 HeatproofDescription:
-	ctxt "Reduces damage"
-	next "from fire moves.@"
+	ctxt "Riduce i danni"
+	next "delle mosse Fuoco.@"
 
 SniperDescription:
-	ctxt "Critical hits are"
-	next "more devastating.@"
+	ctxt "Brutti colpi più"
+	next "devastanti.@"
 
 BattleArmorDescription:
-	ctxt "The #mon doesn't"
-	next "take critical hit.@"
+	ctxt "Non subisce"
+	next "brutti colpi.@"
 
 MoldBreakerDescription:
-	ctxt "Suppresses the"
-	next "foe's ability.@"
+	ctxt "Annulla l'abilità"
+	next "del nemico.@"
 
 ChlorophyllDescription:
-	ctxt "Moves faster in"
-	next "sunlight.@"
+	ctxt "Più veloce con la"
+	next "luce solare.@"
 
 SwiftSwimDescription:
-	ctxt "Moves faster in"
-	next "the rain.@"
+	ctxt "Più veloce sotto"
+	next "la pioggia.@"
 
 UnburdenDescription:
-	ctxt "Boosts speed after"
-	next "losing held item.@"
+	ctxt "Senza strumento è"
+	next "più veloce.@"
 
 AftermathDescription:
-	ctxt "Instant retali-"
-	next "ation when KO'd.@"
+	ctxt "Danneggia chi lo"
+	next "manda KO.@"
 
 ObliviousDescription:
-	ctxt "The #mon cannot"
-	next "become infatuated.@"
+	ctxt "Non può essere"
+	next "infatuato.@"
 
 OwnTempoDescription:
-	ctxt "The #mon cannot"
-	next "become confused.@"
+	ctxt "Non può essere"
+	next "confuso.@"
 
 MagnetPullDescription:
-	ctxt "Steel-type foes"
-	next "are trapped.@"
+	ctxt "Intrappola i"
+	next "nemici Acciaio.@"
 
 KeenEyeDescription:
-	ctxt "Prevents loss of"
-	next "accuracy.@"
+	ctxt "La precisione non"
+	next "può calare.@"
 
 StallDescription:
-	ctxt "The #mon moves"
-	next "last.@"
+	ctxt "Agisce sempre per"
+	next "ultimo.@"
 
 FriskDescription:
-	ctxt "Sees what the foe's"
-	next "held item is.@"
+	ctxt "Mostra lo strumen-"
+	next "to del nemico.@"
 
 ThickFatDescription:
-	ctxt "Heat and cold"
-	next "protection.@"
+	ctxt "Protegge da caldo"
+	next "e freddo.@"
 
 RecklessDescription:
-	ctxt "Recoil moves do"
-	next "extra damage.@"
+	ctxt "Mosse con contrac-"
+	next "colpo più forti.@"
 
 IronFistDescription:
-	ctxt "Punching moves do"
-	next "extra damage.@"
+	ctxt "Le mosse pugno"
+	next "sono più forti.@"
 
 SolidRockDescription:
-	ctxt "Lowers super-"
-	next "effective damage.@"
+	ctxt "Riduce i colpi"
+	next "superefficaci.@"
 
 SereneGraceDescription:
-	ctxt "Added effects are"
-	next "twice as likely.@"
+	ctxt "Effetti secondari"
+	next "più probabili.@"
 
 NaturalCureDescription:
-	ctxt "Heals status upon"
-	next "switching out.@"
+	ctxt "Guarisce lo stato"
+	next "quando si ritira.@"
 
 LeafGuardDescription:
-	ctxt "Prevents status in"
-	next "sunlight.@"
+	ctxt "Niente problemi di"
+	next "stato con il sole.@"
 
 ScrappyDescription:
-	ctxt "Negates immunities"
-	next "of ghost foes.@"
+	ctxt "Colpisce anche i"
+	next "#mon Spettro.@"
 
 WaterVeilDescription:
-	ctxt "The #mon cannot"
-	next "be burned.@"
+	ctxt "Non può essere"
+	next "scottato.@"
 
 RainDishDescription:
-	ctxt "Restores HP during"
-	next "rain.@"
+	ctxt "Recupera PS sotto"
+	next "la pioggia.@"
 
 TechnicianDescription:
-	ctxt "Boosts low-power"
-	next "moves.@"
+	ctxt "Potenzia le mosse"
+	next "più deboli.@"
 
 MotorDriveDescription:
-	ctxt "Ups speed when hit"
-	next "by electricity.@"
+	ctxt "Se colpito da"
+	next "Elettro accelera.@"
 
 SuperLuckDescription:
-	ctxt "Critical hits are"
-	next "more likely.@"
+	ctxt "Brutti colpi più"
+	next "frequenti.@"
 
 AdaptabilityDescription:
-	ctxt "Extra boost for"
-	next "same-type moves.@"
+	ctxt "Mosse del suo tipo"
+	next "ancora più forti.@"
 
 WaterAbsorbDescription:
-	ctxt "Foe's water move"
-	next "heals instead.@"
+	ctxt "Le mosse Acqua lo"
+	next "curano.@"
 
 VoltAbsorbDescription:
-	ctxt "Foe's electric move"
-	next "heals instead.@"
+	ctxt "Le mosse Elettro"
+	next "lo curano.@"
 
 DownloadDescription:
-	ctxt "Raises an"
-	next "offensive stat.@"
+	ctxt "Alza una statisti-"
+	next "ca offensiva.@"
 
 SuctionCupsDescription:
-	ctxt "The #mon cannot"
-	next "be blown away.@"
+	ctxt "Non può essere"
+	next "spazzato via.@"
 
 ImmunityDescription:
-	ctxt "The #mon cannot"
-	next "be poisoned.@"
+	ctxt "Non può essere"
+	next "avvelenato.@"
 
 CompetitiveDescription:
-	ctxt "When stats drop,"
-	next "boosts Sp. Atk.@"
+	ctxt "Se le stat calano,"
+	next "sale l'Att. Spec.@"
 
 HustleDescription:
-	ctxt "Boosts attack but"
-	next "lowers accuracy.@"
+	ctxt "Più attacco, ma"
+	next "meno precisione.@"
 
 HugePowerDescription:
-	ctxt "Attack power is"
-	next "doubled.@"
+	ctxt "L'attacco è"
+	next "raddoppiato.@"
 
 SimpleDescription:
-	ctxt "Stat changes are"
-	next "doubled.@"
+	ctxt "Le modifiche alle"
+	next "stat raddoppiano.@"
 
 PoisonHealDescription:
-	ctxt "Restores HP while"
-	next "poisoned.@"
+	ctxt "Recupera PS se"
+	next "avvelenato.@"
 
 CompoundeyesDescription:
-	ctxt "Boosts accuracy of"
-	next "moves.@"
+	ctxt "Aumenta la preci-"
+	next "sione delle mosse.@"
 
 MarvelScaleDescription:
-	ctxt "Boosts defense"
-	next "when statused.@"
+	ctxt "Più difesa se ha"
+	next "problemi di stato.@"
 
 PickupDescription:
-	ctxt "Picks up foe's"
-	next "discarded item.@"
+	ctxt "Raccoglie gli"
+	next "strumenti gettati.@"
 
 QuickFeetDescription:
-	ctxt "Boosts speed when"
-	next "statused.@"
+	ctxt "Più veloce se ha"
+	next "problemi di stato.@"
 
 AirLockDescription:
-	ctxt "Negates effects"
-	next "of weather.@"
+	ctxt "Annulla gli effet-"
+	next "ti del meteo.@"
 
 TintedLensDescription:
-	ctxt "Boosts not-very-"
-	next "effective moves.@"
+	ctxt "Potenzia le mosse"
+	next "poco efficaci.@"
 
 DrySkinDescription:
-	ctxt "Heals in rain,"
-	next "hurt in sun.@"
+	ctxt "La pioggia lo cura"
+	next "il sole lo brucia.@"
 
 TangledFeetDescription:
-	ctxt "Boosts speed when"
-	next "confused.@"
+	ctxt "Più veloce quando"
+	next "è confuso.@"
 
 ContraryDescription:
-	ctxt "Inverts stat"
-	next "changes.@"
+	ctxt "Inverte le modifi-"
+	next "che alle stat.@"
 
 TruantDescription:
-	ctxt "Attacks only every"
-	next "other turn.@"
+	ctxt "Attacca solo un"
+	next "turno su due.@"
 
 NaljoFuryDescription:
-	ctxt "Boosts same-type"
-	next "moves in Naljo.@"
+	ctxt "Mosse del suo tipo"
+	next "più forti a Naljo.@"
 
 SharpnessDescription:
-	ctxt "Boosts cutting"
-	next "moves.@"
+	ctxt "Potenzia le mosse"
+	next "taglienti.@"

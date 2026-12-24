@@ -7,23 +7,23 @@ SilkTunnelB2F_MapScriptHeader:
 SilkTunnelB2F_Trainer:
 	trainer EVENT_SILK_TUNNEL_B2F_TRAINER_1, HIKER, 9, .before_battle_text, .battle_won_text
 
-	ctxt "I once battled a"
-	line "child with lots of"
-	para "potential, just"
-	line "like you."
+	ctxt "Una volta lottai"
+	line "contro un ragazzo"
+	para "pieno di talento,"
+	line "proprio come te."
 	done
 
 .before_battle_text
-	ctxt "I've been training"
-	line "my team! Look!"
+	ctxt "Ho allenato la mia"
+	line "squadra! Guarda!"
 	done
 
 .battle_won_text
-	ctxt "Well, we've never"
-	line "met before, but"
-	para "you remind me of"
-	line "someone I saw"
-	cont "once."
+	ctxt "Beh, non ci siamo"
+	line "mai visti, ma mi"
+	para "ricordi qualcuno"
+	line "che incontrai una"
+	cont "volta."
 	done
 
 SilkTunnelB2F_MapEventHeader:

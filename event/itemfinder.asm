@@ -20,9 +20,9 @@ ItemfinderFunction:
 	jumptext .found_text
 
 .found_text
-	ctxt "Yes! Item Finder"
-	line "indicates there's"
-	cont "an item nearby."
+	ctxt "Sì! Qui vicino"
+	line "il Cercaoggetti"
+	cont "segnala qualcosa."
 	prompt
 
 .sound
@@ -44,9 +44,9 @@ ItemfinderFunction:
 	jumptext .notfound_text
 
 .notfound_text
-	ctxt "Nope! Item Finder"
-	line "can't find any"
-	cont "items nearby."
+	ctxt "No! Il"
+	line "Cercaoggetti non"
+	cont "trova nulla."
 	prompt
 
 .mapempty
@@ -55,7 +55,7 @@ ItemfinderFunction:
 	jumptext .mapempty_text
 
 .mapempty_text
-	ctxt "Nope! Item Finder"
-	line "can't find any"
-	cont "items in the area."
+	ctxt "No! Niente in"
+	line "zona per il"
+	cont "Cercaoggetti."
 	prompt

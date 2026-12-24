@@ -63,12 +63,12 @@ RuinsF3_DoRandomBall:
 	dw .yanma
 
 .no_room_text
-	ctxt "No room for this!"
+	ctxt "Non c'è spazio!"
 	done
 
 .got_brown_jewel_text
-	ctxt "You found the"
-	line "Brown Jewel!"
+	ctxt "Hai trovato la"
+	line "GemmaMarrone!"
 	done
 
 .misdreavus

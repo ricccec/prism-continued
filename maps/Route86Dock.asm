@@ -5,17 +5,17 @@ Route86Dock_MapScriptHeader:
 	db 0
 
 Route86DockNPC1:
-	ctxt "If you go north"
-	line "you'll end up to"
-	cont "the Battle Arcade."
+	ctxt "Se vai a nord"
+	line "arrivi all'Arcade"
+	cont "Lotta."
 	done
 
 Route86DockNPC2:
-	ctxt "The Battle Arcade"
-	line "has an interesting"
-	cont "concept."
+	ctxt "L'Arcade Lotta ha"
+	line "un'idea di fondo"
+	cont "interessante."
 
-	para "Good luck!"
+	para "Buona fortuna!"
 	done
 
 Route86DockSailor:
@@ -50,11 +50,12 @@ Route86DockSailor:
 	step_end
 
 .want_to_go_text
-	ctxt "Wonderful!"
+	ctxt "Magnifico!"
 
-	para "Would you like to"
-	line "board and head"
-	cont "to Castro Valley?"
+	para "Vuoi salire a"
+	line "bordo e partire"
+	para "per la Valle"
+	line "Castro?"
 	done
 
 Route86Dock_MapEventHeader:

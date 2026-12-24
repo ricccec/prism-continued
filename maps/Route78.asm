@@ -10,8 +10,8 @@ Route78HiddenItem:
 
 Route78DirectionsSign:
 	stxt "<UP>  Phacelia City"
-	next "<DOWN><LEFT> Ruins"
-	next "<DOWN><RIGHT> Route 79"
+	next "<DOWN><LEFT> Rovine"
+	next "<DOWN><RIGHT> Percorso 79"
 	done
 
 Route78IslandSign:
@@ -19,111 +19,111 @@ Route78IslandSign:
 	done
 
 Route78NPC:
-	ctxt "If you don't have a"
-	line "way to get across"
-	para "the water, your"
-	line "only option is to"
-	para "go back to the"
-	line "quarry and then go"
-	cont "east."
+	ctxt "Se non puoi"
+	line "attraversare"
+	para "l'acqua, ti resta"
+	line "solo tornare alla"
+	para "cava e poi andare"
+	line "a est."
 	done
 
 Route78_Trainer_1:
 	trainer EVENT_ROUTE_78_TRAINER_1, SWIMMERM, 3, .before_battle_text, .battle_won_text
 
-	ctxt "This route is at"
-	line "peak beauty when"
-	cont "the sun sets<...>"
+	ctxt "Questo percorso dà"
+	line "il meglio al"
+	cont "tramonto<...>"
 	done
 
 .before_battle_text
-	ctxt "Floating at the"
-	line "cove is life."
+	ctxt "Galleggiare nella"
+	line "cala è il massimo."
 
-	para "Some girls find"
-	line "this place pretty"
-	cont "romantic."
+	para "Certe ragazze"
+	line "trovano il posto"
+	cont "assai romantico."
 	done
 
 .battle_won_text
-	text "Dang."
+	text "Mannaggia."
 	done
 
 Route78_Trainer_2:
 	trainer EVENT_ROUTE_78_TRAINER_2, SWIMMERM, 4, .before_battle_text, .battle_won_text
 
-	ctxt "If only someone"
-	line "was brave enough"
-	para "to go deep into"
-	line "those ruins<...>"
+	ctxt "Se solo qualcuno"
+	line "avesse il coraggio"
+	para "di esplorare a"
+	line "fondo le rovine<...>"
 
-	para "Who knows what"
-	line "discoveries lie"
-	para "right underneath"
-	line "us!"
+	para "Chissà quante"
+	line "scoperte proprio"
+	para "sotto i nostri"
+	line "piedi!"
 	done
 
 .before_battle_text
-	ctxt "The ruins hold a"
-	line "lot of mysteries."
+	ctxt "Le rovine celano"
+	line "molti misteri."
 
-	para "So I'm told."
+	para "Così dicono."
 	done
 
 .battle_won_text
-	ctxt "Fine."
+	ctxt "E va bene."
 
-	para "I'll just explore"
-	line "the area myself."
+	para "Esplorerò la zona"
+	line "da me."
 	done
 
 Route78_Trainer_3:
 	trainer EVENT_ROUTE_78_TRAINER_3, SWIMMERF, 3, .before_battle_text, .battle_won_text
 
-	ctxt "I wish I could"
-	line "dive deep and see"
-	para "all of those cute"
-	line "water #mon!"
+	ctxt "Vorrei immergermi"
+	line "e vedere tutti"
+	para "quei #mon"
+	line "d'acqua carini!"
 	done
 
 .before_battle_text
-	ctxt "The #mon found"
-	line "here are beauties."
+	ctxt "I #mon di qui"
+	line "sono bellissimi."
 	done
 
 .battle_won_text
-	ctxt "Admire their inner"
-	line "beauty, and not"
-	para "their fighting"
-	line "abilities."
+	ctxt "Ammira la loro"
+	line "bellezza interiore"
+	para "non le doti di"
+	line "combattimento."
 	done
 
 Route78_Trainer_4:
 	trainer EVENT_ROUTE_78_TRAINER_4, SWIMMERF, 4, .before_battle_text, .battle_won_text
 
-	ctxt "When you surf on"
-	line "your #mon,"
-	para "consider how it"
-	line "really feels."
+	ctxt "Quando usi Surf"
+	line "sul tuo #mon,"
+	para "pensa a come si"
+	line "sente davvero."
 
-	para "You don't want to"
-	line "break a good pal"
-	cont "of yours, do you?"
+	para "Non vorrai mica"
+	line "rompere un caro"
+	cont "amico, no?"
 	done
 
 .before_battle_text
-	ctxt "My surfboard"
-	line "broke<...> again!"
+	ctxt "La mia tavola si è"
+	line "rotta<...> di nuovo!"
 
-	para "Now I can't surf!"
+	para "Ora niente surf!"
 	done
 
 .battle_won_text
-	ctxt "You really added"
-	line "salt to the wound."
+	ctxt "Hai girato il"
+	line "coltello nella"
+	cont "piaga."
 
-	para "Who do you think"
-	line "you are<...>?"
+	para "Ma chi ti credi"
+	line "di essere<...>?"
 	done
 
 Route78Guard:
@@ -146,45 +146,46 @@ Route78Guard:
 	step_end
 
 .require_ID_text
-	ctxt "I can't let anybody"
-	line "in here without a"
-	cont "proper Naljo ID."
+	ctxt "Non entra nessuno"
+	line "senza un documento"
+	cont "di Naljo valido."
 	sdone
 
 .ID_shown_text
-	ctxt "Thanks for showing"
-	line "me your ID card."
+	ctxt "Grazie per avermi"
+	line "mostrato il"
+	cont "documento."
 
-	para "I'll now let you"
-	line "visit the island."
+	para "Ora puoi visitare"
+	line "l'isola."
 
-	para "Is this your first"
-	line "time visiting?"
+	para "È la tua prima"
+	line "visita?"
 
-	para "Well, Saxifrage is"
-	line "where we lock up"
-	para "those who commit"
-	line "crimes: criminals!"
+	para "Beh, a Saxifrage"
+	line "rinchiudiamo chi"
+	para "commette crimini:"
+	line "i criminali!"
 
-	para "You can look at"
-	line "them, but please,"
-	cont "don't feed them."
+	para "Puoi guardarli,"
+	line "ma per favore non"
+	cont "dar loro cibo."
 
-	para "After all, it's"
-	line "like a zoo, but"
-	cont "with fewer rights."
+	para "In fondo è come"
+	line "uno zoo, ma con"
+	cont "meno diritti."
 	sdone
 
 .no_ID_text
-	ctxt "You don't have"
-	line "yours?"
+	ctxt "Non ce l'hai?"
 
-	para "You're lucky I'm"
-	line "nice to minors."
+	para "Fortuna che sono"
+	line "gentile coi"
+	cont "minorenni."
 
-	para "Otherwise, I'd"
-	line "arrest you right"
-	cont "here on the spot."
+	para "Altrimenti ti"
+	line "arresterei"
+	cont "su due piedi."
 	done
 
 Route78_MapEventHeader:: db 0, 0

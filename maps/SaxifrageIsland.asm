@@ -15,70 +15,69 @@ SaxifrageIslandHiddenItem:
 	db REVIVE
 
 SaxifrageIslandDescriptionSign:
-	ctxt "Island to protect"
-	next "the public from"
-	next "dangerous crimi-"
-	next "nals"
+	ctxt "Isola a difesa dei"
+	next "cittadini dai"
+	next "criminali perico-"
+	next "losi"
 	done
 
 SaxifrageIslandNPC1:
-	ctxt "The prisoners in"
-	line "that jail come up"
-	para "with the most"
-	line "ridiculous tales."
+	ctxt "I detenuti di quel"
+	line "carcere inventano"
+	para "le storie più"
+	line "assurde."
 
-	para "One inmate claims"
-	line "that he sees a"
-	para "pair of glowing"
-	line "red eyes in the"
-	cont "hallways at night."
+	para "Uno giura di"
+	line "vedere di notte"
+	para "nei corridoi un"
+	line "paio di occhi"
+	cont "rossi luminosi."
 	done
 
 SaxifrageIslandNPC2:
-	ctxt "I'm waiting for my"
-	line "boyfriend's time to"
-	cont "be up."
+	ctxt "Aspetto che il mio"
+	line "ragazzo finisca"
+	cont "di scontare."
 
-	para "I'll wait for him"
-	line "forever, won't I?"
+	para "Lo aspetterò per"
+	line "sempre, vero?"
 	done
 
 SaxifrageIslandNPC3:
-	ctxt "We've built a wall"
-	line "that blocks the"
-	para "entrance in order"
-	line "to keep people"
-	cont "from escaping."
+	ctxt "Abbiamo eretto un"
+	line "muro che blocca"
+	para "l'entrata, così"
+	line "nessuno può"
+	cont "evadere."
 	done
 
 SaxifrageIslandNPC4:
-	ctxt "Here's a hot tip"
-	line "for you."
+	ctxt "Ti do una dritta"
+	line "preziosa."
 
-	para "You know that cave"
-	line "entrance hidden in"
-	para "the west side of"
-	line "those ruins on"
-	cont "Route 78?"
+	para "Presente l'entrata"
+	line "della grotta"
+	para "nascosta a ovest"
+	line "delle rovine sul"
+	cont "Percorso 78?"
 
-	para "Don't go in there"
-	line "without wrapping"
-	cont "up warm!"
+	para "Non entrarci senza"
+	line "vestiti pesanti!"
 
-	para "I tried hiking in"
-	line "there in nothing"
-	cont "but my swimsuit."
+	para "Io ho provato a"
+	line "esplorarla in"
+	cont "costume da bagno."
 
-	para "My body has never"
-	line "recovered to its"
-	para "former, well-toned"
-	line "work of art<...>"
+	para "Il mio corpo non è"
+	line "mai tornato l'ope-"
+	para "ra d'arte tonica"
+	line "che era<...>"
 
-	para "What, you don't"
-	line "believe me?"
+	para "Che c'è, non mi"
+	line "credi?"
 
-	para "You know, you're no"
-	line "looker either."
+	para "Sai, nemmeno tu"
+	line "sei un granché."
 	done
 
 SaxifrageIslandArrest:
@@ -113,58 +112,54 @@ SaxifrageIslandArrest:
 	step_end
 
 .show_ID_text
-	ctxt "Halt!"
+	ctxt "Alt!"
 
-	para "Let me see your"
-	line "identification."
+	para "Fammi vedere un"
+	line "documento."
 
 	para "<...>"
 
-	para "Haha, oh, you're a"
-	line "smart kid, huh?"
+	para "Ahah, oh, ti credi"
+	line "in gamba, eh?"
 
-	para "A fake ID won't"
-	line "work with me."
+	para "Un ID falso con me"
+	line "non funziona."
 
-	para "I need you to come"
-	line "with me."
+	para "Devi venire con"
+	line "me."
 	done
 
 .arrested_text
-	ctxt "I need you to stay"
-	line "here."
+	ctxt "Devi restare qui."
 
-	para "Don't consider this"
-	line "an arrest."
+	para "Non considerarlo"
+	line "un arresto."
 
-	para "We're not sure of"
-	line "what to do with"
-	cont "you right now."
+	para "Al momento non"
+	line "sappiamo bene che"
+	cont "fare di te."
 
-	para "We don't get many"
-	line "kids coming to"
+	para "Non arrivano molti"
+	line "ragazzini a"
 	cont "Saxifrage."
 
-	para "Usually<...>"
+	para "Di solito<...>"
 
-	para "We get guys coming"
-	line "through here all"
-	para "the time claiming"
-	line "they're here to"
-	para "challenge Cadence"
-	line "to a Gym Battle,"
-	para "but what ends up"
-	line "happening is them"
-	para "trying to spring"
-	line "their buddies out"
-	cont "of prison."
+	para "Passa di continuo"
+	line "gente che dice di"
+	para "voler sfidare"
+	line "Cadence in una"
+	para "lotta in Palestra,"
+	line "ma poi finisce che"
+	para "cerca di far"
+	line "evadere i compari"
+	cont "di prigione."
 
-	para "Now, I don't know"
-	line "what purpose you"
-	para "had in coming here"
-	line "exactly, but we'll"
-	para "figure that out"
-	line "tomorrow."
+	para "Ora, non so con"
+	line "che scopo tu sia"
+	para "qui di preciso, ma"
+	line "lo scopriremo"
+	cont "domani."
 	sdone
 
 SaxifrageIslandPaletteBlue:
@@ -181,67 +176,76 @@ SaxifrageIslandPaletteBlue:
 	endtext
 
 .introduction_text
-	ctxt "They got you too?"
+	ctxt "Hanno preso anche"
+	line "te?"
 
-	para "I was taken here,"
-	line "Pink was taken to"
-	para "Eagulou City, and"
-	line "and Red<...> somehow"
-	cont "managed to escape."
+	para "Io sono finito"
+	line "qui, Pink a"
+	para "Eagulou City, e"
+	line "Red<...> in qualche"
+	para "modo è riuscito a"
+	line "scappare."
 
 	para "<...>"
 
-	para "You're asking how"
-	line "I ended up here?"
+	para "Mi chiedi come"
+	line "sono finito qui?"
 
-	para "Well<...>"
+	para "Beh<...>"
 
-	para "After I was sent"
-	line "here, Varaneous,"
-	para "the #mon that"
-	line "Red woke up, came"
-	para "and created that"
-	line "path back there."
+	para "Dopo che mi hanno"
+	line "mandato qui,"
+	para "Varaneous, il"
+	line "#mon che Red"
+	para "ha svegliato, è"
+	line "venuto e ha"
+	para "creato quel"
+	line "passaggio là"
+	cont "dietro."
 
-	para "Red did say that"
-	line "Varaneous knew"
-	para "where the other"
-	line "Guardians were."
+	para "Red diceva che"
+	line "Varaneous sapeva"
+	para "dove fossero gli"
+	line "altri Guardiani."
 
-	para "Perhaps it's trying"
-	line "to return the orbs"
-	para "to the other"
-	line "Guardians."
+	para "Forse sta cercando"
+	line "di riportare le"
+	para "sfere agli altri"
+	line "Guardiani."
 
-	para "But yes, using the"
-	line "path it created, I"
-	para "was able to escape"
-	line "and ended up here."
+	para "Comunque sì, col"
+	line "passaggio che ha"
+	para "creato sono"
+	line "evaso e sono"
+	cont "finito qui."
 
-	para "Oh yeah, I found"
-	line "this thing inside"
-	cont "the Warden's house."
+	para "Ah, già: ho"
+	line "trovato questa"
+	para "cosa in casa del"
+	line "direttore."
 
-	para "Please take it."
+	para "Prendila, ti"
+	line "prego."
 
-	para "Maybe Varaneous is"
-	line "still around."
+	para "Magari Varaneous è"
+	line "ancora in giro."
 
-	para "I have the sinking"
-	line "feeling that you"
-	para "might be able to"
-	line "tame it."
+	para "Ho il vago"
+	line "presentimento che"
+	para "tu possa riuscire"
+	line "a domarlo."
 	sdone
 
 .already_gave_key_text
-	ctxt "Please look for"
-	line "the Guardians."
+	ctxt "Cerca i Guardiani,"
+	line "ti prego."
 	done
 
 .no_space_text
-	ctxt "Free some space in"
-	line "your pack, if you"
-	cont "would."
+	ctxt "Libera un po' di"
+	line "spazio nella"
+	para "Borsa, se non ti"
+	line "spiace."
 	done
 
 SaxifrageIsland_MapEventHeader:: db 0, 0

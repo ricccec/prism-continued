@@ -41,7 +41,7 @@ SpurgeGymGetPokemon:
 	closetextend
 
 .found_mon_text
-	text "<PLAYER> found"
+	text "<PLAYER> ritrova"
 	line "<STRBF1>!"
 	done
 
@@ -54,16 +54,16 @@ SpurgeGymB2FButton:
 	jumptext .pushed_text
 
 .pushed_text
-	ctxt "Pushed the button."
+	ctxt "Premuto il"
+	line "pulsante."
 
-	para "Not sure what that"
-	line "did<...>"
+	para "Chissà a cosa è"
+	line "servito<...>"
 	done
 
 .already_pushed_text
-	ctxt "The button has"
-	line "already been"
-	cont "pushed."
+	ctxt "Il pulsante è già"
+	line "stato premuto."
 	done
 
 SpurgeGymB2FLeader:
@@ -98,80 +98,83 @@ SpurgeGymB2FLeader:
 	end
 
 .did_not_find_all_mons_text
-	ctxt "So, you did manage"
-	line "to find me!"
+	ctxt "Quindi mi hai"
+	line "trovato!"
 
-	para "However, you didn't"
-	line "find all of your"
-	cont "#mon yet!"
+	para "Però non hai"
+	line "ancora trovato"
+	para "tutti i tuoi"
+	line "#mon!"
 
-	para "Come back when you"
-	line "find them all."
+	para "Torna quando li"
+	line "avrai trovati"
+	cont "tutti."
 	done
 
 .introduction_text
-	ctxt "Welcome, Trainer!"
+	ctxt "Benvenuto,"
+	line "Allenatore!"
 
-	para "Because of your"
-	line "bravery shown"
-	para "through my puzzle,"
-	line "I have decided to"
-	para "humbly accept your"
-	line "challenge at last!"
+	para "Per il coraggio"
+	line "mostrato nel mio"
+	para "enigma, ho deciso"
+	line "di accettare"
+	para "umilmente la tua"
+	line "sfida, infine!"
 
-	para "I am Bruce, the"
-	line "proud Steel Gym"
-	cont "Leader of Naljo!"
+	para "Sono Bruce, il"
+	line "fiero Capopalestra"
+	para "d'Acciaio di"
+	line "Naljo!"
 
-	para "The defense capa-"
-	line "bilities of steel"
-	para "#mon can never"
-	line "be matched!"
+	para "Le capacità"
+	line "difensive dei"
+	para "#mon d'acciaio"
+	line "non hanno rivali!"
 
-	para "Are you ready?"
+	para "Si parte?"
 	sdone
 
 .battle_won_text
-	ctxt "H<...>how?"
+	ctxt "C<...>come?"
 
-	para "Well, no matter."
+	para "Beh, non importa."
 
-	para "You have earned my"
-	line "Badge, and the"
-	para "opportunity to"
-	line "compete in the"
-	cont "Rijon League!"
+	para "Hai guadagnato la"
+	line "mia Medaglia e la"
+	para "possibilità di"
+	line "gareggiare nella"
+	cont "Lega di Rijon!"
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "Naljo Badge!"
+	ctxt "<PLAYER> ottiene"
+	line "la Naljo Badge!"
 	done
 
 .before_giving_TM_text
-	ctxt "I suppose I could"
-	line "give you this too."
+	ctxt "Suppongo di"
+	line "poterti dare"
+	cont "anche questa."
 	sdone
 
 .after_giving_TM_text
-	ctxt "This TM is Flash"
-	line "Cannon!"
+	ctxt "Questa MT è"
+	line "Cannonflash!"
 
-	para "It's a powerful"
-	line "Steel move that"
-	para "has the chance to"
-	line "lower the foe's"
-	para "Special Defense a"
-	line "bit!"
+	para "È una potente"
+	line "mossa Acciaio che"
+	para "può abbassare un"
+	line "po' la Dif."
+	cont "Speciale del"
+	cont "nemico!"
 	sdone
 
 .parting_text
-	ctxt "Well, now it's time"
-	line "for us to make our"
-	cont "exit."
+	ctxt "Bene, per noi è"
+	line "ora di andare."
 
-	para "I bid you"
-	line "farewell."
+	para "Ti saluto."
 	sdone
 
 SpurgeGymB2F_MapEventHeader:: db 0, 0

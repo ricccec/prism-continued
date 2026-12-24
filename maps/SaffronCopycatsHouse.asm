@@ -5,36 +5,37 @@ SaffronCopycatsHouse_MapScriptHeader:
 	db 0
 
 SaffronCopycatsHousePikachuDoll:
-	ctxt "It's a Pikachu"
-	line "doll!"
+	ctxt "È una bambola"
+	line "Pikachu!"
 	done
 
 SaffronCopycatsHouseGengarDoll:
-	ctxt "It's a Gengar"
-	line "doll!"
+	ctxt "È una bambola"
+	line "Gengar!"
 	done
 
 SaffronCopycatsHouseCaterpieDoll:
-	ctxt "It's a Caterpie"
-	line "doll!"
+	ctxt "È una bambola"
+	line "Caterpie!"
 	done
 
 SaffronCopycatsHouseLarvitarDoll:
-	ctxt "It's a Larvitar"
-	line "doll!"
+	ctxt "È una bambola"
+	line "Larvitar!"
 
-	para "Ah, memories<...>"
+	para "Ah, che ricordi<...>"
 	done
 
 SaffronCopycat:
-	ctxt "Hi there!"
+	ctxt "Ciao!"
 
-	para "I'm called Copycat."
+	para "Mi chiamano"
+	line "Copycat."
 
-	para "I don't mimic many"
-	line "people anymore,"
-	para "but I collect"
-	line "#mon dolls!"
+	para "Ormai non imito"
+	line "più tanta gente,"
+	para "ma colleziono"
+	line "bambole #mon!"
 	done
 
 SaffronCopycatsHouse_MapEventHeader:

@@ -24,58 +24,61 @@ SoutherlyMagnetTrainEmployee:
 	end
 
 .greeting
-	ctxt "Greetings!"
+	ctxt "Salve!"
 	sdone
 
 .branch_line_open
-	ctxt "We've just opened"
-	line "our new expansion."
+	ctxt "Abbiamo appena"
+	line "aperto la nuova"
+	cont "linea."
 
-	para "You can now travel"
-	line "back to Naljo in a"
-	cont "flash!"
+	para "Ora puoi tornare"
+	line "a Naljo in un"
+	cont "lampo!"
 
-	para "Please note, you"
-	line "will need to"
-	para "change at Torenia"
-	line "to reach other"
-	cont "destinations."
+	para "Ricorda: dovrai"
+	line "cambiare a"
+	para "Torenia per le"
+	line "altre"
+	cont "destinazioni."
 	sdone
 
 .want_to_travel
-	ctxt "Would you like to"
-	line "travel on our new"
-	para "expansion line to"
+	ctxt "Vuoi viaggiare"
+	line "sulla nostra"
+	para "nuova linea per"
 	line "Naljo?"
 	sdone
 
 SoutherlyMagnetTrainNPC:
-	ctxt "Our government"
-	line "negotiated a"
-	para "connection to the"
-	line "Magnet Train"
-	cont "network for Tunod."
+	ctxt "Il nostro governo"
+	line "ha negoziato il"
+	para "collegamento di"
+	line "Tunod alla rete"
+	cont "del Magnetotreno."
 
-	para "It took several"
-	line "years to tunnel"
-	cont "under the ocean."
+	para "Ci sono voluti"
+	line "anni per scavare"
+	para "il tunnel sotto"
+	line "l'oceano."
 
-	para "The airport wasn't"
-	line "too happy sharing"
-	para "the building with"
-	line "a competitor."
+	para "All'aeroporto non"
+	line "ha fatto piacere"
+	para "dividere"
+	line "l'edificio con un"
+	cont "concorrente."
 
-	para "Me?"
+	para "Io?"
 
-	para "I think it shows"
-	line "how committed we"
-	para "are to protecting"
-	line "our environment."
+	para "Penso che dimostri"
+	line "quanto teniamo"
+	para "all'ambiente."
 
-	para "Unlike Naljo, we"
-	line "actually respect"
-	para "nature, instead of"
-	line "tearing it down."
+	para "A differenza di"
+	line "Naljo, noi la"
+	para "natura la"
+	line "rispettiamo, non"
+	cont "la abbattiamo."
 	done
 
 SoutherlyMagnetTrain_MapEventHeader:

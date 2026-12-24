@@ -1,13 +1,13 @@
 NurseMornText::
 	ctxt "Buongiorno!"
-	line "Benvenuto al"
-	cont "Centro #mon."
+	line "Benvenuti al"
+	cont "Centro #mon!"
 	done
 
 NurseDayText::
 	ctxt "Salve!"
-	line "Benvenuto al"
-	cont "Centro #mon."
+	line "Benvenuti al"
+	cont "Centro #mon!"
 	done
 
 NurseNiteText::
@@ -15,8 +15,8 @@ NurseNiteText::
 	line "Sei in giro fino"
 	cont "a tardi."
 
-	para "Benvenuto al"
-	line "Centro #mon."
+	para "Benvenuti al"
+	line "Centro #mon!"
 	done
 PokeComNurseMornText::
 	ctxt "Buongiorno!"
@@ -51,12 +51,8 @@ PokeComNurseNiteText::
 	done
 
 NurseAskHealText::
-	ctxt "Possiamo rimettere"
-	line "in forma i tuoi"
-	cont "#mon."
-
-	para "Vuoi che li"
-	line "curiamo?"
+	ctxt "Vuoi che curi"
+	line "i tuoi #mon?"
 	done
 
 NurseTakePokemonText::
@@ -69,12 +65,13 @@ NurseReturnPokemonText::
 	line "l'attesa."
 
 	para "I tuoi #mon"
-	line "sono guariti."
+	line "sono in piena"
+	cont "forma!"
 	done
 
 NurseGoodbyeText::
-	ctxt "Speriamo di"
-	line "rivederti presto."
+	ctxt "Ci auguriamo"
+	line "di rivederti."
 	done
 
 NursePokerusText::

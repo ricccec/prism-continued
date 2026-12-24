@@ -169,6 +169,20 @@ Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare
 - **Love Ball** invariata (ufficiale IT, assente da item_names.asm); Fast Ball → «Rapid Ball» (da item_names.asm).
 - Versi adattati: «Rwar!» → «Groar!» (Aggron); «Grrr!» invariato.
 
+### Da maps batch maps_10 (24/12/2026) — Route83-87/Ruins/Saffron/Saxifrage/Seashore/Seneca/Sevii
+- **Marsh Badge → «Medaglia Palude»** (ufficiale Gen 1/2, SaffronGym); **Raucous Badge / Psi Badge** (fan, Saxifrage/Seashore) lasciate in inglese come le altre Badge fan (decisione maps_02), articolo «la» («<PLAYER> riceve la Raucous Badge»).
+- **Copycat** (SaffronCopycatsHouse) lasciata invariata per la regola «personaggi invariati»; l'ufficiale IT Gen 2 è da verificare (Mimmì/Imitatrice?) — stesso caso di Whitney/Chuck.
+- **Mr. Psychic** invariato (nome proprio); insegna resa «Casa di / Mr. Psychic».
+- Insegna Zafferanopoli: «Shining, Golden Land of Commerce» → «Splendente terra / d'oro e commercio» (slogan ufficiale Gen 2 IT non verificato).
+- **Fighting Dojo → «Dojo di Lotta»**; Karate King → «Re del Karate»; Karate Master → «Maestro di Karate»; **Kiyo / Koichi** invariati.
+- Landmark da engine/landmarks.asm riusati: Grotta Mound, Tunnel Clathrite, Caverne Firelight, Caverne Seneca, Rovine Naljo, Canale Tunod, Valle Castro, Isola Saxifrage, Percorso 73/78.
+- Strumenti citati (da item_names.asm): Chiave Prism, Gemma Prism/Rossa/Blu/Bianca/GemmaMarrone, ID Falso, Rampino (Grapple Hook), Maschera Gas, Cinturanera, Antiscottat.
+- **Murum / Telum** (leve dei puzzle nelle Rovine, latino) invariati; switch → «leva» (coerente con maps_05), on/off → alzata/abbassata.
+- **Warden** (Saxifrage) → «direttore» (del carcere).
+- Versi: «Zut zutt!» (Raiwato), «Gyaoo!!!» (Articuno), «Fearry: Feero!» invariati; «Round 1: FIGHT!» / «FATALITY!» (gag Mortal Kombat, Route83) lasciati in inglese.
+- **Seagallop/Southerly Airport**: «aeroporto di Southerly» (fan); Battle Arcade → «Arcade Lotta» (coerente).
+- **NRR 33** (classe tappi antirumore, SaxifrageGym) invariato: sigla tecnica reale.
+
 ### Da engine/*.asm UI (24/12/2026, secondo lotto)
 - **OT** (Original Trainer) → «AO/» (stats_screen.asm): abbreviazione ufficiale Gen 2 IT da verificare (A.OR.? M.A.?).
 - **Bug** nel Pokédex (ricerca per tipo, campo fisso 8 char) → «Coleot.» — abbreviazione GBC ufficiale da verificare.
@@ -198,6 +212,26 @@ Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare
 - **Trainer notes**: etichetta «Met» svuotata (campo di 4 char a col 1-4), frase intera nelle stringhe orario «Preso: mattina/giorno/notte/ignoto»; caratteristiche rese con le formule Gen 4 italiane plausibili ma NON verificate una per una (es. «Fa lunghe sieste», «Sparpaglia le cose», «Lesto alla fuga»).
 - **Token tracker**: Overworld Tokens→«Gettoni sparsi», Milestone→«Traguardo», «Phlox Bingo Card N»→«Bingo Phlox N»; piani B2F/B1F/B5F→2PS/1PS/5PS (stile ufficiale); «Happiness Rater»→«Giudice Felicità».
 - **Mystery Ticket** nel testo del mart → «Bigl.Mistero» (allineato a item_names.asm).
+
+### Da battle/moves/move_descriptions.asm (24/12/2026)
+- **flinch** → «far tentennare» (ufficiale); **evasiveness** → «elusione»; **critical hit ratio** → «tasso di brutti colpi».
+- **sandstorm** in Turbopolvere resa «bufera di sabbia» (l'ufficiale «tempesta di sabbia» non entrava con «Può scatenare una»); in Terrempesta resta «Tempesta di sabbia».
+- Oltraggio: «confonde chi usa» (chi la usa non entrava); stessa formula in Carica che feri-/sce anche chi usa.
+- Gruppi condivisi (più label sullo stesso testo) mantenuti identici all'originale: nessuna descrizione differenziata per mossa.
+
+### Da battle/ability_names.asm + ability_descriptions.asm + menu.asm (24/12/2026)
+- Nomi abilità: usati gli ufficiali IT (max 12 char, tutti entrano). Da verificare:
+  **Unburden → «Agiltecnica»** (ufficiale Gen 4 non certo al 100%),
+  **Liquid Ooze → «Melma»** (ufficiale, ma generico: confermare),
+  **Stall → «Rallentatore»**, **Moody → «Altalena»**, **Competitive → «Tenacia»**.
+- **Naljo Fury** (abilità custom Prism) → «Furia Naljo»; «?????» placeholder invariato.
+- Nomi abilità con accentate (Siccità, Rivalità, Temerarietà, Adattabilità,
+  Immunità, Lentifumé): ok nei textbox normali; se mai venissero stampati in VWF
+  andranno de-accentati come i nomi mossa.
+- **Menu lotta** (battle/menu.asm): Fight→Lotta, Pack→Borsa, Run→Fuga, Team→Squadra,
+  Guard→Difesa. Per far entrare «Squadra» il box del menu Pokémon-only è stato
+  allargato: start coords `12, 07`→`12, 04`, spacing `6`→`7` — UNICA modifica fuori
+  dalle stringhe, verificare a schermo che il box non copra l'HUD.
 
 - Mosse custom Prism tradotte: Final Chance=UltimaChance, Laughing Gas=Gas Esilar., Prism Spray=SpruzzoPrism, Power Ballad=Granballata, Freeze Burn=Gelustione, Lava Pool=Pozza Lavica, Storm Front=Tempesta, Dust Devil=Turbopolvere, Burning Mist=Nebbiardente, Shock Smog=Elettrosmog, Spring Buds=Germogli, Bass Tremor=Bassotremore, Void Sphere=Sfera Vuota, Crystal Bolt=Cristalampo, Metallurgy=Metallurgia, Miasma=Miasma, Vaporize=Vaporizza, Boil=Bollore, Steel Eater=Mangiacciaio, Ghost Hammer=Spettromazza, Noise Pulse=Rumorpulsar.
 
@@ -364,3 +398,85 @@ verificare/abbreviazioni forzate:
 - **Wigglyjelly / Jigglydoughnut** (password prigione) invariati: giochi di parole su nomi specie, che non si traducono.
 - **#bucks** → «#dollari» (ProvincialParkGate).
 - Menu ProvincialParkGate ≤15 char (coordinate box hardcodate): «Partecipa», «Offerta weekend», «Istruzioni», «No, grazie», «NN minuti ¥XXXX».
+
+### Da maps batch maps_09 (24/12/2026) — Route66-82
+- **Rijon Strait** → «Stretto di Rijon» (cartello Route66; non è in landmarks.asm).
+- **Acania Docks** → «Moli di Acania» sui cartelli (coerente con maps_08; il landmark resta «Molo Acania»).
+- **Rijon Border** (cartello Route68) → «Confine Rijon» (sullo schema di «Confine Naljo»).
+- **Seneca Cavefront** (cartello Route67) → reso «Caverne Seneca» + «La via per la Lega Rijon».
+- **warp** (teletrasporto delle Caverne Seneca, Route67Pokecenter) → «teletrasporto».
+- Cartello rubato ricorrente «Please stop tak-/ing the signs.» → «Smettetela di ru-/bare i cartelli.» (Route69North/South; la sillabazione spezzata è voluta come in EN).
+- **Riddle di Route71West NPC4** («Key, Gym, Psychic. Get it?» di giorno, «Crystal Silk» di notte) — lasciati IN INGLESE: sono indovinelli fonetici (hint all'easter egg del Silk Tunnel); da rivedere se si trova una resa italiana.
+- **Ye Shiwen** (nuotatrice olimpica reale, Route66) invariata.
+- **Town Map** data dal guardiano (Route69SouthGate) → «Mappa» (coerente con la scelta già aperta su Town Map).
+- **The Naljo Prophet** (insegna Route80) → «Profeta di Naljo».
+- **jailbird** (Bird Keeper evaso, Route79) → «uccel di galera» (pun mantenuto).
+- **good rod / Good Rod** (pun di Route80 e Route81Goodrod) → «un amo proprio buono» / «Buon Amo» (item_names).
+- **Fishing guru** → «guru della pesca».
+- Metrico/imperiale di Route80 Trainer_1 (start_asm): prefisso «feci @» + «1 chilometro!»/«mezzo miglio!» (le due varianti devono stare in 18 col prefisso).
+- **HM02 Fly** → «MN02 Volo»; **HM03 Surf** → «MN03 Surf»; **TM32 Double Team** → «MT32 Doppioteam»; evasiveness → «elusione».
+- **Brick Piece** nei dialoghi → «Pezzomattone» invariato al plurale («20 Pezzomattone», convenzione give-item); lo spelling T-W-E del muratore → «V-E-N» (VENTI).
+- **Shiny Ball** (Route72Gate) → «Ball rare che rendono cromatico»; ricompensa a 253 #mon.
+- Ricette anelli (Route77Jewelers) allineate a item_names.asm: Anello Erba/Fuoco/Acqua/Tuono/AnelloBrillo/Alba/Nero/Luna; ash → «cenere»; Dusk Stone = «Neropietra», Dawn Stone = «Pietralbore».
+- **Naljo ID / ID card** (guardia Saxifrage, Route78) → «documento di Naljo» (l'item FAKE_ID è «ID Falso»).
+- **negative nancy** → «una lagna»; **naff** → «Fai proprio pena»; **old fart** → «vecchio rudere»; **little brat** → «mezza cartuccia» (neutro di genere).
+- **Protein** → «Proteine» (ufficiale); **Running Shoes** → «Scarpe da Corsa».
+- Lore di Nobu (Route80Nobu): Guardians → «Guardiani», orbs → «sfere», «the man in red» → «l'uomo in rosso», «last known descendant» → «l'ultima discendenza nota» (neutro); Varaneous/Raiwato/Libabeel/Fambaco invariati.
+
+### Da maps batch maps_11 (24/12/2026) — SilkTunnel/SilphCo/SilphWarehouse/Southerly/Spurge/Torenia/TimeCapsule
+- **Shop Ticket** → «Buono Spesa» (da item_names.asm, $BD); **Mine Pick** → «Piccone»; **X Special** → «Att. Spec. X».
+- **Midnight Badge, Naljo Badge, Blaze Badge** lasciate in inglese come le altre Badge fan (convenzione maps_02); «<PLAYER> ottiene la X Badge!» come formula.
+- **Rijon League** → «Lega di Rijon» (coerente con «Lega Misteriosa» per Mystery League).
+- **Battle Building** (Southerly) → «Palazzo Lotta»; **Transport Hub** → «Snodo Trasporti»; **Pachisi Hall** → «Sala Pachisi» (Pachisi invariato, è il gioco).
+- **Battle Tree** (Alola, citato da Blue) → «Albero della Lotta» (ufficiale Gen 7).
+- **Stamina Challenge** invariata (fan, come maps_02); **Palmtree Resort** invariato (fan, non in landmarks).
+- **Coin Case** ancora invariato (dubbio aperto); «coins» della Sala Giochi → «monete» nei dialoghi.
+- **Frigo** e **#mon Quartz** (ROM hack citate per gag, SpurgeMart) invariati.
+- **Silph Co.** → «Silph SpA» nei dialoghi (coerente col glossario); «Mr. Oak» → «sig. Oak».
+- Landmark usati da engine/landmarks.asm: Radura Espo, Bosco Espo, Monte Brace, Primisola, Caverne Seneca, Magnetotreno, Zona Misteriosa, Fiordoropoli.
+- Pun adattati: «Southerly is north → Esilarante» (resa letterale), «That's not cool → non è per niente cool», «That's low → Colpo basso», «Geodes and Geodude → Geodi e Geodude», «rated E for Everyone → per tutte le età».
+- Insegne palestra a 2 box: «Palestra di <città>» + «Capopalestra: <nome>» (Southerly, Spurge); a cartello LOAD su 3 next (Torenia, Edison).
+
+### Da maps batch maps_12 (24/12/2026) — Torenia/TradeCenter/TrainerHouse/TunodWaterway
+- blockdata/map_headers/map_scripts/map_triggers/second_map_headers.asm: solo INCBIN/INCLUDE/SECTION, niente dialoghi; TreasureBeach.asm non ha testi.
+- **TradeCenter**: «Your friend is ready» → «L'altro giocatore è pronto» (neutro di genere, il partner di link può essere chiunque).
+- **Pachisi**: il pun «I always "die"» (dado/morire) reso «"Muoio" sempre», virgolette mantenute.
+- **Southerly** (città fan) invariata; Magnet Train → «Magnetotreno» (coerente).
+
+### Da trainers/class_names.asm (24/12/2026) — limite 12 char (buffer 13 col terminatore), niente accentate
+- Ufficiali Gen 2 usati: Bullo, Pupa, Scolaro, Ornitologo, Entomologo, Pescatore, Nuotatore/Nuotatrice, Marinaio, Bellezza, Scienziato, Signore, Sensitivo, Saggio, Medium, Fantallen., Chitarrista, Montanaro, Motociclista, Giocoliere, Cinturanera, Scassinatore, Mangiafuoco, Sciatrice, Maestra, Pic-Picnic, Gemelle, Agente, Snowboarder, Campione, Superquattro, Capopalestra (tutti i «Leader»), Rivale.
+- Abbreviati per il limite: **Camper → «Campeggiat.»** (Campeggiatore = 13), **Super Nerd → «Secchione»** (Supersecchione = 14), **Kimono Girl → «Rag. Kimono»** (Ragazza Kimono = 14), **Tower Head → «Asso Torre»** (ufficiale Gen 4).
+- **#maniaco** (stampa POKémaniaco), **#fan** invariato (stampa già POKéfan, = ufficiale Pokéfan).
+- **<PKMN> Trainer → «Allenatore»** (classi di Red/Blue/Gold/Kris/Brown/Cal; glifo <PKMN> tolto, il nome resta nei 12).
+- Lasciati invariati: **Rocket**, **Palette** (team di Prism), **Battle** (classe dell'Arcade PC: il nome completo stampato è «Battle Arcade PC», tradurre solo la classe peggiorava la resa — da rivedere con l'Arcade), **Cheerleader** (nessun ufficiale Gen 2; 11 char, entra).
+- **Delinquent → «Teppista»** (ufficiale Gen 6, epiceno per le varianti M/F).
+- trainers/trainer_names.asm non esiste: i nomi propri stanno in trainers/groups/*.asm (fuori scope; lì c'è anche «Grunt@» dei Rocket, da decidere se «Recluta» quando si tradurranno i gruppi).
+
+### Da event batch (24/12/2026) — move_relearner, smelting, daycare, park_minigame
+- **Ricordamosse** (move_relearner.asm): dialoghi tradotti; abbreviazioni tipo a 4 char nel menu mosse (campo fisso 4+@): Norm/Lott/ Vol/Vele/Terr/Rocc/Ucc./ Col/Spet/Acc./Foll/ Gas/Vent/Suon/ Tri/Prsm/Fuoc/Acqu/Erba/Elet/Psic/Ghia/Drag/Buio; Tp16-18 e Crse (tipo ??? di debug) invariati. Classi Phys/Spec/Stat → **Fis./Spec/Stat** (lista nuova: nel resto del gioco la categoria è FI/SP/ST a 2 char, qui il campo è di 4).
+- **Minerali della fusione** (smelting.asm, OreNames): Zinco, Rame, Piombo, Ferro, Bronzo, Argento, Rutenio, Oro, Cobalto, **Prism invariato**. «You smelted a X Ore» → «Hai fuso un Minerale di X».
+- Menu Cosa fondere (smelting.asm): «Minerale» = 8 char, box allargato di 1 tile (`db 11, 9` → `db 11, 10`) come il precedente di mart.asm — verificare a schermo.
+- Nel menu PortaMineral la stringa suffisso « Ore» è stata svuotata (`db "@"`): compare solo il nome del metallo. Etichette prezzo: Worth→«Prezzo», Net Worth→«Valore», Total→«Totale».
+- **ash** (fusione carbone) → «cenere»; «collect N ash» → «Hai raccolto N di cenere».
+- **Pensione** (daycare.asm): Day-Care Chick/Dude → «tipa/tizio della Pensione» (da engine/breeding.asm); Day-Care Couple → «coppia della Pensione». Nickname dell'Uovo generato: `db "Uovo@"` (coerente con stats_screen.asm; **engine/move_mon.asm riga ~1122 ha ancora `db "Egg@"** per le uova regalo, da allineare quando si tradurrà quel file).
+- **Parco Provinciale** (park_minigame.asm): spot → «zona» («Zona n. X»); PA → «Altoparlante»; Park Ball invariato (ufficiale IT); «Lo/La/Le raccogli?» concordati al femminile dove l'oggetto è sempre una Ball.
+- bank.asm, pachisi.asm, customization.asm e bingo.asm risultavano già tradotti (altra sessione del 24/12/2026): nessun intervento.
+
+### Da event/*.asm + engine (std_scripts, pokecenter_pc, link, specials, place_on_screen) (24/12/2026, sessione eventi)
+- **Infermiera** (text/stdtext.asm): portate le formule ufficiali «Benvenuti al Centro #mon!», «Vuoi che curi i tuoi #mon?», «I tuoi #mon sono in piena forma!», «Ci auguriamo di rivederti.».
+- **PC** (text/common.asm): «Acceso il PC.»; menu PC giocatore (pokecenter_pc.asm): Preleva / Deposita / Butta via / Spegni / Esci; «PC di <PLAYER>», «PC di Bill», «Sala d'Onore».
+- **place_on_screen.asm**: BP:→«PL:»; etichetta Tickets→«Bigl.», Tokens→«Gettoni» (box 7 char); «Pack ×»→«Borsa ×» (stringa VWF da 5 tile: larghezza da verificare a schermo); Money→«Soldi», Coin→«Monete».
+- **link.asm**: PLEASE WAIT!→«ATTENDERE!»; Stats/Trade→«Dati      Scambia» (colonne cursore fisse 2/12); Trade completed!→«Scambio concluso!»; menu Scambia/Annulla: box allargato di 1 tile (`lb bc, 3, 8`) — UNICA modifica fuori dalle stringhe, verificare a schermo.
+- **specials.asm**: giorni della settimana per esteso («Domenica@…Sabato@») e suffisso `.day_string` svuotato (`db "@"`); accentate (Lunedì…) ok solo se il giorno finisce in textbox normali, NON in VWF. «Bronze» (nome default del rivale) invariato.
+- **move_mon.asm**: `db "Egg@"`→`db "Uovo@"` (allineato a daycare/stats_screen; dubbio chiuso).
+- **Bingo** (event/bingo.asm): etichette tabellone a 4 char CARD→«CART», LEFT→«RIM.», LINE→«LIN.»; scritta a tile COMPLETED!→«COMPLETO!» (riuso tile esistenti); «fabbr. Ball» per fabbricazione Ball.
+- **Banca Spurge** (event/bank.asm): etichette ATM «In banca»/«Con te» (nomi nostri).
+- **Customization**: Model→«Figura» (box 8 char); colori CSS resi liberamente (Blu Dodger, Primavera, Dorato, Mattone, Rosa Acceso, «A scelta»).
+- **Card flip**: Coin→«Mon.» (campo 5 char). «monete» confermato ovunque per i game coins (Coin Case ancora invariato).
+- **Blackjack**: dealer→«banco», bust→«sballare», Stand→«Stai» (terminologia da casinò, minigioco custom).
+- **Poker**: mani in italiano corrente (Coppia…SCALA REALE!), nessun riferimento ufficiale.
+- **Move Deleter** → «Dimenticamosse» (HGSS «Dimentica-mosse»: grafia da confermare).
+- **HOF Master** (halloffame) → «Asso della Sala» (nome nostro); «N-Time Famer» → «NNN× Sala d'Onore»; Play time → «Tempo» (box 10 char).
+- **Elevator**: Roof→«Tetto» (plausibile ufficiale Gen 2, non verificato); sigle piani B1F… invariate.
+- **round** (Arcade Lotta, blackjack) lasciato invariato — confrontare con l'ufficiale Gen 4.
+- **Muncher** (pachisi, creatura fan) e «Pachisi» invariati; «Tabellone Pachisi» nome nostro.

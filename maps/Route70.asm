@@ -10,11 +10,11 @@ Route70HiddenItem:
 
 Route70DirectionsSign1:
 	ctxt "<UP> Heath Village"
-	next "<DOWN> Caper Ridge"
+	next "<DOWN> Cresta Caper"
 	done
 
 Route70DirectionsSign2:
-	ctxt "<RIGHT> Route 69"
+	ctxt "<RIGHT> Percorso 69"
 	done
 
 Route70IslandSign:
@@ -22,26 +22,26 @@ Route70IslandSign:
 	done
 
 Route70NPC1:
-	ctxt "Man, this snow is"
-	line "really deep!"
+	ctxt "Caspita, che neve"
+	line "alta!"
 
-	para "If you walk and"
-	line "hold the B button,"
-	para "you might be able"
-	line "to actually run"
-	cont "faster through it!"
+	para "Se cammini"
+	line "tenendo premuto B,"
+	para "riesci a correre"
+	line "più veloce anche"
+	cont "nella neve!"
 	done
 
 Route70NPC2:
-	ctxt "See that tunnel to"
-	line "the right here?"
+	ctxt "Vedi quel tunnel"
+	line "qui a destra?"
 
-	para "It leads to Rijon!"
+	para "Porta a Rijon!"
 
-	para "You gotta have a"
-	line "Rijon Pass to get"
-	para "past the guard, or"
-	line "so I've heard."
+	para "Serve un Pass"
+	line "Rijon per superare"
+	para "la guardia, o"
+	line "così dicono."
 	done
 
 Route70_MapEventHeader:: db 0, 0

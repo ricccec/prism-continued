@@ -213,7 +213,6 @@ ROMX $30
 	"Daycare"
 
 ROMX $31
-	"Pics small 4"
 	"Sprites 4"
 	"Bingo"
 
@@ -267,6 +266,7 @@ ROMX $3B
 	"Songs 6"
 
 ROMX $3C
+	"Pics small 4"
 	"Code 26"
 	"Battle Text"
 

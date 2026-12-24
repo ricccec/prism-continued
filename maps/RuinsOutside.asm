@@ -5,20 +5,21 @@ RuinsOutside_MapScriptHeader:
 	db 0
 
 RuinsOutsideNPC:
-	ctxt "There are several"
-	line "hidden pits inside"
-	cont "the Naljo ruins."
+	ctxt "Nelle Rovine Naljo"
+	line "ci sono parecchie"
+	cont "buche nascoste."
 
-	para "You can jump over"
-	line "pits to reach new"
-	para "areas, and you can"
-	line "also jump over"
-	para "pits that haven't"
-	line "been uncovered."
+	para "Puoi saltare le"
+	line "buche per"
+	para "raggiungere nuove"
+	line "aree, e puoi"
+	para "saltare anche"
+	line "quelle non ancora"
+	cont "scoperte."
 
-	para "That's just in case"
-	line "you want to be"
-	cont "careful."
+	para "Questo nel caso tu"
+	line "voglia andare coi"
+	cont "piedi di piombo."
 	done
 
 RuinsOutsideArchaeologist:
@@ -52,86 +53,90 @@ RuinsOutsideArchaeologist:
 	jumptext .introduction_text
 
 .introduction_text
-	ctxt "Hello, hello,"
-	line "hellooo!"
+	ctxt "Salve, salve,"
+	line "salveee!"
 
-	para "I am a revered"
-	line "archaeologist!"
+	para "Sono uno stimato"
+	line "archeologo!"
 
-	para "Naljo has such"
-	line "alluring history."
+	para "Naljo ha una"
+	line "storia davvero"
+	cont "affascinante."
 
-	para "Did you know?"
+	para "Lo sapevi?"
 
-	para "These ruins used"
-	line "to be a temple."
+	para "Queste rovine un"
+	line "tempo erano un"
+	cont "tempio."
 
-	para "Everyone in Naljo"
-	line "would come here to"
-	para "worship the four"
-	line "Guardians, but it's"
-	para "now in a state of"
-	line "decay because"
-	para "nobody is using it"
-	line "anymore."
+	para "Tutta Naljo veniva"
+	line "qui a venerare i"
+	para "quattro Guardiani,"
+	line "ma ora è in"
+	para "rovina perché non"
+	line "lo usa più"
+	cont "nessuno."
 
-	para "If you bring me"
-	line "something truly"
-	para "exciting from the"
-	line "inside, maybe I'll"
-	cont "give you a reward."
+	para "Se mi porti"
+	line "qualcosa di"
+	para "davvero notevole"
+	line "da lì dentro,"
+	para "forse ti darò una"
+	line "ricompensa."
 	done
 
 .wrong_jewel_text
-	ctxt "Yes, yes, jewels"
-	line "can be quite<...>"
-	para "interesting, but"
-	line "these don't seem to"
-	cont "interest me."
+	ctxt "Sì, sì, le gemme"
+	line "sanno essere<...>"
+	para "interessanti, ma"
+	line "queste non mi"
+	cont "dicono niente."
 
-	para "If you find a"
-	line "truly fascinating"
-	para "jewel, only then"
-	line "I'll reward you."
+	para "Solo se trovi una"
+	line "gemma davvero"
+	para "affascinante ti"
+	line "ricompenserò."
 	done
 
 .got_prism_jewel_text
-	ctxt "My word!"
+	ctxt "Santo cielo!"
 
-	para "I've never seen"
-	line "beauty like this"
-	cont "before in my life!"
+	para "Mai vista in vita"
+	line "mia una tale"
+	cont "bellezza!"
 
-	para "Please<...> take this."
+	para "Ti prego<...> prendi"
+	line "questo."
 
-	para "With this, I don't"
-	line "need it anymore."
+	para "Con questa, non mi"
+	line "serve più."
 
-	para "The man handed you"
-	line "a Fake ID!"
+	para "L'uomo ti ha dato"
+	line "un ID Falso!"
 	done
 
 .received_fake_ID_text
-	ctxt "As far as everyone"
-	line "else is concerned,"
-	para "you are now a true"
-	line "Naljo citizen."
+	ctxt "Agli occhi di"
+	line "tutti, ora sei di"
+	para "Naljo a tutti gli"
+	line "effetti."
 
-	para "I had to use it to"
-	line "stay in this"
-	para "region undetected"
-	line "by certain people"
-	para "who say they want"
-	line "the past of this"
-	cont "land destroyed."
+	para "Mi è servito per"
+	line "restare nella"
+	para "regione sfuggendo"
+	line "a certa gente che"
+	para "dice di voler"
+	line "distruggere il"
+	para "passato di questa"
+	line "terra."
 
-	para "But now, at last,"
-	line "the Prism Jewel is"
-	para "in my hands, and I"
-	line "can finally return"
-	cont "home!"
+	para "Ma ora, alfine, la"
+	line "Gemma Prism è"
+	para "nelle mie mani e"
+	line "posso tornare a"
+	cont "casa!"
 
-	para "Goodbye!"
+	para "Addio!"
 	done
 
 RuinsOutside_MapEventHeader:: db 0, 0

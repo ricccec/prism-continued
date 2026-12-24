@@ -5,9 +5,10 @@ SpurgeGymB1F_MapScriptHeader:
 	db 0
 
 SpurgeGymB1FBoulder:
-	ctxt "There should be a"
-	line "way to move this"
-	cont "without a #mon."
+	ctxt "Ci sarà un modo"
+	line "per spostarlo"
+	para "senza usare un"
+	line "#mon."
 	done
 
 SpurgeGymB1FExplodingRock:
@@ -34,11 +35,11 @@ SpurgeGymB1FExplodingRock:
 	step_end
 
 .placed_dynamite_text
-	ctxt "Placed the dyna-"
-	line "mite on the rock"
-	cont "and lit it up!"
+	ctxt "Dinamite piazzata"
+	line "sulla roccia e"
+	cont "miccia accesa!"
 
-	para "Stand back!"
+	para "Stai lontano!"
 	sdone
 
 SpurgeGymB1FThirdMon:
@@ -62,14 +63,12 @@ SpurgeGymB1FButton:
 	closetextend
 
 .pressed_text
-	ctxt "Pressed the"
-	line "button!"
+	ctxt "Pulsante premuto!"
 	done
 
 .already_pressed_text
-	ctxt "The button has"
-	line "already been"
-	cont "pressed."
+	ctxt "Il pulsante è già"
+	line "stato premuto."
 	done
 
 SpurgeGymB1F_TrainerDisappears:
@@ -99,36 +98,39 @@ SpurgeGymB1FCadence:
 	end
 
 .no_mons_text
-	ctxt "Hang on a sec!"
+	ctxt "Un attimo!"
 
-	para "You can't battle me"
-	line "without a #mon"
-	cont "on you!"
+	para "Non puoi lottare"
+	line "con me senza"
+	para "nemmeno un #mon"
+	line "con te!"
 	done
 
 .before_battle_text
-	ctxt "YOU!"
+	ctxt "TU!"
 
-	para "Every time a Gym"
-	line "Leader loses, a"
-	para "bit of respect"
-	line "goes straight down"
-	cont "the drain."
+	para "Ogni volta che un"
+	line "Capopalestra"
+	para "perde, un po' di"
+	line "rispetto se ne va"
+	cont "nello scarico."
 
-	para "I'mma get you back,"
-	line "this time with"
-	para "EVERYTHING I'VE"
-	line "GOT!"
+	para "Stavolta mi"
+	line "rifaccio, con"
+	para "TUTTO QUELLO CHE"
+	line "HO!"
 	sdone
 
 .battle_won_text
-	ctxt "Noo! Not again!"
+	ctxt "Noo! Non di"
+	line "nuovo!"
 	done
 
 .after_battle_text
-	ctxt "Once again, you've"
-	line "knocked down my"
-	cont "Gym's prestige."
+	ctxt "Ancora una volta"
+	line "hai demolito il"
+	para "prestigio della"
+	line "mia Palestra."
 	sdone
 
 SpurgeGymB1FJosiah:
@@ -153,37 +155,38 @@ SpurgeGymB1FJosiah:
 	end
 
 .no_mons_text
-	ctxt "Whoa, hold on a"
-	line "sec! You can't"
-	para "battle me unless"
-	line "you have a #mon"
-	cont "on you!"
+	ctxt "Ehi, un attimo!"
+	line "Non puoi lottare"
+	para "con me se non hai"
+	line "un #mon con"
+	cont "te!"
 	done
 
 .before_battle_text
-	ctxt "How you doin', my"
-	line "main pal?"
+	ctxt "Come butta, socio"
+	line "mio?"
 
-	para "You may have"
-	line "toasted me back"
-	para "when you were just"
-	line "a newbie, but I"
-	para "think it was just"
-	line "beginner's luck."
+	para "Mi avrai pure"
+	line "arrostito quando"
+	para "eri alle prime"
+	line "armi, ma per me"
+	para "era solo fortuna"
+	line "del principiante."
 
-	para "I'm packing the"
-	line "heat forrealz this"
-	cont "time, bet on it!"
+	para "Stavolta faccio"
+	line "fuoco e fiamme"
+	cont "sul serio, vedrai!"
 	sdone
 
 .battle_won_text
-	ctxt "You're packin' some"
-	line "serious heat,"
-	cont "dude!"
+	ctxt "Tu sì che spari"
+	line "fuoco vero,"
+	cont "amico!"
 	done
 
 .after_battle_text
-	ctxt "Ah, burned again<...>"
+	ctxt "Ah, scottato di"
+	line "nuovo<...>"
 	sdone
 
 SpurgeGymB1FEdison:
@@ -208,32 +211,33 @@ SpurgeGymB1FEdison:
 	end
 
 .before_battle_text
-	ctxt "A battle is a"
-	line "battle, and a de-"
-	cont "feat is a defeat."
+	ctxt "Una lotta è una"
+	line "lotta, e una"
+	para "sconfitta è una"
+	line "sconfitta."
 
-	para "I've reviewed,"
-	line "calculated, and"
-	para "planned brand new"
-	line "strategies to beat"
-	para "your very unique"
-	line "battling style."
+	para "Ho studiato,"
+	line "calcolato e"
+	para "pianificato nuove"
+	line "strategie contro"
+	para "il tuo stile di"
+	line "lotta così unico."
 
-	para "I will not be"
-	line "defeated again!"
+	para "Non sarò battuto"
+	line "di nuovo!"
 	sdone
 
 .battle_won_text
-	ctxt "But--how?!"
+	ctxt "Ma--come?!"
 	done
 
 .after_battle_text
-	ctxt "How could I have"
-	line "been so foolish!"
+	ctxt "Come ho potuto"
+	line "essere così"
+	cont "sciocco!"
 
-	para "There must have"
-	line "been an opening<...>"
-	cont "but where?"
+	para "Ci sarà stata una"
+	line "falla<...> ma dove?"
 	sdone
 
 SpurgeGymB1FRinji:
@@ -258,42 +262,42 @@ SpurgeGymB1FRinji:
 	end
 
 .before_battle_text
-	ctxt "Greetings."
+	ctxt "Salve."
 
-	para "It's been a while."
+	para "È passato un po'."
 
-	para "I can tell by the"
-	line "way the world vib-"
-	para "rates around you"
-	line "that you and your"
-	para "#mon have grown"
-	line "so much stronger"
-	para "because of your"
-	line "unique bond."
+	para "Da come il mondo"
+	line "vibra intorno a"
+	para "te, sento che tu"
+	line "e i tuoi #mon"
+	para "siete molto più"
+	line "forti, grazie al"
+	para "vostro legame"
+	line "unico."
 
-	para "Let's test that"
-	line "bond properly."
+	para "Mettiamolo alla"
+	line "prova a dovere."
 	sdone
 
 .battle_won_text
-	ctxt "Seeing the growth"
-	line "of a bond between"
-	para "#mon and"
-	line "Trainer is such an"
-	para "immensely humbling"
-	line "experience!"
+	ctxt "Vedere crescere"
+	line "il legame tra"
+	para "#mon e"
+	line "Allenatore è"
+	para "un'esperienza che"
+	line "insegna umiltà!"
 	done
 
 .after_battle_text
-	ctxt "Pleasant journeys,"
-	line "my friend!"
+	ctxt "Buon viaggio,"
+	line "amico mio!"
 	sdone
 
 SpurgeGymB1F_Text_GenericNeedOneMon:
-	ctxt "I'm sorry, but you"
-	line "need at least one"
-	para "#mon to battle"
-	line "with me!"
+	ctxt "Mi spiace, ma ti"
+	line "serve almeno un"
+	para "#mon per"
+	line "lottare con me!"
 	done
 
 SpurgeGymB1F_MapEventHeader:: db 0, 0

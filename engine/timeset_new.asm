@@ -23,8 +23,8 @@ SetClockGUI:
 	ret
 
 .SetTimeText
-	text "◀/▶: Move hands"
-	line "  A: Confirm"
+	text "◀/▶: Sposta ore"
+	line "  A: Conferma"
 	done
 
 .IsThisTimeOkayText
@@ -39,7 +39,7 @@ SetClockGUI:
 
 .finish
 	text ""
-	line "Is this correct?"
+	line "È corretto?"
 	done
 
 ClockJoypadAction_loop:

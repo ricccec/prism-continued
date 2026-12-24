@@ -5,13 +5,12 @@ TrainerHouseB1F_MapScriptHeader:
 	db 0
 
 TrainerHouseB1FNPC:
-	ctxt "A word of advice"
-	line "just for you, kid."
+	ctxt "Un consiglio"
+	line "solo per te."
 
-	para "It's better to"
-	line "train multiple"
-	cont "#mon instead"
-	cont "of just one."
+	para "Meglio allenare"
+	line "più #mon che"
+	cont "uno solo."
 	done
 
 TrainerHouseB1F_MapEventHeader:

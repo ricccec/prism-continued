@@ -5,18 +5,18 @@ SilphCo_MapScriptHeader:
 	db 0
 
 SilphCoWorker:
-	ctxt "Slacking off is"
-	line "bad. I love work!"
+	ctxt "Oziare è male."
+	line "Io amo lavorare!"
 	done
 
 SilphCoSecurityOfficer:
-	ctxt "Sorry, I can't let"
-	line "you up here."
+	ctxt "Spiacente, non"
+	line "puoi salire qui."
 	done
 
 SilphCoBasementGuard:
-	ctxt "You're not allowed"
-	line "down here."
+	ctxt "Non puoi scendere"
+	line "qui sotto."
 	done
 
 SilphCoReceptionist:
@@ -66,118 +66,120 @@ SilphCoReceptionist:
 	step_end
 
 .generic_welcome_text
-	ctxt "Welcome to Silph"
-	line "Co."
+	ctxt "Benvenuti alla"
+	line "Silph SpA."
 	done
 
 .first_welcome_text
-	ctxt "Welcome to Silph"
-	line "Co."
+	ctxt "Benvenuti alla"
+	line "Silph SpA."
 
-	para "I'm afraid we don't"
-	line "offer tours, so I'm"
-	para "going to have to"
-	line "ask you to<...>"
+	para "Temo che non"
+	line "facciamo visite"
+	para "guidate, quindi"
+	line "devo chiederti"
+	cont "di<...>"
 
-	para "???: Wait, don't"
-	line "leave just yet!"
+	para "???: Aspetta, non"
+	line "andartene ancora!"
 	sdone
 
 .blue_introduction_text
-	ctxt "Allow me to intro-"
-	line "duce myself<...>"
+	ctxt "Permettimi di"
+	line "presentarmi<...>"
 
-	para "My name's Mr. Oak."
+	para "Mi chiamo sig."
+	line "Oak."
 
-	para "I've heard about"
-	line "you before<...>"
+	para "Ho già sentito"
+	line "parlare di te<...>"
 
-	para "Lance is your"
-	line "father, right?"
+	para "Lance è tuo"
+	line "padre, vero?"
 
-	para "After I fought"
-	line "him, I became the"
-	para "Champion for a"
-	line "short time, until"
-	para "that Red got in"
-	line "the way."
+	para "Dopo averlo"
+	line "sfidato, diventai"
+	para "Campione per poco"
+	line "tempo, finché Red"
+	para "non si mise in"
+	line "mezzo."
 
-	para "While I still"
-	line "battle on the"
-	para "side, I've become"
-	line "more interested in"
-	para "developing"
-	line "environmentally-"
-	cont "friendly projects."
+	para "Lotto ancora ogni"
+	line "tanto, ma ora mi"
+	para "interessa di più"
+	line "sviluppare"
+	para "progetti che"
+	line "rispettino"
+	cont "l'ambiente."
 
-	para "I studied abroad"
-	line "in Kalos, and,"
-	para "when I returned, I"
-	line "was offered this"
-	cont "position."
+	para "Ho studiato a"
+	line "Kalos e, al mio"
+	para "ritorno, mi hanno"
+	line "offerto questo"
+	cont "incarico."
 
-	para "Gramps had some"
-	line "pretty strong"
-	cont "connections!"
+	para "Il nonno aveva"
+	line "conoscenze belle"
+	cont "solide!"
 
-	para "Come, let me show"
-	line "you my latest"
-	cont "project."
+	para "Vieni, ti mostro"
+	line "il mio ultimo"
+	cont "progetto."
 	sdone
 
 .master_ball_project_explanation_text
-	ctxt "We've gone through"
-	line "several prototypes"
-	para "while trying to"
-	line "develop the"
-	cont "perfect #ball."
+	ctxt "Abbiamo provato"
+	line "diversi prototipi"
+	para "per sviluppare la"
+	line "#ball"
+	cont "perfetta."
 
-	para "When I took over,"
-	line "I made the company"
-	para "environmentally"
-	line "friendly."
+	para "Quando ho preso"
+	line "il comando, ho"
+	para "reso l'azienda"
+	line "ecosostenibile."
 
-	para "It delayed the"
-	line "retail version of"
-	cont "the Master Ball."
+	para "Ciò ha ritardato"
+	line "la versione per"
+	para "il mercato della"
+	line "Master Ball."
 
-	para "However, I think"
-	line "that we're finally"
-	cont "there!"
+	para "Ma credo che ora"
+	line "ci siamo!"
 
-	para "We finished the"
-	line "first retail"
-	para "version of this"
-	line "ball, and<...>"
+	para "Abbiamo finito la"
+	line "prima versione"
+	para "commerciale di"
+	line "questa Ball, e<...>"
 	sdone
 
 .after_employee_runs_away_text
-	ctxt "Wait<...> this isn't"
-	line "right."
+	ctxt "Aspetta<...> qui c'è"
+	line "qualcosa che non"
+	cont "va."
 
-	para "It's missing a"
-	line "chip<...>"
+	para "Manca un chip<...>"
 
-	para "<PLAYER>, is it?"
+	para "<PLAYER>, giusto?"
 
-	para "I'm sorry, but<...>"
+	para "Mi spiace, ma<...>"
 
-	para "Well, the person"
-	line "in charge of the"
+	para "Ecco, il"
+	line "responsabile del"
 
-	para "project is a good"
-	line "friend of mine."
+	para "progetto è un mio"
+	line "buon amico."
 
-	para "He lives in One"
-	line "Island, south of "
-	cont "Mt. Ember."
+	para "Vive a Primisola,"
+	line "a sud del Monte"
+	cont "Brace."
 
-	para "Can you please"
-	line "help us with this?"
+	para "Puoi darci una"
+	line "mano, per favore?"
 
-	para "If you find him, I"
-	line "might make it"
-	cont "worth your while."
+	para "Se lo trovi, farò"
+	line "in modo che ne"
+	cont "valga la pena."
 	done
 
 SilphCoBlue:
@@ -206,73 +208,73 @@ SilphCoBlue:
 	jumptext .after_battle_text
 
 .already_battled_text
-	ctxt "Thank you again"
-	line "for that great"
-	cont "battle!"
+	ctxt "Grazie ancora per"
+	line "quella gran"
+	cont "lotta!"
 
-	para "I need to refine"
-	line "my skills."
+	para "Devo affinare le"
+	line "mie capacità."
 
-	para "I've always wanted"
-	line "to visit Alola's"
-	cont "battle tree."
+	para "Ho sempre voluto"
+	line "visitare l'Albero"
+	para "della Lotta di"
+	line "Alola."
 
-	para "I'd be able to"
-	line "practice against"
-	para "all sorts of"
-	line "trainers there!"
+	para "Lì potrei fare"
+	line "pratica contro"
+	para "Allenatori di"
+	line "ogni tipo!"
 	done
 
 .want_to_battle_text
-	ctxt "Oh, hey, are you"
-	line "up for a battle?"
+	ctxt "Oh, ehi, ti va"
+	line "una lotta?"
 	done
 
 .please_find_guy_text
-	ctxt "Please find my"
-	line "friend. This needs"
-	cont "to be finished!"
+	ctxt "Trova il mio"
+	line "amico, ti prego."
+
+	para "Questo progetto"
+	line "va completato!"
 	done
 
 .before_battle_text
-	ctxt "Let's do it!"
+	ctxt "Diamoci dentro!"
 	sdone
 
 .battle_won_text
-	ctxt "Wow, you're really"
-	line "something else!"
+	ctxt "Wow, sei davvero"
+	line "fuori dal comune!"
 	done
 
 .after_battle_text
-	ctxt "You're really"
-	line "strong; it's very"
-	para "noble how you"
-	line "treat your"
-	cont "#mon."
+	ctxt "Sei davvero forte"
+	line "e tratti i tuoi"
+	para "#mon in modo"
+	line "molto nobile."
 
-	para "If you want, I'll"
-	line "let you have"
-	para "access to the"
-	line "basement."
+	para "Se vuoi, ti do"
+	line "accesso al"
+	cont "seminterrato."
 
-	para "That's where we"
-	line "grow the apricorns"
-	para "to make Master"
-	line "Balls."
+	para "È lì che"
+	line "coltiviamo le"
+	para "Ghicocche per le"
+	line "Master Ball."
 
-	para "Only the most"
-	line "skilled of ball"
-	para "makers can even"
-	line "have a chance at"
-	para "making Master"
-	line "Balls."
+	para "Solo i più abili"
+	line "fabbricanti di"
+	para "Ball hanno una"
+	line "chance di creare"
+	cont "Master Ball."
 
-	para "The fruit tree is"
-	line "almost extinct, so"
-	para "we need to make"
-	line "sure that only"
-	para "trustworthy people"
-	line "handle it."
+	para "L'albero da"
+	line "frutto è quasi"
+	para "estinto, quindi"
+	line "deve maneggiarlo"
+	para "solo gente"
+	line "fidata."
 	done
 
 SilphCo_MapEventHeader:

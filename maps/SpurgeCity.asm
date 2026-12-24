@@ -11,19 +11,19 @@ SpurgeCity_MapScriptHeader:
 	return
 
 SpurgeCityCitySign:
-	ctxt "The city where"
-	next "anything can"
-	next "happen!"
+	ctxt "La città dove"
+	next "tutto può"
+	next "succedere!"
 	done
 
 SpurgeCityOrphanageSign:
-	ctxt "Orphanage"
+	ctxt "Orfanotrofio"
 	done
 
 SpurgeCityCasinoSign:
-	ctxt "Spurge Casino"
-	next "Earn big bucks"
-	next "inside!"
+	ctxt "Casinò di Spurge"
+	next "Vinci un sacco di"
+	next "soldi qui dentro!"
 	done
 
 SpurgeCityIslandSign:
@@ -31,70 +31,74 @@ SpurgeCityIslandSign:
 	done
 
 SpurgeCityGymGuard:
-	ctxt "I was told to"
-	line "block the Gym"
-	para "until the leader"
-	line "returns."
+	ctxt "Mi hanno detto di"
+	line "bloccare la"
+	para "Palestra finché"
+	line "non torna il"
+	cont "Capopalestra."
 
-	para "My legs are about"
-	line "to get stiff."
+	para "Mi si stanno"
+	line "irrigidendo le"
+	cont "gambe."
 	done
 
 SpurgeCityNPC1:
-	ctxt "I recently adopted"
-	line "a #mon from the"
-	cont "orphanage."
+	ctxt "Ho da poco"
+	line "adottato un"
+	cont "#mon"
+	cont "dall'orfanotrofio."
 
-	para "It seems to have"
-	line "bruises covering"
-	cont "all of its body."
+	para "Sembra avere"
+	line "lividi su tutto"
+	cont "il corpo."
 	done
 
 SpurgeCityNPC2:
-	ctxt "I heard a big"
-	line "explosion earlier;"
-	cont "what was that?"
+	ctxt "Prima ho sentito"
+	line "una forte"
+	cont "esplosione: che"
+	cont "cos'era?"
 	done
 
 SpurgeCityNPC3:
 	ctxt "zzz<...>"
 
-	para "Oh, uh, what?"
+	para "Oh, eh, cosa?"
 
-	para "I must have fallen"
-	line "asleep!"
+	para "Devo essermi"
+	line "addormentato!"
 
-	para "I lost the keys to"
-	line "my apartment and I"
-	para "have been looking"
-	line "for them."
+	para "Ho perso le"
+	line "chiavi di casa e"
+	para "le sto ancora"
+	line "cercando."
 
-	para "It's been at least"
-	line "half a day now."
+	para "Ormai da almeno"
+	line "mezza giornata."
 	done
 
 SpurgeCityNPC4:
-	ctxt "Did you know?"
+	ctxt "Lo sapevi?"
 
-	para "Only a decade ago,"
-	line "this city didn't"
-	cont "exist."
+	para "Dieci anni fa"
+	line "questa città non"
+	cont "esisteva."
 
-	para "Look at it now!"
+	para "Guardala adesso!"
 
-	para "Imagine it 20"
-	line "years from now!"
+	para "Immaginala fra 20"
+	line "anni!"
 	done
 
 SpurgeCityNPC5:
-	ctxt "I'm just tending to"
-	line "the garden."
+	ctxt "Sto solo curando"
+	line "il giardino."
 
-	para "They just keep on"
-	line "building further"
-	para "to the north, so I"
-	line "keep on having to"
-	cont "move it."
+	para "Continuano a"
+	line "costruire sempre"
+	para "più a nord, così"
+	line "devo continuare a"
+	cont "spostarlo."
 	done
 
 SpurgeCitySwiftTMPerson:
@@ -109,23 +113,24 @@ SpurgeCitySwiftTMPerson:
 	closetextend
 
 .offer_TM_text
-	ctxt "What am I doing"
-	line "over here?"
+	ctxt "Che ci faccio"
+	line "qui?"
 
-	para "Well, if you take"
-	line "this TM, could you"
-	para "please mind your"
-	line "own business?"
+	para "Beh, se prendi"
+	line "questa MT, ti"
+	para "spiace farti i"
+	line "fatti tuoi?"
 	sdone
 
 .after_TM_text
-	ctxt "TM39 is Swift!"
+	ctxt "MT39 è Comete!"
 
-	para "This attack will"
-	line "never miss unless"
-	para "the opponent uses"
-	line "the moves Fly, Dig"
-	cont "or Protect!"
+	para "Questa mossa non"
+	line "sbaglia mai, a"
+	para "meno che il"
+	line "nemico non usi"
+	para "Volo, Fossa o"
+	line "Protezione!"
 	done
 
 SpurgeCity_MapEventHeader:: db 0, 0

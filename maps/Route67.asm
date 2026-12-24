@@ -15,9 +15,9 @@ Route67HiddenItem:
 	db GOLD_TOKEN
 
 Route67RouteSign:
-	ctxt "Seneca Cavefront"
-	next "Pathway to the"
-	next "Rijon League!"
+	ctxt "Caverne Seneca"
+	next "La via per la"
+	next "Lega Rijon!"
 	done
 
 Route67MagnetTrainSign:

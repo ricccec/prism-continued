@@ -5,25 +5,27 @@ SaffronMart_MapScriptHeader:
 	db 0
 
 SaffronMartNPC1:
-	ctxt "A Trainer called"
-	line "Gold once visited"
-	para "Saffron and showed"
-	line "me how to be"
-	cont "stronger."
+	ctxt "Un Allenatore di"
+	line "nome Gold una"
+	para "volta passò da"
+	line "Zafferanopoli e"
+	para "mi mostrò come"
+	line "diventare più"
+	cont "forte."
 
-	para "I was able to"
-	line "defeat the leader"
-	para "of the Fighting"
-	line "Dojo, but Sabrina"
-	para "is still too much"
-	line "for me!"
+	para "Sono riuscita a"
+	line "battere il capo"
+	para "del Dojo di"
+	line "Lotta, ma Sabrina"
+	para "è ancora troppo"
+	line "per me!"
 	done
 
 SaffronMartNPC2:
-	ctxt "It's always"
-	line "exciting to meet"
-	para "visitors from"
-	line "faraway regions."
+	ctxt "È sempre bello"
+	line "incontrare"
+	para "visitatori da"
+	line "regioni lontane."
 	done
 
 SaffronMart_MapEventHeader:: db 0, 0

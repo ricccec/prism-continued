@@ -28,13 +28,13 @@ SpurgeGymB2FSidescrollSwitch:
 	closetextend
 
 .pull_the_switch_text
-	ctxt "Want to pull the"
-	line "switch?"
+	ctxt "Vuoi azionare la"
+	line "leva?"
 	done
 
 .switch_disabled_text
-	ctxt "This switch is"
-	line "disabled!"
+	ctxt "Questa leva è"
+	line "disattivata!"
 	done
 
 .toggled_blocks

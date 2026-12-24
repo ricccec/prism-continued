@@ -37,116 +37,123 @@ ToreniaGymLeader:
 .not_accepting_challenges_text
 	ctxt "AHHH!"
 
-	para "Who are you<...>?"
+	para "Chi sei<...>?"
 
 	para "<...>"
 
-	para "Ah, that's right."
+	para "Ah, già, è vero."
 
-	para "I'm a Gym Leader,"
-	line "and this is a Gym."
+	para "Sono un"
+	line "Capopalestra, e"
+	para "questa è una"
+	line "Palestra."
 
-	para "I suppose you are"
-	line "here for my badge."
+	para "Immagino tu sia"
+	line "qui per la mia"
+	cont "Medaglia."
 
-	para "Well, truth is<...>"
+	para "Beh, la verità"
+	line "è che<...>"
 
-	para "I haven't accepted"
-	line "Gym challenges for"
-	cont "3 full years now."
+	para "Non accetto sfide"
+	line "in Palestra da 3"
+	cont "anni interi."
 
-	para "I used to dream<...>"
+	para "Una volta"
+	line "sognavo<...>"
 
-	para "But now I don't,"
-	line "and it depresses"
-	cont "me oh so greatly."
+	para "Ora non più, e la"
+	line "cosa mi deprime"
+	cont "terribilmente."
 
-	para "I used to go on so"
-	line "many adventures"
-	cont "with my #mon."
+	para "Vivevo tante"
+	line "avventure coi"
+	cont "miei #mon."
 
-	para "The wide green"
-	line "fields I enjoyed"
-	para "as a young lad are"
-	line "starting to vanish"
-	cont "from my mind<...>"
+	para "I vasti prati"
+	line "verdi della mia"
+	para "giovinezza stanno"
+	line "svanendo dalla"
+	cont "mia mente<...>"
 
-	para "Those dreams used"
-	line "to be what pushed"
-	cont "me to move on."
+	para "Erano quei sogni"
+	line "a spingermi ad"
+	cont "andare avanti."
 
-	para "But now<...>"
+	para "Ma ora<...>"
 
-	para "No motivation to"
-	line "do anything<...>"
+	para "Nessuna voglia di"
+	line "fare niente<...>"
 
-	para "So, until I find a"
-	line "way to dream once"
-	para "again, you're not"
-	line "going to get a"
-	cont "shot at my badge."
+	para "Perciò, finché"
+	line "non tornerò a"
+	para "sognare, niente"
+	line "Medaglia per te."
 	done
 
 .before_battle_text
-	ctxt "Hiya!"
+	ctxt "Ehilà!"
 
-	para "I just awakened"
-	line "from the most"
-	cont "pleasant dream."
-
-	para "<...>"
-
-	para "What? A Gengar"
-	line "from Botan City"
-	para "was devouring my"
-	line "sweet dreams?"
+	para "Mi sono appena"
+	line "svegliato da un"
+	para "sogno piacevole"
+	line "come non mai."
 
 	para "<...>"
 
-	para "Ah, you sacrificed"
-	line "yourself for me."
+	para "Cosa? Un Gengar"
+	line "di Botan City"
+	para "stava divorando i"
+	line "miei dolci sogni?"
 
-	para "How nice of you."
+	para "<...>"
 
-	para "Well, this isn't a"
-	line "fictional anime,"
-	para "so I can't just"
-	line "give you my badge."
+	para "Ah, e il"
+	line "sacrificio è"
+	cont "stato tuo."
 
-	para "You're still going"
-	line "to have to prove"
-	cont "your worth to me."
+	para "Che gentilezza."
+
+	para "Beh, non siamo in"
+	line "un anime, quindi"
+	para "non posso darti"
+	line "la Medaglia e"
+	cont "basta."
+
+	para "Dovrai comunque"
+	line "dimostrarmi"
+	cont "quanto vali."
 	sdone
 
 .battle_won_text
-	ctxt "Marvelous!"
+	ctxt "Meraviglioso!"
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> got the"
-	line "Midnight Badge!"
+	ctxt "<PLAYER> ottiene"
+	line "la Midnight Badge!"
 	done
 
 .before_giving_TM_text
-	ctxt "I won't be needing"
-	line "this TM anymore"
-	cont "either!"
+	ctxt "Non mi servirà"
+	line "più nemmeno"
+	cont "questa MT!"
 	sdone
 
 .after_giving_TM_text
-	ctxt "TM51 is Dark"
-	line "Pulse!"
+	ctxt "MT51 è"
+	line "Neropulsar!"
 
-	para "It's a strong dark"
-	line "attack that can"
-	para "cause your foe to"
-	line "flinch!"
+	para "È un potente"
+	line "attacco buio: può"
+	para "far tentennare il"
+	line "nemico!"
 	done
 
 .already_defeated_text
-	ctxt "Thank you for"
-	line "allowing me to"
-	cont "dream again."
+	ctxt "Grazie per avermi"
+	line "permesso di"
+	cont "sognare di nuovo."
 	done
 
 ToreniaGym_MapEventHeader:: db 0, 0

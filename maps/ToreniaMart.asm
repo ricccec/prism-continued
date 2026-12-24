@@ -9,21 +9,22 @@ ToreniaMart_GoldToken:
 	db GOLD_TOKEN
 
 ToreniaMartNPC1:
-	ctxt "Construction is on"
-	line "hiatus for now."
+	ctxt "I lavori sono"
+	line "fermi per ora."
 
-	para "Good thing!"
+	para "Per fortuna!"
 
-	para "The noise was"
-	line "very annoying."
+	para "Il rumore era"
+	line "insopportabile."
 	done
 
 ToreniaMartNPC2:
-	ctxt "I just can't make"
-	line "my mind up<...>"
+	ctxt "Non riesco proprio"
+	line "a decidermi<...>"
 
-	para "So much to buy,"
-	line "so little money!"
+	para "Tante cose da"
+	line "comprare, pochi"
+	cont "soldi!"
 	done
 
 ToreniaMart_MapEventHeader:: db 0, 0

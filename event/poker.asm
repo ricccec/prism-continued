@@ -316,52 +316,55 @@ PokerMenu:
 	db 1 ; default option
 
 PokerWelcome:
-	ctxt "Welcome to Poker!"
+	ctxt "Benvenuti al"
+	line "Poker!"
 
-	para "Want to play?"
+	para "Vuoi giocare?"
 	done
 
 PokerHoldWhichText:
-	ctxt "Press A to"
-	line "discard a card."
+	ctxt "Premi A per"
+	line "scartare una"
+	cont "carta."
 
-	para "Press B to draw."
+	para "Premi B per"
+	line "pescare."
 	done
 
 PairText:
-	ctxt "Pair"
+	ctxt "Coppia"
 	done
 
 TwoPairText:
-	ctxt "Two Pair"
+	ctxt "Doppia coppia"
 	done
 
 ThreeofaKindText:
-	ctxt "Three of a kind"
+	ctxt "Tris"
 	done
 
 FourofaKindText:
-	ctxt "Four of a kind"
+	ctxt "Poker"
 	done
 
 StraightText:
-	ctxt "Straight"
+	ctxt "Scala"
 	done
 
 FlushText:
-	ctxt "Flush"
+	ctxt "Colore"
 	done
 
 FullHouseText:
-	ctxt "Full House"
+	ctxt "Full"
 	done
 
 StraightFlushText:
-	ctxt "Straight Flush"
+	ctxt "Scala a colore"
 	done
 
 RoyalFlushText:
-	ctxt "ROYAL FLUSH!"
+	ctxt "SCALA REALE!"
 	done
 
 PokerRewards:

@@ -5,17 +5,19 @@ SoutherlyGym_MapScriptHeader:
 	db 0
 
 SoutherlyGymSign:
-	ctxt "Southerly Gym"
+	ctxt "Palestra di"
+	line "Southerly"
 
-	para "Leader: Ernest"
+	para "Capopalestra:"
+	line "Ernest"
 	done
 
 SoutherlyGymFlame:
-	ctxt "This flame is"
-	line "really hot."
+	ctxt "Questa fiamma"
+	line "scotta davvero."
 
-	para "It'd be unwise to"
-	line "walk through it."
+	para "Attraversarla non"
+	line "sarebbe saggio."
 	done
 
 SoutherlyGymGuide:
@@ -25,26 +27,28 @@ SoutherlyGymGuide:
 	jumptextfaceplayer .after_getting_badge_text
 
 .after_getting_badge_text
-	ctxt "You came from"
-	line "Naljo, huh?"
+	ctxt "Vieni da Naljo,"
+	line "eh?"
 
-	para "Is that region"
-	line "really as troubled"
-	cont "as everyone says?"
+	para "Quella regione è"
+	line "davvero nei guai"
+	para "come dicono"
+	line "tutti?"
 	done
 
 .before_getting_badge_text
-	ctxt "Woo, is it hot in"
-	line "here, or what?"
+	ctxt "Uff, fa caldo qui"
+	line "dentro, eh?"
 
-	para "If you couldn't"
-	line "tell, Ernest uses"
-	cont "Fire-type #mon!"
+	para "Se non si fosse"
+	line "capito, Ernest"
+	para "usa #mon di"
+	line "tipo Fuoco!"
 
-	para "Using Grass or"
-	line "Bug-type #mon"
-	para "would not work"
-	line "well here."
+	para "Usare #mon Erba"
+	line "o Coleottero non"
+	para "funzionerebbe"
+	line "bene qui."
 	done
 
 SoutherlyGym_Trainer_1:
@@ -61,25 +65,23 @@ SoutherlyGym_Trainer_1:
 	jumptext .removed_flame_text
 
 .before_battle_text
-	ctxt "Can you stand the"
-	line "heat?"
+	ctxt "Reggi il caldo?"
 	done
 
 .battle_won_text
-	ctxt "You're tougher"
-	line "than you look."
+	ctxt "Sei più tenace di"
+	line "quanto sembri."
 	done
 
 .before_removing_flame_text
-	ctxt "Well, here, let me"
-	line "create a shortcut"
-	cont "for you."
+	ctxt "Beh, ecco, lascia"
+	line "che ti crei una"
+	cont "scorciatoia."
 	sdone
 
 .removed_flame_text
-	ctxt "That should help"
-	line "you get back here"
-	cont "easier."
+	ctxt "Così tornare qui"
+	line "sarà più facile."
 	done
 
 SoutherlyGym_Trainer_2:
@@ -96,49 +98,49 @@ SoutherlyGym_Trainer_2:
 	jumptext .removed_flame_text
 
 .before_battle_text
-	ctxt "I'm the strongest"
-	line "Gym minion!"
+	ctxt "Sono lo scagnozzo"
+	line "più forte della"
+	cont "Palestra!"
 
-	para "Beat me and I'll"
-	line "let you fight"
+	para "Battimi e ti"
+	line "lascerò sfidare"
 	cont "Ernest."
 	done
 
 .battle_won_text
-	ctxt "Down and out!"
+	ctxt "KO e fuori!"
 	done
 
 .before_removing_flame_text
-	ctxt "I'll get rid of the"
-	line "fire for you."
+	ctxt "Ti tolgo di mezzo"
+	line "il fuoco."
 	sdone
 
 .removed_flame_text
-	ctxt "You won't be able"
-	line "to defeat Ernest"
-	cont "anyway!"
+	ctxt "Tanto non"
+	line "riuscirai a"
+	cont "battere Ernest!"
 	done
 
 SoutherlyGym_Trainer_3:
 	trainer EVENT_SOUTHERLY_GYM_TRAINER_3, CAMPER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "People in this"
-	line "area are more"
-	para "friendly than"
-	line "where you come"
-	cont "from."
+	ctxt "La gente da"
+	line "queste parti è"
+	para "più cordiale che"
+	line "dalle tue parti."
 	done
 
 .before_battle_text
-	ctxt "Are you prepared"
-	line "to experience"
-	para "third-degree"
-	line "burns?"
+	ctxt "Hai mai provato"
+	line "ustioni di terzo"
+	cont "grado?"
 	done
 
 .battle_won_text
-	ctxt "Whoa, no need for"
-	line "hostility!"
+	ctxt "Ehi, non serve"
+	line "tutta questa"
+	cont "ostilità!"
 	done
 
 SoutherlyGym_Trainer_4:
@@ -155,25 +157,25 @@ SoutherlyGym_Trainer_4:
 	jumptext .removed_flame_text
 
 .before_battle_text
-	ctxt "I'll help you get"
-	line "to the leader if"
-	cont "you beat me."
+	ctxt "Se mi batti, ti"
+	line "aiuto ad arrivare"
+	cont "al Capopalestra."
 	done
 
 .battle_won_text
-	ctxt "That was a hot"
-	line "battle!"
+	ctxt "Che lotta"
+	line "rovente!"
 	done
 
 .before_removing_flame_text
-	ctxt "I'll douse the"
-	line "nearby fire."
+	ctxt "Spengo il fuoco"
+	line "qui vicino."
 	sdone
 
 .removed_flame_text
-	ctxt "Good luck with the"
-	line "rest of your"
-	cont "battles!"
+	ctxt "Buona fortuna per"
+	line "le prossime"
+	cont "lotte!"
 	done
 
 SoutherlyGymLeader:
@@ -197,79 +199,78 @@ SoutherlyGymLeader:
 	jumptext .after_TM_text
 
 .already_defeated_text
-	ctxt "If you're looking"
-	line "for more of a"
-	para "challenge, the"
-	line "airport might be"
-	para "able to take you"
-	line "to a place with"
-	cont "stronger Trainers."
+	ctxt "Se cerchi una"
+	line "sfida più grande,"
+	para "dall'aeroporto"
+	line "puoi raggiungere"
+	para "un posto con"
+	line "Allenatori più"
+	cont "forti."
 
-	para "You'll need a"
-	line "special ticket to"
-	cont "get there, though."
+	para "Però ti servirà"
+	line "un biglietto"
+	cont "speciale."
 
-	para "That area is so"
-	line "exclusive, that"
-	para "even I don't know"
-	line "where it is."
+	para "Quel posto è così"
+	line "esclusivo che"
+	para "nemmeno io so"
+	line "dove sia."
 	done
 
 .introduction_text
-	ctxt "Hello, youngster!"
+	ctxt "Ciao, giovane!"
 
-	para "I think I've heard"
-	line "of you before."
+	para "Mi pare di aver"
+	line "sentito parlare"
+	cont "di te."
 
-	para "Lance is your"
-	line "father, right?"
+	para "Lance è tuo"
+	line "padre, vero?"
 
-	para "Well, I'm the Gym"
-	line "Leader around"
-	cont "these parts."
+	para "Beh, io sono il"
+	line "Capopalestra di"
+	cont "queste parti."
 
-	para "If you defeat me,"
-	line "I'll hand over the"
+	para "Se mi sconfiggi,"
+	line "ti consegnerò la"
 	cont "Blaze Badge."
 
-	para "Let's do this!"
+	para "Diamoci dentro!"
 	sdone
 
 .battle_won_text
-	ctxt "The fire in my"
-	line "#mon's fighting"
-	para "spirit has been"
-	line "reduced to mere"
-	cont "embers."
+	ctxt "Il fuoco nello"
+	line "spirito dei miei"
+	para "#mon si è"
+	line "ridotto a braci."
 
-	para "You are truly"
-	line "worthy of this"
-	cont "badge!"
+	para "Ti meriti davvero"
+	line "questa Medaglia!"
 	done
 
 .got_badge_text
-	ctxt "Obtained the Blaze"
+	ctxt "Ottenuta la Blaze"
 	line "Badge!"
 	done
 
 .have_a_TM_text
-	ctxt "Here's a bonus TM"
-	line "for you!"
+	ctxt "Ecco una MT in"
+	line "omaggio per te!"
 	sdone
 
 .after_TM_text
-	ctxt "TM38 contains Fire"
-	line "Blast!"
+	ctxt "La MT38 contiene"
+	line "Fuocobomba!"
 
-	para "It's a burning hot"
-	line "fire move that has"
-	para "a chance to burn"
-	line "the opponent."
+	para "È una mossa di"
+	line "fuoco rovente che"
+	para "può scottare il"
+	line "nemico."
 
-	para "It's immensely"
-	line "strong, just like"
-	para "you and your"
-	line "father are."
+	para "È immensamente"
+	line "forte, proprio"
+	para "come te e tuo"
+	line "padre."
 	done
 
 SoutherlyGym_MapEventHeader:

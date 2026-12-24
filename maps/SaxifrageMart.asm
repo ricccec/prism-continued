@@ -5,26 +5,27 @@ SaxifrageMart_MapScriptHeader:
 	db 0
 
 SaxifrageMartNPC1:
-	ctxt "My boyfriend was"
-	line "thrown in jail"
-	para "because he stole"
-	line "a Potion when his"
-	cont "#mon was hurt."
+	ctxt "Il mio ragazzo è"
+	line "finito in cella"
+	para "per aver rubato"
+	line "una Pozione quando"
+	para "il suo #mon era"
+	line "ferito."
 
 	para "<...>"
 
-	para "Why didn't he just"
-	line "get a job?"
+	para "Perché non si è"
+	line "cercato un lavoro?"
 
-	para "Well, the economy<...>"
+	para "Beh, l'economia<...>"
 	done
 
 SaxifrageMartNPC2:
-	ctxt "A mart! And in a"
-	line "prison town!"
+	ctxt "Un Market! In una"
+	line "città prigione!"
 
-	para "Do the prisoners"
-	line "get to shop here?"
+	para "I detenuti possono"
+	line "fare compere qui?"
 	done
 
 SaxifrageMart_MapEventHeader:: db 0, 0

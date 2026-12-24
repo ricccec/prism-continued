@@ -459,7 +459,7 @@ CardFlip_PrintCoinBalance:
 	jp PrintNum
 
 .CoinStr
-	db "Coin@"
+	db "Mon.@"
 
 CardFlip_InitTilemap:
 	xor a
@@ -810,11 +810,11 @@ CardFlip_CheckWinCondition:
 	jp WaitSFX
 
 .Text_Yeah
-	text "Yeah!"
+	text "Evvai!"
 	done
 
 .Text_Darn
-	text "Darn…"
+	text "Uffa…"
 	done
 
 .AddCoinPlaySFX

@@ -5,17 +5,17 @@ Route81Northgate_MapScriptHeader:
 	db 0
 
 Route81NorthgateGuard:
-	ctxt "The city north is"
-	line "still developing."
+	ctxt "La città a nord è"
+	line "in piena crescita."
 
-	para "They saw this big"
-	line "piece of ocean and"
-	para "just said, <``>Hey!"
-	line "Why don't we build"
-	cont "a city on that?<''>"
+	para "Hanno visto quel"
+	line "pezzo di oceano e"
+	para "hanno detto: <``>Ehi!"
+	line "E se ci costruiamo"
+	cont "sopra una città?<''>"
 
-	para "I just find that"
-	line "notion hilarious."
+	para "Io la trovo"
+	line "un'idea spassosa."
 	done
 
 Route81Northgate_MapEventHeader:

@@ -6,11 +6,11 @@ Route69South_MapScriptHeader:
 
 Route69South_DirectionsSign:
 	signpostheader 3
-	ctxt "Please stop tak-"
-	next "ing the signs."
+	ctxt "Smettetela di ru-"
+	next "bare i cartelli."
 	nl   ""
 	next "<UP> Heath Village"
-	next "<DOWN> Caper Ridge"
+	next "<DOWN> Cresta Caper"
 	done
 
 Route69South_IslandSign:
@@ -20,71 +20,73 @@ Route69South_IslandSign:
 Route69South_Trainer_1:
 	trainer EVENT_ROUTE_69_TRAINER_1, HIKER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "It's impossible to"
-	line "predict every"
-	cont "single thing."
+	ctxt "È impossibile"
+	line "prevedere ogni"
+	cont "singola cosa."
 	done
 
 .before_battle_text
-	ctxt "As a Trainer, you"
-	line "must be prepared"
-	cont "for anything."
+	ctxt "Un Allenatore"
+	line "dev'essere pronto"
+	cont "a tutto."
 	done
 
 .battle_won_text
-	ctxt "Oh, I lost that!"
+	ctxt "Oh, ho perso!"
 	done
 
 Route69South_Trainer_2:
 	trainer EVENT_ROUTE_69_TRAINER_2, HIKER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "I'm so slick, that"
-	line "I detest Crobat."
+	ctxt "Sono così furbo"
+	line "che detesto"
+	cont "Crobat."
 	done
 
 .before_battle_text
-	ctxt "You think you're"
-	line "slick, don't you?"
+	ctxt "Ti credi una"
+	line "volpe, eh?"
 
-	para "You're nothing"
-	line "compared to me!"
+	para "Non sei niente in"
+	line "confronto a me!"
 	done
 
 .battle_won_text
-	ctxt "Not slick enough!"
+	ctxt "Non abbastanza"
+	line "furbo!"
 	done
 
 Route69South_Trainer_3:
 	trainer EVENT_ROUTE_69_TRAINER_3, HIKER, 15, .before_battle_text, .battle_won_text
 
-	ctxt "Going on hikes is"
-	line "more fun with your"
+	ctxt "Le escursioni son"
+	line "più belle coi"
 	cont "#mon!"
 	done
 
 .before_battle_text
-	ctxt "My #mon enjoy a"
-	line "hike just as much"
-	cont "as I do."
+	ctxt "Camminare piace"
+	line "ai miei #mon"
+	cont "quanto a me."
 	done
 
 .battle_won_text
-	ctxt "They experience"
-	line "losses too!"
+	ctxt "Anche loro sanno"
+	line "cos'è perdere!"
 	done
 
 Route69South_Trainer_4:
 	trainer EVENT_ROUTE_69_TRAINER_4, BLACKBELT_T, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I must train with"
-	line "my #mon even"
-	cont "harder now!"
+	ctxt "Devo allenarmi coi"
+	line "miei #mon più"
+	cont "duramente!"
 	done
 
 .before_battle_text
-	ctxt "I come here to"
-	line "train here every"
-	para "day with my loyal"
+	ctxt "Ogni giorno vengo"
+	line "qui ad allenarmi"
+	para "coi miei fedeli"
 	line "#mon!"
 	done
 
@@ -95,42 +97,44 @@ Route69South_Trainer_4:
 Route69South_Trainer_5:
 	trainer EVENT_ROUTE_69_TRAINER_5, COOLTRAINERM, 2, .before_battle_text, .battle_won_text
 
-	ctxt "It's important to"
-	line "recognize your"
-	para "flaws, so you can"
-	line "improve."
+	ctxt "È importante"
+	line "riconoscere i"
+	para "propri difetti"
+	line "per migliorare."
 
-	para "Self-discipline."
+	para "Autodisciplina."
 	done
 
 .before_battle_text
-	ctxt "You cannot deny my"
-	line "awesome skill!"
+	ctxt "Non puoi negare il"
+	line "mio immenso"
+	cont "talento!"
 	done
 
 .battle_won_text
-	ctxt "I admit defeat."
+	ctxt "Ammetto la"
+	line "sconfitta."
 	done
 
 Route69South_Trainer_6:
 	trainer EVENT_ROUTE_69_TRAINER_6, COOLTRAINERF, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Perhaps you can"
-	line "teach me a thing"
-	cont "or two<...>"
+	ctxt "Magari puoi"
+	line "insegnarmi qualche"
+	cont "trucco<...>"
 
 	para "No?"
 
-	para "How rude!"
+	para "Che maleducazione!"
 	done
 
 .before_battle_text
-	ctxt "What are your"
-	line "battle methods?"
+	ctxt "Quali sono i tuoi"
+	line "metodi di lotta?"
 	done
 
 .battle_won_text
-	ctxt "<...>Really?"
+	ctxt "<...>Sul serio?"
 	done
 
 IlkBrotherHouseBlockLeaving:
@@ -152,12 +156,12 @@ IlkBrotherHouseBlockLeaving:
 	step_end
 
 .text
-	ctxt "Where are you"
-	line "going?"
+	ctxt "Ma dove stai"
+	line "andando?"
 
-	para "Please come back"
-	line "inside and stop"
-	cont "that crazy kid!"
+	para "Torna dentro e"
+	line "ferma quel pazzo"
+	cont "scatenato!"
 	sdone
 
 Route69South_MapEventHeader:

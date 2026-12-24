@@ -5,28 +5,27 @@ Route81Pokecenter_MapScriptHeader:
 	db 0
 
 Route81PokecenterNPC1:
-	ctxt "Just got GPS"
-	line "support for my"
-	cont "phone."
+	ctxt "Ho appena messo il"
+	line "GPS sul telefono."
 
-	para "We're at"
+	para "Siamo a"
 	line "32.206359,"
 	cont "134.341771."
 
-	para "Cool, huh?"
+	para "Forte, eh?"
 	done
 
 Route81PokecenterNPC2:
-	ctxt "No, I'm not a"
-	line "Rocket anymore."
+	ctxt "No, non sono più"
+	line "un Rocket."
 
-	para "I wear this purely"
-	line "for nostalgia"
-	cont "purposes."
+	para "La indosso solo"
+	line "per pura"
+	cont "nostalgia."
 
-	para "It's when I was in"
-	line "the prime of my"
-	cont "life<...>"
+	para "Erano i migliori"
+	line "anni della mia"
+	cont "vita<...>"
 	done
 
 Route81Pokecenter_MapEventHeader:

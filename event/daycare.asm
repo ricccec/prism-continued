@@ -287,185 +287,189 @@ PrintDayCareText:
 	dw .DayCareDudeFoundEgg ; DAYCARETEXT_DUDE_EGG_EXISTS
 
 .DayCareChickIntro
-	ctxt "What's happening?"
+	ctxt "Come butta?"
 
-	para "I am the cool Day-"
-	line "Care Chick!"
+	para "Sono la mitica"
+	line "tipa della"
+	cont "Pensione!"
 
-	para "Need me to raise a"
-	line "#mon for you?"
+	para "Vuoi che allevi un"
+	line "#mon per te?"
 	done
 
 .DayCareChickExplainEggs
-	ctxt "What's happening?"
+	ctxt "Come butta?"
 
-	para "I am the cool Day-"
-	line "Care Chick!"
+	para "Sono la mitica"
+	line "tipa della"
+	cont "Pensione!"
 
-	para "Did you know?"
+	para "Lo sapevi?"
 
-	para "Sometimes, if you"
-	line "leave two #mon"
-	para "together, an Egg"
-	line "will appear!"
+	para "A volte, se lasci"
+	line "due #mon"
+	para "insieme, compare"
+	line "un Uovo!"
 
-	para "Fascinating, huh?"
+	para "Affascinante, eh?"
 
-	para "So, want me to"
-	line "raise one of your"
-	cont "#mon?"
+	para "Allora, vuoi che"
+	line "allevi uno dei"
+	cont "tuoi #mon?"
 	done
 
 .DayCareDudeIntro
-	ctxt "Hey, man."
+	ctxt "Ehi, bello."
 
-	para "It's me, the Day-"
-	line "Care Dude."
+	para "Sono io, il tizio"
+	line "della Pensione."
 
-	para "Wanna let me raise"
-	line "a #mon for you?"
+	para "Mi fai allevare"
+	line "un #mon per te?"
 	done
 
 .DayCareDudeExplainEggs
-	ctxt "It's me, the Day-"
-	line "Care Dude!"
+	ctxt "Sono io, il tizio"
+	line "della Pensione!"
 
-	para "Did you know that,"
-	line "if two #mon are"
-	para "left alone, an Egg"
-	line "will appear?"
+	para "Lo sai che, se due"
+	line "#mon restano"
+	para "da soli, compare"
+	line "un Uovo?"
 
-	para "Miracle of nature!"
+	para "La natura fa"
+	line "miracoli!"
 
-	para "Should I raise a"
-	line "#mon for you?"
+	para "Vuoi che ti allevi"
+	line "un #mon?"
 	done
 
 .WhichOne
-	ctxt "What should I"
-	line "raise for you?"
+	ctxt "Quale devo"
+	line "allevare per te?"
 	prompt
 
 .JustOneMon
-	ctxt "Oh? But you have"
-	line "just one #mon."
+	ctxt "Oh? Ma hai un solo"
+	line "#mon."
 	prompt
 
 .CantAcceptEgg
-	ctxt "Sorry, but I can't"
-	line "accept an Egg."
+	ctxt "Mi spiace, non"
+	line "accetto Uova."
 	prompt
 
 .CantAcceptThis
-	ctxt "Sorry, but I can't"
-	line "accept this"
-	cont "#mon."
+	ctxt "Mi spiace, non"
+	line "posso accettare"
+	cont "questo #mon."
 	prompt
 
 .LastHealthyMon
-	ctxt "If you give me"
-	line "that, what will"
-	cont "you battle with?"
+	ctxt "Se lo lasci a me,"
+	line "poi con cosa"
+	cont "lotti?"
 	prompt
 
 .Deposited
-	ctxt "OK. I'll raise your"
-	line "<STRBF1>."
+	ctxt "OK. Mi prenderò"
+	line "cura di"
+	cont "<STRBF1>."
 	prompt
 
 .ComeBackForItLater
-	ctxt "Come back for it"
-	line "later."
+	ctxt "Torna a prenderlo"
+	line "più tardi."
 	done
 
 .AreWeGeniusesOrWhat
-	ctxt "Are we geniuses or"
-	line "what? Want to see"
-	cont "your <STRBF1>?"
+	ctxt "Siamo o non siamo"
+	line "dei geni?"
+
+	para "Vuoi vedere"
+	line "<STRBF1>?"
 	done
 
 .AskRetrieveMon
-	ctxt "Your <STRBF1>"
-	line "has grown a lot."
+	ctxt "Il tuo <STRBF1>"
+	line "è cresciuto molto."
 
-	para "By level, it's"
-	line "grown by @"
+	para "Di livello è"
+	line "salito di @"
 	deciram wStringBuffer2 + 1, 1, 3
 	ctxt "."
 
-	para "If you want your"
-	line "#mon back, it"
-	cont "will cost ¥@"
+	para "Se rivuoi il tuo"
+	line "#mon, ti"
+	cont "costerà ¥@"
 	deciram wStringBuffer2 + 2, 3, 4
 	ctxt "."
 	done
 
 .PerfectHeresYourMon
-	ctxt "Perfect! Here's"
-	line "your #mon."
+	ctxt "Perfetto! Ecco il"
+	line "tuo #mon."
 	prompt
 
 .GotBackMon
-	ctxt "<PLAYER> got back"
+	ctxt "<PLAYER> riprende"
 	line "<STRBF1>."
 	prompt
 
 .ImmediatelyWithdrawMon
-	ctxt "Huh? Back already?"
-	line "Your <STRBF1>"
-	para "needs a little"
-	line "more time with us."
+	ctxt "Eh? Di già?"
+	line "Il tuo <STRBF1>"
+	para "ha bisogno di più"
+	line "tempo con noi."
 
-	para "If you want your"
-	line "#mon back, it"
-	cont "will cost ¥100."
+	para "Se rivuoi il tuo"
+	line "#mon, ti"
+	cont "costerà ¥100."
 	done
 
 .PartyFull
-	ctxt "You have no room"
-	line "for it."
+	ctxt "Non hai spazio"
+	line "in squadra."
 	prompt
 
 .NotEnoughMoney
-	ctxt "You don't have"
-	line "enough money."
+	ctxt "Non hai"
+	line "abbastanza soldi."
 	prompt
 
 .OhFineThen
-	ctxt "Oh, fine then."
+	ctxt "Ah, va bene."
 	prompt
 
 .ComeAgain
-	ctxt "Come again."
+	ctxt "Torna a trovarci."
 	done
 
 .DayCareChickFoundEgg
-	ctxt "Hey, guess what we"
-	line "found in the"
-	cont "garden?"
+	ctxt "Ehi, indovina cosa"
+	line "abbiamo trovato"
+	cont "in giardino!"
 
-	para "That's right!"
+	para "Proprio così:"
 
-	para "We found an Egg!"
+	para "un Uovo!"
 
-	para "You should take a"
-	line "look outside for"
-	cont "yourself!"
+	para "Vai fuori a vedere"
+	line "coi tuoi occhi!"
 	done
 
 .DayCareDudeFoundEgg
-	ctxt "It's amazing!"
+	ctxt "Incredibile!"
 
-	para "Right in the"
-	line "garden, we found"
-	cont "an Egg!"
+	para "Proprio in"
+	line "giardino abbiamo"
+	cont "trovato un Uovo!"
 
-	para "It just suddenly"
-	line "appeared like that"
-	cont "out of nowhere!"
+	para "È spuntato così,"
+	line "all'improvviso,"
+	cont "dal nulla!"
 
-	para "Just see for"
-	line "yourself!"
+	para "Vieni a vedere!"
 	done
 
 Special_DayCareManOutside:
@@ -518,43 +522,43 @@ Special_DayCareManOutside:
 	ret
 
 .no_egg_text
-	ctxt "Not yet<...>"
+	ctxt "Non ancora<...>"
 	done
 
 .egg_text
-	ctxt "Wow, it's an Egg!"
+	ctxt "Wow, un Uovo!"
 
-	para "Do you want to"
-	line "take it?"
+	para "Vuoi prenderlo?"
 	done
 
 .GotEggText
-	ctxt "<PLAYER> received"
-	line "the Egg!"
+	ctxt "<PLAYER> riceve"
+	line "l'Uovo!"
 	done
 
 .discarded_text
-	ctxt "The Egg was left"
-	line "for the Day-Care"
-	cont "Couple to pick up."
+	ctxt "L'Uovo è stato"
+	line "lasciato alla"
+	cont "coppia della"
+	cont "Pensione."
 	done
 
 .party_full_text
-	ctxt "You have no room"
-	line "in your party."
-	cont "Come back later."
+	ctxt "Non hai spazio"
+	line "in squadra."
+	cont "Torna più tardi."
 	done
 
 .prompt_discard_text
-	ctxt "Do you want to"
-	line "leave the Egg for"
-	para "the Day-Care"
-	line "Couple?"
+	ctxt "Vuoi lasciare"
+	line "l'Uovo alla"
+	para "coppia della"
+	line "Pensione?"
 	done
 
 .left_behind_text
-	ctxt "The Egg was left"
-	line "in the garden."
+	ctxt "L'Uovo è rimasto"
+	line "in giardino."
 	done
 
 DayCare_GiveEgg:
@@ -835,4 +839,4 @@ DayCare_InitBreeding:
 	ret
 
 .String_EGG
-	db "Egg@"
+	db "Uovo@"

@@ -7,86 +7,91 @@ SenecaCavernsB1F_MapScriptHeader:
 SenecaCavernsB1F_Trainer_1:
 	trainer EVENT_SENECACAVERNSB1F_TRAINER_1, POKEFANM, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Gotta train more!"
+	ctxt "Devo allenarmi di"
+	line "più!"
 	done
 
 .before_battle_text
-	ctxt "I'm SO ready for"
-	line "the league!"
+	ctxt "Sono PRONTISSIMO"
+	line "per la Lega!"
 	done
 
 .battle_won_text
-	ctxt "Maybe not!"
+	ctxt "Forse no!"
 
-	para "Maybe not<...>"
+	para "Forse no<...>"
 	done
 
 SenecaCavernsB1F_Trainer_2:
 	trainer EVENT_SENECACAVERNSB1F_TRAINER_2, HIKER, 14, .before_battle_text, .battle_won_text
 
-	ctxt "Caves are like"
-	line "houses, but built"
-	para "by #mon and"
-	line "Mother Nature."
+	ctxt "Le grotte sono"
+	line "come case, ma"
+	para "costruite dai"
+	line "#mon e da"
+	cont "Madre Natura."
 	done
 
 .before_battle_text
-	ctxt "This is a"
-	line "beautifully"
-	cont "built tunnel."
+	ctxt "Questo tunnel è"
+	line "costruito"
+	cont "magnificamente."
 	done
 
 .battle_won_text
-	ctxt "Oh wait, we were"
-	line "battling?"
+	ctxt "Oh, aspetta,"
+	line "stavamo lottando?"
 
-	para "Sorry, I got"
-	line "distracted."
+	para "Scusa, mi ero"
+	line "distratto."
 	done
 
 SenecaCavernsB1F_Trainer_3:
 	trainer EVENT_SENECACAVERNSB1F_TRAINER_3, GENTLEMAN, 4, .before_battle_text, .battle_won_text
 
-	ctxt "I didn't want you"
-	line "to get humiliated"
-	para "at the Rijon"
-	line "League."
+	ctxt "Non volevo farti"
+	line "subire"
+	para "un'umiliazione"
+	line "alla Lega di"
+	cont "Rijon."
 
-	para "Since you beat me,"
-	line "you might have a"
-	para "chance to"
-	line "humiliate them!"
+	para "Visto che mi hai"
+	line "battuto, forse"
+	para "l'umiliazione"
+	line "gliela farai tu!"
 	done
 
 .before_battle_text
-	ctxt "Wait, youngster."
+	ctxt "Un momento,"
+	line "giovane."
 
-	para "You're in an awful"
-	line "hurry, aren't you?"
+	para "Hai una gran"
+	line "fretta, vero?"
 	done
 
 .battle_won_text
-	ctxt "Well, now I feel"
-	line "better."
+	ctxt "Beh, ora mi sento"
+	line "meglio."
 	done
 
 SenecaCavernsB1F_Trainer_4:
 	trainer EVENT_SENECACAVERNSB1F_TRAINER_4, SCIENTIST, 3, .before_battle_text, .battle_won_text
 
-	ctxt "If I had one word"
-	line "to describe this"
-	cont "cave, it would be<...>"
+	ctxt "Se avessi una sola"
+	line "parola per questa"
+	cont "grotta, sarebbe<...>"
 
-	para "Fascinating."
+	para "Affascinante."
 	done
 
 .before_battle_text
-	ctxt "This cave is a"
-	line "geologist's dream!"
+	ctxt "Questa grotta è il"
+	line "sogno di ogni"
+	cont "geologo!"
 	done
 
 .battle_won_text
-	text "Well<...>"
+	text "Beh<...>"
 	done
 
 SenecaCavernsB1F_MapEventHeader:

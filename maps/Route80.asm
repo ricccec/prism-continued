@@ -5,7 +5,7 @@ Route80_MapScriptHeader:
 	db 0
 
 Route80ProphetSign:
-	ctxt "The Naljo Prophet"
+	ctxt "Profeta di Naljo"
 	done
 
 Route80IslandSign:
@@ -15,10 +15,10 @@ Route80IslandSign:
 Route80_Trainer_1:
 	trainer EVENT_ROUTE_80_TRAINER_1, SWIMMERM, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I can swim pretty"
-	line "far away from the"
-	para "coast. Once I even"
-	line "went @"
+	ctxt "So nuotare ben"
+	line "lontano dalla"
+	para "costa. Una volta"
+	line "feci @"
 	start_asm
 	ld a, [wOptions2]
 	and 1 << 2
@@ -27,130 +27,131 @@ Route80_Trainer_1:
 	ld hl, .imperial_text
 	ret
 .metric_text
-	ctxt "a kilometer!"
+	ctxt "1 chilometro!"
 	done
 .imperial_text
-	ctxt "half a mile!"
+	ctxt "mezzo miglio!"
 	done
 
 .before_battle_text
-	ctxt "I'm all pumped up!"
+	ctxt "Sono carichissimo!"
 	done
 
 .battle_won_text
-	ctxt "Wait, I'm already"
-	line "out of #mon?"
+	ctxt "Come, ho già"
+	line "finito i #mon?"
 	done
 
 Route80_Trainer_2:
 	trainer EVENT_ROUTE_80_TRAINER_2, SWIMMERM, 1, .before_battle_text, .battle_won_text
 
-	ctxt "All these laps"
-	line "continue to tone"
-	cont "my muscles."
+	ctxt "Tutte queste"
+	line "vasche mi tonifi-"
+	cont "cano i muscoli."
 
-	para "I'll be able to"
-	line "get any girl I"
-	para "want with this"
-	line "body, baby!"
+	para "Con questo fisico"
+	line "conquisterò tutte"
+	para "le ragazze che"
+	line "voglio, baby!"
 	done
 
 .before_battle_text
-	ctxt "My 100th lap for"
-	line "the day!"
+	ctxt "La mia centesima"
+	line "vasca di oggi!"
 
-	para "Time for a break"
-	line "with a battle!"
+	para "Pausa: è l'ora di"
+	line "una lotta!"
 	done
 
 .battle_won_text
-	ctxt "Well, back to"
-	line "swimming!"
+	ctxt "Beh, si torna a"
+	line "nuotare!"
 	done
 
 Route80_Trainer_3:
 	trainer EVENT_ROUTE_80_TRAINER_3, SWIMMERF, 2, .before_battle_text, Route80_Trainers_3_5_BattleWon_Text
 
-	ctxt "The harsh storms"
-	line "that have occurred"
-	para "here killed other"
-	line "fugitives."
+	ctxt "Le violente"
+	line "tempeste di qui"
+	para "hanno ucciso altri"
+	line "fuggitivi."
 
-	para "We need to be"
-	line "careful when we"
-	para "travel on this"
-	line "route."
+	para "Bisogna stare"
+	line "attenti quando si"
+	para "viaggia su questo"
+	line "percorso."
 	done
 
 .before_battle_text
-	ctxt "I'm trying to"
-	line "escape from that"
-	cont "dreadful prison."
+	ctxt "Sto cercando di"
+	line "fuggire da quella"
+	cont "orrenda prigione."
 
-	para "You're not gonna"
-	line "stop me, never."
+	para "Non mi fermerai,"
+	line "mai."
 	done
 
 Route80_Trainer_4:
 	trainer EVENT_ROUTE_80_TRAINER_4, FISHER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "That fisherman"
-	line "was a distant"
-	para "relative to the"
-	line "fishing guru."
+	ctxt "Quel pescatore era"
+	line "un lontano parente"
+	para "del guru della"
+	line "pesca."
 	done
 
 .before_battle_text
-	ctxt "I caught these"
-	line "#mon with a"
-	cont "pretty good rod!"
+	ctxt "Ho preso questi"
+	line "#mon con un amo"
+	cont "proprio buono!"
 	done
 
 .battle_won_text
-	ctxt "Well, if the rod's"
-	line "name is <``>good<''><...>"
+	ctxt "Beh, se l'amo si"
+	line "chiama <``>buono<''><...>"
 
-	para "Does that make it"
-	line "false labeling?"
+	para "È pubblicità"
+	line "ingannevole?"
 	done
 
 Route80_Trainer_5:
 	trainer EVENT_ROUTE_80_TRAINER_5, SWIMMERF, 1, .before_battle_text, Route80_Trainers_3_5_BattleWon_Text
 
-	ctxt "This part of Naljo"
-	line "often has"
-	cont "thunderstorms."
+	ctxt "In questa parte di"
+	line "Naljo ci sono"
+	cont "spesso temporali."
 
-	para "I'm not sure how"
-	line "that makes sense."
+	para "Non so bene che"
+	line "senso abbia."
 	done
 
 .before_battle_text
-	ctxt "This route has"
-	line "some very strange"
-	cont "weather patterns."
+	ctxt "Questo percorso ha"
+	line "un clima davvero"
+	cont "strano."
 	done
 
 Route80_Trainer_6:
 	trainer EVENT_ROUTE_80_TRAINER_6, FISHER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "Nobody's allowed in"
-	line "this spot but me,"
-	cont "understood?"
+	ctxt "Qui non può starci"
+	line "nessuno tranne me,"
+	cont "chiaro?"
 	done
 
 .before_battle_text
-	ctxt "Hey, you. This is"
-	line "my fishing spot."
+	ctxt "Ehi, tu. Questo è"
+	line "il mio posto di"
+	cont "pesca."
 	done
 
 .battle_won_text
-	ctxt "Well<...>"
+	text "Beh<...>"
 	done
 
 Route80_Trainers_3_5_BattleWon_Text:
-	ctxt "Don't swim when"
-	line "there's a storm!"
+	ctxt "Non si nuota con"
+	line "la tempesta!"
 	done
 
 Route80_MapEventHeader:: db 0, 0

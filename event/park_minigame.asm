@@ -64,16 +64,16 @@ StartParkMinigameScript::
 	end
 
 .keep_pokeballs_text
-	ctxt "I'll have to keep"
-	line "your # balls"
-	para "while you are in"
-	line "the park."
+	ctxt "Dovrò tenere io"
+	line "le tue # Ball"
+	para "finché sei nel"
+	line "parco."
 	sdone
 .mons_holding_balls_text
-	ctxt "I'll hold onto the"
-	line "ones that your"
-	para "#mon are"
-	line "holding, too."
+	ctxt "Terrò anche"
+	line "quelle che hanno"
+	para "in mano i tuoi"
+	line "#mon."
 	sdone
 .one_mon_holding_ball
 	scriptstartasm
@@ -88,28 +88,28 @@ StartParkMinigameScript::
 	writetext .one_mon_holding_ball_text
 	end
 .one_mon_holding_ball_text
-	ctxt "I'll hold onto the"
-	line "one that your"
-	para "<STRBF2> is"
-	line "holding, too."
+	ctxt "Terrò anche"
+	line "quella che ha"
+	para "in mano il tuo"
+	line "<STRBF2>."
 	sdone
 
 .park_balls_given_text
-	ctxt "Here you go,"
+	ctxt "Ecco a te,"
 	line "@"
 	deciram hScriptVar, 1, 3
-	ctxt " Park Balls."
+	ctxt " Park Ball."
 	sdone
 .stocked_balls_given_text
-	ctxt "And here are the"
-	line "balls from your"
-	cont "previous visits."
+	ctxt "E queste sono le"
+	line "Ball delle visite"
+	cont "precedenti."
 	sdone
 
 .good_luck_text
-	ctxt "Good luck. Now"
-	line "please exit and"
-	cont "catch #mon."
+	ctxt "Buona fortuna."
+	line "Ora esci e vai a"
+	cont "catturare #mon."
 	sdone
 
 CheckParkMinigameMoney:
@@ -524,8 +524,9 @@ ParkMinigameTimeUpScript:
 	showtext .time_is_up_text
 	jump ParkGameOverScript
 .time_is_up_text
-	ctxt "PA: Ding-dong!"
-	line "Your time is up!"
+	ctxt "Altoparlante:"
+	line "Din-don! Tempo"
+	cont "scaduto!"
 	sdone
 
 GetParkSpotAddress:
@@ -836,14 +837,14 @@ ParkSpotScript::
 	ld hl, 0
 	ret
 .pokemon_text
-	ctxt "Spot No. @"
+	ctxt "Zona n. @"
 	deciram wParkMinigameCurrentSpotNumber, 1, 2
 	ctxt ":"
-	line "There is a"
-	para "lv. @"
+	line "c'è un <STRBF3>"
+	para "di liv. @"
 	deciram wParkMinigameCurrentSpotLevel, 1, 3
-	ctxt " <STRBF3>"
-	line "here. Battle it?"
+	ctxt "."
+	line "Lo affronti?"
 	done
 
 .item
@@ -893,22 +894,22 @@ ParkSpotScript::
 	ld hl, .item_text_plural
 	ret
 .item_text_singular
-	ctxt "Spot No. @"
+	ctxt "Zona n. @"
 	deciram wParkMinigameCurrentSpotNumber, 1, 2
 	ctxt ":"
-	line "This spot contains"
+	line "questa zona ha"
 	para "1 <STRBF3>."
-	line "Pick it up?"
+	line "La raccogli?"
 	done
 .item_text_plural
-	ctxt "Spot No. @"
+	ctxt "Zona n. @"
 	deciram wParkMinigameCurrentSpotNumber, 1, 2
 	ctxt ":"
-	line "This spot contains"
+	line "questa zona ha"
 	para "@"
 	deciram wParkMinigameCurrentSpotQuantity, 1, 2
-	ctxt " <STRBF3>s."
-	line "Pick them up?"
+	ctxt " <STRBF3>."
+	line "Le raccogli?"
 	done
 .got_item_text
 	start_asm
@@ -919,19 +920,19 @@ ParkSpotScript::
 	ld hl, .got_item_text_plural
 	ret
 .got_item_text_singular
-	ctxt "Picked up the"
+	ctxt "Hai raccolto la"
 	line "<STRBF1>."
 	done
 .got_item_text_plural
-	ctxt "Picked up the"
+	ctxt "Hai raccolto"
 	line "@"
 	deciram wItemQuantityChangeBuffer, 1, 3
-	ctxt " <STRBF1>s."
+	ctxt " <STRBF1>."
 	done
 .no_room_for_items_text
-	ctxt "You had no room"
-	line "for the items, so"
-	cont "they were tossed."
+	ctxt "Non avevi spazio"
+	line "per gli strumenti,"
+	cont "così sono persi."
 	done
 
 .empty_spot
@@ -946,10 +947,10 @@ ParkSpotScript::
 	ret
 
 .empty_spot_text
-	ctxt "Spot No. @"
+	ctxt "Zona n. @"
 	deciram wParkMinigameCurrentSpotNumber, 1, 2
 	ctxt ":"
-	line "The spot is empty<...>"
+	line "la zona è vuota<...>"
 	done
 
 .defeated
@@ -991,55 +992,54 @@ ParkGameOverScript:
 	step_end
 
 .welcome_back_text
-	ctxt "Welcome back."
+	ctxt "Eccoti di ritorno."
 	sdone
 .final_text
-	ctxt "Come again!"
+	ctxt "Torna presto!"
 	sdone
 
 .returned_balls_text
-	ctxt "You'll have to"
-	line "return the Park"
-	para "Balls that you"
-	line "didn't use."
+	ctxt "Devi restituire"
+	line "le Park Ball che"
+	cont "non hai usato."
 	sdone
 .stocked_balls_text
-	ctxt "I'll also keep the"
-	line "rest of the balls"
-	para "that you found in"
-	line "the park for your"
-	cont "next visit."
+	ctxt "Terrò anche le"
+	line "altre Ball che"
+	para "hai trovato nel"
+	line "parco, per la"
+	cont "prossima visita."
 	sdone
 .wasted_balls_text
-	ctxt "You found more of"
-	line "them than I can"
-	para "keep, so I'll just"
-	line "throw away some."
+	ctxt "Ne hai trovate più"
+	line "di quante possa"
+	para "tenerne: qualcuna"
+	line "la butto via."
 	sdone
 
 .restored_balls_text
-	ctxt "Here are the #"
-	line "Balls that I kept"
-	para "for you when you"
-	line "entered the park."
+	ctxt "Ecco le # Ball"
+	line "che ti ho tenuto"
+	para "all'entrata del"
+	line "parco."
 	sdone
 .restored_held_balls_text
-	ctxt "Including the ones"
-	line "that your #mon"
-	cont "were holding."
+	ctxt "Incluse quelle che"
+	line "i tuoi #mon"
+	cont "avevano in mano."
 	sdone
 .wasted_held_balls_text
-	ctxt "You don't have room"
-	line "for the ones that"
-	para "your #mon were"
-	line "holding, though,"
-	para "so I'll just throw"
-	line "some of them away."
+	ctxt "Però non hai posto"
+	line "per quelle che i"
+	para "tuoi #mon"
+	line "avevano in mano:"
+	para "qualcuna la"
+	line "butto via."
 	sdone
 
 ParkMinigame_DefeatedText:
-	ctxt "You are out of"
-	line "usable #mon<...>"
-	para "You will be taken"
-	line "to the entrance."
+	ctxt "Niente più #mon"
+	line "utilizzabili<...>"
+	para "Si torna"
+	line "all'entrata."
 	sdone

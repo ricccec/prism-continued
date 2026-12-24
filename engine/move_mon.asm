@@ -1119,7 +1119,7 @@ GiveEgg::
 	ret
 
 .egg_string
-	db "Egg@"
+	db "Uovo@"
 
 RemoveMonFromPartyOrBox::
 	ld hl, wPartyCount

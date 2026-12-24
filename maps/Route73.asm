@@ -9,7 +9,7 @@ Route73HiddenItem:
 	db GOLD_TOKEN
 
 Route73DirectionsSign:
-	ctxt "<UP>  Mound Cave"
+	ctxt "<UP>  Grotta Mound"
 	next "<UP><UP> Spurge City"
 	next "<DOWN>  Oxalis City"
 	next "<UP><RIGHT> Torenia City"
@@ -20,96 +20,98 @@ Route73IslandSign:
 	done
 
 Route73BlockingDude:
-	ctxt "I'm not letting you"
-	line "through right now."
+	ctxt "Per ora non ti"
+	line "lascio passare."
 
-	para "The #mon ahead"
-	line "are too tough for"
-	cont "a kid like you."
+	para "I #mon più"
+	line "avanti sono troppo"
+	cont "forti per te."
 
-	para "Maybe<...> If you"
-	line "defeated Josiah,"
-	para "it could convince"
-	line "me to move."
+	para "Mmm<...> Se battessi"
+	line "Josiah, forse mi"
+	para "convincerei a"
+	line "spostarmi."
 
-	para "Hah! As if that"
-	line "could happen."
+	para "Ah! Come se fosse"
+	line "possibile."
 	done
 
 Route73_Trainer_1:
 	trainer EVENT_ROUTE_73_TRAINER_1, PICNICKER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Josiah might be"
-	line "tough, but he's"
-	cont "also hot!"
+	ctxt "Josiah sarà tosto,"
+	line "ma è anche uno"
+	cont "che scotta!"
 
-	para "Literally!"
+	para "Letteralmente!"
 	done
 
 .before_battle_text
-	ctxt "How did you do"
-	line "against Josiah?"
+	ctxt "Com'è andata"
+	line "contro Josiah?"
 	done
 
 .battle_won_text
-	ctxt "I think I know<...>"
+	ctxt "Credo di saperlo<...>"
 	done
 
 Route73_Trainer_2:
 	trainer EVENT_ROUTE_73_TRAINER_2, BIRD_KEEPER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "You always need"
-	line "to think fast"
-	cont "during battles."
+	ctxt "In lotta bisogna"
+	line "sempre pensare in"
+	cont "fretta."
 	done
 
 .before_battle_text
-	ctxt "Think fast!"
+	ctxt "Pensa in fretta!"
 	done
 
 .battle_won_text
-	ctxt "Yikes! I wasn't"
-	line "fast enough!"
+	ctxt "Ahi! Non sono"
+	line "stato abbastanza"
+	cont "veloce!"
 	done
 
 Route73_Trainer_3:
 	trainer EVENT_ROUTE_73_TRAINER_3, BUG_CATCHER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "What's the key"
-	line "to good battles?"
+	ctxt "Qual è la chiave"
+	line "di una bella"
+	cont "lotta?"
 
-	para "Motivation!"
+	para "La motivazione!"
 	done
 
 .before_battle_text
-	ctxt "You must have"
-	line "faith in your"
-	cont "#mon!"
+	ctxt "Devi avere fede"
+	line "nei tuoi #mon!"
 	done
 
 .battle_won_text
-	ctxt "I'm questioning my"
-	line "decisions now<...>"
+	ctxt "Ora dubito delle"
+	line "mie scelte<...>"
 	done
 
 Route73_Trainer_4:
 	trainer EVENT_ROUTE_73_TRAINER_4, JUGGLER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Catch an Electric"
-	line "and a Fire-type"
-	para "#mon before you"
-	line "go into the cave."
+	ctxt "Prendi un #mon"
+	line "Elettro e uno"
+	para "Fuoco prima di"
+	line "entrare in grotta."
 
-	para "Trust me!"
+	para "Fidati!"
 	done
 
 .before_battle_text
-	ctxt "Catch an Electric"
-	line "and Fire #mon!"
+	ctxt "Prendi un #mon"
+	line "Elettro e uno"
+	cont "Fuoco!"
 	done
 
 .battle_won_text
-	ctxt "Heed my warning!"
+	ctxt "Dai retta a me!"
 	done
 
 Route73_MapEventHeader:: db 0, 0

@@ -81,80 +81,79 @@ Special_GoldenrodHappinessMoveTutor:
 	jp PrintText
 
 .IntroText
-	ctxt "I'm very good at"
-	line "judging how happy"
-	para "#mon are with"
-	line "their trainers."
+	ctxt "So capire bene"
+	line "quanto i #mon"
+	para "sono felici coi"
+	line "loro Allenatori."
 
-	para "Would you mind if"
-	line "I evaluated yours?"
+	para "Ti va se valuto"
+	line "i tuoi?"
 	done
 
 .WhichOneText
-	ctxt "Which one should I"
-	line "evaluate?"
+	ctxt "Quale devo"
+	line "valutare?"
 	prompt
 
 .AskTeachMoveText
 	ctxt "Oh<...>"
-	line "Your <STRBF3><...>"
+	line "Il tuo <STRBF3><...>"
 
-	para "It really seems to"
-	line "love you!"
+	para "Ti vuole davvero"
+	line "un gran bene!"
 
-	para "I think it can use"
-	line "<STRBF2> with"
-	cont "great ease!"
+	para "Credo che sappia"
+	line "usare <STRBF2>"
+	cont "con disinvoltura!"
 
-	para "Would you like me"
-	line "to teach the move"
-	para "<STRBF2> to"
-	line "your <STRBF3>?"
+	para "Vuoi che insegni"
+	line "<STRBF2>"
+	para "al tuo <STRBF3>?"
 	done
 
 .DeclinedText
-	ctxt "Aww, you don't want"
-	line "me to?"
+	ctxt "Ooh, non vuoi"
+	line "che lo faccia?"
 	done
 
 .EggText
-	ctxt "Oh, your Egg<...>"
+	ctxt "Oh, il tuo Uovo<...>"
 
-	para "It may be happier"
-	line "sunny-side up."
+	para "Sarebbe più felice"
+	line "all'occhio di bue."
 
-	para "Pfft<...>"
-	line "I'm kidding!"
+	para "Pfff<...>"
+	line "Scherzavo!"
 	done
 
 .NotPokemonText
-	ctxt "Oh, your<...>"
-	line "Wait<...>"
+	ctxt "Oh, il tuo<...>"
+	line "Aspetta<...>"
 
-	para "What even is this?"
-	line "That's a #mon"
-	para "I've never seen"
-	line "before!"
+	para "E questo cos'è?"
+	line "Un #mon così"
+	para "non l'ho mai"
+	line "visto!"
 	done
 
 .NotHappyEnoughText
 	ctxt "Oh<...>"
-	line "Your <STRBF3><...>"
+	line "Il tuo <STRBF3><...>"
 
-	para "You may want to"
-	line "spend a little"
-	cont "more time with it."
+	para "Dovresti passare"
+	line "un po' più di"
+	cont "tempo con lui."
 	done
 
 .HappyButKnowsText
 	ctxt "Oh<...>"
-	line "Your <STRBF3><...>"
+	line "Il tuo <STRBF3><...>"
 
-	para "It really seems to"
-	line "love you!"
+	para "Ti vuole davvero"
+	line "un gran bene!"
 
-	para "Oh, it makes me so"
-	line "happy!"
+	para "Oh, sono così"
+	line "felice per voi!"
 	done
 
 HappinessMoves:

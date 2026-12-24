@@ -5,13 +5,15 @@ ToreniaGate_MapScriptHeader:
 	db 0
 
 ToreniaGateGuard:
-	ctxt "People need to"
-	line "stop blaming me"
-	para "for letting the"
-	line "Palette Patrollers"
-	cont "through here."
+	ctxt "La gente deve"
+	line "smettere di dire"
+	para "che è colpa mia se"
+	line "i Palette"
+	cont "Patroller sono"
+	cont "passati di qui."
 
-	para "I'm only human!"
+	para "Sono solo un"
+	line "essere umano!"
 	done
 
 ToreniaGate_MapEventHeader:

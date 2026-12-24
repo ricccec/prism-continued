@@ -16,18 +16,20 @@ SeashoreMuraFearow:
 	done
 
 SeashoreMuraSister:
-	ctxt "My dad puts extra"
-	line "pressure on me to"
-	para "make sure I turn"
-	line "out all right."
+	ctxt "Papà mi mette"
+	line "pressione extra"
+	para "per assicurarsi"
+	line "che io cresca"
+	cont "bene."
 	done
 
 SeashoreMuraDad:
-	ctxt "I hope my boy Mura"
-	line "is doing OK."
+	ctxt "Spero che il mio"
+	line "Mura se la cavi."
 
-	para "He's part of the"
-	line "Rijon League now."
+	para "Ormai fa parte"
+	line "della Lega di"
+	cont "Rijon."
 	done
 
 SeashoreMura_MapEventHeader: db 0, 0

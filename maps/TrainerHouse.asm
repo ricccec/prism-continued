@@ -7,74 +7,74 @@ TrainerHouse_MapScriptHeader:
 TrainerHouse_Trainer_1:
 	trainer EVENT_TRAINER_HOUSE_TRAINER_1, SUPER_NERD, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Looks like you're"
-	line "not my friend!"
+	ctxt "A quanto pare non"
+	line "siamo amici!"
 	done
 
 .before_battle_text
-	ctxt "I always come here"
-	line "to train with my"
-	cont "#mon friends."
+	ctxt "Vengo sempre qui"
+	line "ad allenarmi con"
+	cont "gli amici #mon."
 	done
 
 .battle_won_text
-	ctxt "<...>Grumble<...>"
+	text "<...>Grunf<...>"
 	done
 
 TrainerHouse_Trainer_2:
 	trainer EVENT_TRAINER_HOUSE_TRAINER_2, SUPER_NERD, 1, .before_battle_text, .battle_won_text
 
-	ctxt "I know my #mon"
-	line "type alignments."
+	ctxt "Conosco i tipi"
+	line "dei miei #mon."
 	done
 
 .before_battle_text
-	ctxt "Having lots of"
-	line "#mon helps you"
-	cont "deal with multiple"
-	cont "different types."
+	ctxt "Avere più #mon"
+	line "aiuta contro i"
+	cont "tipi più diversi."
 
-	para "Ultimately, you"
-	line "have no clear type"
-	cont "weaknesses left!"
+	para "Alla fine non hai"
+	line "più vere debolezze"
+	cont "di tipo!"
 	done
 
 .battle_won_text
-	ctxt "Ow, ow, ow!"
+	ctxt "Ahi, ahi, ahi!"
 	done
 
 TrainerHouse_Trainer_3:
 	trainer EVENT_TRAINER_HOUSE_TRAINER_3, POKEMANIAC, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Geez, don't brag"
-	line "about it!"
+	ctxt "Uffa, non te ne"
+	line "vantare!"
 	done
 
 .before_battle_text
-	ctxt "What is it?"
+	ctxt "Che c'è?"
 	done
 
 .battle_won_text
-	ctxt "Aiyeeee!"
+	ctxt "Aaaahhh!"
 	done
 
 TrainerHouse_Trainer_4:
 	trainer EVENT_TRAINER_HOUSE_TRAINER_4, POKEMANIAC, 1, .before_battle_text, .battle_won_text
 
-	ctxt "You gave me a"
-	line "shock of my own."
+	ctxt "Stavolta lo"
+	line "spavento me lo"
+	cont "sono preso io."
 	done
 
 .before_battle_text
-	ctxt "Ha!"
+	ctxt "Ah!"
 
-	para "Shocked you,"
-	line "didn't I?"
+	para "Ti ho spaventato,"
+	line "vero?"
 	done
 
 .battle_won_text
-	ctxt "Gaah! I lost!"
-	line "Now I'm mad!"
+	ctxt "Gaah! Ho perso!"
+	line "Che rabbia!"
 	done
 
 TrainerHouseBoss:
@@ -107,59 +107,59 @@ TrainerHouseBoss:
 	jumptext .after_giving_cyndaquil
 
 .after_giving_cyndaquil
-	ctxt "Cyndaquil is a"
-	line "rare Fire-type."
+	ctxt "Cyndaquil è un"
+	line "raro tipo Fuoco."
 
-	para "I'm happy you"
-	line "have it now, but"
-	para "I'm running out"
-	line "of #mon to"
-	cont "give challengers."
+	para "Sono felice che"
+	line "ora sia tuo, ma"
+	para "sto finendo i"
+	line "#mon da dare"
+	cont "agli sfidanti."
 
-	para "I always lose!"
+	para "Perdo sempre!"
 	done
 
 .before_battle_text
-	ctxt "Greetings. I give"
-	line "gifts to talented"
-	cont "Trainers."
+	ctxt "Salve. Io premio"
+	line "gli Allenatori"
+	cont "di talento."
 
-	para "Do you have what"
-	line "it takes? Then<...>"
+	para "Hai la stoffa?"
+	line "Allora<...>"
 
-	para "Prove it!"
+	para "Dimostralo!"
 	sdone
 
 .battle_won_text
 	ctxt "Waaaarggh!"
-	line "I'm beaten!"
+	line "Mi hai battuto!"
 	done
 
 .after_battle_text
-	ctxt "Congratulations,"
-	line "you earned this"
-	cont "gift."
+	ctxt "Congratulazioni,"
+	line "questo premio è"
+	cont "tutto tuo."
 
-	para "I found this"
-	line "#mon, and it"
-	para "needs a young"
-	line "Trainer such as"
-	cont "yourself!"
+	para "Ho trovato questo"
+	line "#mon, e gli"
+	para "serve un giovane"
+	line "Allenatore come"
+	cont "te!"
 	done
 
 .got_cyndaquil_text
-	ctxt "<PLAYER> got"
+	ctxt "<PLAYER> ottiene"
 	line "Cyndaquil!"
 	done
 
 .party_full_text
-	ctxt "You have no room"
-	line "in your party!"
+	ctxt "Non hai posto"
+	line "in squadra!"
 
-	para "Come back when"
-	line "you have room and"
-	para "I'll give you your"
-	line "prize."
+	para "Torna quando"
+	line "avrai spazio e"
+	para "ti darò il tuo"
+	line "premio."
 	done
 
 TrainerHouse_MapEventHeader:

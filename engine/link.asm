@@ -449,7 +449,7 @@ Function283f2:
 	ret
 
 String_PleaseWait:
-	text "PLEASE WAIT!"
+	text "ATTENDERE!"
 	done
 
 ClearLinkData:
@@ -1391,7 +1391,7 @@ Function28926:
 	text_jump Link_CantTradeLastMonText
 
 .String_Stats_Trade
-	ctxt "Stats     Trade"
+	ctxt "Dati      Scambia"
 	done
 
 .Text_Abnormal
@@ -1537,7 +1537,7 @@ LinkTrade:
 	call ProcessTextCommands_
 	call LoadStandardMenuHeader
 	hlcoord 10, 7
-	lb bc, 3, 7
+	lb bc, 3, 8 ; PRISM-ITA: +1 per «Scambia»/«Annulla» (7 char)
 	predef Predef_LinkTextbox
 	ld de, .string_trade_cancel
 	hlcoord 12, 8
@@ -1788,12 +1788,12 @@ LinkTrade:
 	jp Gen2ToGen2LinkComms
 
 .string_trade_cancel
-	ctxt "Trade"
-	next "Cancel"
+	ctxt "Scambia"
+	next "Annulla"
 	done
 
 .string_trade_completed
-	ctxt "Trade completed!"
+	ctxt "Scambio concluso!"
 	done
 
 Text_AskTrade:
@@ -1801,8 +1801,8 @@ Text_AskTrade:
 	text_jump Link_AskTrade
 
 String_TooBadTheTradeWasCanceled:
-	ctxt "Too bad! The trade"
-	next "was canceled!"
+	ctxt "Peccato! Scambio"
+	next "annullato!"
 	done
 
 LoadTradeScreenBorder:

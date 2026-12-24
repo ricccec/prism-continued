@@ -9,77 +9,74 @@ Route66HiddenItem:
 	db GOLD_TOKEN
 
 Route66DirectionsSign:
-	ctxt "Rijon Strait"
+	ctxt "Stretto di Rijon"
 	next "<UP> Owsauri City"
 	done
 
 Route66_Trainer_1:
 	trainer EVENT_ROUTE_66_TRAINER_1, SWIMMERF, 5, .before_battle_text, .battle_won_text
 
-	ctxt "They need to have"
-	line "a #mon battling"
-	cont "olympic event."
+	ctxt "Dovrebbero fare"
+	line "un'olimpiade di"
+	cont "lotte #mon."
 
-	para "Just a suggestion!"
+	para "È solo un'idea!"
 	done
 
 .before_battle_text
-	ctxt "Look at me, I'm"
+	ctxt "Guardami, sono"
 	line "Ye Shiwen!"
 	done
 
 .battle_won_text
-	ctxt "What, you don't"
-	line "watch the"
-	cont "olympics?"
+	ctxt "Come, non guardi"
+	line "le olimpiadi?"
 	done
 
 Route66_Trainer_2:
 	trainer EVENT_ROUTE_66_TRAINER_2, SWIMMERM, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Maybe one day"
-	line "you can swim for"
-	para "yourself, instead"
-	line "of riding."
+	ctxt "Magari un giorno"
+	line "nuoterai tu,"
+	para "invece di farti"
+	line "trasportare."
 	done
 
 .before_battle_text
-	ctxt "This lake is a"
-	line "great place to"
-	cont "practice my laps."
+	ctxt "Questo lago è"
+	line "perfetto per fare"
+	cont "le mie vasche."
 	done
 
 .battle_won_text
-	ctxt "Too bad most"
-	line "people don't like"
-	para "#mon training"
-	line "on water."
+	ctxt "Peccato che a"
+	line "pochi piaccia"
+	para "allenare #mon"
+	line "in acqua."
 	done
 
 Route66_Trainer_3:
 	trainer EVENT_ROUTE_66_TRAINER_3, SWIMMERM, 6, .before_battle_text, .battle_won_text
 
-	ctxt "Trainers enjoy"
-	line "having the same"
-	para "types as their"
-	line "interests."
+	ctxt "Gli Allenatori"
+	line "scelgono tipi"
+	para "affini alle loro"
+	line "passioni."
 
-	para "Makes sense, of"
-	line "course."
+	para "Logico, no?"
 	done
 
 .before_battle_text
-	ctxt "I'm a swimmer, I"
-	line "must use water"
-	cont "#mon; right?"
+	ctxt "Sono un nuotatore:"
+	line "devo usare #mon"
+	cont "d'acqua, no?"
 	done
 
 .battle_won_text
-	ctxt "Hahaha, psych!"
+	ctxt "Ahah, scherzavo!"
 
-	para "What, you saw"
-	line "through my"
-	cont "sarcasm?"
+	para "Come, hai colto"
+	line "il mio sarcasmo?"
 	done
 
 Route66_MapEventHeader:: db 0, 0

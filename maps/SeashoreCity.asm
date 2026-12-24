@@ -11,40 +11,42 @@ SeashoreCity_MapScriptHeader:
 	return
 
 SeashoreCityCitySign:
-	ctxt "Where waves of"
-	next "new journeys"
-	next "begin their long"
-	next "travels"
+	ctxt "Dove le onde dei"
+	next "nuovi viaggi"
+	next "iniziano il loro"
+	next "lungo cammino"
 	done
 
 SeashoreCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Sheryl"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	nl   "Sheryl"
 	done
 
 SeashoreCityNPC1:
-	ctxt "Did you know that"
-	line "the legendary"
-	para "Trainer known as"
-	line "Brown once lived"
-	cont "here?"
+	ctxt "Sapevi che il"
+	line "leggendario"
+	para "Allenatore noto"
+	line "come Brown un"
+	para "tempo viveva"
+	line "qui?"
 
-	para "I met him when he"
-	line "first started"
-	cont "training."
+	para "L'ho conosciuto"
+	line "quando iniziava ad"
+	cont "allenarsi."
 	done
 
 SeashoreCityNPC2:
-	ctxt "It's important to"
-	line "stay put!"
+	ctxt "È importante"
+	line "restare fermi!"
 	done
 
 SeashoreCityNPC3:
-	ctxt "Set positive"
-	line "goals, then"
-	para "achieve them, even"
-	line "if only you will"
-	cont "appreciate it."
+	ctxt "Fissati obiettivi"
+	line "positivi, poi"
+	para "raggiungili, anche"
+	line "se sarai l'unico"
+	cont "ad apprezzarlo."
 	done
 
 SeashoreCity_MapEventHeader:

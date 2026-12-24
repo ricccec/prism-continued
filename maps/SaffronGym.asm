@@ -5,150 +5,157 @@ SaffronGym_MapScriptHeader:
 	db 0
 
 SaffronGymSign:
-	ctxt "Saffron Gym"
+	ctxt "Palestra di"
+	line "Zafferanopoli"
 
-	para "Leader: Sabrina"
+	para "Capopalestra:"
+	line "Sabrina"
 	done
 
 SaffronGymGuide:
-	ctxt "Hey, challenger!"
+	ctxt "Ehi, sfidante!"
 
-	para "Sabrina is the"
-	line "strongest Gym"
-	cont "Leader in Kanto!"
+	para "Sabrina è la più"
+	line "forte Capopalestra"
+	cont "di Kanto!"
 
-	para "She has declined"
-	line "many invitations"
-	cont "to the Elite Four."
+	para "Ha rifiutato molti"
+	line "inviti dei"
+	cont "Superquattro."
 
-	para "Some even say her"
-	line "psychic powers are"
-	para "a match for the"
-	line "League Champion!"
+	para "C'è chi dice che i"
+	line "suoi poteri"
+	para "psichici valgano"
+	line "quelli del"
+	para "Campione della"
+	line "Lega!"
 
-	para "Don't let your"
-	line "guard down, even"
-	cont "for an instant!"
+	para "Non abbassare la"
+	line "guardia nemmeno"
+	cont "per un istante!"
 	done
 
 SaffronGym_Trainer_1:
 	trainer EVENT_SAFFRON_GYM_TRAINER_1, PSYCHIC_T, 6, .before_battle_text, .battle_won_text
 
-	ctxt "This Gym's warp"
-	line "system was changed"
-	cont "recently."
+	ctxt "Il sistema di"
+	line "teletrasporto"
+	para "della Palestra è"
+	line "cambiato da poco."
 
-	para "You'll need a"
-	line "resolute soul to"
-	cont "reach Sabrina!"
+	para "Serve un animo"
+	line "risoluto per"
+	para "arrivare a"
+	line "Sabrina!"
 	done
 
 .before_battle_text
-	ctxt "Will your soul"
-	line "guide you through"
-	cont "this maze?"
+	ctxt "Il tuo animo ti"
+	line "guiderà in questo"
+	cont "labirinto?"
 	done
 
 .battle_won_text
-	ctxt "Such a strong"
-	line "soul!"
+	ctxt "Che animo forte!"
 	done
 
 SaffronGym_Trainer_2:
 	trainer EVENT_SAFFRON_GYM_TRAINER_2, MEDIUM, 6, .before_battle_text, .battle_won_text
 
-	ctxt "You have quite a"
-	line "long path behind"
-	cont "you, young one."
+	ctxt "Hai un lungo"
+	line "cammino alle"
+	para "spalle, mio"
+	line "giovane virgulto."
 
-	para "Will your ascent"
-	line "ever reach its"
-	cont "peak?"
+	para "La tua ascesa"
+	line "toccerà mai la"
+	cont "vetta?"
 	done
 
 .before_battle_text
-	ctxt "The power of all"
-	line "those you have"
-	para "defeated is chan-"
-	line "neling through me!"
+	ctxt "Il potere di tutti"
+	line "quelli che hai"
+	para "battuto scorre"
+	line "dentro di me!"
 	done
 
 .battle_won_text
-	ctxt "Too much!"
-	line "Far too much!"
+	ctxt "Troppo!"
+	line "Davvero troppo!"
 	done
 
 SaffronGym_Trainer_3:
 	trainer EVENT_SAFFRON_GYM_TRAINER_3, MEDIUM, 7, .before_battle_text, .battle_won_text
 
-	ctxt "When Sabrina first"
-	line "became Gym Leader,"
-	para "she was quite the"
-	line "ice queen!"
+	ctxt "Appena diventata"
+	line "Capopalestra,"
+	para "Sabrina era una"
+	line "vera regina di"
+	cont "ghiaccio!"
 
-	para "Regardless, her"
-	line "peer from Celadon"
-	para "City, Erika,"
-	line "became fast"
-	cont "friends with her."
+	para "Eppure la collega"
+	line "di Azzurropoli,"
+	para "Erika, fece"
+	line "subito amicizia"
+	cont "con lei."
 
-	para "I suspect Erika's"
-	line "compassionate"
-	para "nature rubbed off"
-	line "on her over the"
-	cont "years."
+	para "Sospetto che negli"
+	line "anni l'indole"
+	para "compassionevole di"
+	line "Erika le si sia"
+	cont "attaccata."
 
-	para "Perhaps that is"
-	line "the reason she"
-	para "refuses to leave"
-	line "Saffron City<...>"
+	para "Forse è per questo"
+	line "che rifiuta di"
+	para "lasciare"
+	line "Zafferanopoli<...>"
 	cont "Fufufufu<...>"
 	done
 
 .before_battle_text
-	ctxt "Fufufufu<...> I can"
-	line "read what lies"
-	cont "within your soul<...>"
+	ctxt "Fufufufu<...> So"
+	line "leggere cosa cela"
+	cont "il tuo animo<...>"
 	done
 
 .battle_won_text
-	ctxt "Such fortitude!"
+	ctxt "Che tempra!"
 	done
 
 SaffronGym_Trainer_4:
 	trainer EVENT_SAFFRON_GYM_TRAINER_4, PSYCHIC_T, 7, .before_battle_text, .battle_won_text
 
-	ctxt "Koichi was Saffron"
-	line "City's Gym Leader"
-	para "before losing the"
-	line "title to Sabrina"
-	cont "over a decade ago."
+	ctxt "Koichi era il"
+	line "Capopalestra di"
+	para "Zafferanopoli, poi"
+	line "più di dieci anni"
+	para "fa perse il titolo"
+	line "contro Sabrina."
 
-	para "After declining"
-	line "many invites to"
-	para "the Elite Four,"
-	line "Sabrina told the"
-	para "League officials"
-	line "to opt for Koichi"
-	cont "instead of her."
+	para "Dopo aver detto no"
+	line "a molti inviti dei"
+	para "Superquattro,"
+	line "Sabrina disse alla"
+	para "Lega di scegliere"
+	line "Koichi al posto"
+	cont "suo."
 
-	para "He later received"
-	line "an invitation,"
-	para "which he accepted"
-	line "on the spot, none"
-	para "the wiser as to"
-	line "why he was"
-	cont "selected."
+	para "Più tardi lui"
+	line "ricevette un"
+	para "invito e accettò"
+	line "al volo, ignaro"
+	para "del perché fosse"
+	line "stato scelto."
 	done
 
 .before_battle_text
-	ctxt "Do you know about"
-	line "Koichi, the"
-	cont "Karate Master?"
+	ctxt "Conosci Koichi, il"
+	line "Maestro di Karate?"
 	done
 
 .battle_won_text
-	ctxt "A crushing defeat<...>"
+	ctxt "Sconfitta"
+	line "bruciante<...>"
 	done
 
 
@@ -176,80 +183,83 @@ SaffronGymSabrina:
 	jumptext .after_giving_TM_text
 
 .already_battled_text
-	ctxt "In spite of"
-	line "myself, I am"
-	para "renowned as one of"
-	line "Kanto's best."
+	ctxt "Mio malgrado, sono"
+	line "nota come una dei"
+	para "migliori di"
+	line "Kanto."
 
-	para "You may have to"
-	line "seek challenge"
-	cont "elsewhere."
+	para "Forse dovrai"
+	line "cercare sfide"
+	cont "altrove."
 
-	para "The love you share"
-	line "with your #mon"
-	para "overwhelmed my"
-	line "psychic power."
+	para "L'amore fra te e i"
+	line "tuoi #mon ha"
+	para "travolto il mio"
+	line "potere psichico."
 
-	para "The power of love<...>"
-	line "Perhaps it is the"
-	para "strongest kind of"
-	line "psychic power<...>"
+	para "Il potere"
+	line "dell'amore<...>"
+	para "Forse è il potere"
+	line "psichico più"
+	cont "forte<...>"
 	done
 
 .before_battle_text
-	ctxt "You<...> I was expec-"
-	line "ting your arrival."
+	ctxt "Tu<...> Attendevo il"
+	line "tuo arrivo."
 
-	para "I foresaw it years"
-	line "ago."
+	para "L'avevo previsto"
+	line "anni fa."
 
-	para "As a Gym Leader,"
-	line "my duty is to"
-	para "drive challengers"
-	line "to prove their"
-	cont "worth."
+	para "Da Capopalestra,"
+	line "il mio dovere è"
+	para "spingere gli"
+	line "sfidanti a dare"
+	cont "prova di sé."
 
-	para "I know how far you"
-	line "have come."
+	para "So quanta strada"
+	line "hai fatto."
 
-	para "Since you wish it,"
-	line "I will show you"
-	para "the full extent of"
-	line "my psychic"
-	cont "abilities!"
+	para "Visto che lo"
+	line "desideri, ti"
+	para "mostrerò tutta la"
+	line "portata dei miei"
+	para "poteri psichici!"
 	sdone
 
 .battle_won_text
-	ctxt "I was aware of"
-	line "this power."
+	ctxt "Conoscevo già"
+	line "questo potere."
 
-	para "This battle was as"
-	line "much a test for me"
-	cont "as it was for you."
+	para "Questa lotta è"
+	line "stata un esame per"
+	para "me quanto lo era"
+	line "per te."
 
-	para "You earned the"
-	line "Marsh Badge."
+	para "Hai vinto la"
+	line "Medaglia Palude."
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "Marsh Badge."
+	ctxt "<PLAYER> riceve la"
+	line "Medaglia Palude."
 	done
 
 .before_giving_TM_text
-	ctxt "Please take this"
-	line "gift as well."
+	ctxt "Accetta anche"
+	line "questo dono."
 	sdone
 
 .after_giving_TM_text
-	ctxt "This TM is"
-	line "Safeguard."
+	ctxt "Questa MT è"
+	line "Salvaguardia."
 
-	para "This move will"
-	line "protect your team"
-	para "from common status"
-	line "conditions for"
-	cont "five turns."
+	para "Questa mossa"
+	line "protegge la tua"
+	para "squadra dai"
+	line "problemi di stato"
+	para "comuni per cinque"
+	line "turni."
 	done
 
 SaffronGym_MapEventHeader:

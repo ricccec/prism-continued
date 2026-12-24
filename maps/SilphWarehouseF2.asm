@@ -10,8 +10,9 @@ SilphWarehouseF2NPC:
 	pokemart MART_STANDARD, SILPH_WAREHOUSE_STANDARD_MART
 
 .SecretShopIntroText:
-	ctxt "Ah, a visitor of"
-	line "the Secret Shop!"
+	ctxt "Ah, un cliente"
+	line "del Negozio"
+	cont "Segreto!"
 	prompt
 
 SilphWarehouseF2_MapEventHeader:

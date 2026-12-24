@@ -11,110 +11,113 @@ Route79HiddenItem:
 Route79_Trainer_1:
 	trainer EVENT_ROUTE_79_TRAINER_1, COOLTRAINERM, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Many of those"
-	line "locked up #mon"
-	para "were abused by"
-	line "their Trainers."
+	ctxt "Molti dei #mon"
+	line "rinchiusi hanno"
+	para "subìto abusi dai"
+	line "loro Allenatori."
 
-	para "I feel sorry for"
-	line "them, but it makes"
-	para "sense to keep them"
-	line "locked away so"
-	para "they don't harm"
-	line "anyone else."
+	para "Mi fanno pena, ma"
+	line "ha senso tenerli"
+	para "rinchiusi: così"
+	line "non faranno male"
+	para "a nessun"
+	line "altro."
 	done
 
 .before_battle_text
-	ctxt "Visiting jail is"
-	line "something else."
+	ctxt "Visitare la"
+	line "prigione è unico."
 
-	para "It's such a thrill"
-	line "to see all of the"
-	cont "hostile #mon."
+	para "Che brivido vedere"
+	line "tutti quei #mon"
+	cont "ostili."
 	done
 
 .battle_won_text
-	ctxt "<...>Guess I should"
-	line "learn from the"
-	cont "prison #mon."
+	ctxt "<...>Dovrei imparare"
+	line "dai #mon della"
+	cont "prigione."
 	done
 
 Route79_Trainer_2:
 	trainer EVENT_ROUTE_79_TRAINER_2, BIRD_KEEPER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "You could say I'm a"
-	line "jailbird."
+	ctxt "Puoi dire che sono"
+	line "un uccel di"
+	cont "galera."
 
 	para "<...>"
 
-	para "Start laughing"
-	line "before I get mad."
+	para "Ridi, prima che mi"
+	line "arrabbi."
 	done
 
 .before_battle_text
-	ctxt "I just broke out"
-	line "of that prison."
+	ctxt "Sono appena evaso"
+	line "dalla prigione."
 
-	para "What did I do to"
-	line "get there in the"
-	cont "first place?"
+	para "Cosa ho fatto per"
+	line "finirci dentro?"
 
-	para "That's none of your"
-	line "business."
+	para "Non sono affari"
+	line "tuoi."
 	done
 
 .battle_won_text
-	ctxt "Guess my #mon"
-	line "are pretty rusty."
+	ctxt "I miei #mon si"
+	line "sono arrugginiti."
 
-	para "They usually don't"
-	line "allow battles in"
-	cont "the prison."
+	para "In prigione le"
+	line "lotte di solito"
+	cont "sono vietate."
 	done
 
 Route79_Trainer_3:
 	trainer EVENT_ROUTE_79_TRAINER_3, POKEFANM, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Join my Ponyta"
-	line "club! We're all"
-	cont "super friendly."
+	ctxt "Unisciti al mio"
+	line "club di Ponyta!"
+
+	para "Siamo tutti"
+	line "gentilissimi."
 	done
 
 .before_battle_text
-	ctxt "Yooo, my brotha!"
+	ctxt "Yooo, fratello!"
 
-	para "I'm the biggest"
-	line "Ponyta fan ever!"
+	para "Sono il più gran"
+	line "fan di Ponyta!"
 	done
 
 .battle_won_text
-	ctxt "Other Ponyta fans"
-	line "will give me some"
-	cont "backlash for this!"
+	ctxt "Gli altri fan di"
+	line "Ponyta me la"
+	cont "faranno pagare!"
 	done
 
 Route79_Trainer_4:
 	trainer EVENT_ROUTE_79_TRAINER_4, COOLTRAINERM, 7, .before_battle_text, .battle_won_text
 
-	ctxt "Turns out that"
-	line "buying counterfeit"
-	para "Protein wasn't the"
-	line "best idea<...>"
+	ctxt "Comprare Proteine"
+	line "contraffatte non è"
+	para "stata una grande"
+	line "idea<...>"
 	done
 
 .before_battle_text
-	ctxt "I just gave all of"
-	line "my #mon a bunch"
-	cont "of Protein."
+	ctxt "Ho appena dato un"
+	line "sacco di Proteine"
+	cont "ai miei #mon."
 
-	para "They'll now have no"
-	line "problem taking you"
-	cont "down!"
+	para "Ora ti faranno"
+	line "fuori senza"
+	cont "problemi!"
 	done
 
 .battle_won_text
-	ctxt "Wait, why didn't"
-	line "the Protein work?"
+	ctxt "Ehi, perché le"
+	line "Proteine non hanno"
+	cont "funzionato?"
 	done
 
 Route79_MapEventHeader:: db 0, 0

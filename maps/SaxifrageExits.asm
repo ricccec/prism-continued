@@ -5,21 +5,22 @@ SaxifrageExits_MapScriptHeader:
 	db 0
 
 SaxifrageExitsNPC1:
-	ctxt "I've finally"
-	line "escaped this"
-	cont "wretched town!"
+	ctxt "Finalmente sono"
+	line "fuori da questa"
+	cont "cittaccia!"
 
-	para "Now, if only I had"
-	line "a #mon that"
-	cont "could learn Surf!"
+	para "Ora mi servirebbe"
+	line "solo un #mon"
+	para "che possa imparare"
+	line "Surf!"
 	done
 
 SaxifrageExitsNPC2:
-	ctxt "If you don't have"
-	line "some form of ID,"
-	para "you'll get into"
-	line "real trouble if"
-	cont "you go eastward."
+	ctxt "Senza un documento"
+	line "d'identità, se vai"
+	para "verso est ti"
+	line "caccerai in un bel"
+	cont "guaio."
 	done
 
 SaxifrageExits_MapEventHeader:

@@ -231,7 +231,7 @@ GameCornerCoinVendorScript:
 	db 3 ; items
 	db " 50 :  ¥1000@"
 	db "500 : ¥10000@"
-	db "Cancel@"
+	db "Annulla@"
 
 HappinessCheckScript:
 	faceplayer
@@ -305,15 +305,16 @@ OasisScript:
 	jumptext .party_healed_text
 
 .its_an_oasis_text
-	ctxt "It's an oasis!"
+	ctxt "È un'oasi!"
 
-	para "Want to take a"
-	line "relaxing dip?"
+	para "Vuoi farti un"
+	line "bagno rilassante?"
 	done
 
 .party_healed_text
-	ctxt "That was soothing!"
+	ctxt "Che sollievo!"
 
-	para "Your #mon are"
-	line "now fully healed!"
+	para "I tuoi #mon"
+	line "sono in piena"
+	cont "forma!"
 	done

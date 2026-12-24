@@ -9,56 +9,56 @@ Route71WestHiddenItem:
 	db GOLD_TOKEN
 
 Route71WestDirectionsSign1:
-	ctxt "<LEFT> Caper Ridge"
+	ctxt "<LEFT> Cresta Caper"
 	next "<RIGHT><UP>Oxalis City"
-	next "<RIGHT> Clathrite"
-	next "  Tunnel"
+	next "<RIGHT> Tunnel"
+	next "  Clathrite"
 	done
 
 Route71WestDirectionsSign2:
 	ctxt "<UP> Oxalis City"
-	next "<LEFT> Caper Ridge"
-	next "<RIGHT> Clathrite"
-	next "  Tunnel"
+	next "<LEFT> Cresta Caper"
+	next "<RIGHT> Tunnel"
+	next "  Clathrite"
 	done
 
 Route71WestNPC1:
-	ctxt "I really dislike"
-	line "celebrities."
+	ctxt "Le celebrità non"
+	line "mi vanno a genio."
 
-	para "They just get so"
-	line "much attention for"
-	cont "so little effort!"
+	para "Tanta attenzione"
+	line "per così poco"
+	cont "sforzo!"
 
-	para "I mean, even the"
-	line "champion of the"
-	para "Rijon League has"
-	line "his own TV show!"
+	para "Pensa, perfino il"
+	line "Campione della"
+	para "Lega Rijon ha un"
+	line "suo show in TV!"
 
-	para "That's nuts!"
+	para "Roba da matti!"
 	done
 
 Route71WestNPC2:
-	ctxt "Was Caper Ridge"
-	line "too cold for you?"
+	ctxt "Troppo freddo a"
+	line "Cresta Caper?"
 
-	para "You're in luck!"
+	para "Buone notizie!"
 
-	para "It starts getting"
-	line "warmer from this"
-	cont "route onwards."
+	para "Da questo percorso"
+	line "in poi fa sempre"
+	cont "più caldo."
 	done
 
 Route71WestNPC3:
-	ctxt "I'm too anxious"
-	line "standing here."
+	ctxt "Stare qui mi mette"
+	line "l'ansia."
 
-	para "I'm afraid of"
-	line "falling off."
+	para "Ho paura di"
+	line "cadere di sotto."
 
-	para "Maybe, if I"
-	line "crawled down, I"
-	cont "would be safe."
+	para "Forse scendendo"
+	line "carponi sarei al"
+	cont "sicuro."
 	done
 
 Route71WestNPC4:
@@ -84,18 +84,19 @@ Route71WestNPC4:
 Route71West_Trainer_1:
 	trainer EVENT_ROUTE_71_WEST_TRAINER_1, BUG_CATCHER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Don't underestimate"
-	line "the power of Bug-"
-	cont "type #mon!"
+	ctxt "Non sottovalutare"
+	line "i #mon di tipo"
+	cont "Coleottero!"
 	done
 
 .before_battle_text
-	ctxt "My bugs will grow"
-	line "up to be strong!"
+	ctxt "I miei insetti"
+	line "diventeranno"
+	cont "fortissimi!"
 	done
 
 .battle_won_text
-	ctxt "Argh! No fair!"
+	ctxt "Argh! Non vale!"
 	done
 
 Route71West_Trainer_2:
@@ -103,13 +104,13 @@ Route71West_Trainer_2:
 
 	ctxt "Gah!"
 
-	para "Wipe that stupid"
-	line "smirk of yours off"
-	cont "your face!"
+	para "Togliti quel"
+	line "sorrisetto dalla"
+	cont "faccia!"
 	done
 
 .before_battle_text
-	ctxt "Go, Sentret!"
+	ctxt "Vai, Sentret!"
 	done
 
 .battle_won_text

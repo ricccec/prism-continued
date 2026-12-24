@@ -39,21 +39,22 @@ SpurgeGym1F_MapScriptHeader:
 	step_end
 
 .forfeit_text
-	ctxt "Not up for the"
-	line "challenge?"
+	ctxt "Non te la senti?"
 
-	para "Here are your"
-	line "#mon back,"
-	cont "then. Bummer."
+	para "Riprenditi i tuoi"
+	line "#mon, allora."
+	cont "Peccato."
 
-	para "Come back once"
-	line "you get stronger."
+	para "Torna quando"
+	line "sarai più forte."
 	sdone
 
 SpurgeGymSign:
-	ctxt "Spurge Gym"
+	ctxt "Palestra di"
+	line "Spurge"
 
-	para "Leader: Bruce"
+	para "Capopalestra:"
+	line "Bruce"
 	done
 
 SpurgeGym1FLeader:
@@ -120,86 +121,88 @@ SpurgeGym1FLeader:
 	step_end
 
 .less_than_six_mons_text
-	ctxt "Sorry, but this"
-	line "Gym requires you"
-	para "to have a full"
-	line "party of six."
+	ctxt "Spiacente, questa"
+	line "Palestra richiede"
+	para "una squadra al"
+	line "completo di sei."
 
-	para "Come back with"
-	line "a full team, and"
-	cont "then we'll talk."
+	para "Torna con una"
+	line "squadra piena e"
+	cont "ne riparliamo."
 
-	para "Also, don't bring"
-	line "any eggs with your"
-	cont "party, please."
+	para "E niente Uova in"
+	line "squadra, per"
+	cont "favore."
 
-	para "Trust me, it's"
-	line "for your own"
-	cont "benefit."
+	para "Fidati, è per il"
+	line "tuo bene."
 	done
 
 .have_egg_text
-	ctxt "Sorry, eggs are"
-	line "not allowed here."
+	ctxt "Spiacente, le"
+	line "Uova non sono"
+	cont "ammesse qui."
 
-	para "Come back with no"
-	line "eggs in your party"
-	para "if you want to"
-	line "challenge the Gym."
+	para "Se vuoi sfidare"
+	line "la Palestra,"
+	para "torna senza Uova"
+	line "in squadra."
 	done
 
 .introduction_text
-	ctxt "Welcome, Trainer!"
+	ctxt "Benvenuto,"
+	line "Allenatore!"
 
-	para "Are you ready to"
-	line "fight for the"
-	cont "Naljo Badge?"
+	para "Vuoi lottare per"
+	line "la Naljo Badge?"
 
 	para "<...>"
 
-	para "Well, I'm not."
+	para "Beh, io no."
 	sdone
 
 .instructions_text
-	ctxt "Here's the skinny."
+	ctxt "Ecco il punto."
 
-	para "I've taken all of"
-	line "your #mon."
+	para "Ho preso tutti i"
+	line "tuoi #mon."
 
-	para "Once you find all"
-	line "of them, come and"
-	para "find me. Then I'll"
-	line "see if you're"
-	para "truly worthy of"
-	line "getting my badge."
+	para "Quando li avrai"
+	line "trovati tutti,"
+	cont "vieni da me."
+
+	para "Allora vedrò se"
+	line "meriti davvero la"
+	cont "mia Medaglia."
 	done
 
 .already_defeated_text
-	ctxt "Now that you have"
-	line "the Naljo Badge,"
-	para "you will be able"
-	line "to compete in the"
-	cont "Rijon League!"
+	ctxt "Ora che hai la"
+	line "Naljo Badge,"
+	para "potrai gareggiare"
+	line "nella Lega di"
+	cont "Rijon!"
 
-	para "To get there,"
-	line "go to Acania Docks"
-	cont "and head east."
+	para "Per arrivarci,"
+	line "vai ai Moli di"
+	para "Acania e dirigiti"
+	line "a est."
 
-	para "You'll reach the"
-	line "Naljo Border,"
-	para "where you'll be"
-	line "able to enter the"
-	cont "Seneca Caverns."
+	para "Raggiungerai il"
+	line "Confine Naljo,"
+	para "dove potrai"
+	line "entrare nelle"
+	cont "Caverne Seneca."
 
-	para "From that point"
-	line "on, you'll have to"
-	para "rely on your own"
-	line "skill to navigate"
-	para "through it in"
-	line "order to reach"
-	cont "the Rijon League."
+	para "Da lì in poi,"
+	line "dovrai contare"
+	para "sulle tue sole"
+	line "capacità per"
+	para "attraversarle e"
+	line "raggiungere la"
+	cont "Lega di Rijon."
 
-	para "Stay strong!"
+	para "Tieni duro!"
 	done
 
 SpurgeGym1F_MapEventHeader:: db 0, 0

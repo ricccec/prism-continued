@@ -5,7 +5,7 @@ Route87_MapScriptHeader:
 	db 0
 
 Route87DirectionsSign:
-	ctxt "<UP>  Tunod Waterway"
+	ctxt "<UP>  Canale Tunod"
 	next "<UP><UP> Southerly City"
 	next "<DOWN>  Laurel City"
 	done
@@ -17,75 +17,78 @@ Route87IslandSign:
 Route87_Trainer_1:
 	trainer EVENT_ROUTE_87_TRAINER_1, SWIMMERM, 9, .before_battle_text, .battle_won_text
 
-	ctxt "You should always"
-	line "stretch before"
-	para "swimming down long"
-	line "waterways."
+	ctxt "Fai sempre"
+	line "stretching prima"
+	para "di nuotare lungo"
+	line "canali così"
+	cont "lunghi."
 
-	para "I do it in front"
-	line "of the girls!"
+	para "Io lo faccio"
+	line "davanti alle"
+	cont "ragazze!"
 	done
 
 .before_battle_text
-	ctxt "This is a long"
-	line "waterway."
+	ctxt "Questo canale è"
+	line "lungo."
 
-	para "Your #mon had"
-	line "better be prepared"
-	para "for a major"
-	line "workout!"
+	para "I tuoi #mon"
+	line "si preparino a un"
+	para "bell'allenamento"
+	line "intensivo!"
 	done
 
 .battle_won_text
-	ctxt "That was too"
-	line "intense!"
+	ctxt "Troppo intenso"
+	line "per me!"
 	done
 
 Route87_Trainer_2:
 	trainer EVENT_ROUTE_87_TRAINER_2, SWIMMERF, 7, .before_battle_text, .battle_won_text
 
-	ctxt "You unleashed 3"
-	line "years' worth of"
-	cont "repressed anger."
+	ctxt "Hai sfogato 3"
+	line "anni di rabbia"
+	cont "repressa."
 	done
 
 .before_battle_text
-	ctxt "Time for a calm"
-	line "battle aided by"
-	para "the gentle lull of"
-	line "the ocean's waves."
+	ctxt "È l'ora di una"
+	line "lotta tranquilla,"
+	para "cullati dal dolce"
+	line "moto delle onde."
 	done
 
 .battle_won_text
-	ctxt "You need to calm"
-	line "down."
+	ctxt "Datti una"
+	line "calmata."
 	done
 
 Route87_Trainer_3:
 	trainer EVENT_ROUTE_87_TRAINER_3, SWIMMERM, 10, .before_battle_text, .battle_won_text
 
-	ctxt "It turns out my"
-	line "flight was delayed"
-	cont "4 hours."
+	ctxt "Alla fine il mio"
+	line "volo è partito"
+	para "con 4 ore di"
+	line "ritardo."
 
-	para "I woke up before"
-	line "sunrise for"
-	cont "nothing!"
+	para "Mi sono alzato"
+	line "prima dell'alba"
+	cont "per niente!"
 	done
 
 .before_battle_text
-	ctxt "The closest"
-	line "airport to Naljo"
-	para "is the Southerly"
-	line "Airport, and you"
-	para "have to swim so"
-	line "far to get to it!"
+	ctxt "L'aeroporto più"
+	line "vicino a Naljo è"
+	para "quello di"
+	line "Southerly, e per"
+	para "arrivarci bisogna"
+	line "nuotare un sacco!"
 	done
 
 .battle_won_text
-	ctxt "Well, I guess I'm"
-	line "swimming the rest"
-	cont "of the way there."
+	ctxt "Beh, mi sa che il"
+	line "resto della strada"
+	cont "lo farò a nuoto."
 	done
 
 Route87_MapEventHeader:

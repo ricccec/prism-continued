@@ -40,8 +40,8 @@ QRCodeScript:
 	jumptext -1
 
 .scanning_text
-	ctxt "Scanning with the"
-	line "QR Scanner<...>"
+	ctxt "Scansione con lo"
+	line "Scanner QR<...>"
 	done
 
 .Codes

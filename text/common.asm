@@ -834,8 +834,7 @@ GiveNicknameText::
 	done
 
 PC_TurnedOnText::
-	ctxt "<PLAYER> accende"
-	line "il PC."
+	ctxt "Acceso il PC."
 	prompt
 
 PC_WhatToDoText::

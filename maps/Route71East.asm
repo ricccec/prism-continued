@@ -5,78 +5,78 @@ Route71East_MapScriptHeader:
 	db 0
 
 Route71EastBattleTowerSign:
-	ctxt "Battle Tower"
+	ctxt "Torre Lotta"
 	done
 
 Route71East_Trainer_1:
 	trainer EVENT_ROUTE_71_EAST_TRAINER_1, JUGGLER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Being able to"
-	line "juggle like this"
-	cont "takes practice!"
+	ctxt "Per fare questi"
+	line "numeri ci vuole"
+	cont "pratica!"
 
-	para "Nobody is born a"
-	line "juggler."
+	para "Giocolieri non si"
+	line "nasce."
 	done
 
 .before_battle_text
-	ctxt "Time for my new"
-	line "juggling routine!"
+	ctxt "È l'ora del mio"
+	line "nuovo numero di"
+	cont "giocoleria!"
 	done
 
 .battle_won_text
-	ctxt "That doesn't"
-	line "appease you?"
+	ctxt "Non ti è"
+	line "piaciuto?"
 	done
 
 Route71East_Trainer_2:
 	trainer EVENT_ROUTE_71_EAST_TRAINER_2, FIREBREATHER, 8, .before_battle_text, .battle_won_text
 
-	ctxt "There are actually"
-	line "different items"
-	para "you can mine out"
-	line "in various areas!"
+	ctxt "In zone diverse si"
+	line "scavano strumenti"
+	cont "diversi!"
 
-	para "For instance, if"
-	line "you're looking for"
-	para "Fire Stones, mine"
-	line "deep into"
-	cont "Firelight Caverns!"
+	para "Per esempio: vuoi"
+	line "una Pietrafocaia?"
+	para "Scava in fondo"
+	line "alle Caverne"
+	cont "Firelight!"
 	done
 
 .before_battle_text
-	ctxt "I know a little"
-	line "secret about"
-	cont "mining properly."
+	ctxt "Conosco un piccolo"
+	line "segreto per"
+	cont "scavare bene."
 
-	para "Beat me to find"
-	line "out what it is!"
+	para "Battimi e lo"
+	line "saprai!"
 	done
 
 .battle_won_text
-	ctxt "Alright, you wanna"
-	line "hear it?"
+	ctxt "E va bene, vuoi"
+	line "saperlo?"
 	done
 
 Route71East_Trainer_3:
 	trainer EVENT_ROUTE_71_EAST_TRAINER_3, FIREBREATHER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "If you head east,"
-	line "you'll end up in"
-	cont "Firelight Caverns."
+	ctxt "Andando a est"
+	line "arrivi alle"
+	cont "Caverne Firelight."
 
-	para "That's where I"
-	line "caught my #mon!"
+	para "È lì che ho preso"
+	line "i miei #mon!"
 	done
 
 .before_battle_text
-	ctxt "Time to melt away"
-	line "those chills."
+	ctxt "Ora sciolgo io"
+	line "questo gelo."
 	done
 
 .battle_won_text
-	ctxt "Well, now that"
-	line "didn't work out."
+	ctxt "Beh, non è andata"
+	line "come speravo."
 	done
 
 Route71East_MapEventHeader:: db 0, 0

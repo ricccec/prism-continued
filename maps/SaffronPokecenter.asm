@@ -5,34 +5,35 @@ SaffronPokecenter_MapScriptHeader:
 	db 0
 
 SaffronPokecenterNPC1:
-	ctxt "Silph Co.'s CEO"
-	line "used to be the"
-	cont "champion of Kanto."
+	ctxt "L'amministratore"
+	line "della Silph SpA"
+	para "è stato Campione"
+	line "di Kanto."
 
-	para "Talk about an"
-	line "impressive resume!"
+	para "Mica male come"
+	line "curriculum!"
 	done
 
 SaffronPokecenterNPC2:
-	ctxt "The Magnet Train"
-	line "has expanded over"
-	para "the last couple of"
-	line "years."
+	ctxt "Il Magnetotreno si"
+	line "è ampliato negli"
+	cont "ultimi anni."
 
-	para "It goes to four"
-	line "regions now!"
+	para "Ora arriva in"
+	line "quattro regioni!"
 	done
 
 SaffronPokecenterNPC3:
-	ctxt "I heard that some"
-	line "legendary Trainers"
-	para "live on a secret"
-	line "island."
+	ctxt "Ho sentito che"
+	line "degli Allenatori"
+	para "leggendari vivono"
+	line "su un'isola"
+	cont "segreta."
 
-	para "It's a rumor since"
-	line "nobody knows where"
-	para "they are these"
-	line "days."
+	para "È solo una voce:"
+	line "nessuno sa dove"
+	para "siano, di questi"
+	line "tempi."
 	done
 
 SaffronPokecenter_MapEventHeader:

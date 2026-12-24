@@ -12,18 +12,18 @@ Route69IlkBrotherHouse_MapScriptHeader:
 	end
 
 Route69IlkBrotherHouseStove:
-	ctxt "Hmm, this stove"
-	line "needs cleaning."
+	ctxt "Mmm, questa stufa"
+	line "va pulita."
 	done
 
 Route69IlkBrotherHouseSink:
-	ctxt "Blah!"
+	ctxt "Bleah!"
 
-	para "What a dirty sink!"
+	para "Lavello lurido!"
 	done
 
 Route69IlkBrotherHouseN64:
-	ctxt "It's an N64!"
+	ctxt "È un N64!"
 	done
 
 IlkBrothersInTrouble:
@@ -43,35 +43,37 @@ IlkBrothersInTrouble:
 	step_end
 
 .text
-	ctxt "Finally!"
+	ctxt "Finalmente!"
 
-	para "The cops are here!"
+	para "Ecco la polizia!"
 
-	para "Wait<...>"
+	para "Un momento<...>"
 
-	para "You're just a kid."
-
-	para "<...>"
-
-	para "The cops sent you"
-	line "here? What were"
-	cont "they thinking?"
+	para "Ma sei ancora un"
+	line "ragazzino."
 
 	para "<...>"
 
-	para "Oh? Prof. Ilk sent"
-	line "you to help?"
+	para "Ti ha mandato la"
+	line "polizia? Ma cosa"
+	cont "gli è preso?"
 
-	para "Well then<...>"
+	para "<...>"
 
-	para "See that guy in"
-	line "the back, there?"
+	para "Oh? Ti manda il"
+	line "Prof. Ilk per"
+	cont "aiutarmi?"
 
-	para "He broke in and is"
-	line "trying to take my"
-	cont "poor Bagon."
+	para "Be', allora<...>"
 
-	para "Please, help!"
+	para "Vedi quel tipo"
+	line "là in fondo?"
+
+	para "È entrato e vuole"
+	line "prendersi il mio"
+	cont "povero Bagon."
+
+	para "Ti prego, aiuto!"
 	sdone
 
 IlkBrothersTalkToRival:
@@ -140,97 +142,98 @@ IlkBrothersTalkToRival:
 	step_end
 
 .talk_to_bagon_text
-	ctxt "Haha!"
+	ctxt "Ahah!"
 
-	para "You're mine now<...>"
+	para "Ora sei mio<...>"
 
-	para "<...>unless you want"
-	line "to get hurt<...>"
+	para "<...>se non vuoi"
+	line "farti male<...>"
 	sdone
 
 .before_battle_text
-	ctxt "What do you want,"
-	line "you little brat?"
+	ctxt "Che cosa vuoi,"
+	line "mezza cartuccia?"
 
-	para "You're not going"
-	line "to get in my way!"
+	para "Non ti metterai"
+	line "sulla mia strada!"
 	sdone
 
 .battle_won_text
-	ctxt "It seems like this"
-	line "#mon could use"
-	cont "some training<...>"
+	ctxt "Questo #mon ha"
+	line "bisogno di"
+	cont "allenamento<...>"
 
-	para "I will make it"
-	line "stronger, by any"
-	cont "means necessary."
+	para "Lo renderò forte,"
+	line "a qualunque"
+	cont "costo."
 	done
 
 .battle_lost_text
-	ctxt "Hah!"
+	ctxt "Ah!"
 
-	para "That was extremely"
-	line "pathetic!"
+	para "Patetico oltre"
+	line "ogni limite!"
 	done
 
 .after_battle_text
-	ctxt "You're so naff."
+	ctxt "Fai proprio pena."
 
-	para "Time to exit."
+	para "È ora di andare."
 
-	para "I got just what I"
-	line "needed from this"
-	cont "old fart."
+	para "Ho preso quel che"
+	line "mi serviva da quel"
+	cont "vecchio rudere."
 
 	para "Ciao!"
 
-	para "<RIVAL> used an"
-	line "Escape Rope."
+	para "<RIVAL> usa una"
+	line "Fune di Fuga."
 	sdone
 
 .ilk_bro_after_battle_text
-	ctxt "I saw the whole"
-	line "thing! Wow!"
+	ctxt "Ho visto tutto!"
+	line "Wow!"
 
-	para "You sure put up a"
-	line "good fight!"
+	para "Hai combattuto"
+	line "proprio bene!"
 
-	para "Did he tell you"
-	line "his name?"
+	para "Ti ha detto il"
+	line "suo nome?"
 	sdone
 
 .after_naming_rival_text
-	ctxt "<RIVAL>, huh?"
+	ctxt "<RIVAL>, eh?"
 
-	para "That Larvitar you"
-	line "battled with<...>"
+	para "Quel Larvitar con"
+	line "cui hai lottato<...>"
 
-	para "I think it belongs"
-	line "to my brother."
+	para "Credo sia di mio"
+	line "fratello."
 
-	para "Oh, you met him"
-	line "already?"
+	para "Oh, l'hai già"
+	line "incontrato?"
 
-	para "He asked you to"
-	line "check up on me?"
+	para "Ti ha chiesto di"
+	line "venire a vedere"
+	cont "come sto?"
 
-	para "That was nice of"
-	line "him."
+	para "Gentile da parte"
+	line "sua."
 
-	para "Don't forget to"
-	line "return his"
-	cont "Larvitar."
+	para "Non scordarti di"
+	line "restituirgli il"
+	cont "suo Larvitar."
 
-	para "He really loves"
-	line "that #mon."
+	para "Ci tiene tanto a"
+	line "quel #mon."
 
-	para "Also, please tell"
-	line "my brother-in-law"
-	cont "he was right."
+	para "Ah, di' a mio"
+	line "cognato che aveva"
+	cont "ragione."
 
-	para "I should've never"
-	line "moved way out"
-	cont "here."
+	para "Non avrei mai"
+	line "dovuto trasferirmi"
+	cont "quaggiù."
 	done
 
 Route69IlkBrotherHouseIlkBrother:
@@ -240,16 +243,16 @@ Route69IlkBrotherHouseIlkBrother:
 	jumptextfaceplayer .before_battling_rival
 
 .before_battling_rival
-	ctxt "Please, hurry!"
+	ctxt "Ti prego, presto!"
 	done
 
 .after_battling_rival
-	ctxt "Thanks again for"
-	line "trying to stop"
-	cont "that crazy kid."
+	ctxt "Grazie ancora per"
+	line "aver fermato quel"
+	cont "pazzo scatenato."
 
-	para "I hope my Bagon is"
-	line "safe and sound<...>"
+	para "Spero che il mio"
+	line "Bagon stia bene<...>"
 	done
 
 Route69IlkBrotherHouse_MapEventHeader:

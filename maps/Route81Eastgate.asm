@@ -5,11 +5,10 @@ Route81Eastgate_MapScriptHeader:
 	db 0
 
 Route81EastgateNPC:
-	ctxt "If you're going"
-	line "east, I'd advise"
-	para "against it unless"
-	line "you're looking for"
-	cont "some trouble."
+	ctxt "Vai a est? Te lo"
+	line "sconsiglio, a meno"
+	para "che tu non stia"
+	line "cercando guai."
 	done
 
 Route81Eastgate_MapEventHeader:

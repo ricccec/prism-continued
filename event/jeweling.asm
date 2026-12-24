@@ -62,44 +62,44 @@ JewelingScript::
 	jump .jewelingLoop
 
 Jewling_WeHopeToSeeYouSoon:
-	ctxt "Come again soon!"
+	ctxt "Torna presto!"
 	done
 
 NotEnoughStonesText:
-	ctxt "You need @"
+	ctxt "Per quest'anello"
+	line "servono: @"
 	deciram hScriptVar, 1, 2
-	ctxt ""
-	line "<STRBF1>"
-	cont "to make this ring."
+	text ""
+	cont "<STRBF1>."
 	prompt
 
 LowLevelText:
-	ctxt "You must be level"
-	line "@"
+	ctxt "Devi essere di"
+	line "livello @"
 	deciram hScriptVar, 1, 2
-	ctxt " in order to"
-	cont "make this ring."
+	ctxt ""
+	cont "per quest'anello."
 	prompt
 
 NotEnoughAshText:
-	ctxt "You need @"
+	ctxt "Servono @"
 	deciram hScriptHalfwordVar, 2, 4
-	ctxt " grams"
-	line "of ash to make"
-	cont "this ring."
+	ctxt " g di"
+	line "cenere per fare"
+	cont "quest'anello."
 	prompt
 
 Jeweling_WelcomeText:
-	ctxt "Welcome, welcome!"
+	ctxt "Benvenuti!"
 
-	para "I can make a ring"
-	line "for you, if you"
+	para "Posso farti un"
+	line "anello, se hai"
 
-	para "have the necessary"
-	line "materials."
+	para "i materiali"
+	line "necessari."
 
-	para "Which ring do you"
-	line "want to make?"
+	para "Quale anello"
+	line "vuoi fare?"
 	sdone
 
 RingMenu:

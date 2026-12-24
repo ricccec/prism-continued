@@ -481,7 +481,7 @@ MemoryGame_InitStrings:
 	jp PrintText
 
 .turns_string
-	db "Turns@"
+	db "Turni@"
 
 MemoryGame_Card2Coord:
 	ld d, 0
@@ -611,5 +611,5 @@ MemoryGameTiles: INCBIN "gfx/memory_game/memory_game_tiles.2bpp.lz"
 MemoryGameGloveGFX:: INCBIN "gfx/memory_game/glove.2bpp"
 
 MemoryWantToPlayText:
-	text "Want to play?"
+	text "Vuoi giocare?"
 	done

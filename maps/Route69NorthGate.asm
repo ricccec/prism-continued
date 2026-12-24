@@ -5,36 +5,35 @@ Route69NorthGate_MapScriptHeader:
 	db 0
 
 Route69NorthGateGuard:
-	ctxt "Why is there even"
-	line "a gate out here?"
+	ctxt "Perché mai c'è una"
+	line "porta quaggiù?"
 
-	para "Seems kind of"
-	line "arbitrary to me."
+	para "Mi pare del tutto"
+	line "arbitrario."
 
-	para "What am I supposed"
-	line "to be guarding?"
+	para "Cosa dovrei"
+	line "sorvegliare, poi?"
 
-	para "We're in the middle"
-	line "of nowhere."
+	para "Siamo in mezzo al"
+	line "nulla."
 
-	para "The docks in the"
-	line "north are clearly"
-	para "abandoned, and the"
-	line "route to the south"
-	para "is in such a bad"
-	line "state."
+	para "I moli a nord"
+	line "sono chiaramente"
+	para "abbandonati, e il"
+	line "percorso a sud è"
+	para "messo proprio"
+	line "male."
 
-	para "Why am I here?"
+	para "Perché sono qui?"
 
-	para "Why is anyone"
-	line "here?"
+	para "Perché c'è"
+	line "qualcuno qui?"
 
 	para "<...>"
 
-	para "That's the last"
-	line "time I have an"
-	para "argument with my"
-	line "supervisor<...>"
+	para "Mai più litigare"
+	line "col mio"
+	cont "superiore<...>"
 	done
 
 Route69NorthGate_MapEventHeader:: db 0, 0

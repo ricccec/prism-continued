@@ -22,10 +22,10 @@ MainDebugOptions:
 .options
 	db $a0 ;flags
 	db 4 ;option count
-	db "Reset clock@"
-	db "Erase saved data@"
-	db "Fix build number@"
-	db "Back@"
+	db "Azzera orologio@"
+	db "Cancella salvat.@"
+	db "Correggi build@"
+	db "Indietro@"
 
 ResetClock:
 	ld hl, ResetClockWarningText
@@ -94,7 +94,7 @@ MainDebugOptions_DisplayDoneAndReboot:
 	jp Init
 
 .text
-	text "Done!"
+	text "Fatto!"
 	done
 
 MainDebugOptions_PlaceMessage_ClearBGMapMode:
@@ -127,8 +127,8 @@ MainDebugOptions_DisplayButtonsAndWait:
 	ret
 
 .buttons
-	ctxt "A+SELECT: confirm"
-	nl   " B: back to menu"
+	ctxt "A+SELECT: conferma"
+	nl   " B: torna al menu"
 	done
 
 DeleteSaveData_ButtonSound:
@@ -152,37 +152,34 @@ DeleteSaveData_ButtonSound:
 	ret
 
 ResetClockWarningText:
-	ctxt " This will reset"
-	nl   "the clock's current"
-	nl   "  settings, and"
-	nl   "prompt you to set"
-	nl   "it again when you"
-	nl   "  hit Continue."
-	next "  Are you sure?"
+	ctxt " L'orologio verrà"
+	nl   "azzerato: andrà"
+	nl   "impostato di nuovo"
+	nl   "al prossimo"
+	nl   "  Continua."
+	next "  Procedere?"
 	done
 
 DeleteSaveDataWarning1Text:
-	ctxt "Your current saved"
-	nl   "   data will be"
-	nl   " deleted forever."
-	nl   "THIS ACTION CANNOT"
-	nl   "    BE UNDONE."
+	ctxt "Il salvataggio"
+	nl   "attuale sarà"
+	nl   "eliminato per"
+	nl   "sempre. AZIONE"
+	nl   "IRREVERSIBILE."
 	done
 
 DeleteSaveDataWarning2Text:
-	ctxt "Are you sure you"
-	nl   "wish to continue?"
+	ctxt "Continuare"
+	nl   "davvero?"
 	done
 
 FixBuildNumberWarningText:
-	ctxt "     WARNING:"
-	next "Skipping savefile"
-	nl   "  migration can"
-	nl   "   corrupt your"
-	nl   "savefile in subtle"
-	nl   "but game-breaking"
-	nl   "      ways."
-	next " Are you sure you"
-	nl   " know what you're"
-	nl   "      doing?"
+	ctxt "    ATTENZIONE:"
+	next "Saltare la migra-"
+	nl   "zione del salva-"
+	nl   "taggio può corrom-"
+	nl   "perlo in modi"
+	nl   "subdoli e fatali."
+	next " Sai davvero cosa"
+	nl   "   stai facendo?"
 	done

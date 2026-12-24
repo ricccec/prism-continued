@@ -5,26 +5,27 @@ SpurgeHouse_MapScriptHeader:
 	db 0
 
 SpurgeHouseNPC1:
-	ctxt "Mining is great!"
+	ctxt "Lo scavo è"
+	line "fantastico!"
 
-	para "If you want to"
-	line "experience mining,"
-	cont "get a mine pick!"
+	para "Se vuoi provare a"
+	line "scavare, prenditi"
+	cont "un Piccone!"
 
-	para "Just interact with"
-	line "any rocky surface"
-	para "once you get one"
-	line "and mine away!"
+	para "Ti basta toccare"
+	line "una superficie"
+	para "rocciosa quando ne"
+	line "hai uno e scavare!"
 	done
 
 SpurgeHouseNPC2:
-	ctxt "A nearby village"
-	line "sells mining"
-	cont "picks."
+	ctxt "In un villaggio"
+	line "qui vicino"
+	cont "vendono picconi."
 
-	para "If you want to"
-	line "mine, you will"
-	cont "need to buy some!"
+	para "Se vuoi scavare,"
+	line "devi comprarne"
+	cont "qualcuno!"
 	done
 
 SpurgeHouse_MapEventHeader:

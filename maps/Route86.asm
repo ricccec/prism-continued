@@ -21,7 +21,7 @@ Route86HiddenItem:
 	db FULL_RESTORE
 
 Route86BattleArcadeSign:
-	ctxt "Battle Arcade"
+	ctxt "Arcade Lotta"
 	done
 
 Route86LockedDoor:
@@ -42,14 +42,13 @@ Route86LockedDoor:
 	end
 
 .locked_text
-	ctxt "The door is"
-	line "locked."
+	ctxt "La porta è"
+	line "chiusa a chiave."
 	done
 
 .opened_text
-	ctxt "Opened the door"
-	line "with the Prism"
-	cont "Key!"
+	ctxt "Porta aperta con"
+	line "la Chiave Prism!"
 	done
 
 Route86_MapEventHeader:: db 0, 0

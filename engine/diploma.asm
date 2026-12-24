@@ -30,15 +30,15 @@ ShowDiploma:
 	jp DelayFrame
 
 .string_player
-	text "Player"
+	text "Giocatore"
 	done
 
 .congratulations
-	ctxt "This certifies"
-	next "that you have"
-	next "completed the"
-	next "Prism #dex."
-	next "Congratulations!"
+	ctxt "Si certifica il"
+	next "completamento del"
+	next "#dex di"
+	next "Prism."
+	next "Congratulazioni!"
 	done
 
 PrintDiplomaPlayTimeAndSignature:

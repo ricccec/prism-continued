@@ -5,16 +5,19 @@ SoutherlyHouse_MapScriptHeader:
 	db 0
 
 SoutherlyHouseNPC:
-	ctxt "A kind Trainer"
-	line "traded me a Kirlia"
-	cont "a long time ago."
+	ctxt "Tanto tempo fa un"
+	line "Allenatore gentile"
+	cont "mi scambiò un"
+	cont "Kirlia."
 
-	para "Mine evolved into"
-	line "a Gallade!"
+	para "Il mio si è"
+	line "evoluto in"
+	cont "Gallade!"
 
-	para "Only a male Kirlia"
-	line "can evolve into"
-	cont "a Gallade."
+	para "Solo un Kirlia"
+	line "maschio può"
+	cont "evolversi in"
+	cont "Gallade."
 	done
 
 SoutherlyHouse_MapEventHeader:: db 0, 0

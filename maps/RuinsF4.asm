@@ -18,11 +18,13 @@ RuinsF4GasTrap:
 	step_end
 
 .text
-	ctxt "This room smells"
-	line "very toxic."
+	ctxt "Questa sala puzza"
+	line "di sostanze"
+	cont "tossiche."
 
-	para "It's too hard to"
-	line "breathe up here."
+	para "Qui è troppo"
+	line "difficile"
+	cont "respirare."
 	sdone
 
 RuinsF4TelumSwitch:
@@ -39,11 +41,11 @@ RuinsF4TelumSwitch:
 	farjumptext RuinsSwitchTurnedOffText
 
 .switch_is_on_text
-	ctxt "The switch is on"
-	line "and labeled"
-	cont "Telum."
+	ctxt "La leva è alzata e"
+	line "riporta la"
+	cont "scritta Telum."
 
-	para "Turn it off?"
+	para "Abbassarla?"
 	done
 
 RuinsF4Trap1:

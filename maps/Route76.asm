@@ -10,52 +10,55 @@ Route76HiddenItem:
 
 Route76DirectionsSign:
 	ctxt "<UP> Laurel City"
-	next "<RIGHT> Laurel Forest"
+	next "<RIGHT> Bosco Laurel"
 	next "<RIGHT><DOWN>Torenia City"
 	done
 
 Route76_Trainer_1:
 	trainer EVENT_ROUTE_76_TRAINER_1, TWINS, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Lily: -sniffs-"
+	ctxt "Lily: -sob-"
 
-	para "Please find it<...>"
+	para "Ti prego,"
+	line "trovalo<...>"
 	done
 
 .before_battle_text
-	ctxt "Where is our"
+	ctxt "Dov'è il nostro"
 	line "Shinx?!"
 	done
 
 .battle_won_text
-	ctxt "Liz & Lily: You're"
-	line "mean!"
+	ctxt "Liz e Lily: Che"
+	line "cattiveria!"
 	done
 
 Route76_Trainer_1_OtherTwin:
-	ctxt "Liz: We loved"
-	line "playing with"
-	cont "our Shinx."
+	ctxt "Liz: Adoravamo"
+	line "giocare col"
+	cont "nostro Shinx."
 
-	para "I hope he's OK."
+	para "Spero stia bene."
 	done
 
 Route76_Trainer_2:
 	trainer EVENT_ROUTE_76_TRAINER_2, PSYCHIC_T, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I don't know why"
-	line "the #mon in"
-	para "this town keep"
-	line "vanishing<...>"
+	ctxt "Non so perché i"
+	line "#mon di questa"
+	para "città continuino"
+	line "a sparire<...>"
 	done
 
 .before_battle_text
-	ctxt "I'm looking for"
-	line "my lost #mon."
+	ctxt "Sto cercando il"
+	line "mio #mon"
+	cont "smarrito."
 	done
 
 .battle_won_text
-	ctxt "That's sad too<...>"
+	ctxt "Anche questo è"
+	line "triste<...>"
 	done
 
 Route76_MapEventHeader:: db 0, 0

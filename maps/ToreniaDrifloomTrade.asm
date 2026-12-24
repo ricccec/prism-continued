@@ -5,9 +5,9 @@ ToreniaDrifloomTrade_MapScriptHeader:
 	db 0
 
 ToreniaDrifloomTradeDude:
-	ctxt "Those people in"
-	line "Botan City sure"
-	cont "are rude."
+	ctxt "La gente di Botan"
+	line "City è proprio"
+	cont "maleducata."
 	done
 
 ToreniaDrifloomTrade_MapEventHeader:: db 0, 0

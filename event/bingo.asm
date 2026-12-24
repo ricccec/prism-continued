@@ -283,11 +283,11 @@ FillBingoBoard:
 	hlcoord 2, 10
 	jp PrintTwoDigitValue
 .card_text
-	db "CARD@"
+	db "CART@"
 .left_text
-	db "LEFT@"
+	db "RIM.@"
 .line_text
-	db "LINE@"
+	db "LIN.@"
 
 BINGO_PALETTE_CHECKED   EQU 3
 BINGO_PALETTE_UNCHECKED EQU 4
@@ -941,8 +941,8 @@ BingoPrintCellStatus:
 	hlcoord 0, 16
 	jp PlaceText
 .free_space_text
-	ctxt "Free space - no goal"
-	dtxt "Checked by default." ;dtxt instead of nl because the previous line reaches 20 characters
+	ctxt "Casella libera -"
+	dtxt "sempre spuntata." ;dtxt instead of nl because the previous line reaches 20 characters
 	done
 
 BingoGetCurrentCellPointer:
@@ -1093,8 +1093,7 @@ DisplayBingoCellInfobox:
 	db BINGO_BLUE_L
 	db BINGO_BLUE_E
 	db BINGO_BLUE_T
-	db BINGO_BLUE_E
-	db BINGO_BLUE_D
+	db BINGO_BLUE_O
 	db BINGO_BLUE_EXCLAMATION_MARK
 .completed_string_end
 
@@ -1418,12 +1417,12 @@ BingoCheckPokemonOwned:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Own at least <STRBF4>"
-	nl   "different species"
-	nl   "of #mon."
+	ctxt "Possiedi almeno"
+	nl   "<STRBF4> specie diverse"
+	nl   "di #mon."
 	done
 .short_description_text
-	ctxt "#mon owned"
+	ctxt "#mon posseduti"
 	done
 
 BingoCheckPokemonSeen:
@@ -1449,12 +1448,12 @@ BingoCheckPokemonSeen:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "See at least <STRBF4>"
-	nl   "different species"
-	nl   "of #mon."
+	ctxt "Vedi almeno <STRBF4>"
+	nl   "specie diverse"
+	nl   "di #mon."
 	done
 .short_description_text
-	ctxt "#mon seen"
+	ctxt "#mon visti"
 	done
 
 BingoCheckJohtoStartersOwned:
@@ -1484,15 +1483,15 @@ BingoCheckJohtoStartersOwned:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Own <STRBF4> of the"
-	nl   "Johto starters."
+	ctxt "Possiedi <STRBF4> degli"
+	nl   "iniziali di Johto."
 	done
 .long_description_text_all
-	ctxt "Own all of the"
-	nl   "Johto starters."
+	ctxt "Possiedi tutti gli"
+	nl   "iniziali di Johto."
 	done
 .short_description_text
-	ctxt "Johto starters owned"
+	ctxt "Iniziali Johto presi"
 	done
 .starters
 	db CHIKORITA
@@ -1527,15 +1526,15 @@ BingoCheckKantoStartersOwned:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Own <STRBF4> of the"
-	nl   "Kanto starters."
+	ctxt "Possiedi <STRBF4> degli"
+	nl   "iniziali di Kanto."
 	done
 .long_description_text_all
-	ctxt "Own all of the"
-	nl   "Kanto starters."
+	ctxt "Possiedi tutti gli"
+	nl   "iniziali di Kanto."
 	done
 .short_description_text
-	ctxt "Kanto starters owned"
+	ctxt "Iniziali Kanto presi"
 	done
 .starters
 	db BULBASAUR
@@ -1562,10 +1561,10 @@ BingoCheckOwnedTyranitar:
 	call FlagAction
 	jp BingoReturnZeroFlag
 .long_description_text
-	ctxt "Own a Tyranitar."
+	ctxt "Possiedi Tyranitar"
 	done
 .short_description_text
-	ctxt "Tyranitar owned"
+	ctxt "Tyranitar preso"
 	done
 
 BingoCheckTimesDefeatedRijonLeague:
@@ -1596,15 +1595,15 @@ BingoCheckTimesDefeatedRijonLeague:
 	ld bc, 0
 	ret
 .long_description_text_once
-	ctxt "Defeat the Rijon"
-	nl   "League once."
+	ctxt "Batti la Lega di"
+	nl   "Rijon una volta."
 	done
 .long_description_text_many
-	ctxt "Defeat the Rijon"
-	nl   "League <STRBF4> times."
+	ctxt "Batti la Lega di"
+	nl   "Rijon <STRBF4> volte."
 	done
 .short_description_text
-	ctxt "Rijon League won"
+	ctxt "Lega Rijon vinta"
 	done
 
 BingoCheckSmelterLevel:
@@ -1628,11 +1627,11 @@ BingoCheckSmelterLevel:
 	ld e, a
 	ret
 .long_description_text
-	ctxt "Reach Smelting"
-	nl   "level <STRBF4>."
+	ctxt "Raggiungi livello"
+	nl   "<STRBF4> di fusione."
 	done
 .short_description_text
-	ctxt "Smelting level"
+	ctxt "Livello fusione"
 	done
 
 BingoCheckJewelerLevel:
@@ -1656,11 +1655,11 @@ BingoCheckJewelerLevel:
 	ld e, a
 	ret
 .long_description_text
-	ctxt "Reach Jeweling"
-	nl   "level <STRBF4>."
+	ctxt "Raggiungi livello"
+	nl   "<STRBF4> di gioielleria."
 	done
 .short_description_text
-	ctxt "Jeweling level"
+	ctxt "Liv. gioielleria"
 	done
 
 BingoCheckMoneyInHandThousands:
@@ -1703,12 +1702,12 @@ BingoCheckMoneyInHandThousands:
 	ld e, [hl]
 	ret
 .long_description_text
-	ctxt "Have at least"
-	nl   "¥<STRBF4> thousand"
-	nl   "in cash."
+	ctxt "Tieni almeno"
+	nl   "¥<STRBF4> mila"
+	nl   "in contanti."
 	done
 .short_description_text
-	ctxt "Thousand ¥ in hand"
+	ctxt "Migliaia ¥ in tasca"
 	done
 
 BingoCheckMinerLevel:
@@ -1732,11 +1731,11 @@ BingoCheckMinerLevel:
 	ld e, a
 	ret
 .long_description_text
-	ctxt "Reach Mining"
-	nl   "level <STRBF4>."
+	ctxt "Raggiungi livello"
+	nl   "<STRBF4> di scavo."
 	done
 .short_description_text
-	ctxt "Mining level"
+	ctxt "Livello scavo"
 	done
 
 BingoCheckBadgesOwned:
@@ -1762,10 +1761,10 @@ BingoCheckBadgesOwned:
 	ld e, a
 	ret
 .long_description_text
-	ctxt "Get <STRBF4> badges."
+	ctxt "Vinci <STRBF4> Medaglie."
 	done
 .short_description_text
-	ctxt "Badges obtained"
+	ctxt "Medaglie ottenute"
 	done
 
 BingoCheckSecretRijonItemsFound:
@@ -1793,15 +1792,15 @@ BingoCheckSecretRijonItemsFound:
 	ld bc, 0
 	ret
 .long_description_text_one
-	ctxt "Find a secret"
-	nl   "Rijon item."
+	ctxt "Trova uno dei"
+	nl   "segreti di Rijon."
 	done
 .long_description_text_many
-	ctxt "Find <STRBF4> secret"
-	nl   "Rijon items."
+	ctxt "Trova <STRBF4> segreti"
+	nl   "di Rijon."
 	done
 .short_description_text
-	ctxt "Secret Rijon items"
+	ctxt "Segreti di Rijon"
 	done
 .item_flags
 	dw EVENT_HIDDEN_GOLD_EGG
@@ -1838,11 +1837,11 @@ BingoCheckOrphanPoints:
 	ld e, [hl]
 	ret
 .long_description_text
-	ctxt "Get <STRBF4> or more"
-	nl   "Orphan Points."
+	ctxt "Ottieni <STRBF4> o più"
+	nl   "Punti Orfano."
 	done
 .short_description_text
-	ctxt "Orphan Points"
+	ctxt "Punti Orfano"
 	done
 
 BingoCheckTowerTycoonsDefeated:
@@ -1876,16 +1875,16 @@ BingoCheckTowerTycoonsDefeated:
 	ld bc, 0
 	ret
 .long_description_text_once
-	ctxt "Defeat a Battle"
-	nl   "Tower Tycoon once."
+	ctxt "Batti un Asso"
+	nl   "della Torre Lotta."
 	done
 .long_description_text_many
-	ctxt "Defeat a Battle"
-	nl   "Tower Tycoon"
-	nl   "<STRBF4> times."
+	ctxt "Batti <STRBF4> volte un"
+	nl   "Asso della Torre"
+	nl   "Lotta."
 	done
 .short_description_text
-	ctxt "Tycoons defeated"
+	ctxt "Assi battuti"
 	done
 
 BingoCheckSootSackAsh:
@@ -1910,11 +1909,11 @@ BingoCheckSootSackAsh:
 	ld bc, 0
 	ret
 .long_description_text
-	ctxt "Get <STRBF4> ash in"
-	nl   "your Soot Sack."
+	ctxt "Porta la Sacca"
+	nl   "Cenere a <STRBF4>."
 	done
 .short_description_text
-	ctxt "Ash in Soot Sack"
+	ctxt "Cenere nella Sacca"
 	done
 
 BingoCheckEeveelutionsOwned:
@@ -1942,15 +1941,15 @@ BingoCheckEeveelutionsOwned:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Own <STRBF4> of Eevee's"
-	nl   "evolutions."
+	ctxt "Eevee: possiedi"
+	nl   "<STRBF4> evoluzioni."
 	done
 .long_description_text_all
-	ctxt "Own all of Eevee's"
-	nl   "evolutions."
+	ctxt "Eevee: possiedi"
+	nl   "ogni evoluzione."
 	done
 .short_description_text
-	ctxt "Eeveelutions owned"
+	ctxt "Evoluzioni di Eevee"
 	done
 .eeveelutions
 	db VAPOREON
@@ -1984,11 +1983,11 @@ BingoCheckBallMakingLevel:
 	ld e, a
 	ret
 .long_description_text
-	ctxt "Reach Ball Making"
-	nl   "level <STRBF4>."
+	ctxt "Raggiungi livello"
+	nl   "<STRBF4> fabbr. Ball."
 	done
 .short_description_text
-	ctxt "Ball Making level"
+	ctxt "Liv. fabbr. Ball"
 	done
 
 BingoCheckFossilsRevived:
@@ -2023,14 +2022,14 @@ BingoCheckFossilsRevived:
 	ld bc, 0
 	ret
 .long_description_text_one
-	ctxt "Revive a fossil."
+	ctxt "Rianima un fossile"
 	done
 .long_description_text_many
-	ctxt "Revive at least"
-	nl   "<STRBF4> fossils."
+	ctxt "Rianima almeno"
+	nl   "<STRBF4> fossili."
 	done
 .short_description_text
-	ctxt "Fossils revived"
+	ctxt "Fossili rianimati"
 	done
 
 BingoCheckBattleArcadeMaxRound:
@@ -2055,11 +2054,11 @@ BingoCheckBattleArcadeMaxRound:
 	ld bc, 0
 	ret
 .long_description_text
-	ctxt "Clear round <STRBF4> in"
-	nl   "the Battle Arcade."
+	ctxt "Supera il round <STRBF4>"
+	nl   "all'Arcade Lotta."
 	done
 .short_description_text
-	ctxt "Battle Arcade round"
+	ctxt "Round Arcade Lotta"
 	done
 
 BingoCheckTimesPachisiWon:
@@ -2093,15 +2092,15 @@ BingoCheckTimesPachisiWon:
 	ld bc, 0
 	ret
 .long_description_text_once
-	ctxt "Win at Pachisi"
-	nl   "at least once."
+	ctxt "Vinci a Pachisi"
+	nl   "almeno una volta."
 	done
 .long_description_text_many
-	ctxt "Win at Pachisi"
-	nl   "<STRBF4> times."
+	ctxt "Vinci a Pachisi"
+	nl   "<STRBF4> volte."
 	done
 .short_description_text
-	ctxt "Pachisi wins"
+	ctxt "Vittorie a Pachisi"
 	done
 
 BingoCheckFoundRivalSecretHidingPlace:
@@ -2121,12 +2120,12 @@ BingoCheckFoundRivalSecretHidingPlace:
 	ld de, EVENT_RIVAL_GOLDENROD_BASEMENT
 	jp BingoCheckEvent
 .long_description_text
-	ctxt "Find your rival's"
-	nl   "final secret"
-	nl   "hiding place."
+	ctxt "Trova l'ultimo"
+	nl   "nascondiglio del"
+	nl   "tuo rivale."
 	done
 .short_description_text
-	ctxt "Found rival's hideout"
+	ctxt "Covo del rivale"
 	done
 
 BingoCheckBicycleOwned:
@@ -2146,11 +2145,11 @@ BingoCheckBicycleOwned:
 	ld de, EVENT_GOT_BICYCLE
 	jp BingoCheckEvent
 .long_description_text
-	ctxt "Receive and own a"
-	nl   "Bicycle."
+	ctxt "Ricevi e tieni una"
+	nl   "Bicicletta."
 	done
 .short_description_text
-	ctxt "Bicycle owned"
+	ctxt "Bicicletta ottenuta"
 	done
 
 BingoCheckMaxLevelPokemonOwned:
@@ -2220,11 +2219,11 @@ BingoCheckMaxLevelPokemonOwned:
 	ld bc, 0
 	ret
 .long_description_text
-	ctxt "Have <STRBF4> #mon"
-	nl   "at level 100."
+	ctxt "Possiedi <STRBF4> #mon"
+	nl   "al livello 100."
 	done
 .short_description_text
-	ctxt "Level 100 #mon"
+	ctxt "#mon al liv. 100"
 	done
 .count_box_mons
 	push hl
@@ -2280,15 +2279,15 @@ BingoCheckNaljoGuardiansOwned:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Own <STRBF4> of the"
-	nl   "Naljo guardians."
+	ctxt "Possiedi <STRBF4> dei"
+	nl   "Guardiani di Naljo"
 	done
 .long_description_text_all
-	ctxt "Own all of the"
-	nl   "Naljo guardians."
+	ctxt "Possiedi tutti i"
+	nl   "Guardiani di Naljo"
 	done
 .short_description_text
-	ctxt "Naljo guardians"
+	ctxt "Guardiani di Naljo"
 	done
 .guardians
 	db LIBABEEL
@@ -2321,10 +2320,10 @@ BingoCheckBattlesWon:
 	ld b, 0
 	ret
 .long_description_text
-	ctxt "Win <STRBF4> battles."
+	ctxt "Vinci <STRBF4> lotte."
 	done
 .short_description_text
-	ctxt "Battles won"
+	ctxt "Lotte vinte"
 	done
 
 BingoCheckGoldTokensFound:
@@ -2346,11 +2345,11 @@ BingoCheckGoldTokensFound:
 	ld bc, 0
 	ret
 .long_description_text
-	ctxt "Find at least"
-	nl   "<STRBF4> Gold Tokens."
+	ctxt "Trova almeno"
+	nl   "<STRBF4> Gettoni d'Oro."
 	done
 .short_description_text
-	ctxt "Gold Tokens found"
+	ctxt "Gettoni d'Oro"
 	done
 
 BingoCheckArcadeMaxScore:
@@ -2378,12 +2377,12 @@ BingoCheckArcadeMaxScore:
 	ld e, [hl]
 	ret
 .long_description_text
-	ctxt "Get a high score"
-	nl   "of <STRBF4> in the"
-	nl   "Battle Arcade."
+	ctxt "Fai un record di"
+	nl   "<STRBF4> punti"
+	nl   "all'Arcade Lotta."
 	done
 .short_description_text
-	ctxt "Battle Arcade score"
+	ctxt "Punti Arcade Lotta"
 	done
 
 BingoCheckCoins:
@@ -2408,12 +2407,12 @@ BingoCheckCoins:
 	ld bc, 0
 	ret
 .long_description_text
-	ctxt "Have at least"
-	nl   "<STRBF4> coins in"
-	nl   "your Coin Case."
+	ctxt "Tieni almeno"
+	nl   "<STRBF4> monete nel"
+	nl   "Coin Case."
 	done
 .short_description_text
-	ctxt "Coins in Coin Case"
+	ctxt "Monete nel Coin Case"
 	done
 
 BingoCheckFlew:
@@ -2433,12 +2432,12 @@ BingoCheckFlew:
 	ld de, EVENT_USED_FLY_AT_LEAST_ONCE
 	jp BingoCheckEvent
 .long_description_text
-	ctxt "Use Fly to travel"
-	nl   "to a different"
-	nl   "location."
+	ctxt "Usa Volo per"
+	nl   "spostarti in un"
+	nl   "altro luogo."
 	done
 .short_description_text
-	ctxt "Used Fly"
+	ctxt "Volo usato"
 	done
 
 BingoCheckTMs:
@@ -2465,11 +2464,11 @@ BingoCheckTMs:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Have at least <STRBF4>"
-	nl   "different TMs."
+	ctxt "Possiedi almeno"
+	nl   "<STRBF4> MT diverse."
 	done
 .short_description_text
-	ctxt "TMs owned"
+	ctxt "MT possedute"
 	done
 
 BingoCheckMaxPartyLevel:
@@ -2509,12 +2508,12 @@ BingoCheckMaxPartyLevel:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Have a #mon in"
-	nl   "your party reach"
-	nl   "level <STRBF4>."
+	ctxt "Porta un #mon"
+	nl   "della squadra al"
+	nl   "livello <STRBF4>."
 	done
 .short_description_text
-	ctxt "Maximum party level"
+	ctxt "Liv. max squadra"
 	done
 
 BingoCheckRijonCitiesVisited:
@@ -2553,11 +2552,11 @@ BingoCheckRijonCitiesVisited:
 	ld c, b
 	ret
 .long_description_text
-	ctxt "Visit <STRBF4> cities or"
-	nl   "towns in Rijon."
+	ctxt "Visita <STRBF4> città o"
+	nl   "paesi di Rijon."
 	done
 .short_description_text
-	ctxt "Rijon cities visited"
+	ctxt "Città Rijon visitate"
 	done
 
 BingoCheckMysteryZoneCleared:
@@ -2581,13 +2580,13 @@ BingoCheckMysteryZoneCleared:
 	ld bc, 0
 	ret
 .long_description_text
-	ctxt "Defeat every"
-	nl   "trainer in the"
-	nl   "Mystery Zone at"
-	nl   "least once."
+	ctxt "Batti almeno una"
+	nl   "volta tutti gli"
+	nl   "Allenatori della"
+	nl   "Zona Misteriosa."
 	done
 .short_description_text
-	ctxt "Mystery Zone cleared"
+	ctxt "Zona Mist. superata"
 	done
 
 BingoCheckLegendaryBirdsOwned:
@@ -2610,11 +2609,11 @@ BingoCheckLegendaryBirdsOwned:
 	ld d, b
 	ret
 .long_description_text
-	ctxt "Own all of the"
-	nl   "legendary birds."
+	ctxt "Possiedi tutti gli"
+	nl   "uccelli leggendari"
 	done
 .short_description_text
-	ctxt "Legendary birds"
+	ctxt "Uccelli leggendari"
 	done
 .birds
 	db ARTICUNO
@@ -2641,10 +2640,10 @@ BingoCheckOwnedPhancero:
 	call FlagAction
 	jp BingoReturnZeroFlag
 .long_description_text
-	ctxt "Get Phancero."
+	ctxt "Prendi Phancero."
 	done
 .short_description_text
-	ctxt "Phancero owned"
+	ctxt "Phancero preso"
 	done
 
 BingoCheckCraftedMasterBall:
@@ -2664,12 +2663,12 @@ BingoCheckCraftedMasterBall:
 	ld de, EVENT_CRAFTED_MASTER_BALL
 	jp BingoCheckEvent
 .long_description_text
-	ctxt "Craft a Master"
-	nl   "Ball using an"
-	nl   "Apricorn."
+	ctxt "Fabbrica una"
+	nl   "Master Ball con"
+	nl   "una Ghicocca."
 	done
 .short_description_text
-	ctxt "Master Ball crafted"
+	ctxt "Master Ball fatta"
 	done
 
 BingoCheckMoneyInBank:
@@ -2696,10 +2695,10 @@ BingoCheckMoneyInBank:
 	ld e, [hl]
 	ret
 .long_description_text
-	ctxt "Have at least"
-	nl   "¥<STRBF4> in your"
-	nl   "bank account."
+	ctxt "Tieni almeno"
+	nl   "¥<STRBF4> sul tuo"
+	nl   "conto in banca."
 	done
 .short_description_text
-	ctxt "Money in bank"
+	ctxt "Soldi in banca"
 	done

@@ -11,81 +11,84 @@ SouthSoutherlyHiddenItem:
 SouthSoutherly_Trainer_1:
 	trainer EVENT_SOUTH_SOUTHERLY_TRAINER_1, FISHER, 11, .before_battle_text, .battle_won_text
 
-	ctxt "Sometimes they"
-	line "bite, sometimes"
-	cont "they don't."
+	ctxt "A volte abboccano,"
+	line "a volte no."
 	done
 
 .before_battle_text
-	ctxt "This is my special"
-	line "fishing spot, and"
-	cont "you're in my way!"
+	ctxt "Questo è il mio"
+	line "posto di pesca"
+	para "preferito, e tu"
+	line "sei d'intralcio!"
 	done
 
 .battle_won_text
-	ctxt "Fine, I'll fish"
-	line "around you<...>"
+	ctxt "E va bene,"
+	line "pescherò standoti"
+	cont "alla larga<...>"
 	done
 
 SouthSoutherly_Trainer_2:
 	trainer EVENT_SOUTH_SOUTHERLY_TRAINER_2, SWIMMERM, 12, .before_battle_text, .battle_won_text
 
-	ctxt "Go, go and enjoy"
-	line "the wonders of"
+	ctxt "Vai, vai a goderti"
+	line "le meraviglie di"
 	cont "Tunod!"
 	done
 
 .before_battle_text
-	ctxt "You're almost"
-	line "there!"
+	ctxt "Ci sei quasi!"
 
-	para "One more battle,"
-	line "though!"
+	para "Ma prima, ancora"
+	line "una lotta!"
 	done
 
 .battle_won_text
-	ctxt "Well, you proved"
-	line "yourself."
+	ctxt "Beh, hai mostrato"
+	line "quanto vali."
 	done
 
 SouthSoutherly_Trainer_3:
 	trainer EVENT_SOUTH_SOUTHERLY_TRAINER_3, SWIMMERM, 13, .before_battle_text, .battle_won_text
 
-	ctxt "You gotta chill."
+	ctxt "Rilassati un po'."
 
-	para "Life's one big"
-	line "joke to me."
+	para "Per me la vita è"
+	line "tutta una"
+	cont "barzelletta."
 	done
 
 .before_battle_text
-	ctxt "Southerly is"
-	line "north."
+	ctxt "Southerly sta a"
+	line "nord."
 
-	para "Hilarious, eh?"
+	para "Esilarante, eh?"
 	done
 
 .battle_won_text
-	ctxt "You take this too"
-	line "seriously."
+	ctxt "La prendi troppo"
+	line "sul serio."
 	done
 
 SouthSoutherly_Trainer_4:
 	trainer EVENT_SOUTH_SOUTHERLY_TRAINER_4, SWIMMERF, 9, .before_battle_text, .battle_won_text
 
-	ctxt "I keep forgetting"
-	line "to bring my Repel."
+	ctxt "Mi dimentico"
+	line "sempre di portare"
+	cont "il Repellente."
 	done
 
 .before_battle_text
-	ctxt "There's too many"
+	ctxt "Ci sono troppi"
 	line "Tentacool."
 
-	para "That's not cool!"
+	para "E non è per"
+	line "niente cool!"
 	done
 
 .battle_won_text
-	ctxt "You're more"
-	line "annoying now."
+	ctxt "Adesso sei ancora"
+	line "più seccante."
 	done
 
 SouthSoutherly_MapEventHeader:

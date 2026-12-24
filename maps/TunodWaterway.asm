@@ -11,47 +11,48 @@ TunodWaterwayHiddenItem:
 TunodWaterway_Trainer_1:
 	trainer EVENT_TUNOD_WATERWAY_TRAINER_1, SWIMMERM, 11, .before_battle_text, .battle_won_text
 
-	ctxt "You should be"
-	line "grateful that we"
-	para "now have the"
-	line "technology to tame"
-	cont "#mon."
+	ctxt "Ringrazia che oggi"
+	line "c'è la tecnologia"
+	para "per addomesticare"
+	line "i #mon."
 	done
 
 .before_battle_text
-	ctxt "Swim for yourself"
-	line "like I do!"
+	ctxt "Nuota con le tue"
+	line "forze, come me!"
 	done
 
 .battle_won_text
-	ctxt "I thought my"
-	line "#mon would have"
-	para "more energy by not"
-	line "carrying me"
-	cont "around<...>"
+	ctxt "Pensavo che i miei"
+	line "#mon avessero"
+	para "più energie senza"
+	line "portarmi in"
+	cont "giro<...>"
 	done
 
 TunodWaterway_Trainer_2:
 	trainer EVENT_TUNOD_WATERWAY_TRAINER_2, SWIMMERF, 8, .before_battle_text, .battle_won_text
 
-	ctxt "We lose more and"
-	line "more privacy every"
-	para "time the world"
-	line "decides to become"
-	cont "smaller."
+	ctxt "Perdiamo sempre"
+	line "più privacy ogni"
+	para "volta che il mondo"
+	line "decide di farsi"
+	cont "più piccolo."
 	done
 
 .before_battle_text
-	ctxt "This used to be my"
-	line "secret spot, until"
-	para "Southerly opened"
-	line "up that path<...>"
+	ctxt "Questo era il mio"
+	line "angolo segreto,"
+	para "finché Southerly"
+	line "non ha aperto quel"
+	cont "passaggio<...>"
 	done
 
 .battle_won_text
-	ctxt "Do you see now why"
-	line "I wanted this"
-	cont "place to myself?"
+	ctxt "Capisci ora perché"
+	line "volevo questo"
+	cont "posto tutto per"
+	cont "me?"
 	done
 
 TunodWaterway_MapEventHeader:

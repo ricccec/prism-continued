@@ -168,11 +168,11 @@ RuinsF1PitTable:
 	db -1, -1, -1, -1
 
 RuinsF1Arrow:
-	ctxt "This arrow smells"
-	line "poisonous."
+	ctxt "Questa freccia"
+	line "puzza di veleno."
 
-	para "Better not touch"
-	line "it."
+	para "Meglio non"
+	line "toccarla."
 	done
 
 RuinsF1ClearArrow:
@@ -194,20 +194,21 @@ RuinsF1MurumSwitch:
 	jumptext RuinsSwitchTurnedOffText
 
 .switch_on_text
-	ctxt "The switch is on"
-	line "and labeled Murum."
+	ctxt "La leva è alzata e"
+	line "riporta la"
+	cont "scritta Murum."
 
-	para "Turn it off?"
+	para "Abbassarla?"
 	done
 
 RuinsSwitchAlreadyOffText:
-	ctxt "The switch is"
-	line "already off."
+	ctxt "La leva è già"
+	line "abbassata."
 	done
 
 RuinsSwitchTurnedOffText:
-	ctxt "Turned the switch"
-	line "off."
+	ctxt "Hai abbassato la"
+	line "leva."
 	done
 
 Ruins_TryJump:
@@ -325,33 +326,34 @@ RuinsF1TelumTrap:
 RuinsF1_PaletteYellow:
 	trainer EVENT_RUINS_F1_YELLOW_PATROLLER, PATROLLER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Please stop."
+	ctxt "Fermati, ti prego."
 
-	para "If we find the"
-	line "stone turtle, we"
-	para "can steal its orb"
-	line "and harness the"
-	cont "orb's energy."
+	para "Se troviamo la"
+	line "tartaruga di"
+	para "pietra, possiamo"
+	line "rubarle la sfera e"
+	para "sfruttarne"
+	line "l'energia."
 
-	para "With that, we can"
-	line "make any #mon"
-	cont "even stronger!"
+	para "Con quella ogni"
+	line "#mon può farsi"
+	cont "ancora più forte!"
 	done
 
 .before_battle_text
-	ctxt "We're down to two,"
-	line "but we're not going"
-	cont "to stop!"
+	ctxt "Siamo rimasti in"
+	line "due, ma non ci"
+	cont "fermeremo!"
 
-	para "We've developed a"
-	line "strong partnership"
-	para "that'll make Green"
-	line "and me rich!"
+	para "Abbiamo stretto un"
+	line "sodalizio che"
+	para "farà ricchi me e"
+	line "Green!"
 	done
 
 .battle_won_text
-	ctxt "That shouldn't have"
-	line "happened again<...>"
+	ctxt "Non doveva"
+	line "risuccedere<...>"
 	done
 
 RuinsF1_MapEventHeader:

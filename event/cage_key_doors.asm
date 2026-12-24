@@ -37,9 +37,9 @@ HandleCageKeyDoor::
 	end
 
 .need_key_text
-	ctxt "You need a Cage"
-	line "Key to unlock"
-	cont "this door."
+	ctxt "Ti serve una"
+	line "Chiave Cella per"
+	cont "aprire la porta."
 	done
 
 TryUnlockDoor::
@@ -64,22 +64,22 @@ TryUnlockDoor::
 	closetextend
 
 .want_to_unlock_text
-	ctxt "Do you want to"
-	line "unlock this door?"
+	ctxt "Vuoi aprire"
+	line "questa porta?"
 	done
 
 .unlocked_text
-	ctxt "Unlocked the door!"
+	ctxt "Porta aperta!"
 	sdone
 
 .cant_use_text
-	ctxt "You try your key,"
-	line "but the lock holds"
-	cont "fast."
+	ctxt "Provi la chiave,"
+	line "ma la serratura"
+	cont "non cede."
 
-	para "Maybe this key"
-	line "only works in the"
-	cont "Eagulou City Gym?"
+	para "Forse apre solo"
+	line "la Palestra di"
+	cont "Eagulou City?"
 	done
 
 GetCageKeyDoorArrayPointer:

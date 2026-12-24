@@ -51,39 +51,39 @@ FindItemInBallScript::
 	ret
 
 .PlayerFoundItemText
-	ctxt "<PLAYER> found"
+	ctxt "<PLAYER> trova"
 	line "<STRBF3>!"
 	done
 
 .MonFoundItemText
-	ctxt "<STRBF2> found"
+	ctxt "<STRBF2> trova"
 	line "<STRBF3>!"
 	done
 
 .FoundItemTextPlural
-	ctxt "<PLAYER> found @"
+	ctxt "<PLAYER> trova @"
 	deciram wItemQuantityChangeBuffer, 1, 2
 	text ""
 	line "<STRBF3>."
 	done
 
 .MonFoundItemTextPlural
-	ctxt "<STRBF2> found"
+	ctxt "<STRBF2> trova"
 	line "@"
 	deciram wItemQuantityChangeBuffer, 1, 2
 	text " <STRBF3>."
 	done
 
 .PlayerCantCarryAnyMoreItems
-	ctxt "But <PLAYER> can't"
-	line "carry any more"
-	cont "items."
+	ctxt "Ma <PLAYER> non può"
+	line "portare altri"
+	cont "strumenti."
 	done
 
 .MonCantCarryAnyMoreItems
-	ctxt "But <STRBF2>"
-	line "can't carry any"
-	cont "more items."
+	ctxt "Ma <STRBF2>"
+	line "non può portare"
+	cont "altri strumenti."
 	done
 
 .TryReceiveItem
@@ -142,19 +142,19 @@ FindTMorHMScript:
 	jumptext .text_bag_full
 
 .text_found
-	ctxt "<PLAYER> found <STRBF1>"
+	ctxt "<PLAYER> trova <STRBF1>"
 	line "<STRBF3>!"
 	done
 
 .text_put_tm_in_pocket
-	ctxt "<PLAYER> put the"
-	line "<STRBF1> in the"
-	cont "TM Pocket."
+	ctxt "<PLAYER> mette la"
+	line "<STRBF1> nella"
+	cont "Tasca MT."
 	done
 
 .text_bag_full
-	ctxt "But <PLAYER> has"
-	line "a <STRBF1> already."
+	ctxt "Ma <PLAYER> ha già"
+	line "una <STRBF1>."
 	done
 
 .TryReceiveTM:

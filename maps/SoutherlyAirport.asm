@@ -5,39 +5,40 @@ SoutherlyAirport_MapScriptHeader:
 	db 0
 
 SoutherlyAirportNPC1:
-	ctxt "Being on a plane"
-	line "is exciting!"
+	ctxt "Volare in aereo è"
+	line "emozionante!"
 
-	para "There's all sorts"
-	line "of #mon around"
-	cont "the world."
+	para "Nel mondo ci sono"
+	line "#mon di ogni"
+	cont "tipo."
 
-	para "And I want to see"
-	line "as many as I can!"
+	para "E io voglio"
+	line "vederne il più"
+	cont "possibile!"
 	done
 
 SoutherlyAirportNPC2:
-	ctxt "Hello, young one!"
+	ctxt "Ciao, giovane!"
 
-	para "I've been every-"
-	line "where!"
+	para "Ho girato il"
+	line "mondo intero!"
 
-	para "Name a region and"
-	line "I've been there!"
+	para "Dimmi una regione"
+	line "e ci sono stato!"
 	done
 
 SoutherlyAirportNPC3:
-	ctxt "Once they rebuild"
-	line "the Goldenrod"
-	para "Airport, we'll be"
-	line "able to fly all"
-	cont "the way to Johto!"
+	ctxt "Una volta rifatto"
+	line "l'aeroporto di"
+	para "Fiordoropoli,"
+	line "potremo volare"
+	cont "fino a Johto!"
 
-	para "Personally, I hate"
-	line "taking the train."
+	para "Io odio prendere"
+	line "il treno."
 
-	para "It has no sense of"
-	line "class!"
+	para "Non ha alcuna"
+	line "classe!"
 	done
 
 SoutherlyAirportPilot:
@@ -64,94 +65,96 @@ SoutherlyAirportPilot:
 	end
 
 .introduction_text
-	ctxt "Hello, hello!"
+	ctxt "Salve, salve!"
 
-	para "If you ever want"
-	line "to fly somewhere,"
-	para "come back with a"
-	line "plane ticket."
+	para "Se mai vorrai"
+	line "volare da qualche"
+	para "parte, torna con"
+	line "un biglietto"
+	cont "aereo."
 
-	para "We'll take you"
-	line "anywhere in no"
-	cont "time!"
+	para "Ti porteremo"
+	line "ovunque in un"
+	cont "baleno!"
 	done
 
 .first_time_mystery_ticket_text
-	ctxt "Wait a second."
+	ctxt "Un momento."
 
 	para "<...>"
 
-	para "Am I reading this"
-	line "right?"
+	para "Sto leggendo"
+	line "bene?"
 
 	para "<...>"
 
-	para "Nope, it's genuine."
+	para "No, è autentico."
 
-	para "This is indeed a"
-	line "ticket to the"
-	cont "Mystery Zone."
+	para "Questo è proprio"
+	line "un biglietto per"
+	para "la Zona"
+	line "Misteriosa."
 
-	para "The Mystery Zone"
-	line "is home to some of"
-	para "the best #mon"
-	line "Trainers in the"
-	cont "world!"
+	para "La Zona"
+	line "Misteriosa ospita"
+	para "alcuni dei"
+	line "migliori"
+	para "Allenatori di"
+	line "#mon al mondo!"
 
-	para "You must be a very"
-	line "skilled #mon"
-	cont "Trainer!"
+	para "Devi essere un"
+	line "Allenatore molto"
+	cont "abile!"
 
-	para "Well, I can take"
-	line "you there right"
-	cont "now."
+	para "Beh, posso"
+	line "portarti lì"
+	cont "subito."
 
-	para "Want to go?"
+	para "Vuoi andarci?"
 	done
 
 .want_to_go_text
-	ctxt "Want to fly to the"
-	line "Mystery Zone?"
+	ctxt "Vuoi volare alla"
+	line "Zona Misteriosa?"
 	done
 
 .leaving_text
-	ctxt "Alright, let's get"
-	line "going!"
+	ctxt "Bene, si parte!"
 	sdone
 
 .declined_text
-	ctxt "That's a shame."
+	ctxt "Che peccato."
 
-	para "I don't get to take"
-	line "many people to the"
-	cont "Mystery Zone!"
+	para "Non capita spesso"
+	line "di portare gente"
+	para "alla Zona"
+	line "Misteriosa!"
 	done
 
 SoutherlyCityAirportCheckInSign:
-	ctxt "Airport"
+	ctxt "Aeroporto"
 	nl   ""
-	next "Check-in and"
-	next "boarding gate"
+	next "Check-in e"
+	next "imbarco"
 	done
 
 SoutherlyCityAirportWarningSign:
-	ctxt "Keep your bags"
-	next "with you at all"
-	next "times. Report any"
-	next "suspicious action"
-	next "immediately!"
+	ctxt "Tenete i bagagli"
+	next "sempre con voi."
+	next "Segnalate subito"
+	next "ogni attività"
+	next "sospetta!"
 	done
 
 SoutherlyCityAirportGuard:
-	ctxt "Sorry, I can't let"
-	line "you pass without"
-	cont "checking in first."
+	ctxt "Spiacente, senza"
+	line "check-in non puoi"
+	cont "passare."
 
-	para "Please speak to my"
-	line "colleague at the"
-	para "desk to check in"
-	line "and board your"
-	cont "flight."
+	para "Parla con il mio"
+	line "collega al banco"
+	para "per il check-in e"
+	line "l'imbarco."
 	done
 
 SoutherlyAirport_MapEventHeader:
