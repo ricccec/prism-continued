@@ -1,4 +1,4 @@
-	ctxt "Elettro" ; species name
+	ctxt "Elettrico" ; species name
 	done
 	dw 11, 300 ; height, weight
 

@@ -472,10 +472,10 @@ Continue_LoadMenuHeader:
 .MenuData2_Dex
 	db $00 ; flags
 	db 4 ; items
-	db "Player@"
-	db "Badges@"
+	db "Giocatore@"
+	db "Medaglie@"
 	db "#dex@"
-	db "Time@"
+	db "Tempo@"
 
 .MenuHeader_NoDex
 	db $40 ; flags
@@ -487,10 +487,10 @@ Continue_LoadMenuHeader:
 .MenuData2_NoDex
 	db $00 ; flags
 	db 4 ; items
-	db "Player <PLAYER>@"
-	db "Badges@"
+	db "Gioc. <PLAYER>@"
+	db "Medaglie@"
 	db " @"
-	db "Time@"
+	db "Tempo@"
 
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile

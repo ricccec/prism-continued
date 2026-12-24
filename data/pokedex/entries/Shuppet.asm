@@ -1,4 +1,4 @@
-	ctxt "Burattino" ; species name
+	ctxt "Pupazzo" ; species name
 	done
 	dw 6, 23 ; height, weight
 

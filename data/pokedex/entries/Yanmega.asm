@@ -1,4 +1,4 @@
-	ctxt "Libellogre" ; species name
+	ctxt "Libellorco" ; species name
 	done
 	dw 19, 515 ; height, weight
 

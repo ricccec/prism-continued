@@ -1,4 +1,4 @@
-	ctxt "Cinguettio" ; species name
+	ctxt "Canterino" ; species name
 	done
 	dw 11, 206 ; height, weight
 

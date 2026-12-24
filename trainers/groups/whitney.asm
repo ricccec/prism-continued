@@ -1,6 +1,6 @@
 WhitneyGroup:
 	; 1
-	db "Whitney@"
+	db "Chiara@"
 
 	db TRAINERTYPE_ITEM | TRAINERTYPE_MOVES
 

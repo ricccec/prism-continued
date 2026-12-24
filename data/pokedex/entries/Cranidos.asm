@@ -1,4 +1,4 @@
-	ctxt "Testata" ; species name
+	ctxt "Cranioso" ; species name
 	done
 	dw 9, 315 ; height, weight
 

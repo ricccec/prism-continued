@@ -169,7 +169,7 @@ CollectedAshText::
 	sdone
 
 NoSootSackText:
-	ctxt "Senza Sacca Cenere"
+	ctxt "Senza Sacco Cenere"
 	line "non puoi tenere"
 	cont "la cenere."
 	done

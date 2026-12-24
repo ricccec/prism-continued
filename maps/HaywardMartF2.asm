@@ -5,7 +5,7 @@ HaywardMartF2_MapScriptHeader:
 	db 0
 
 HaywardMartF2NPC1:
-	ctxt "Il Repell. Max è"
+	ctxt "Il Repell.Max è"
 	line "la più grande"
 	cont "invenzione"
 	cont "dell'umanità!"

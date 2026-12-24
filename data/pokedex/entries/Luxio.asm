@@ -1,4 +1,4 @@
-	ctxt "Scintilla" ; species name
+	ctxt "Favilla" ; species name
 	done
 	dw 9, 305 ; height, weight
 

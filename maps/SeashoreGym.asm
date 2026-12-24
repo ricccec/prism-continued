@@ -122,7 +122,7 @@ SeashoreGymLeader:
 	ctxt "Sheryl: Ecco di"
 	line "nuovo qualcuno in"
 	para "cerca della mia"
-	line "Psi Badge."
+	line "Medaglia Psico."
 
 	para "Sento che hai il"
 	line "cuore e l'animo di"
@@ -144,13 +144,13 @@ SeashoreGymLeader:
 
 	para "Grazie per la"
 	line "lotta; prendi pure"
-	para "la mia Psi"
-	line "Badge!"
+	para "la mia Medaglia"
+	line "Psico!"
 	done
 
 .received_badge_text
 	ctxt "<PLAYER> riceve la"
-	line "Psi Badge."
+	line "Medaglia Psico."
 	done
 
 .after_badge_text

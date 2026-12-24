@@ -19,7 +19,7 @@ PhloxMartNPC2:
 	ctxt "Lo sapevi?"
 
 	para "Un tempo il"
-	line "Repell. Max durava"
+	line "Repell.Max durava"
 	cont "solo 250 passi."
 
 	para "La versione da 300"

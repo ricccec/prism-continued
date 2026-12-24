@@ -106,16 +106,16 @@ MersonGymLeader:
 	cont "autorità!"
 
 	para "Prendi pure la"
-	line "Marine Badge."
+	line "Medaglia Marina."
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> riceve"
-	line "la Marine Badge."
+	ctxt "<PLAYER> riceve la"
+	line "Medaglia Marina."
 	done
 
 .before_TM_text
-	ctxt "La Marine Badge"
+	ctxt "La Medaglia Marina"
 	line "renderà i tuoi"
 	para "#mon ancora"
 	line "più forti!"

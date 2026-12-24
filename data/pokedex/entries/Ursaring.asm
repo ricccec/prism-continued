@@ -1,4 +1,4 @@
-	ctxt "Ibernante" ; species name
+	ctxt "Letargo" ; species name
 	done
 	dw 18, 1258 ; height, weight
 

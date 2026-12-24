@@ -1,4 +1,4 @@
-	ctxt "Rondine" ; species name
+	ctxt "Rondinella" ; species name
 	done
 	dw 3, 23 ; height, weight
 

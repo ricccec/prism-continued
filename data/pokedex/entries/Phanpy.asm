@@ -1,4 +1,4 @@
-	ctxt "Nasolungo" ; species name
+	ctxt "Nasone" ; species name
 	done
 	dw 5, 335 ; height, weight
 

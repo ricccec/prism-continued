@@ -9,13 +9,13 @@ GoldenrodGymSign:
 	line "Fiordoropoli"
 
 	para "Capopalestra:"
-	line "Whitney"
+	line "Chiara"
 	done
 
 GoldenrodGymGuide:
 	ctxt "Yo!"
 
-	para "Whitney è sempre"
+	para "Chiara è sempre"
 	line "passata per una"
 	cont "frignona<...>"
 
@@ -111,7 +111,7 @@ GoldenrodGymLeader:
 
 .before_battle_text
 	ctxt "Ciao! Sono"
-	line "Whitney!"
+	line "Chiara!"
 
 	para "Mi sono data ai"
 	line "#mon anni fa"
@@ -140,7 +140,7 @@ GoldenrodGymLeader:
 
 .got_badge_text
 	ctxt "<PLAYER> ottiene la"
-	line "Medaglia Pianura."
+	line "Medaglia Piana."
 	done
 
 .after_battle_text
@@ -151,7 +151,7 @@ GoldenrodGymLeader:
 	sdone
 
 .gave_magnet_pass_text
-	ctxt "Whitney ti dà un"
+	ctxt "Chiara ti dà un"
 	line "Magnetopass!"
 	done
 

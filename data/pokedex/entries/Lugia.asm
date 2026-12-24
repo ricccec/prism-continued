@@ -1,4 +1,4 @@
-	ctxt "Tuffo" ; species name
+	ctxt "Immersione" ; species name
 	done
 	dw 52, 2160 ; height, weight
 

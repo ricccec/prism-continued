@@ -54,7 +54,7 @@ Route75_Trainer_3:
 
 	ctxt "Un giorno sarò"
 	line "bravo come il mio"
-	cont "idolo Falkner!"
+	cont "idolo Valerio!"
 	done
 
 .before_battle_text

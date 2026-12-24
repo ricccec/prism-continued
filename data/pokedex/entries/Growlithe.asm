@@ -1,4 +1,4 @@
-	ctxt "Cucciolo" ; species name
+	ctxt "Cagnolino" ; species name
 	done
 	dw 7, 190 ; height, weight
 

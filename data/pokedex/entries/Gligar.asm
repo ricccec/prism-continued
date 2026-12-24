@@ -1,4 +1,4 @@
-	ctxt "Scorpivolo" ; species name
+	ctxt "Aliscorpio" ; species name
 	done
 	dw 11, 648 ; height, weight
 

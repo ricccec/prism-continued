@@ -17,7 +17,7 @@ AzaleaTownKurtSign:
 AzaleaTownGymSign:
 	ctxt "Palestra #mon"
 	next "Capopalestra:"
-	next "Bugsy"
+	next "Raffaello"
 	nl   ""
 	next "L'enciclopedia"
 	next "vivente di #mon"

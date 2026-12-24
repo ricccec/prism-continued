@@ -154,7 +154,7 @@ SpurgeGym1FLeader:
 	line "Allenatore!"
 
 	para "Vuoi lottare per"
-	line "la Naljo Badge?"
+	line "la Medaglia Naljo?"
 
 	para "<...>"
 
@@ -178,7 +178,7 @@ SpurgeGym1FLeader:
 
 .already_defeated_text
 	ctxt "Ora che hai la"
-	line "Naljo Badge,"
+	line "Medaglia Naljo,"
 	para "potrai gareggiare"
 	line "nella Lega di"
 	cont "Rijon!"

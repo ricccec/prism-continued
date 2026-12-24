@@ -92,7 +92,7 @@ SpurgeGameCornerExchangeCounterOpening:
 
 .no_coin_case_text
 	ctxt "Oh? Non hai un"
-	line "Coin Case."
+	line "Portamonete."
 	done
 
 SpurgeGameCornerMonExchange:
@@ -247,16 +247,16 @@ SpurgeGameCornerCoinCaseSeller:
 	closetextend
 
 .after_sale_text
-	ctxt "Coin Case?"
+	ctxt "Portamonete?"
 
-	para "Quale Coin Case?"
+	para "Quale Portamonete?"
 	done
 
 .will_sell_text
 	ctxt "Psst<...>"
 
 	para "Ti vendo un"
-	line "Coin Case."
+	line "Portamonete."
 
 	para "Mi bastano ¥1000"
 	line "in cambio."

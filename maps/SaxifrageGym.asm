@@ -260,13 +260,13 @@ SaxifrageGymLeader:
 	line "chiuso col rock."
 
 	para "Direi che la fiera"
-	line "Raucous Badge è"
+	line "Medaglia Fragore è"
 	cont "tua!"
 	done
 
 .received_badge_text
 	ctxt "<PLAYER> riceve la"
-	line "Raucous Badge."
+	line "Medaglia Fragore."
 	done
 
 .give_TM_text

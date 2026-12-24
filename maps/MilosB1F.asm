@@ -42,7 +42,8 @@ MilosB1FLemonadeDude:
 	done
 
 .intro_text
-	ctxt "Adoro la Limonata!"
+	ctxt "Adoro il"
+	line "Lemonsucco!"
 
 	para "Se me ne porti un"
 	line "bicchiere, ti darò"
@@ -50,7 +51,7 @@ MilosB1FLemonadeDude:
 	line "antico!"
 
 	para "Allora, che dici<...>"
-	line "me la dai?"
+	line "me lo dai?"
 	done
 
 .said_no_text
@@ -62,13 +63,13 @@ MilosB1FLemonadeDude:
 	ctxt "Non puoi fregarmi:"
 	line "non hai neanche"
 	para "un bicchiere di"
-	line "Limonata!"
+	line "Lemonsucco!"
 	done
 
 .gave_lemonade_text
 	ctxt "Magnifico, non"
 	line "vedo l'ora di"
-	cont "berla!"
+	cont "berlo!"
 
 	para "Un momento<...>"
 
@@ -85,9 +86,9 @@ MilosB1FLemonadeDude:
 	line "il reperto!"
 
 	para "Non posso prendere"
-	line "la Limonata senza"
-	para "darti niente in"
-	line "cambio<...>"
+	line "il Lemonsucco"
+	para "senza darti niente"
+	line "in cambio<...>"
 	done
 
 MilosB1F_YellowPatroller:

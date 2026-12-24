@@ -1,4 +1,4 @@
-	ctxt "Scorpione" ; species name
+	ctxt "Scorpidente" ; species name
 	done
 	dw 20, 425 ; height, weight
 

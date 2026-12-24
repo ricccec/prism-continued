@@ -1,4 +1,4 @@
-	ctxt "Terraneve" ; species name
+	ctxt "Suolnevoso" ; species name
 	done
 	dw 13, 266 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Spuntoni" ; species name
+	ctxt "Punzoni" ; species name
 	done
 	dw 10, 1150 ; height, weight
 

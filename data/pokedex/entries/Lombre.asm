@@ -1,4 +1,4 @@
-	ctxt "Allegro" ; species name
+	ctxt "Giocoso" ; species name
 	done
 	dw 12, 325 ; height, weight
 

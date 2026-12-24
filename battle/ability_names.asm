@@ -85,7 +85,7 @@ AbilityNames::
 	add_name "Tuttafretta"
 	add_name "Macroforza"
 	add_name "Disinvoltura"
-	add_name "Fondotossina"
+	add_name "Velencura"
 	add_name "Insettocchi"
 	add_name "Pelledura"
 	add_name "Raccolta"

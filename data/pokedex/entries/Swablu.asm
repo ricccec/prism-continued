@@ -1,4 +1,4 @@
-	ctxt "Batuffolo" ; species name
+	ctxt "Alidicotone" ; species name
 	done
 	dw 4, 12 ; height, weight
 

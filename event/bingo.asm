@@ -2409,10 +2409,10 @@ BingoCheckCoins:
 .long_description_text
 	ctxt "Tieni almeno"
 	nl   "<STRBF4> monete nel"
-	nl   "Coin Case."
+	nl   "Portamonete."
 	done
 .short_description_text
-	ctxt "Monete nel Coin Case"
+	ctxt "Monete in Portamonete"
 	done
 
 BingoCheckFlew:

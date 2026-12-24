@@ -1,4 +1,4 @@
-	ctxt "Gambero" ; species name
+	ctxt "Primaceo" ; species name
 	done
 	dw 7, 125 ; height, weight
 

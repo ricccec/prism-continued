@@ -156,7 +156,8 @@ OwsauriGymLeader:
 
 .got_badge_text
 	ctxt "<PLAYER> riceve"
-	line "la Hail Badge."
+	line "la Medaglia"
+	cont "Grandine."
 	done
 
 .before_giving_TM_text

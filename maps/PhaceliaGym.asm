@@ -186,8 +186,8 @@ PhaceliaGymLeader:
 
 .received_badge_text
 	ctxt "<PLAYER>"
-	line "riceve la Muscle"
-	cont "Badge."
+	line "riceve la Medaglia"
+	cont "Muscolo."
 	done
 
 .before_giving_TM_text

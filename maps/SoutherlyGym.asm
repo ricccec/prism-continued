@@ -233,7 +233,7 @@ SoutherlyGymLeader:
 
 	para "Se mi sconfiggi,"
 	line "ti consegnerò la"
-	cont "Blaze Badge."
+	cont "Medaglia Fiamma."
 
 	para "Diamoci dentro!"
 	sdone
@@ -249,8 +249,8 @@ SoutherlyGymLeader:
 	done
 
 .got_badge_text
-	ctxt "Ottenuta la Blaze"
-	line "Badge!"
+	ctxt "Ottenuta la"
+	line "Medaglia Fiamma!"
 	done
 
 .have_a_TM_text

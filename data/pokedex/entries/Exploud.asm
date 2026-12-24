@@ -1,4 +1,4 @@
-	ctxt "Chiasso" ; species name
+	ctxt "Fragore" ; species name
 	done
 	dw 15, 840 ; height, weight
 

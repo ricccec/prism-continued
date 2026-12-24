@@ -1,4 +1,4 @@
-	ctxt "Corazza" ; species name
+	ctxt "Armatura" ; species name
 	done
 	dw 20, 2020 ; height, weight
 

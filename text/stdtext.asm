@@ -123,7 +123,7 @@ MerchandiseShelfText::
 	done
 
 TownMapText::
-	ctxt "È la Mappa."
+	ctxt "È la Cartina."
 	done
 
 TrashCanText::
@@ -175,8 +175,8 @@ CoinVendor_NoCoinCaseText::
 	line "monete gioco?"
 
 	para "Oh, non hai un"
-	line "Coin Case per le"
-	cont "tue monete."
+	line "Portamonete per"
+	cont "le tue monete."
 	done
 
 CoinVendor_IntroText::

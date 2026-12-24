@@ -1,4 +1,4 @@
-	ctxt "Pattinatore" ; species name
+	ctxt "Sfiorapozze" ; species name
 	done
 	dw 5, 17 ; height, weight
 

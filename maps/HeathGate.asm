@@ -80,7 +80,7 @@ HeathGateTrigger:
 	line "di qui."
 
 	para "Però ti servirà"
-	line "la Nature Badge"
+	line "la Medaglia Natura"
 
 	para "per poterla"
 	line "usare."

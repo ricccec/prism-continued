@@ -1,4 +1,4 @@
-	ctxt "Atrocità" ; species name
+	ctxt "Atroce" ; species name
 	done
 	dw 65, 2350 ; height, weight
 

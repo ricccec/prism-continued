@@ -1,4 +1,4 @@
-	ctxt "Bozzolo" ; species name
+	ctxt "Larva" ; species name
 	done
 	dw 12, 1258 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Sentimento" ; species name
+	ctxt "Sensazione" ; species name
 	done
 	dw 4, 66 ; height, weight
 

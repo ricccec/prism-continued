@@ -1,4 +1,4 @@
-	ctxt "Zuccata" ; species name
+	ctxt "Cranioso" ; species name
 	done
 	dw 16, 1025 ; height, weight
 

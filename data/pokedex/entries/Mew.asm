@@ -1,4 +1,4 @@
-	ctxt "Specie" ; species name
+	ctxt "Novaspecie" ; species name
 	done
 	dw 4, 40 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Piastra" ; species name
+	ctxt "Piastre" ; species name
 	done
 	dw 15, 682 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Fulmine" ; species name
+	ctxt "Saetta" ; species name
 	done
 	dw 18, 1386 ; height, weight
 

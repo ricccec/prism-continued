@@ -107,13 +107,13 @@ Da item_descriptions.asm:
 - Calcium: «Alza le Speciali» (Gen 2 ha Speciale unificato in Att./Dif. Spec.) — eventualmente riformulare.
 - Magnet Train→Magnetotreno, Silph Co.→Silph SpA (ufficiali).
 
-- **Coin Case** — lasciato in inglese (common.asm, stdtext.asm): è un nome
-  strumento, va allineato a items/item_names.asm quando si tradurrà (ufficiale
-  Gen 4: Salvadanaio? verificare per Gen 2).
-- **Fossil Case** — strumento custom di Prism, lasciato in inglese in attesa
-  della traduzione dei nomi strumento. «Fossil» come nome comune reso «Fossile».
-- **Town Map** — reso «Mappa» (TownMapText); verificare il nome ufficiale
-  Gen 2 italiano (Mappa / Mappa Città) e allineare con item_names.asm.
+- **Coin Case** — DECISO (24/12/2026): «Portamonete» (nome ufficiale, 11 char).
+  item_names.asm aggiornato (era «Salvadanaio») e tutti i dialoghi allineati
+  (common.asm, stdtext.asm, SpurgeGameCorner, OwsauriGameCorner, bingo).
+- **Fossil Case** — DECISO (24/12/2026): «PortaFossili» (già in item_names.asm);
+  dialoghi di common.asm allineati. «Fossil» come nome comune resta «Fossile».
+- **Town Map** — DECISO (24/12/2026): «Cartina» (ufficiale). TownMapText,
+  Route69SouthGate, Route77 e la voce «Mappa» del menu start allineati.
 - **TokenTracker** — dispositivo custom di Prism, lasciato invariato.
 - **#mon Pal / #mon Handbook / #mon Graph** — titoli di riviste
   (MagazineBookshelfText), lasciati in inglese.
@@ -121,15 +121,36 @@ Da item_descriptions.asm:
 - **monete gioco** — «game coins» della Sala Giochi: verificare se l'ufficiale
   Gen 2 usa «gettoni» o «monete».
 
-### Da data/pokedex/entries lotto 2 (24/12/2026) — categorie dex da verificare
-Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare su Pokémon Central Wiki):
-- Metang→«Artiglio» (Iron Claw), Mew→«Specie» (New Specie, «Nuova Specie» non entra), Magnezone→«Magnetismo» (Magnet Area)
-- Makuhita→«Grinta» (Guts), Mamoswine→«Duezanne», Masquerain→«Occhione» (Eyeball), Piloswine→«Suino», Pineco→«Larva» (Bagworm)
-- Ponyta/Rapidash→«Cavalfuoco» (Fire Horse), Rampardos→«Zuccata» (Head Butt), Rayquaza→«Cielo» (Sky High), Onix→«Serperoccia», Steelix→«Ferroserpe»
-- Slowpoke→«Tontolone» (Dopey), Snorunt→«Cappuccio» (Snow Hat), Squirtle→«Tartaruga» (Tinyturtle), Surskit→«Pattinatore»
-- Togepi→«Pallaspina» (Spike Ball), Trapinch→«Trappola» (Ant Pit; «Formicaleone» non entra), Vaporeon→«Bollagetto» (Bubble Jet)
-- Victreebel/Weepinbell→«Carnivoro» (Flycatcher; «Pigliamosche» = 12 char), Venomoth→«Falena» (Poisonmoth), Weezing→«Gasveleno»
-- Wailmer→«Balenpalla», Wailord→«Balenone» (Float Whale), Yanma→«Alichiare» (Clear Wing), Yanmega→«Libellogre» (Ogre Darner)
+### Nomi mosse (battle/moves/move_names.asm) — RISOLTO il 24/12/2026
+Verifica completa riga per riga su Pokémon Central Wiki («Elenco delle mosse»
++ pagine singole per le mosse Gen 4-6). 7 correzioni applicate (EN → vecchio → ufficiale):
+- Counter → Contatore → **Contrattacco**
+- Night Shade → Ombranotte → **Ombra Nott.** (ufficiale «Ombra Notturna», 14 char:
+  abbreviazione col punto, nessuna abbreviazione ufficiale GBC/GBA reperita)
+- Lick → Lecciolingua → **Leccata**
+- Thunder Fang → Tuonodenti → **Fulmindenti**
+- Sky Attack → Att. Cielo → **Aeroattacco**
+- Moonblast → Forzaluna → **Forza Lunare**
+- Play Rough → Giocoduro → **Carineria**
+
+Confermate come abbreviazioni dei nomi ufficiali >12 char: Att. d'Ala (Attacco
+d'Ala), Mov. Sismico (Movimento Sismico), Megassorbim./Gigassorbim., Att. Rapido
+(Attacco Rapido), Teletraspor. (Teletrasporto), Autodistruz. (Autodistruzione),
+Trasformaz. (Trasformazione), Destinobbl. (Destinobbligato). **VentoDiFata**
+(ufficiale «Vento di Fata», 13 char): spazi compressi invece del punto, da
+confermare se si preferisce «Vento di Fa.». Le mosse custom di Prism (Final
+Chance→UltimaChance, Lava Pool→Pozza Lavica, Laughing Gas, Prism Spray, Power
+Ballad, Freeze Burn, Metallurgy, Storm Front, Dust Devil, Burning Mist, Shock
+Smog, Spring Buds, Bass Tremor, Void Sphere, Crystal Bolt, Vaporize, Miasma,
+Boil, Steel Eater, Ghost Hammer, Noise Pulse) non sono su wiki e restano come
+tradotte. Nota: qui Final Chance e Lava Pool hanno un nome italiano, mentre in
+text/battle.asm risultavano lasciati in inglese (voci più sopra) — da uniformare.
+
+### Da data/pokedex/entries lotto 2 (24/12/2026) — categorie dex: RISOLTO il 24/12/2026
+Dubbi chiusi con la verifica su Pokémon Central Wiki (pagina «Categoria», tabella completa specie→categoria):
+vedi la sezione «categorie specie — verificate» più sotto per l'elenco delle 115 correzioni applicate.
+Confermate dall'ufficiale: Mamoswine «Duezanne», Piloswine «Suino», Pineco «Larva», Ponyta/Rapidash
+«Cavalfuoco», Steelix «Ferroserpe», Trapinch «Trappola».
 - Fan species: Raiwato→«Folgorite» (Fulgurite), Varaneous→«Varano» (Monitor), Phancero→«Glitch» (Glitchbird)
 - Odd Keystone reso «Roccianima» (ufficiale Gen 4) in Spiritomb: allineare a item_names.asm se compare come strumento.
 - «tochukaso» (Paras) lasciato invariato come nelle voci ufficiali italiane.
@@ -138,23 +159,76 @@ Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare
 - Agility → «Agilita» (ufficiale «Agilità», accento vietato nei nomi VWF; rimettere l'accento quando il VWF avrà i glifi).
 - X Speed → «Velocita X» (idem).
 - Sky Attack → «Att. Cielo» (ufficiale «Attacco dal Cielo», abbreviazione GBC non verificata).
-- Rare Candy → «Caram. Rara» («Caramellarara» = 13 char, non entra; verificare abbreviazione GBC ufficiale).
-- TwistedSpoon → «Cucchiaio» (ufficiale «Cucchiaitorto» = 13 char).
-- Spell Tag → «Cartamagica» (nome ufficiale GBC non verificato).
-- Dragon Fang → «Zannadrago» (nome ufficiale GBC non verificato; Dragon Scale = «Squamadrago»).
-- Berserk Gene → «Genefuria» (nome ufficiale GBC non verificato).
-- Burnt Berry → «Baccarsa» (bacca Gen 2 pre-nomi moderni, nome ufficiale non verificato).
-- Soft Sand → «Sabbia Fine» (ufficiale «Sabbia Soffice» = 14 char).
-- Soot Sack → «Sacca Cenere» (ufficiale GBC non verificato; soot = fuliggine, non entra).
-- Expert Belt → «Cintura Pro» (ufficiale Gen 4 non verificato).
-- Muscle Band → «Fasciaforza» (ufficiale Gen 4 non verificato).
-- Wise Glasses → «Occhialsaggi» (ufficiale Gen 4 non verificato).
+- Rare Candy → «Caram. Rara» — CONFERMATO: è l'abbreviazione ufficiale GBC (wiki, elenco per numero d'indice Gen 2).
 - Night Shade → «Ombranotte» (abbreviazione di «Ombra Notturna»).
 - Upgrade e Eagulou Ball lasciati invariati (Upgrade è il nome ufficiale; Eagulou è nome proprio Prism).
 - Guard di stato Prism (Poison/Burn/Freeze/Sleep/Prz/Confuse Guard) resi con schema «Para-»: Paraveleno, Parascottat., Paragelo, Parasonno, Paraparalisi, Paraconfus.
-- Apricorn Prism extra: schema «Ghicocca» + colore a 3 lettere (Ros/Blu/Gia/Ver/Bia/Ner/Rsa/Ara/Cia/Gri/Vio/Luc).
+- Apricorn Prism extra: allineati allo schema ufficiale GBC «Ghicoc.Xxx» (vedi sotto); «Ghicoc.Luc.» (shiny) abbreviato col punto, nessun riferimento ufficiale.
+
+### Nomi strumenti (item_names.asm) — RISOLTO il 24/12/2026
+Verifica riga per riga su Pokémon Central Wiki: «Elenco strumenti per numero
+d'indice (seconda generazione)» (= nomi ufficiali GBC italiani, già nei 12
+char), «Elenco di strumenti in altre lingue», «Elenco di Bacche», pagine
+singole (Sacco cenere, Porta MT, Creta luce, Sciarpa seta). 46 correzioni
+(EN → vecchio → ufficiale):
+- Lucky Punch → Pugnofortuna → **Fortunpugno**
+- Revive → Revitalizz. → **Revitaliz.** (grafia GBC)
+- Max Revive → Revital. Max → **Revital.Max** (grafia GBC, senza spazio)
+- Max Repel → Repell. Max → **Repell.Max** (grafia GBC, senza spazio)
+- Lemonade → Limonata → **Lemonsucco** (ufficiale GBC)
+- Old Rod → Vecchio Amo → **Amo Vecchio**
+- Good Rod → Buon Amo → **Amo Buono**
+- PP Up → PP Su → **PP-Su** (GBC; HP Up resta «PS Su» come da wiki)
+- Soft Sand → Sabbia Fine → **Sabbia Soff.** (abbr. ufficiale GBC)
+- Aspear Berry → Baccasprigno → **Baccaperina**
+- Rawst Berry → Baccananas → **Baccafrago** (Baccananas è la Pinap Berry!)
+- Apricorn ufficiali: Ghicocca Ros/Gia/Ver/Bia/Ner/Rsa → **Ghicoc.Rossa /
+  Ghicoc.Gial. / Ghicoc.Verde / Ghicoc.Bnca / Ghicoc.Nera / Ghicoc.Rosa**
+  (Ghicocca Blu invariata, ufficiale); custom allineati: Ara/Cia/Gri/Vio/Luc →
+  **Ghicoc.Aran. / Ghicoc.Ciano / Ghicoc.Grig. / Ghicoc.Viola / Ghicoc.Luc.**
+- Mystic Water → Acquamagica → **Acqua Magica** (GBC; il moderno «Acquamistica» è post-GBC)
+- TwistedSpoon → Cucchiaio → **Cucch.Torto** (abbr. ufficiale GBC)
+- BlackGlasses → Neroocchiali → **Occhialineri**
+- Stick → Ramoscello → **Gambo**
+- Magnet → Magnete → **Calamita**
+- Spell Tag → Cartamagica → **Spettrotarga**
+- Heal Powder → Curapolvere → **Polvocura**
+- Berry Juice → Succobacca → **Succodibacca**
+- Dragon Fang → Zannadrago → **Dentedidrago**
+- Dragon Scale → Squamadrago → **Squama Drago**
+- Berserk Gene → Genefuria → **Genefurioso**
+- Sacred Ash → Cenermagica → **Ceneremagica**
+- Burnt Berry → Baccarsa → **Bacca Bruc.** (ufficiale GBC «Bacca Bruciata»)
+- Silk Scarf → Sciarpaseta → **Sciarpa Seta** (grafia pre-Gen 9)
+- Brick Piece → Pezzomattone → **Mattoncino**
+- Soot Sack → Sacca Cenere → **Sacco Cenere** (grafia pre-Gen 6)
+- Icy Rock → Rocciagelo → **Rocciafredda**
+- Light Clay → Cretaluce → **Creta Luce** (grafia pre-Gen 9)
+- Expert Belt → Cintura Pro → **Abilcintura**
+- Muscle Band → Fasciaforza → **Muscolbanda**
+- Magmarizer → Magmatizz. → **Magmatore**
+- Electirizer → Elettrizz. → **Elettritore**
+- Protector → Protettore → **Copertura**
+- Wise Glasses → Occhialsaggi → **Saviocchiali**
+
+Confermati dall'ufficiale (nessuna modifica): Mega Ball (Great Ball), Luminpolvere,
+Antiscottat., Ricarica Tot, PS Su, Caram. Rara, Superrepell., Detector→Cercaoggetti
+e Salvadanaio→Portamonete (tenuti i nomi moderni, decisione già presa), Condiv. Esp.,
+Bigl. Nave, Latte Mumu, Rapidartigli, Roccia di Re, Bandana, Gambo/Gelomai/Velopuro,
+Polvenergia, Radicenergia, Vitalerba, Pietrastante, Mirino, Metalcoperta, Avanzi,
+Succodibacca, tutte le Ball (Sub/Velox/Scuro/Bis/Timer/Parco/Rapid/Friend),
+le pietre (Pietrabrillo/Pietralbore/Neropietra/Pietrasolare), le rocce
+meteo (Rocciacalda/Rocciaumida/Roccialiscia), Conchinella, Evolcondensa,
+Crescicappa, Squama Bella, Dubbiodisco, Affilartigli, Affilodente, Vigorerba,
+Granpepita, bacche Gen 3 restanti (Baccaliegia, Baccastagna, Baccapesca,
+Baccamela, Baccarancia, Baccaki, Baccaprugna, Baccacedro), flauti, Porta MT.
+Dialoghi allineati: OwsauriMart, Route81Goodrod, PhloxMart, HaywardMartF2,
+HaywardMartF6 (menu bibite), MilosB1F (Lemonsucco, genere maschile),
+AcquaTutorial, LaurelStick (gambo), LaurelForestPokemonOnly_PikachuQuest
+(«Bacca Bruc.» / plurale «Bacche Bruc.»), Route81 (Mattoncini), Route77Jewelers
+e event/smelting.asm (Sacco Cenere).
 ### Da maps_01 (24/12/2026, primi 52 maps/)
-- **Haze Badge** → «Medaglia Foschia» (AcaniaGym). Evitato «Nebbia» (= mossa Haze) per non confondere con la MT Nebbiardente della stessa leader. Uniformare le altre medaglie Prism quando arriveranno.
+- **Haze Badge** → «Medaglia Nebbia» (AcaniaGym; DECISO 24/12/2026, Haze = mossa «Nebbia» ufficiale; la prima resa «Foschia» è stata sostituita).
 - **Hive Badge** → «Medaglia Alveare» (ufficiale Gen 2, AzaleaGym).
 - **Clathrite Tunnel**, **Saxifrage** (resa «l'isola prigione» come descrizione), **Fambaco**, **Varaneous** — nomi fan invariati; «Naljo Guardian» → «Guardiano di Naljo».
 - **Ilex Forest** → «Bosco di Lecci» (ufficiale Gen 2; AzaleaTown, AzaleaCharcoal).
@@ -170,8 +244,8 @@ Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare
 - Versi adattati: «Rwar!» → «Groar!» (Aggron); «Grrr!» invariato.
 
 ### Da maps batch maps_10 (24/12/2026) — Route83-87/Ruins/Saffron/Saxifrage/Seashore/Seneca/Sevii
-- **Marsh Badge → «Medaglia Palude»** (ufficiale Gen 1/2, SaffronGym); **Raucous Badge / Psi Badge** (fan, Saxifrage/Seashore) lasciate in inglese come le altre Badge fan (decisione maps_02), articolo «la» («<PLAYER> riceve la Raucous Badge»).
-- **Copycat** (SaffronCopycatsHouse) lasciata invariata per la regola «personaggi invariati»; l'ufficiale IT Gen 2 è da verificare (Mimmì/Imitatrice?) — stesso caso di Whitney/Chuck.
+- **Marsh Badge → «Medaglia Palude»** (ufficiale Gen 1/2, SaffronGym); **Raucous Badge / Psi Badge** → «Medaglia Fragore» / «Medaglia Psico» (24/12/2026, vedi schema unico in maps_02).
+- **Copycat** (SaffronCopycatsHouse) — DECISO (24/12/2026): «Imitatrice» nei dialoghi.
 - **Mr. Psychic** invariato (nome proprio); insegna resa «Casa di / Mr. Psychic».
 - Insegna Zafferanopoli: «Shining, Golden Land of Commerce» → «Splendente terra / d'oro e commercio» (slogan ufficiale Gen 2 IT non verificato).
 - **Fighting Dojo → «Dojo di Lotta»**; Karate King → «Re del Karate»; Karate Master → «Maestro di Karate»; **Kiyo / Koichi** invariati.
@@ -220,10 +294,12 @@ Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare
 - Gruppi condivisi (più label sullo stesso testo) mantenuti identici all'originale: nessuna descrizione differenziata per mossa.
 
 ### Da battle/ability_names.asm + ability_descriptions.asm + menu.asm (24/12/2026)
-- Nomi abilità: usati gli ufficiali IT (max 12 char, tutti entrano). Da verificare:
-  **Unburden → «Agiltecnica»** (ufficiale Gen 4 non certo al 100%),
-  **Liquid Ooze → «Melma»** (ufficiale, ma generico: confermare),
-  **Stall → «Rallentatore»**, **Moody → «Altalena»**, **Competitive → «Tenacia»**.
+- Nomi abilità: usati gli ufficiali IT (max 12 char, tutti entrano). VERIFICATI il
+  24/12/2026 su Pokémon Central Wiki (Elenco delle abilità in altre lingue): confermati
+  Agiltecnica (Unburden), Melma (Liquid Ooze), Rallentatore (Stall), Altalena (Moody),
+  Tenacia (Competitive), Rompiforma (Mold Breaker), Mente Locale (Own Tempo),
+  Affilama (Sharpness), Inversione (Contrary) e tutti gli altri. UNICA correzione:
+  **Poison Heal → «Velencura»** (era «Fondotossina», non ufficiale).
 - **Naljo Fury** (abilità custom Prism) → «Furia Naljo»; «?????» placeholder invariato.
 - Nomi abilità con accentate (Siccità, Rivalità, Temerarietà, Adattabilità,
   Immunità, Lentifumé): ok nei textbox normali; se mai venissero stampati in VWF
@@ -235,32 +311,60 @@ Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare
 
 - Mosse custom Prism tradotte: Final Chance=UltimaChance, Laughing Gas=Gas Esilar., Prism Spray=SpruzzoPrism, Power Ballad=Granballata, Freeze Burn=Gelustione, Lava Pool=Pozza Lavica, Storm Front=Tempesta, Dust Devil=Turbopolvere, Burning Mist=Nebbiardente, Shock Smog=Elettrosmog, Spring Buds=Germogli, Bass Tremor=Bassotremore, Void Sphere=Sfera Vuota, Crystal Bolt=Cristalampo, Metallurgy=Metallurgia, Miasma=Miasma, Vaporize=Vaporizza, Boil=Bollore, Steel Eater=Mangiacciaio, Ghost Hammer=Spettromazza, Noise Pulse=Rumorpulsar.
 
-### Da data/pokedex/entries batch dex_1 (24/12/2026) — categorie specie (max ~10 char)
-Usate le categorie ufficiali IT dove note e corte (Psico, Catastrofe, Gelo,
-Leggenda, Zampalunga, Acqualepre, Testadura, Marionetta, Mascellone, Topofuoco,
-Felicità, Superforza, Lungocorpo, Scorpivolo, Calciatore, Verticale, Arcobaleno,
-Genitore, Emozione, Cinguettio, Ferropalla, Cirripede, Crostaceo...). Scelte da
-verificare/abbreviazioni forzate:
-- Aron/Lairon/Aggron: ufficiale «Ferrocorazza» (12) non entra → «Corazza» (come Donphan).
-- Zubat line (Golbat/Crobat): «Pipistrello» (11) non entra → «Pipistrel.».
-- Gible: ufficiale «Squaloterra» (11) non entra → «Squalo».
-- Ditto: «Mutaforma» (ufficiale da verificare).
-- Cacturne (Scarecrow): «Fantoccio»; Chinchou (Angler): «Pescatore»;
-  Dusclops (Beckon): «Richiamo»; Dusknoir (Gripper): «Presa»;
-  Forretress (Bagworm): «Bozzolo»; Froslass (Snow Land): «Terraneve»;
-  Hariyama (Arm Thrust): «Spintone»; Koffing (Poison Gas): «Gasveleno»;
-  Kyogre (Sea Basin): «Bacinomare»; Larvitar (Rock Skin): «Pelledura»;
-  Leafeon (Verdant): «Verde»; Lombre (Jolly): «Allegro»; Lotad (Water Weed): «Alga»;
-  Ludicolo (Carefree): «Ottimista»; Lugia (Diving): «Tuffo»;
-  Luxray (Gleam Eyes): «Occhivivi»; Anorith (Old Shrimp): «Gambero»;
-  Armaldo (Plate): «Piastra»; Bronzong (qui «Bronze Ball»): «Bronzo» —
-  tutte da confrontare con le categorie ufficiali italiane quando possibile.
+### Da data/pokedex/entries batch dex_1 (24/12/2026) — categorie specie — VERIFICATE il 24/12/2026
+Tutte le 254 voci confrontate con le categorie ufficiali italiane (Pokémon Central
+Wiki, pagina «Categoria»). Limite reale del campo: **11 caratteri**, non ~10
+(engine/pokedex2.asm:87, `hlcoord 9, 5` su schermo largo 20 tile → colonne 9–19).
+Nessuna categoria ufficiale delle specie presenti supera 11 char, quindi nessuna
+abbreviazione è servita; i dubbi precedenti erano infondati (Aron/Lairon/Aggron
+ufficiale = «Corazza», non «Ferrocorazza»; Zubat line = «Pipistrello» che entra).
+Specie custom Prism invariate: Fambaco «Jiu-Jitsu», Libabeel «Aculeo»,
+Phancero «Glitch», Raiwato «Folgorite», Varaneous «Varano».
+115 correzioni applicate (vecchia→nuova):
+Altaria Cinguettio→Canterino; Anorith Gambero→Primaceo; Ariados Zampalunga→Lungazampa;
+Armaldo Piastra→Piastre; Azumarill Acqualepre→Acquniglio; Bagon Testadura→Rocciotesta;
+Bastiodon Scudo→Schermo; Beldum Ferropalla→Ferrosfera; Blastoise Crostaceo→Carapace;
+Bronzong Bronzo→Squibronzo; Bronzor Ferropalla→Bronzo; Cacturne Fantoccio→Spavento;
+Chimecho Campanella→Vencampana; Chingling Campanello→Sonaglio; Cradily Cirripede→Lepade;
+Cranidos Testata→Cranioso; Crobat Pipistrel.→Pipistrello; Cyndaquil Topofuoco→Fuocotopo;
+Ditto Mutaforma→Mutante; Donphan Corazza→Armatura; Drapion Scorpione→Scorpiaccio;
+Drifloon Palloncino→Pallone; Dusclops Richiamo→Ipnosguardo; Dusknoir Presa→Pinza;
+Electabuzz Elettro→Elettrico; Electivire Fulmine→Saetta; Elekid Elettro→Elettrico;
+Exeggutor Cocco→Nocecocco; Exploud Chiasso→Fragore; Flygon Mistico→Magico;
+Forretress Bozzolo→Larva; Froslass Terraneve→Suolnevoso; Gabite Caverna→Grotta;
+Gible Squalo→Squaloterra; Glalie Volto→Tuttomuso; Gligar Scorpivolo→Aliscorpio;
+Gliscor Scorpione→Scorpidente; Golbat Pipistrel.→Pipistrello; Golem Megaton→Megatone;
+Growlithe Cucciolo→Cagnolino; Gyarados Atrocità→Atroce; Hariyama Spintone→Sberletese;
+Hitmonchan Pugile→Tirapugni; Hitmonlee Calciatore→Tiracalci; Igglybuff Palla→Pallone;
+Jigglypuff Palla→Pallone; Jolteon Lampo→Luminoso; Koffing Gasveleno→Velenuvola;
+Kyogre Bacinomare→Oceano; Larvitar Pelledura→Peldisasso; Leafeon Verde→Rigoglioso;
+Lileep Gigliomare→Fiordimare; Lombre Allegro→Giocoso; Ludicolo Ottimista→Spensierato;
+Lugia Tuffo→Immersione; Luxio Scintilla→Favilla; Luxray Occhivivi→Occhiluce;
+Machamp/Machoke/Machop Superforza→Megaforza; Magby Fuocovivo→Carbonvivo;
+Magmortar Esplosione→Esplosivo; Magnezone Magnetismo→Magnetico; Makuhita Grinta→Coraggio;
+Manectric Scarica→Scossa; Masquerain Occhione→Occhi; Meganium Erba→Erbe;
+Metagross Zampaferro→Ferrarto; Metang Artiglio→Ferrunghia; Mew Specie→Novaspecie;
+Misdreavus Strillo→Strido; Mismagius Magico→Stregone; Onix Serperoccia→Serpesasso;
+Phanpy Nasolungo→Nasone; Pichu Minitopo→Topino; Ralts Sentimento→Sensazione;
+Rampardos Zuccata→Cranioso; Rayquaza Cielo→Stratosfera; Rhydon/Rhyperior Trivella→Trapano;
+Rhyhorn Spuntoni→Punzoni; Scizor Forbice→Chela; Sentret Sentinella→Esplorante;
+Shieldon Scudo→Schermo; Shinx Lampo→Baleno; Shuppet Burattino→Pupazzo;
+Slowking Regale→Reale; Slowpoke Tontolone→Ronfone; Sneasel/Weavile Artigli→Lamartigli;
+Snorlax Dormiglione→Sonno; Snorunt Cappuccio→Cappelneve; Spinarak Sputafilo→Tela;
+Squirtle Tartaruga→Tartaghina; Surskit Pattinatore→Sfiorapozze; Swablu Batuffolo→Alidicotone;
+Swinub Maialino→Maiale; Sylveon Intreccio→Legame; Taillow Rondine→Rondinella;
+Togekiss Giubilo→Festa; Togepi Pallaspina→Pallapunte; Tyranitar Corazza→Armatura;
+Tyrogue Zuffa→Baruffa; Ursaring Ibernante→Letargo; Vaporeon Bollagetto→Bollajet;
+Venomoth Falena→Velentarma; Victreebel/Weepinbell Carnivoro→Moschivoro;
+Wailmer Balenpalla→Balenottero; Wailord Balenone→Megabalena; Weezing Gasveleno→Velenuvola;
+Wigglytuff Palloncino→Pallone; Xatu Mistico→Magico; Yanma Alichiare→Alachiara;
+Yanmega Libellogre→Libellorco.
 - Fambaco/Libabeel (Prism custom): «Jiu-Jitsu» invariato, Needle→«Aculeo».
 - Voci con start_asm metrico/imperiale (Exploud, Flareon, Froslass, Golbat):
   struttura asm intatta, tradotte entrambe le varianti (km/miglia, °C/°F, ml/once).
 
 ### Da maps batch maps_05 (24/12/2026) — Magikarp Caverns/Merson/Milos/Moraga/Mound/Mt Boulder/Mt Ember
-- **Marine Badge / Sprout Badge** (Rijon, fan) lasciate in inglese come Fist/Star Badge (decisione maps_02: uniformare tutte le Badge fan in un passaggio unico).
+- **Marine Badge / Sprout Badge** → «Medaglia Marina» / «Medaglia Germoglio» (24/12/2026, vedi schema unico in maps_02).
 - **Move Relearner** → «Ricordamosse» (ufficiale Gen 4; MoragaMoveRelearner).
 - **Jumping Shoes** (strumento evento custom, non in item_names.asm) → «Scarpe da Salto» (MilosB2Fb).
 - **Green Orb** → «Sfera Verde» (da item_names.asm); Razor Fang→«Affilodente», Lemonade→«Limonata», Heart Scale→«Squama Cuore», Mystic Water→«Acquamagica», Giga Drain→«Gigassorbim.» (tutti da file nomi già tradotti).
@@ -274,13 +378,13 @@ verificare/abbreviazioni forzate:
 - Trainer_5 di MtEmber cita i Monty Python («I'm feeling very depressed»): resa letterale, gag mantenuta a senso.
 
 ### Da maps batch maps_04 (24/12/2026) — Intro/Jaeru/Laurel/LongTunnel
-- **Sparky Badge / Charm Badge** — badge fan di Prism lasciate in inglese (come da convenzione maps_02); «This badge» nel testo descrittivo → «Questa Medaglia».
+- **Sparky Badge / Charm Badge** → «Medaglia Scintilla» / «Medaglia Fascino» (24/12/2026, vedi schema unico in maps_02); «This badge» nel testo descrittivo → «Questa Medaglia».
 - **Protectors** (lore Naljo, LaurelGate) → «Protettori»; «Naljo opens to the world» (poster Magnetotreno) con Magnet Train→«Magnetotreno».
 - **Name Rater** (insegna LaurelCity) → «esperto di nomi» — nome ufficiale Gen 2 IT da verificare, allineare quando si tradurrà `special NameRater`.
 - **Fossili** (LaurelLab): Claw/Root/Skull/Armor Fossil → «Fossile Artiglio/Radice/Cranio/Scudo» (ufficiali Gen 3/4); Fossil Case = «PortaFossili» (item_names).
-- **sticks/stickers** (LaurelStick): gioco di parole reso «rametti»/«fumetti»; l'item Stick = «Ramoscello» (item_names).
+- **sticks/stickers** (LaurelStick): gioco di parole reso «rametti»/«fumetti»; l'item Stick = «Gambo» (item_names, ufficiale); nei dialoghi «un mio gambo».
 - **joined the party** (#mon che si uniscono in Laurel Forest) → «si unisce alla squadra!».
-- **Curo Shards** → «Scaglie Curo» (item_names: Scaglia Curo); Light Ball → «Elettropalla»; Burnt Berry → «Baccarsa» (plurale colloquiale «Baccarse» nei dialoghi di Pikachu).
+- **Curo Shards** → «Scaglie Curo» (item_names: Scaglia Curo); Light Ball → «Elettropalla»; Burnt Berry → «Bacca Bruc.» (ufficiale GBC; plurale «Bacche Bruc.» nei dialoghi di Pikachu).
 - **Oceanview** (città fan citata a JaeruPokecenter) invariata.
 - «be a wimp» → «coniglio» (epiteto neutro rispetto al genere del giocatore).
 
@@ -298,16 +402,19 @@ verificare/abbreviazioni forzate:
 - Lance al figlio: «My child!» → «Figlio mio!» (maschile inevitabile, PowerPlantLobby).
 
 ### Da maps batch maps_02 (24/12/2026) — Castro/Clathrite/Dream/Eagulou/Ember/Espo/Faraway/Firelight/Goldenrod
-- **Badge fan di Prism** (Fist Badge di Koji, Star Badge di Silver) lasciate in
-  inglese come le altre Badge fan già presenti nei maps non tradotti (Haze/Hive/
-  Pyre/Sprout/Nature Badge); da decidere uno schema («Medaglia Pugno»?) e
-  uniformare tutte in un passaggio unico.
-- **Plain Badge** (Johto ufficiale) → «Medaglia Pianura» (nome HGSS; da
-  verificare per Gen 2).
-- **Whitney** lasciata invariata per la regola «personaggi invariati», ma
-  l'ufficiale italiano è **Chiara** (come Falkner=Valerio ecc.): decidere se i
-  Capipalestra Johto vanno localizzati, e in tal caso uniformare anche
-  trainers/.
+- **Badge fan di Prism** — DECISO (24/12/2026): tutte tradotte in stile ufficiale.
+  Fist→Pugno, Star→Stella, White→Bianca, Marine→Marina, Sprout→Germoglio,
+  Hail→Grandine, Pyre→Rogo, Muscle→Muscolo, Raucous→Fragore, Psi→Psico,
+  Midnight→Notte, Naljo→Naljo, Blaze→Fiamma, Sparky→Scintilla, Charm→Fascino,
+  Nature→Natura, Haze→Nebbia. Formula: «la Medaglia <Nome>».
+- **Plain Badge** (Johto ufficiale) → «Medaglia Piana» (ufficiale Gen 2;
+  DECISO 24/12/2026, la prima resa «Pianura» è stata corretta).
+- **Capipalestra Johto** — DECISO (24/12/2026): localizzati coi nomi ufficiali
+  italiani nelle stringhe (mai in label/costanti/file): Whitney→Chiara,
+  Bugsy→Raffaello, Falkner→Valerio, Morty→Angelo, Chuck→Furio, Pryce→Alfredo,
+  Clair→Sandra; Jasmine resta Jasmine. Aggiornati anche trainers/groups/
+  whitney.asm e bugsy.asm (gli altri non hanno stringhe nel repo). Kanto
+  invariati (Brock, Misty, Sabrina...).
 - **Battle Arcade** → «Arcade Lotta» (ufficiale Gen 4 Torre Lotta/Arcade Lotta).
 - **Magnet Pass** → «Magnetopass» (ufficiale Gen 2). Magnet Train→Magnetotreno.
 - **Game Corner** → «Sala Giochi» (ufficiale); Radio Tower → «Radiotorre»;
@@ -346,9 +453,9 @@ verificare/abbreviazioni forzate:
 - Distributore HaywardMartF6: menu `db` allineato a item_names (Acqua Fresca,
   Gassosa, Limonata); sfere → Sfera Rossa/Blu/Verde, uova → Uovo Rubino/
   Uovo Zaffiro/UovoSmeraldo (da item_names.asm).
-- **Mansion Key / Nature Badge / Pink Patroller / Rinji / Phillip Ilk /
-  Mr. Spandex → sig. Spandex** — nomi fan invariati (Badge come da decisione
-  maps_02); Cage Key non citato nei testi.
+- **Mansion Key / Pink Patroller / Rinji / Phillip Ilk /
+  Mr. Spandex → sig. Spandex** — nomi fan invariati; Nature Badge →
+  «Medaglia Natura» (24/12/2026); Cage Key non citato nei testi.
 - Unità di misura in HaywardEarthquakeLab (`db` in start_asm):
   kilometers→«chilometri», miles→«miglia» (<STRBF2>, 10 char max rispettato).
 - Citazioni Buddha dei SAGE/MEDIUM in HauntedForest: rese in italiano standard
@@ -366,10 +473,10 @@ verificare/abbreviazioni forzate:
 - **Protect Pads** → «Paracolpi» (ufficiale Gen 4; MtEmberWest, item solo
   citato nel testo, il give è commentato e la costante non esiste).
 - **Battle Girl** → «Lottatrice» (classe ufficiale; MtEmberWest).
-- **Chuck** lasciato invariato (ufficiale IT: Furio) — stessa scelta di Whitney.
+- **Chuck** → «Furio» (24/12/2026, coi Capipalestra Johto localizzati; MtEmberWest).
 - **Mystery Zone/League** → «Zona Misteriosa» / «Lega Misteriosa».
-- **Hail Badge, Pyre Badge, Muscle Badge** lasciate in inglese come le altre
-  Badge fan di Prism (vedi nota maps_02).
+- **Hail Badge, Pyre Badge, Muscle Badge** → Medaglia Grandine / Rogo / Muscolo
+  (24/12/2026, vedi schema unico in maps_02).
 - **Name Rater** (insegna OwsauriCity) → «Esperto di nomi»; ufficiale Gen 2 da
   verificare, allineare quando si tradurrà OwsauriNamerater.
 - **Stat Experience** → «Esp. Statistiche» (OwsauriStatEXP); menu statistiche
@@ -386,11 +493,11 @@ verificare/abbreviazioni forzate:
 - «BLA»/«<...>» placeholder di debug lasciati invariati (MtEmberSouth,
   MtEmberWest, MysteryZoneLeagueGold/Red).
 - **game coins** → «monete gioco» (OwsauriGameCorner), coerente col dubbio già
-  aperto su gettoni/monete; **Coin Case** ancora invariato.
+  aperto su gettoni/monete; **Coin Case** → «Portamonete» (24/12/2026).
 
 ### Da maps batch maps_08 (24/12/2026) — Prison/ProvincialPark/RijonLeague/Route34-65
 - **Roof Card** → «Carta Tetto», **Cage Key** → «Chiave Cella» (da item_names.asm).
-- **White Badge** (Joe, Route57Gym) lasciata in inglese come le altre Badge fan.
+- **White Badge** (Joe, Route57Gym) → «Medaglia Bianca» (24/12/2026).
 - **Hall of Fame** → «Sala d'Onore» (ufficiale).
 - **Equality River** invariato (coerente con signpost.asm); «Equality River Gym» → «Palestra di Equality River».
 - Landmark fan resi descrittivi: Cycling Peak→«Picco Ciclabile», Cycling Foothill→«Colle Ciclabile», Rijoh Bridge→«Ponte Rijoh», Origal Maze→«Labirinto Origal», Nugget Pass→«Passo Pepita», Hayward Docks→«Moli di Hayward», Dock Underpass→«Sottopasso moli», Gravel Canyon→«Canyon Gravel», Merson Pass→«Passo Merson», Mt. Boulder Range→«Catena del Boulder», Rainbow Tower→«Torre Arcobaleno» (sul cartello direzioni «TorreArcobaleno» per i 18 char), Southedge Bay→«Baia Southedge», Tan Boat Creek→«Rio Tan Boat», Jaeru Plains→«Piana di Jaeru», Powerline Road→«Via dei Tralicci», Yuva Mila Lake→«Lago Yuva Mila», Castro Field→«Campi Castro», Moraward Path→«Sentiero Moraward», Western Docks→«Moli Occidentali», Naljo Border→«Confine Naljo», Acania Docks→«Moli di Acania», Talrus Foothill→«Pendici Talrus».
@@ -425,12 +532,12 @@ verificare/abbreviazioni forzate:
 
 ### Da maps batch maps_11 (24/12/2026) — SilkTunnel/SilphCo/SilphWarehouse/Southerly/Spurge/Torenia/TimeCapsule
 - **Shop Ticket** → «Buono Spesa» (da item_names.asm, $BD); **Mine Pick** → «Piccone»; **X Special** → «Att. Spec. X».
-- **Midnight Badge, Naljo Badge, Blaze Badge** lasciate in inglese come le altre Badge fan (convenzione maps_02); «<PLAYER> ottiene la X Badge!» come formula.
+- **Midnight Badge, Naljo Badge, Blaze Badge** → Medaglia Notte / Naljo / Fiamma (24/12/2026); formula «<PLAYER> ottiene la Medaglia X!».
 - **Rijon League** → «Lega di Rijon» (coerente con «Lega Misteriosa» per Mystery League).
 - **Battle Building** (Southerly) → «Palazzo Lotta»; **Transport Hub** → «Snodo Trasporti»; **Pachisi Hall** → «Sala Pachisi» (Pachisi invariato, è il gioco).
 - **Battle Tree** (Alola, citato da Blue) → «Albero della Lotta» (ufficiale Gen 7).
 - **Stamina Challenge** invariata (fan, come maps_02); **Palmtree Resort** invariato (fan, non in landmarks).
-- **Coin Case** ancora invariato (dubbio aperto); «coins» della Sala Giochi → «monete» nei dialoghi.
+- **Coin Case** → «Portamonete» (24/12/2026); «coins» della Sala Giochi → «monete» nei dialoghi.
 - **Frigo** e **#mon Quartz** (ROM hack citate per gag, SpurgeMart) invariati.
 - **Silph Co.** → «Silph SpA» nei dialoghi (coerente col glossario); «Mr. Oak» → «sig. Oak».
 - Landmark usati da engine/landmarks.asm: Radura Espo, Bosco Espo, Monte Brace, Primisola, Caverne Seneca, Magnetotreno, Zona Misteriosa, Fiordoropoli.
@@ -444,12 +551,28 @@ verificare/abbreviazioni forzate:
 - **Southerly** (città fan) invariata; Magnet Train → «Magnetotreno» (coerente).
 
 ### Da trainers/class_names.asm (24/12/2026) — limite 12 char (buffer 13 col terminatore), niente accentate
-- Ufficiali Gen 2 usati: Bullo, Pupa, Scolaro, Ornitologo, Entomologo, Pescatore, Nuotatore/Nuotatrice, Marinaio, Bellezza, Scienziato, Signore, Sensitivo, Saggio, Medium, Fantallen., Chitarrista, Montanaro, Motociclista, Giocoliere, Cinturanera, Scassinatore, Mangiafuoco, Sciatrice, Maestra, Pic-Picnic, Gemelle, Agente, Snowboarder, Campione, Superquattro, Capopalestra (tutti i «Leader»), Rivale.
-- Abbreviati per il limite: **Camper → «Campeggiat.»** (Campeggiatore = 13), **Super Nerd → «Secchione»** (Supersecchione = 14), **Kimono Girl → «Rag. Kimono»** (Ragazza Kimono = 14), **Tower Head → «Asso Torre»** (ufficiale Gen 4).
-- **#maniaco** (stampa POKémaniaco), **#fan** invariato (stampa già POKéfan, = ufficiale Pokéfan).
+- Ufficiali Gen 2 usati (VERIFICATI il 24/12/2026 su Pokémon Central Wiki, pagine
+  delle singole classi): Bullo, Pupa, Scolaro, Pescatore, Nuotatore/Nuotatrice,
+  Marinaio, Bellezza, Scienziato, Sensitivo, Saggio, Medium, Fantallen., Chitarrista,
+  Giocoliere, Cinturanera, Scassinatore, Mangiafuoco, Sciatrice, Gemelle, Snowboarder,
+  Campione, Superquattro, Capopalestra (tutti i «Leader»), Rivale.
+- Correzioni della verifica 24/12/2026 (traduzione a memoria → ufficiale): Bird Keeper
+  Ornitologo→**Avicoltore**; Bug Catcher Entomologo→**Pigliamosche**; Gentleman
+  Signore→**Gentiluomo**; Teacher Maestra→**Insegnante**; Super Nerd
+  Secchione→**Cervellone**; Hiker Montanaro→**Avventuriero** (ufficiale Gen 2-5;
+  «Montanaro» è solo da Gen 6); Biker Motociclista→**Centauro**; Picnicker
+  Pic-Picnic→**Picnic Girl**; Camper Campeggiat.→**Campeggista** (ufficiale Gen 2-4,
+  entra nei 12; «Campeggiatore» è da ORAS); Officer Agente→**Poliziotto** (ufficiale
+  Gen 2; «Guardia» è il nome moderno); Kimono Girl Rag. Kimono→**Kimono Girl**
+  (l'italiano ufficiale è identico all'inglese, 11 char); #maniaco→**Mania**
+  (Pokémaniac in Gen 2 IT si chiamava proprio «Mania»; Pokéfanatico è da Gen 3);
+  Delinquent F/M Teppista→**Tipaccia**/**Tipaccio** (ufficiali pre-Gen 9; Teppista
+  è il Punk Guy di XY, classe diversa).
+- **Tower Head → «Asso Torre»**: classe fan di Prism, non ufficiale (il Tower Tycoon
+  ufficiale Gen 4 è «Boss Torre»); lasciato Asso Torre.
+- **#fan** invariato (stampa già POKéfan, = ufficiale Pokéfan).
 - **<PKMN> Trainer → «Allenatore»** (classi di Red/Blue/Gold/Kris/Brown/Cal; glifo <PKMN> tolto, il nome resta nei 12).
 - Lasciati invariati: **Rocket**, **Palette** (team di Prism), **Battle** (classe dell'Arcade PC: il nome completo stampato è «Battle Arcade PC», tradurre solo la classe peggiorava la resa — da rivedere con l'Arcade), **Cheerleader** (nessun ufficiale Gen 2; 11 char, entra).
-- **Delinquent → «Teppista»** (ufficiale Gen 6, epiceno per le varianti M/F).
 - trainers/trainer_names.asm non esiste: i nomi propri stanno in trainers/groups/*.asm (fuori scope; lì c'è anche «Grunt@» dei Rocket, da decidere se «Recluta» quando si tradurranno i gruppi).
 
 ### Da event batch (24/12/2026) — move_relearner, smelting, daycare, park_minigame

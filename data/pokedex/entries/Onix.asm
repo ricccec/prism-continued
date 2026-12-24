@@ -1,4 +1,4 @@
-	ctxt "Serperoccia" ; species name
+	ctxt "Serpesasso" ; species name
 	done
 	dw 88, 2100 ; height, weight
 

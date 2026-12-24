@@ -1,4 +1,4 @@
-	ctxt "Cappuccio" ; species name
+	ctxt "Cappelneve" ; species name
 	done
 	dw 7, 168 ; height, weight
 

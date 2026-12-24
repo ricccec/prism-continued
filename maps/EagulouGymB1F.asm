@@ -273,7 +273,8 @@ EagulouGymB1FLeader:
 
 .received_badge_text
 	ctxt "<PLAYER> ottiene"
-	line "la Star Badge!"
+	line "la Medaglia"
+	cont "Stella!"
 	done
 
 .after_badge_text

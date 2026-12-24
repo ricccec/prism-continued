@@ -1,6 +1,6 @@
 BugsyGroup:
 	; 1
-	db "Bugsy@"
+	db "Raffaello@"
 
 	db TRAINERTYPE_ITEM | TRAINERTYPE_MOVES
 

@@ -1,4 +1,4 @@
-	ctxt "Megaton" ; species name
+	ctxt "Megatone" ; species name
 	done
 	dw 14, 3000 ; height, weight
 

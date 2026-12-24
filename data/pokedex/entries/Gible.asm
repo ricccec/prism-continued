@@ -1,4 +1,4 @@
-	ctxt "Squalo" ; species name
+	ctxt "Squaloterra" ; species name
 	done
 	dw 7, 205 ; height, weight
 

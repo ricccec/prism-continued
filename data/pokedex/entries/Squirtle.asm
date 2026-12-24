@@ -1,4 +1,4 @@
-	ctxt "Tartaruga" ; species name
+	ctxt "Tartaghina" ; species name
 	done
 	dw 5, 90 ; height, weight
 

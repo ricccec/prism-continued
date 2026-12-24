@@ -1,4 +1,4 @@
-	ctxt "Cirripede" ; species name
+	ctxt "Lepade" ; species name
 	done
 	dw 15, 604 ; height, weight
 

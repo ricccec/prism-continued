@@ -1,4 +1,4 @@
-	ctxt "Gasveleno" ; species name
+	ctxt "Velenuvola" ; species name
 	done
 	dw 6, 10 ; height, weight
 

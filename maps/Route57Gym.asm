@@ -68,7 +68,8 @@ Route57GymLeader:
 
 .received_badge_text
 	ctxt "<PLAYER> riceve"
-	line "la White Badge."
+	line "la Medaglia"
+	cont "Bianca."
 	done
 
 .after_badge_text

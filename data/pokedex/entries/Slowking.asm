@@ -1,4 +1,4 @@
-	ctxt "Regale" ; species name
+	ctxt "Reale" ; species name
 	done
 	dw 20, 795 ; height, weight
 

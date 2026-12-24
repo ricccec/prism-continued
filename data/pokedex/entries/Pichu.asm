@@ -1,4 +1,4 @@
-	ctxt "Minitopo" ; species name
+	ctxt "Topino" ; species name
 	done
 	dw 3, 20 ; height, weight
 

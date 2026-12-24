@@ -1,4 +1,4 @@
-	ctxt "Scorpione" ; species name
+	ctxt "Scorpiaccio" ; species name
 	done
 	dw 13, 615 ; height, weight
 

@@ -47,9 +47,10 @@ Verifica in emulatore: PyBoy (python3.11 linuxbrew), vedi script nelle sessioni.
 ## Charset (fatto, commit 712426d)
 
 $d0=à $d1=è $d2=ì $d3=ò $d4=ù $d5=È $d6=' (8 bit) $dc=É $e0=<'> (legacy).
-Glifi in `gfx/font/font.png`. VWF (menu borsa/cartellini) NON ha ancora i
-glifi accentati: non usare accentate in nomi item/luoghi finché non si
-aggiorna `gfx/font/vwf_2.png` + `VWFPosList2` in `engine/vwf.asm`.
+Glifi in `gfx/font/font.png`. Dal 24/12/2026 anche il VWF ha i glifi
+accentati (à è ì ò ù È ' É in `gfx/font/vwf_2.png`, posizioni ricalcolate
+in `VWFPosList2` in `engine/vwf.asm`): le accentate sono ammesse anche nei
+nomi di strumenti/mosse/luoghi.
 
 ## Stato avanzamento
 
@@ -66,5 +67,5 @@ aggiorna `gfx/font/vwf_2.png` + `VWFPosList2` in `engine/vwf.asm`.
 - [x] maps/*.asm — 513 file
 - [x] trainers/class_names.asm (80 classi) + Grunt→Recluta
 - [x] event/*.asm (tutti)
-- [ ] VWF accentate (solo se si vogliono accenti nei nomi item/luoghi: gfx/font/vwf_2.png + VWFPosList2)
+- [x] VWF accentate (glifi in vwf_2.png, PosList2 ricalcolata; Agilità e Velocità X riaccentati)
 - [ ] QA giocando: rifinire «Dubbi aperti» del GLOSSARIO (nomi ufficiali da verificare su Pokémon Central), larghezze menu modificate da controllare a vista (fusione minerali, Scambia/Annulla link, menu lotta Squadra/Difesa, distributore F6)

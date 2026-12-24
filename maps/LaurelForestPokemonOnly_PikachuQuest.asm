@@ -140,7 +140,7 @@ LaurelForestPokemonOnlyPikachu:
 	cont "da mangiare?"
 
 	para "Ah, mangio solo"
-	line "Baccarse."
+	line "Bacche Bruc."
 	done
 
 .cant_wait_to_eat_text
@@ -175,7 +175,7 @@ LaurelForestPokemonOnlyPikachu:
 	para "Se non vuoi"
 	line "farti male, vedi"
 	para "di portarmi due"
-	line "Baccarse<...>"
+	line "Bacche Bruc.<...>"
 
 	para "<...>o guai a te!"
 	done
@@ -247,14 +247,14 @@ LaurelForestPokemonOnlyPikachu:
 
 .where_is_burnt_berry_text
 	ctxt "Dov'è la"
-	line "Baccarsa?"
+	line "Bacca Bruc.?"
 
 	para "Non la vedo."
 	done
 
 .delivered_burnt_berry_text
 	ctxt "Grazie per la"
-	line "Baccarsa!"
+	line "Bacca Bruc.!"
 
 	para "In cambio, ecco"
 	line "una Scaglia Curo."
@@ -307,7 +307,7 @@ LaurelForestPokemonOnlyPikachu:
 .dont_come_back_without_burnt_berries_text
 	ctxt "Ehi, non tornare"
 	line "senza le due"
-	cont "Baccarse!"
+	cont "Bacche Bruc.!"
 	done
 
 .angry_pikachu_cant_deliver_curo_shard_text

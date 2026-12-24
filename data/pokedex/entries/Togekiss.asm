@@ -1,4 +1,4 @@
-	ctxt "Giubilo" ; species name
+	ctxt "Festa" ; species name
 	done
 	dw 15, 380 ; height, weight
 

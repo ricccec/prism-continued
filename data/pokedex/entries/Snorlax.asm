@@ -1,4 +1,4 @@
-	ctxt "Dormiglione" ; species name
+	ctxt "Sonno" ; species name
 	done
 	dw 21, 4600 ; height, weight
 

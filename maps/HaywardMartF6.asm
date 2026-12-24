@@ -30,7 +30,7 @@ HaywardMartVendingMachine:
 	db 3
 	db "Acqua Fresca@"
 	db "Gassosa@"
-	db "Limonata@"
+	db "Lemonsucco@"
 
 .fresh_water
 	checkmoney 0, 200

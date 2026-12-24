@@ -1,4 +1,4 @@
-	ctxt "Fuocovivo" ; species name
+	ctxt "Carbonvivo" ; species name
 	done
 	dw 7, 214 ; height, weight
 

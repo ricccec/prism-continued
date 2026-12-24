@@ -1,4 +1,4 @@
-	ctxt "Ferropalla" ; species name
+	ctxt "Ferrosfera" ; species name
 	done
 	dw 6, 952 ; height, weight
 

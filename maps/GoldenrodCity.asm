@@ -17,7 +17,7 @@ GoldenrodCity_GoldToken:
 GoldenrodCity_GymSign:
 	ctxt "Palestra #mon"
 	next "Capopalestra:"
-	next "Whitney"
+	next "Chiara"
 	nl   ""
 	next "La ragazza"
 	next "incredibilmente"

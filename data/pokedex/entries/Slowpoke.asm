@@ -1,4 +1,4 @@
-	ctxt "Tontolone" ; species name
+	ctxt "Ronfone" ; species name
 	done
 	dw 12, 360 ; height, weight
 

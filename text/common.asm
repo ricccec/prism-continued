@@ -65,17 +65,17 @@ YouUsedYourLastItemText::
 PutFossilInCaseText_::
 	ctxt "<PLAYER> ha messo"
 	line "il Fossile nel"
-	cont "Fossil Case."
+	cont "PortaFossili."
 	done
 
 NoRoomForFossilText_::
-	ctxt "Ma il Fossil Case"
+	ctxt "Ma il PortaFossili"
 	line "è pieno<...>"
 	done
 
 NoFossilCaseText_::
 	ctxt "Ma <PLAYER> non ha"
-	line "il Fossil Case<...>"
+	line "il PortaFossili<...>"
 	done
 
 FruitBearingTreeText::
@@ -417,7 +417,7 @@ NoCoinsText::
 
 NoCoinCaseText::
 	ctxt "Non hai un"
-	line "Coin Case."
+	line "Portamonete."
 	prompt
 
 NPC_ConnectCableText::

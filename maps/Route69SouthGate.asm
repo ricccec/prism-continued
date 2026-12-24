@@ -100,7 +100,8 @@ Route69SouthGate_FirstTimeThrough:
 	line "sfogo."
 
 	para "Comunque, vedo che"
-	line "non hai una Mappa."
+	line "non hai una"
+	cont "Cartina."
 
 	para "<...>prendine una:"
 	line "non ho voglia di"
@@ -109,7 +110,7 @@ Route69SouthGate_FirstTimeThrough:
 	cont "oggi<...>"
 
 	para "<PLAYER> riceve"
-	line "una Mappa!"
+	line "una Cartina!"
 	done
 
 .after_map_text

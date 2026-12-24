@@ -1,4 +1,4 @@
-	ctxt "Testadura" ; species name
+	ctxt "Rocciotesta" ; species name
 	done
 	dw 6, 421 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Richiamo" ; species name
+	ctxt "Ipnosguardo" ; species name
 	done
 	dw 16, 306 ; height, weight
 

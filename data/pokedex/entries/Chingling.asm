@@ -1,4 +1,4 @@
-	ctxt "Campanello" ; species name
+	ctxt "Sonaglio" ; species name
 	done
 	dw 2, 6 ; height, weight
 

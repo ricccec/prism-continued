@@ -221,7 +221,7 @@ OwsauriGameCornerNPC2:
 
 OwsauriGameCornerNPC3:
 	ctxt "Se non hai ancora"
-	line "un Coin Case,"
+	line "un Portamonete,"
 	para "prendine uno a"
 	line "Spurge City, in"
 	cont "Naljo."

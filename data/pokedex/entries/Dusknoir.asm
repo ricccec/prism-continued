@@ -1,4 +1,4 @@
-	ctxt "Presa" ; species name
+	ctxt "Pinza" ; species name
 	done
 	dw 22, 1066 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Sentinella" ; species name
+	ctxt "Esplorante" ; species name
 	done
 	dw 8, 60 ; height, weight
 

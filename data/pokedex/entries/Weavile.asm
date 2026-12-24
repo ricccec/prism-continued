@@ -1,4 +1,4 @@
-	ctxt "Artigli" ; species name
+	ctxt "Lamartigli" ; species name
 	done
 	dw 11, 340 ; height, weight
 

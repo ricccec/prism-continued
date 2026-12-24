@@ -5,7 +5,7 @@ OwsauriMart_MapScriptHeader:
 	db 0
 
 OwsauriMartNPC1:
-	ctxt "Pugnofortuna fun-"
+	ctxt "Fortunpugno fun-"
 	line "ziona solo su un"
 	cont "#mon!"
 	done

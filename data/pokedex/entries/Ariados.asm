@@ -1,4 +1,4 @@
-	ctxt "Zampalunga" ; species name
+	ctxt "Lungazampa" ; species name
 	done
 	dw 11, 335 ; height, weight
 

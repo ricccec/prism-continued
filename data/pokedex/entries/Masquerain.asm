@@ -1,4 +1,4 @@
-	ctxt "Occhione" ; species name
+	ctxt "Occhi" ; species name
 	done
 	dw 8, 36 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Magnetismo" ; species name
+	ctxt "Magnetico" ; species name
 	done
 	dw 12, 1800 ; height, weight
 

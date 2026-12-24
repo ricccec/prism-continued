@@ -1,4 +1,4 @@
-	ctxt "Topofuoco" ; species name
+	ctxt "Fuocotopo" ; species name
 	done
 	dw 5, 79 ; height, weight
 

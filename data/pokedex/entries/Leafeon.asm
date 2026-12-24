@@ -1,4 +1,4 @@
-	ctxt "Verde" ; species name
+	ctxt "Rigoglioso" ; species name
 	done
 	dw 10, 255 ; height, weight
 

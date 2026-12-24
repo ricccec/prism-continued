@@ -1,4 +1,4 @@
-	ctxt "Caverna" ; species name
+	ctxt "Grotta" ; species name
 	done
 	dw 14, 560 ; height, weight
 

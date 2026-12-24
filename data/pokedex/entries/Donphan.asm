@@ -1,4 +1,4 @@
-	ctxt "Corazza" ; species name
+	ctxt "Armatura" ; species name
 	done
 	dw 11, 1200 ; height, weight
 

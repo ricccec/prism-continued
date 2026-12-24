@@ -1,4 +1,4 @@
-	ctxt "Palloncino" ; species name
+	ctxt "Pallone" ; species name
 	done
 	dw 10, 120 ; height, weight
 

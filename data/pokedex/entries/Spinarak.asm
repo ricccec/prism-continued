@@ -1,4 +1,4 @@
-	ctxt "Sputafilo" ; species name
+	ctxt "Tela" ; species name
 	done
 	dw 5, 85 ; height, weight
 

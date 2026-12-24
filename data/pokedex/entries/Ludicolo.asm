@@ -1,4 +1,4 @@
-	ctxt "Ottimista" ; species name
+	ctxt "Spensierato" ; species name
 	done
 	dw 15, 550 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Volto" ; species name
+	ctxt "Tuttomuso" ; species name
 	done
 	dw 15, 2565 ; height, weight
 

@@ -130,12 +130,13 @@ LaurelGymLeader:
 
 .got_badge_text
 	ctxt "<PLAYER> ottiene"
-	line "la Charm Badge!"
+	line "la Medaglia"
+	cont "Fascino!"
 	done
 
 .after_battle_text
 	ctxt "Chissà perché, la"
-	line "Charm Badge"
+	line "Medaglia Fascino"
 	para "permette ai tuoi"
 	line "#mon di usare"
 	para "Forza fuori dalla"

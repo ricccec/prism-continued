@@ -131,7 +131,7 @@ ToreniaGymLeader:
 
 .got_badge_text
 	ctxt "<PLAYER> ottiene"
-	line "la Midnight Badge!"
+	line "la Medaglia Notte!"
 	done
 
 .before_giving_TM_text

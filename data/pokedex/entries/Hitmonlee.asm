@@ -1,4 +1,4 @@
-	ctxt "Calciatore" ; species name
+	ctxt "Tiracalci" ; species name
 	done
 	dw 15, 498 ; height, weight
 

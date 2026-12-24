@@ -149,7 +149,7 @@ ENDC
 .SaveString    	db "Salva@"
 .OptionString  	db "Opzioni@"
 .ExitString    	db "Esci@"
-.MapString	    db "Mappa@"
+.MapString	    db "Cartina@"
 .DebugString    db "Debug@"
 .BagString      db "Sacca@"
 

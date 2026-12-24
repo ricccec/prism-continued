@@ -116,7 +116,7 @@ Route77Guard_BeforeIlk:
 	para "Puoi raggiungere"
 	line "ogni città o luogo"
 	para "segnato sulla"
-	line "Mappa con un"
+	line "Cartina con un"
 	cont "rombo nero."
 
 	para "Parla col Prof."

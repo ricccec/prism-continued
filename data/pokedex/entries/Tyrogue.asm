@@ -1,4 +1,4 @@
-	ctxt "Zuffa" ; species name
+	ctxt "Baruffa" ; species name
 	done
 	dw 7, 210 ; height, weight
 

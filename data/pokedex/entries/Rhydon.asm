@@ -1,4 +1,4 @@
-	ctxt "Trivella" ; species name
+	ctxt "Trapano" ; species name
 	done
 	dw 19, 1200 ; height, weight
 

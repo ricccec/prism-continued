@@ -139,14 +139,15 @@ JaeruGymLeader:
 
 .battle_won_text
 	ctxt "E va bene, la"
-	line "Sparky Badge è"
-	para "tua; ora fammi"
+	line "Medaglia Scintilla"
+	para "è tua; ora fammi"
 	line "tornare al lavoro."
 	done
 
 .get_badge_text
 	ctxt "<PLAYER> ottiene"
-	line "la Sparky Badge!"
+	line "la Medaglia"
+	cont "Scintilla!"
 	done
 
 .after_badge_text

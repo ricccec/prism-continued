@@ -1,4 +1,4 @@
-	ctxt "Fantoccio" ; species name
+	ctxt "Spavento" ; species name
 	done
 	dw 13, 774 ; height, weight
 

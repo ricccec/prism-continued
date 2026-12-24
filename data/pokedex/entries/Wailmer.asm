@@ -1,4 +1,4 @@
-	ctxt "Balenpalla" ; species name
+	ctxt "Balenottero" ; species name
 	done
 	dw 20, 1300 ; height, weight
 

@@ -1,4 +1,4 @@
-	ctxt "Grinta" ; species name
+	ctxt "Coraggio" ; species name
 	done
 	dw 10, 864 ; height, weight
 

@@ -9,7 +9,7 @@ AzaleaGymSign:
 	line "di Azalina"
 
 	para "Capopalestra:"
-	line "Bugsy"
+	line "Raffaello"
 	done
 
 AzaleaGym_Trainer_1:
@@ -80,7 +80,7 @@ AzaleaGym_Trainer_4:
 	ctxt "Aspetta!"
 
 	para "Non correre da"
-	line "Bugsy: prima"
+	line "Raffaello: prima"
 	cont "sfida noi!"
 	done
 
@@ -130,7 +130,7 @@ AzaleaGymBugsy:
 	jumptext .after_giving_TM_text
 
 .before_battle_text
-	ctxt "Sono Bugsy."
+	ctxt "Sono Raffaello."
 
 	para "Coi #mon"
 	line "Coleottero non"
@@ -197,8 +197,8 @@ AzaleaGymBugsy:
 AzaleaGymGuide:
 	ctxt "Ehi, sfidante!"
 
-	para "Bugsy sa tutto"
-	line "sui #mon"
+	para "Raffaello sa"
+	line "tutto sui #mon"
 	cont "Coleottero!"
 
 	para "Prova a batterli"

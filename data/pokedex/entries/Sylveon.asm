@@ -1,4 +1,4 @@
-	ctxt "Intreccio" ; species name
+	ctxt "Legame" ; species name
 	done
 	dw 10, 235 ; height, weight
 

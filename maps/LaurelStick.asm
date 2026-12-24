@@ -33,11 +33,11 @@ LaurelStickGrandma:
 	line "giovani d'oggi<...>"
 
 	para "Tieni, puoi avere"
-	line "un mio ramoscello."
+	line "un mio gambo."
 	prompt
 
 .after_giving_stick_text
-	ctxt "Un ramoscello può"
+	ctxt "Un gambo può"
 	line "servire, al posto"
 	cont "giusto."
 	done

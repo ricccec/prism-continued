@@ -1,4 +1,4 @@
-	ctxt "Mutaforma" ; species name
+	ctxt "Mutante" ; species name
 	done
 	dw 3, 40 ; height, weight
 

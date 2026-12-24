@@ -1,4 +1,4 @@
-	ctxt "Scudo" ; species name
+	ctxt "Schermo" ; species name
 	done
 	dw 13, 1495 ; height, weight
 

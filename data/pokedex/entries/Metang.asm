@@ -1,4 +1,4 @@
-	ctxt "Artiglio" ; species name
+	ctxt "Ferrunghia" ; species name
 	done
 	dw 12, 2025 ; height, weight
 

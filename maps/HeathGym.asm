@@ -183,12 +183,13 @@ HeathGymLeader:
 
 .got_badge_text
 	ctxt "<PLAYER> ottiene"
-	line "la Nature Badge."
+	line "la Medaglia"
+	cont "Natura."
 	done
 
 .after_badge_text
-	ctxt "Con la Nature"
-	line "Badge la natura"
+	ctxt "Con la Medaglia"
+	line "Natura, la natura"
 	cont "ti apprezzerà"
 	cont "fino al livello"
 	cont "40."

@@ -173,7 +173,7 @@ AcquaTutorialLarvitarInCave:
 
 .gave_soft_sand_text
 	ctxt "Il Larvitar ti dà"
-	line "Sabbia Fine!"
+	line "Sabbia Soff.!"
 	done
 
 .no_room_text

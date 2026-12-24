@@ -1,4 +1,4 @@
-	ctxt "Zampaferro" ; species name
+	ctxt "Ferrarto" ; species name
 	done
 	dw 16, 5500 ; height, weight
 

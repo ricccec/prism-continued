@@ -30,7 +30,7 @@ SaffronCopycat:
 	ctxt "Ciao!"
 
 	para "Mi chiamano"
-	line "Copycat."
+	line "Imitatrice."
 
 	para "Ormai non imito"
 	line "più tanta gente,"

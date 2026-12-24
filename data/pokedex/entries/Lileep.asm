@@ -1,4 +1,4 @@
-	ctxt "Gigliomare" ; species name
+	ctxt "Fiordimare" ; species name
 	done
 	dw 10, 238 ; height, weight
 

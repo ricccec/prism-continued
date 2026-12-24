@@ -1,4 +1,4 @@
-	ctxt "Strillo" ; species name
+	ctxt "Strido" ; species name
 	done
 	dw 7, 10 ; height, weight
 

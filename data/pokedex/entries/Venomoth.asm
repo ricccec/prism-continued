@@ -1,4 +1,4 @@
-	ctxt "Falena" ; species name
+	ctxt "Velentarma" ; species name
 	done
 	dw 15, 125 ; height, weight
 

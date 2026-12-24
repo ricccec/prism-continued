@@ -1,4 +1,4 @@
-	ctxt "Scarica" ; species name
+	ctxt "Scossa" ; species name
 	done
 	dw 15, 402 ; height, weight
 

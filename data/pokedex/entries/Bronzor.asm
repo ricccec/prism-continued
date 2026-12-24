@@ -1,4 +1,4 @@
-	ctxt "Ferropalla" ; species name
+	ctxt "Bronzo" ; species name
 	done
 	dw 5, 605 ; height, weight
 

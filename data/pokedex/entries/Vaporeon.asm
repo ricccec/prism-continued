@@ -1,4 +1,4 @@
-	ctxt "Bollagetto" ; species name
+	ctxt "Bollajet" ; species name
 	done
 	dw 10, 290 ; height, weight
 

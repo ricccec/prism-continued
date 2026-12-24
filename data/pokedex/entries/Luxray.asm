@@ -1,4 +1,4 @@
-	ctxt "Occhivivi" ; species name
+	ctxt "Occhiluce" ; species name
 	done
 	dw 14, 420 ; height, weight
 

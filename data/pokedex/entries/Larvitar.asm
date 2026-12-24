@@ -1,4 +1,4 @@
-	ctxt "Pelledura" ; species name
+	ctxt "Peldisasso" ; species name
 	done
 	dw 6, 720 ; height, weight
 

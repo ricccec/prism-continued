@@ -188,7 +188,7 @@ AcaniaGymLeader:
 	line "chiama questa"
 	cont "Medaglia?"
 
-	para "Foschia?"
+	para "Nebbia?"
 
 	para "Chi ha scelto un"
 	line "nome così"
@@ -201,7 +201,7 @@ AcaniaGymLeader:
 
 .got_badge_text
 	ctxt "<PLAYER> riceve la"
-	line "Medaglia Foschia."
+	line "Medaglia Nebbia."
 	done
 
 .giving_TM_text

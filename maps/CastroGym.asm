@@ -64,12 +64,12 @@ CastroGymLeader:
 
 	para "Tieni!"
 
-	para "La Fist Badge!"
+	para "La Medaglia Pugno!"
 	done
 
 .got_badge_text
 	ctxt "<PLAYER> ottiene"
-	line "la Fist Badge."
+	line "la Medaglia Pugno."
 	done
 
 .give_TM_text

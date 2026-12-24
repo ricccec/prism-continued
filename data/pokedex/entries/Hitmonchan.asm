@@ -1,4 +1,4 @@
-	ctxt "Pugile" ; species name
+	ctxt "Tirapugni" ; species name
 	done
 	dw 14, 502 ; height, weight
 

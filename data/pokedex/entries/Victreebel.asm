@@ -1,4 +1,4 @@
-	ctxt "Carnivoro" ; species name
+	ctxt "Moschivoro" ; species name
 	done
 	dw 17, 155 ; height, weight
 

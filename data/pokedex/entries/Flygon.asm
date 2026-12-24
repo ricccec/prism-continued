@@ -1,4 +1,4 @@
-	ctxt "Mistico" ; species name
+	ctxt "Magico" ; species name
 	done
 	dw 20, 820 ; height, weight
 

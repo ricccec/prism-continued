@@ -1,4 +1,4 @@
-	ctxt "Lampo" ; species name
+	ctxt "Baleno" ; species name
 	done
 	dw 5, 95 ; height, weight
 

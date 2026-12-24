@@ -1,4 +1,4 @@
-	ctxt "Spintone" ; species name
+	ctxt "Sberletese" ; species name
 	done
 	dw 23, 2538 ; height, weight
 

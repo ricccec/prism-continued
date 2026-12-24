@@ -1,4 +1,4 @@
-	ctxt "Palla" ; species name
+	ctxt "Pallone" ; species name
 	done
 	dw 5, 55 ; height, weight
 

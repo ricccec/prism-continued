@@ -1,4 +1,4 @@
-	ctxt "Balenone" ; species name
+	ctxt "Megabalena" ; species name
 	done
 	dw 145, 3980 ; height, weight
 

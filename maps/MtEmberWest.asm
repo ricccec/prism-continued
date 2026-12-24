@@ -119,7 +119,7 @@ MtEmberWest_Script_Juggler:
 
 	para "Allora ti resta"
 	line "una sfidante: io,"
-	cont "allieva di Chuck!"
+	cont "allieva di Furio!"
 
 	para "Si comincia?"
 	done

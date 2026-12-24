@@ -1,4 +1,4 @@
-	ctxt "Erba" ; species name
+	ctxt "Erbe" ; species name
 	done
 	dw 18, 1005 ; height, weight
 

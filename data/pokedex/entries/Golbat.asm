@@ -1,4 +1,4 @@
-	ctxt "Pipistrel." ; species name
+	ctxt "Pipistrello" ; species name
 	done
 	dw 16, 550 ; height, weight
 

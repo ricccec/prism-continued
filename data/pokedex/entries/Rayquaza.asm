@@ -1,4 +1,4 @@
-	ctxt "Cielo" ; species name
+	ctxt "Stratosfera" ; species name
 	done
 	dw 70, 2065 ; height, weight
 

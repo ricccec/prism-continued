@@ -1,4 +1,4 @@
-	ctxt "Campanella" ; species name
+	ctxt "Vencampana" ; species name
 	done
 	dw 6, 10 ; height, weight
 

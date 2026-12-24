@@ -1,4 +1,4 @@
-	ctxt "Superforza" ; species name
+	ctxt "Megaforza" ; species name
 	done
 	dw 16, 1300 ; height, weight
 

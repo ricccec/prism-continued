@@ -149,7 +149,7 @@ SpurgeGymB2FLeader:
 
 .received_badge_text
 	ctxt "<PLAYER> ottiene"
-	line "la Naljo Badge!"
+	line "la Medaglia Naljo!"
 	done
 
 .before_giving_TM_text

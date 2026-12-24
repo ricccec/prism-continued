@@ -151,7 +151,8 @@ MoragaGymLeader:
 
 .received_badge_text
 	ctxt "<PLAYER> riceve"
-	line "la Sprout Badge."
+	line "la Medaglia"
+	cont "Germoglio."
 	done
 
 .before_TM_text

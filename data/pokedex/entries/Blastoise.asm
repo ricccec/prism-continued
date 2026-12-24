@@ -1,4 +1,4 @@
-	ctxt "Crostaceo" ; species name
+	ctxt "Carapace" ; species name
 	done
 	dw 16, 855 ; height, weight
 

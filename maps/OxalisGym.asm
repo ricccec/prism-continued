@@ -155,11 +155,11 @@ OxalisGymLeader:
 
 .got_badge_text
 	ctxt "<PLAYER> riceve"
-	line "la Pyre Badge!"
+	line "la Medaglia Rogo!"
 	done
 
 .before_giving_TM_text
-	ctxt "La Pyre Badge"
+	ctxt "La Medaglia Rogo"
 	line "aumenta la"
 	cont "potenza d'attacco."
 

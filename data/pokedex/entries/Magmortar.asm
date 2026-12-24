@@ -1,4 +1,4 @@
-	ctxt "Esplosione" ; species name
+	ctxt "Esplosivo" ; species name
 	done
 	dw 16, 680 ; height, weight
 

@@ -269,7 +269,7 @@ Route81BridgeBuilder:
 	line "Mi torna."
 
 	para "Mi servono 20"
-	line "Pezzomattone per"
+	line "Mattoncini per"
 	para "puntellare il"
 	line "molo da sotto:"
 	cont "sennò si rompe."

@@ -1,4 +1,4 @@
-	ctxt "Acqualepre" ; species name
+	ctxt "Acquniglio" ; species name
 	done
 	dw 8, 285 ; height, weight
 

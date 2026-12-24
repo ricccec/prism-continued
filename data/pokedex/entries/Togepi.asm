@@ -1,4 +1,4 @@
-	ctxt "Pallaspina" ; species name
+	ctxt "Pallapunte" ; species name
 	done
 	dw 3, 15 ; height, weight
 

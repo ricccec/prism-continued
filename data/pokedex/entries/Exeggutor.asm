@@ -1,4 +1,4 @@
-	ctxt "Cocco" ; species name
+	ctxt "Nocecocco" ; species name
 	done
 	dw 20, 1200 ; height, weight
 

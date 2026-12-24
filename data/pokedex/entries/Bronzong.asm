@@ -1,4 +1,4 @@
-	ctxt "Bronzo" ; species name
+	ctxt "Squibronzo" ; species name
 	done
 	dw 13, 1870 ; height, weight
 

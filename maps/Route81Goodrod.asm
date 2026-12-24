@@ -30,15 +30,15 @@ Route81GoodrodNPC:
 
 	para "Comunque, ho un"
 	line "buon amo per te:"
-	cont "il Buon Amo."
+	cont "l'Amo Buono."
 
 	para "Buona pesca!"
 	done
 
 .already_gave_rod_text
-	ctxt "Il Buon Amo è"
-	line "molto meglio del"
-	cont "Vecchio Amo."
+	ctxt "L'Amo Buono è"
+	line "molto meglio"
+	cont "dell'Amo Vecchio."
 
 	para "Aggancia qualche"
 	line "#mon bello"

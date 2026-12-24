@@ -1,4 +1,4 @@
-	ctxt "Magico" ; species name
+	ctxt "Stregone" ; species name
 	done
 	dw 9, 44 ; height, weight
 

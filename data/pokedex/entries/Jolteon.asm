@@ -1,4 +1,4 @@
-	ctxt "Lampo" ; species name
+	ctxt "Luminoso" ; species name
 	done
 	dw 8, 245 ; height, weight
 

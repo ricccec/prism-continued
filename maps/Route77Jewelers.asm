@@ -109,9 +109,9 @@ Route77JewelersSootSackDude:
 	ctxt "Buffo."
 
 	para "Fare anelli senza"
-	line "una Sacca Cenere."
+	line "un Sacco Cenere."
 
-	para "Beh, ne ho una di"
+	para "Beh, ne ho uno di"
 	line "scorta: prendila"
 	cont "pure."
 	sdone

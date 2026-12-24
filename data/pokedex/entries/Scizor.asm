@@ -1,4 +1,4 @@
-	ctxt "Forbice" ; species name
+	ctxt "Chela" ; species name
 	done
 	dw 18, 1180 ; height, weight
 

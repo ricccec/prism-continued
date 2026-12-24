@@ -1,4 +1,4 @@
-	ctxt "Alichiare" ; species name
+	ctxt "Alachiara" ; species name
 	done
 	dw 12, 380 ; height, weight
 

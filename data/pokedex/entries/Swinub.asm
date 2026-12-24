@@ -1,4 +1,4 @@
-	ctxt "Maialino" ; species name
+	ctxt "Maiale" ; species name
 	done
 	dw 4, 65 ; height, weight
 

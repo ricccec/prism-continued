@@ -1,4 +1,4 @@
-	ctxt "Bacinomare" ; species name
+	ctxt "Oceano" ; species name
 	done
 	dw 45, 3520 ; height, weight
 
