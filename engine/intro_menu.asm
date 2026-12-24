@@ -650,21 +650,21 @@ IntroductionSpeech:
 	jp PrintText
 
 .greetings
-	ctxt "Greetings!"
+	ctxt "Salve!"
 
-	para "Welcome to the"
-	line "world of #mon."
+	para "Benvenuto nel"
+	line "mondo dei #mon."
 
-	para "I'm<...> well, that"
-	line "doesn't matter."
+	para "Io sono<...> beh,"
+	line "non importa."
 
-	para "Anyway<...>"
+	para "Comunque<...>"
 	prompt
 
 .inhabited_by_pokemon
-	ctxt "This world is in-"
-	line "habited by crea-"
-	para "tures that we call"
+	ctxt "Questo mondo è"
+	line "abitato da crea-"
+	para "ture che chiamiamo"
 	line "#mon."
 	done
 	start_asm
@@ -678,88 +678,86 @@ IntroductionSpeech:
 	prompt
 
 .brief_history
-	ctxt "People and #mon"
-	line "live and support"
-	cont "each other."
+	ctxt "Umani e #mon"
+	line "vivono aiutandosi"
+	cont "a vicenda."
 
-	para "Some people play"
-	line "with #mon, some"
-	cont "people study them."
+	para "C'è chi gioca"
+	line "con i #mon, chi"
+	cont "invece li studia."
 
-	para "Others even battle"
-	line "their #mon and"
-	para "strive to be"
-	line "champions."
+	para "Altri ancora li"
+	line "allenano e punta-"
+	para "no a diventare"
+	line "campioni."
 	prompt
 
 .red
-	ctxt "This is Red."
+	ctxt "Questo è Red."
 
-	para "Hailing from"
-	line "Pallet Town in the"
-	para "Kanto region, he"
-	line "successfully"
-	para "became the region's"
-	line "#mon Champ<...>"
+	para "Partito da"
+	line "Biancavilla, nella"
+	para "regione di Kanto,"
+	line "è riuscito a"
+	para "diventarne il"
+	line "Campione #mon<...>"
 
-	para "<...>while also taking"
-	line "down the corrupt"
+	para "<...>sconfiggendo an-"
+	line "che il corrotto"
 	cont "Team Rocket."
 	prompt
 
 .gold
-	ctxt "Meet Gold."
+	ctxt "Ecco Gold."
 
-	para "Also a young"
-	line "Trainer, he left"
-	para "home from New Bark"
-	line "in Johto, and"
-	para "worked his way to"
-	line "to the top<...>"
+	para "Anche lui, giovane"
+	line "Allenatore, parte"
+	para "da Borgo Foglia-"
+	line "nova, nello Johto,"
+	para "e si fa strada"
+	line "fino in cima<...>"
 
-	para "<...>challenging many"
-	line "tough and"
-	para "troublesome foes"
-	line "along the way."
+	para "<...>affrontando ri-"
+	line "vali tenaci e"
+	cont "pericolosi."
 	prompt
 
 .introduce_self
-	ctxt "<...>but you!"
+	ctxt "<...>ma tu!"
 
-	para "You, too, are"
-	line "destined for"
-	cont "greatness!"
+	para "Anche tu sei"
+	line "destinato alla"
+	cont "grandezza!"
 
-	para "Why not tell me a"
-	line "little about"
-	cont "yourself?"
+	para "Perché non mi"
+	line "parli un po' di"
+	cont "te?"
 	prompt
 
 .name
-	ctxt "Finally, could you"
-	line "please tell me"
-	cont "your name?"
+	ctxt "Per finire, mi"
+	line "diresti il tuo"
+	cont "nome?"
 	prompt
 
 .ending
-	ctxt "<PLAYER>, are you"
-	line "ready?"
+	ctxt "<PLAYER>, ci sei?"
 
-	para "Your very own"
-	line "#mon story is"
-	cont "about to unfold."
+	para "La tua storia"
+	line "#mon sta per"
+	cont "cominciare."
 
-	para "You'll face fun"
-	line "times and tough"
-	cont "challenges."
+	para "Vivrai momenti"
+	line "felici e sfide"
+	cont "difficili."
 
-	para "A world of dreams"
-	line "and adventures"
-	para "with #mon"
-	line "awaits! Let's go!"
+	para "Un mondo di sogni"
+	line "e avventure coi"
+	para "#mon ti aspetta!"
+	line "Andiamo!"
 
-	para "I'm sure I'll see"
-	line "you later!"
+	para "Sono certo che ci"
+	line "rivedremo presto!"
 	done
 
 FadeOutIntroPic:

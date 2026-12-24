@@ -52,9 +52,9 @@ MainMenu:
 	dw .Strings
 
 .Strings
-	db "Continue@"
-	db "New Game@"
-	db "Options@"
+	db "Continua@"
+	db "Nuova partita@"
+	db "Opzioni@"
 	db "Debug options@"
 
 .DoMenuChoice
