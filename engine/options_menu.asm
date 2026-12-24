@@ -221,47 +221,47 @@ OptionsMenu_TurnPageOption:
 	option 0,             wOptionsCurPage, 1, 1 << 15 | OptionsMenu_PrintPageNumber, RedrawOptions
 
 OptionsMenu_TextSpeedStrings:
-	db "Inst@"
-	db "Fast@"
-	db "Mid @"
-	db "Slow@"
+	db "Ist.@"
+	db "Vel.@"
+	db "Med.@"
+	db "Len.@"
 
 OptionsMenu_OnOffStrings:
-	db "On @"
-	db "Off@"
+	db "Sì @"
+	db "No @"
 
 OptionsMenu_ShiftSetStrings:
-	db "Shift@"
-	db "Set  @"
+	db "Camb.@"
+	db "Fisso@"
 
 OptionsMenu_SoundModeStrings:
 	db "Mono  @"
 	db "Stereo@"
 
 OptionsMenu_TurningSpeedStrings:
-	db "Slow@"
-	db "Fast@"
+	db "Len.@"
+	db "Vel.@"
 
 OptionsMenu_PrinterBrightnessStrings:
-	db "Lightest@"
-	db "Lighter @"
-	db "Normal  @"
-	db "Darker  @"
-	db "Darkest @"
+	db "Chiariss@"
+	db "Chiara  @"
+	db "Normale @"
+	db "Scura   @"
+	db "Scuriss.@"
 
 OptionsMenu_HoldToMashStrings:
-	db "None  @"
+	db "No    @"
 	db "Start @"
 	db "A+B   @"
-	db "A or B@"
+	db "A o B @"
 
 OptionsMenu_PreferredUnitsStrings:
-	db "Metric  @"
+	db "Metrico @"
 	db "Imperial@"
 
 OptionsMenu_TimeFormatStrings:
-	db "24-hour@"
-	db "12-hour@"
+	db "24 ore @"
+	db "12 ore @"
 
 OptionsMenu_PrintTextBoxFrameNumber:
 	call OptionsMenu_GetOptionStatusTilemapAddr
@@ -378,11 +378,11 @@ _RedrawOptions:
 	done
 
 .PageString:
-	db "Page"
+	db "Pag."
 	nl "@"
 
 .DoneString:
-	db "Done@"
+	db "Fine@"
 
 GetOptionPageBaseData:
 	ld a, [wOptionsCurPage]
@@ -406,27 +406,27 @@ GetOptionPageBaseData:
 	dbw 3, .OptionsPage2
 
 .OptionsPage1:
-	ctxt "Text Speed"
+	ctxt "Velocità testo"
 	done
-	ctxt "Battle Animations"
+	ctxt "Animazioni lotta"
 	done
-	ctxt "Battle Style"
+	ctxt "Stile lotta"
 	done
-	ctxt "Sound"
+	ctxt "Audio"
 	done
-	ctxt "Turning Speed"
+	ctxt "Velocità svolta"
 	done
-	ctxt "Text Frame"
+	ctxt "Cornice testo"
 	done
 
 .OptionsPage2:
-	ctxt "Printer Setting"
+	ctxt "Stampante"
 	done
-	ctxt "Hold To Mash"
+	ctxt "Tieni premuto"
 	done
-	ctxt "Preferred Units"
+	ctxt "Unità di misura"
 	done
-	ctxt "Time Format"
+	ctxt "Formato ora"
 	done
 
 OptionsControl:

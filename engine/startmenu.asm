@@ -144,14 +144,14 @@ ENDC
 
 .PokedexString 	db "#dex@"
 .PartyString   	db "#mon@"
-.PackString    	db "Pack@"
+.PackString    	db "Borsa@"
 .StatusString  	db "<PLAYER>@"
-.SaveString    	db "Save@"
-.OptionString  	db "Options@"
-.ExitString    	db "Exit@"
-.MapString	    db "Map@"
+.SaveString    	db "Salva@"
+.OptionString  	db "Opzioni@"
+.ExitString    	db "Esci@"
+.MapString	    db "Mappa@"
 .DebugString    db "Debug@"
-.BagString      db "Bag@"
+.BagString      db "Sacca@"
 
 
 .OpenMenu
@@ -337,7 +337,7 @@ ENDC
 	rst CopyBytes
 	ret
 .RemainingString
-	db "remaining"
+	db "rimanente"
 .RemainingStringEnd
 
 StartMenu_Exit:
@@ -441,8 +441,8 @@ StartMenu_TreasureBag:
 	jumptext .NoItemsText
 
 .NoItemsText:
-	ctxt "The Treasure Bag"
-	line "is empty."
+	ctxt "La Sacca dei te-"
+	line "sori è vuota."
 	done
 
 StartMenu_Pokemon:
@@ -917,9 +917,9 @@ GiveTakeItemMenuData:
 .MenuData2
 	db %10000000 ; x padding
 	db 3 ; # items
-	db "Give@"
-	db "Take@"
-	db "Swap@"
+	db "Dai@"
+	db "Prendi@"
+	db "Sposta@"
 
 SwapTossItemMenuData:
 	db %01010000
@@ -931,8 +931,8 @@ SwapTossItemMenuData:
 .MenuData2
 	db %10000000 ; x padding
 	db 2 ; # items
-	db "Swap@"
-	db "Toss@"
+	db "Sposta@"
+	db "Getta@"
 
 _MapMysteryZoneText:
 	text_jump MapMysteryZoneText
@@ -1388,7 +1388,7 @@ MoveScreenLoop:
 	jp ClearTileMap
 
 .string_where
-	text "Where?"
+	text "Dove?"
 	done
 
 MoveScreenAttributes:
@@ -1555,16 +1555,16 @@ PlaceMoveData:
 	db "┌───────┐@"
 
 .move_data_type_string
-	db "│Type/  └@"
+	db "│Tipo/  └@"
 
 .move_data_pow_string
-	db "Pow/@"
+	db "Pot/@"
 
 .move_data_no_number_string
 	db "---@"
 
 .move_data_acc_string
-	db "Acc/@"
+	db "Pre/@"
 
 Function132d3:
 	call Function132da

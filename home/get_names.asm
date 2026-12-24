@@ -109,7 +109,7 @@ GetName_NoneName:
 	jp CopyName2
 
 NoneString:
-	db "NONE@"
+	db "---@"
 
 NamesPointers::
 	dba PokemonNames
