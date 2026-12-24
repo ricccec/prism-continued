@@ -8,12 +8,12 @@ BotanMagnetTrainEmployee:
 	farjump MagnetTrainScript
 
 BotanMagnetTrainNPC:
-	ctxt "A cave used to"
-	line "stand here, but"
-	para "they demolished"
-	line "it to make way"
-	para "for this very"
-	line "train station."
+	ctxt "Qui una volta"
+	line "c'era una grotta,"
+	para "ma l'hanno demoli-"
+	line "ta per far posto"
+	para "proprio a questa"
+	line "stazione."
 	done
 
 BotanMagnetTrain_MapEventHeader:: db 0, 0

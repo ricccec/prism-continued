@@ -40,8 +40,8 @@ CalendarTimeSetMain::
 	ret
 
 .intro_text
-	ctxt "Please set the"
-	line "year and date."
+	ctxt "Imposta anno"
+	line "e data."
 	sdone
 
 CalendarTimeSet_JumpTable:
@@ -72,9 +72,9 @@ CalendarTimeSet_InitGraphics:
 	jp DelayFrames
 
 .time_machine_intro_text
-	ctxt "Please select the"
-	line "destination year"
-	cont "and date."
+	ctxt "Scegli anno e"
+	line "data di"
+	cont "destinazione."
 	sdone
 
 .InitGraphics:
@@ -231,8 +231,9 @@ SelectingMonthYear_JoypadAction:
 	ret
 
 .cancel_text
-	ctxt "Cancel the Time"
-	line "Machine?"
+	ctxt "Annullare la"
+	line "Macchina del"
+	cont "Tempo?"
 	done
 
 CalendarTimeSet_SelectingDay:
@@ -259,8 +260,8 @@ CalendarTimeSet_SelectingDay:
 	ret
 
 .String:
-	ctxt "A: Confirm"
-	next "B: Back"
+	ctxt "A: Conferma"
+	next "B: Indietro"
 	done
 
 SelectingDay_JoypadAction:
@@ -468,7 +469,7 @@ DrawMonth:
 	db $24, $90, $ee, $00
 
 .String:
-	ctxt "A: Confirm"
+	ctxt "A: Conferma"
 	done
 
 CopyMonthName:
@@ -503,18 +504,18 @@ CopyMonthName:
 	ret
 
 MonthLengthAndNameData:
-	db 31, " January "
-	db 00, " February"
-	db 31, "  March  "
-	db 30, "  April  "
-	db 31, "   May   "
-	db 30, "  June   "
-	db 31, "  July   "
-	db 31, "  August "
-	db 30, "September"
-	db 31, " October "
-	db 30, " November"
-	db 31, " December"
+	db 31, " Gennaio "
+	db 00, " Febbraio"
+	db 31, "  Marzo  "
+	db 30, "  Aprile "
+	db 31, "  Maggio "
+	db 30, "  Giugno "
+	db 31, "  Luglio "
+	db 31, "  Agosto "
+	db 30, "Settembre"
+	db 31, " Ottobre "
+	db 30, " Novembre"
+	db 31, " Dicembre"
 	db 0 ;for CopyMonthName
 
 CalendarNumbersGFX: INCBIN "gfx/datetime/calendar_numbers.1bpp"
@@ -610,18 +611,18 @@ CalendarTimeSet_SelectingTime:
 	ret
 
 .set_time_text
-	ctxt "Please set the"
-	line "time."
+	ctxt "Imposta"
+	line "l'ora."
 	prompt
 
 .set_time_machine_text
-	ctxt "Please set the"
-	line "destination time."
+	ctxt "Imposta l'ora di"
+	line "destinazione."
 	prompt
 
 .information_string
-	ctxt "Please set time."
-	line "(SEL toggles 24hr)"
+	ctxt "Imposta l'ora."
+	line "(SEL: formato 24h)"
 	done
 
 PrintBufferTime:
@@ -930,13 +931,13 @@ AskDateTimeOkayText:
 
 .confirm_text
 	ctxt ""
-	para "Is that correct?"
+	para "Confermi?"
 	done
 
 .travel_to_date_text
 	ctxt ""
-	para "Travel to this"
-	line "date?"
+	para "Viaggiare a questa"
+	line "data?"
 	done
 
 CheckIfTimeMachine:

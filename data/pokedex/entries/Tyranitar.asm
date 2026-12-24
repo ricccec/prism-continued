@@ -1,15 +1,15 @@
-	ctxt "Armor" ; species name
+	ctxt "Corazza" ; species name
 	done
 	dw 20, 2020 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "In just one of its"
-	next "mighty hands, it"
-	next "has the power to"
+	ctxt "In una sola delle"
+	next "sue possenti mani"
+	next "ha la forza di far"
 	done
 .page2
-	ctxt "make the ground"
-	next "shake and moun-"
-	next "tains crumble."
+	ctxt "tremare la terra e"
+	next "sgretolare le"
+	next "montagne."
 	done

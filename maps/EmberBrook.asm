@@ -5,204 +5,200 @@ EmberBrook_MapScriptHeader:
 	db 0
 
 EmberBrookDirectionsSignEast:
-	ctxt "<LEFT> Route 67"
-	next "<RIGHT> Sevii Islands"
-	next "  via Mt. Ember"
+	ctxt "<LEFT> Percorso 67"
+	next "<RIGHT> Isole Sevii"
+	next "  via M. Braciere"
 	done
 
 EmberBrookDirectionsSignWest:
-	ctxt "<UP> Mt. Ember"
-	next "<LEFT> Rijon Border"
-	next "  (Route 67)"
+	ctxt "<UP> Monte Braciere"
+	next "<LEFT> Confine Rijon"
+	next "  (Percorso 67)"
 	done
 
 EmberBrook_Trainer_1:
 	trainer EVENT_EMBER_BROOK_TRAINER_1, SWIMMERF, 12, .before_battle_text, .battle_won_text
 
-	ctxt "East to us is"
-	line "Mt. Ember."
+	ctxt "A est c'è il"
+	line "Monte Braciere."
 
-	para "It's an active"
-	line "volcano that will"
-	para "spew these big"
-	line "rocks out into the"
-	cont "ocean."
+	para "È un vulcano"
+	line "attivo che sputa"
+	para "questi rocconi"
+	line "nell'oceano."
 
-	para "They are great"
-	line "training for"
-	para "swimming, but not"
-	line "for the novice."
+	para "Ottimi per"
+	line "allenarsi a"
+	para "nuotare, ma non"
+	line "per i novellini."
 	done
 
 .before_battle_text
-	ctxt "Do you know where"
-	line "you are?"
+	ctxt "Sai dove ti"
+	line "trovi?"
 	done
 
 .battle_won_text
-	ctxt "I did try to warn"
-	line "you."
+	ctxt "Io ti avevo"
+	line "avvisato."
 	done
 
 EmberBrook_Trainer_2:
 	trainer EVENT_EMBER_BROOK_TRAINER_2, SWIMMERF, 13, .before_battle_text, .battle_won_text
 
-	ctxt "Sometimes, I wish"
-	line "I could float here"
-	para "forever, and be"
-	line "able to forget all"
-	cont "my problems<...>"
+	ctxt "A volte vorrei"
+	line "galleggiare qui"
+	para "per sempre e"
+	line "scordare tutti i"
+	cont "miei problemi<...>"
 
-	para "Life is so cruel<...>"
+	para "La vita è così"
+	line "crudele<...>"
 	done
 
 .before_battle_text
-	ctxt "This part is the"
-	line "calmest spot in"
+	ctxt "Questo è il punto"
+	line "più calmo di"
 	cont "Ember Brook."
 
-	para "Fancy a dip?"
+	para "Ti va un tuffo?"
 	done
 
 .battle_won_text
 	ctxt "Hm<...>?"
 
-	para "Sorry, I was too"
-	line "distracted by the"
-	cont "relaxing current<...>"
+	para "Scusa, mi ero"
+	line "distratta con la"
+	cont "corrente<...>"
 	done
 
 EmberBrook_Trainer_3:
 	trainer EVENT_EMBER_BROOK_TRAINER_3, SWIMMERF, 14, .before_battle_text, .battle_won_text
 
-	ctxt "I know I don't look"
-	line "it, but before I"
-	para "was a swimmer, I"
-	line "was a fisherman."
+	ctxt "Non si direbbe,"
+	line "ma prima di"
+	para "nuotare facevo"
+	line "il pescatore."
 
-	para "The power of"
-	line "medical science"
-	para "is incredible,"
-	line "wouldn't you say?"
+	para "La scienza medica"
+	line "fa miracoli,"
+	cont "non trovi?"
 	done
 
 .before_battle_text
-	ctxt "Looks like I"
-	line "caught you in my"
-	cont "net!"
+	ctxt "Ti ho preso nella"
+	line "mia rete!"
 	done
 
 .battle_won_text
-	ctxt "Ack! You caught"
-	line "me!"
+	ctxt "Ahi! Mi hai"
+	line "pescato tu!"
 	done
 
 EmberBrook_Trainer_4:
 	trainer EVENT_EMBER_BROOK_TRAINER_4, TWINS, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Sal: I'm afraid"
-	line "this conversation"
-	para "can serve no"
-	line "purpose anymore."
+	ctxt "Sal: Temo che"
+	line "questa"
+	para "conversazione non"
+	line "abbia più scopo."
 
-	para "Goodbye."
+	para "Addio."
 	done
 
 .before_battle_text
-	ctxt "Sal: You want to"
-	line "pass us?"
+	ctxt "Sal: Vuoi"
+	line "superarci?"
 
-	para "I'm sorry, I'm"
-	line "afraid we can't do"
-	cont "that<...>"
+	para "Mi spiace, temo"
+	line "di non poterlo"
+	cont "permettere<...>"
 	done
 
 .battle_won_text
-	ctxt "Stop, stop<...>"
+	ctxt "Basta, basta<...>"
 	done
 
 EmberBrook_Trainer_4_OtherTwin:
 	trainer EVENT_EMBER_BROOK_TRAINER_4, TWINS, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Daisy: Nothing can"
-	line "sneak past my"
-	cont "sister!"
+	ctxt "Daisy: Niente"
+	line "sfugge a mia"
+	cont "sorella!"
 
-	para "Although, she is a"
-	line "little strange."
+	para "Anche se lei è un"
+	line "po' strana."
 
-	para "She keeps singing"
-	line "to me. It's super"
-	cont "annoying."
+	para "Continua a"
+	line "cantarmi canzoni."
+	cont "Che scocciatura."
 	done
 
 .before_battle_text
-	ctxt "Daisy: Oops!"
+	ctxt "Daisy: Ops!"
 
-	para "Were you trying to"
-	line "sneak past us?"
+	para "Volevi passare di"
+	line "nascosto?"
 	done
 
 .battle_won_text
 	ctxt "Daisy: Oh, no!"
 
-	para "You hid your"
-	line "abilities well."
+	para "Nascondevi bene"
+	line "il tuo talento."
 	done
 
 EmberBrook_Trainer_5:
 	trainer EVENT_EMBER_BROOK_TRAINER_5, CHEERLEADER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "So, I'm from One"
-	line "Island, and this"
-	para "is my first time"
-	line "travelling abroad."
+	ctxt "Vengo da"
+	line "Primisola, è il"
+	para "mio primo viaggio"
+	line "all'estero."
 
-	para "I was told that"
-	line "the Rijish always"
-	para "say hello with a"
-	line "#mon battle."
+	para "Mi avevano detto"
+	line "che a Rijon ci si"
+	para "saluta con una"
+	line "lotta #mon."
 
-	para "Shows what I know."
+	para "Vedi quanto ne so."
 	done
 
 .before_battle_text
-	ctxt "Oh, finally! A"
-	line "friendly face!"
+	ctxt "Oh, finalmente!"
+	line "Una faccia amica!"
 
-	para "Is this how people"
-	line "from Rijon say"
-	cont "hello?"
+	para "È così che ci si"
+	line "saluta a Rijon?"
 	done
 
 .battle_won_text
-	ctxt "Gosh, that was so"
-	line "dumb<...>"
+	ctxt "Uffa, che"
+	line "stupidata<...>"
 	done
 
 EmberBrook_Trainer_6:
 	trainer EVENT_EMBER_BROOK_TRAINER_6, BURGLAR, 3, .before_battle_text, .battle_won_text
 
-	ctxt "I was told by an"
-	line "associate of mine"
-	para "that there was"
-	line "valuable jewels in"
-	para "that there"
-	line "mountain."
+	ctxt "Un mio socio mi ha"
+	line "detto che in quel"
+	para "monte ci sono"
+	line "gioielli di"
+	cont "valore."
 
-	para "But it's all buried"
-	line "in the rock, and I"
-	cont "ain't no miner!"
+	para "Ma è tutto sepolto"
+	line "nella roccia, e io"
+	cont "non sono minatore!"
 	done
 
 .before_battle_text
-	ctxt "Put up your dukes!"
-	line "This is a stick"
-	cont "up!"
+	ctxt "Mani in alto!"
+	line "Questa è una"
+	cont "rapina!"
 	done
 
 .battle_won_text
-	ctxt "Help! Police!"
+	ctxt "Aiuto! Polizia!"
 	done
 
 EmberBrook_Trainer_7:
@@ -210,29 +206,30 @@ EmberBrook_Trainer_7:
 
 	ctxt "<...>"
 
-	para "Oh, so you're not"
-	line "someone sketchy."
+	para "Oh, quindi non"
+	line "sei un tipo"
+	cont "losco."
 
-	para "I'm terribly sorry."
+	para "Scusami tanto."
 
-	para "I'm somewhat lost,"
-	line "and there are a"
-	para "bunch of weird"
-	line "people here."
+	para "Mi sono un po'"
+	line "persa, e qui c'è"
+	para "gente davvero"
+	line "strana."
 
-	para "Don't worry. I'll"
-	line "find my way soon."
+	para "Non preoccuparti:"
+	line "ritroverò presto"
+	cont "la strada."
 	done
 
 .before_battle_text
-	ctxt "Eek!"
+	ctxt "Iiih!"
 
-	para "Don't come any"
-	line "closer!"
+	para "Non avvicinarti!"
 	done
 
 .battle_won_text
-	ctxt "Oh, heavens!"
+	ctxt "Oh, santo cielo!"
 	done
 
 EmberBrook_MapEventHeader:: db 0, 0

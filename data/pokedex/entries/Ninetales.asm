@@ -1,15 +1,15 @@
-	text "Fox" ; species name
+	text "Volpe" ; species name
 	done
 	dw 11, 199 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is said to live"
-	next "a thousand years,"
-	next "and each of its"
+	ctxt "Si dice che viva"
+	next "mille anni e che"
+	next "ognuna delle sue"
 	done
 .page2
-	ctxt "tails is loaded"
-	next "with supernatural"
-	next "powers."
+	ctxt "code sia carica di"
+	next "poteri"
+	next "soprannaturali."
 	done

@@ -1,15 +1,15 @@
-	ctxt "Cottonbird" ; species name
+	ctxt "Batuffolo" ; species name
 	done
 	dw 4, 12 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its wings are like"
-	next "cotton tufts. If"
-	next "it perches on"
+	ctxt "Ha ali simili a"
+	next "batuffoli di"
+	next "cotone. Se si posa"
 	done
 .page2
-	ctxt "someone's head,"
-	next "it looks like a"
-	next "cotton hat."
+	ctxt "in testa a"
+	next "qualcuno, sembra"
+	next "un cappello."
 	done

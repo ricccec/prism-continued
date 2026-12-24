@@ -26,22 +26,22 @@ TN_PrintToD:
 	jp PlaceText
 
 .caughtat
-	db "Met@"
+	db "@"
 
 .morn
-	ctxt "in the morning"
+	ctxt "Preso: mattina"
 	done
 
 .day
-	ctxt "during the day"
+	ctxt "Preso: giorno"
 	done
 
 .nite
-	ctxt "at night"
+	ctxt "Preso: notte"
 	done
 
 .unknown
-	ctxt "at unkwn time"
+	ctxt "Preso: ignoto"
 	done
 
 TN_PrintLocation:
@@ -62,11 +62,11 @@ TN_PrintLocation:
 	jp PlaceText
 
 .unknown
-	ctxt "Unknown Location"
+	ctxt "Luogo sconosciuto"
 	done
 
 .event
-	ctxt "Event #mon"
+	ctxt "#mon evento"
 	done
 
 .regular
@@ -100,19 +100,19 @@ TN_PrintLV:
 	jp PlaceText
 
 .metat
-	text "Met at ", $6e
+	text "Preso: ", $6e
 	done
 
 .egg
-	ctxt "Hatched from Egg"
+	ctxt "Nato da un Uovo"
 	done
 
 .str_unknown
-	ctxt "Given in a trade"
+	ctxt "Avuto in scambio"
 	done
 
 .str_max
-	text "Met at ", $6e, "63+"
+	text "Preso: ", $6e, "63+"
 	done
 
 TN_PrintCharacteristics:
@@ -220,107 +220,101 @@ Characteristics:
 	dw .Speed0, .Speed1, .Speed2, .Speed3, .Speed4
 
 .HP0:
-	ctxt "Loves to eat"
+	ctxt "Ama mangiare"
 	done
 .HP1:
-	ctxt "Takes plenty of"
-	nl   "siestas"
+	ctxt "Fa lunghe sieste"
 	done
 .HP2:
-	ctxt "Nods off a lot"
+	ctxt "Sonnecchia spesso"
 	done
 .HP3:
-	ctxt "Scatters things"
-	nl   "often"
+	ctxt "Sparpaglia le cose"
 	done
 .HP4:
-	ctxt "Likes to relax"
+	ctxt "Ama rilassarsi"
 	done
 
 .Attack0:
-	ctxt "Proud of its"
-	nl   "power"
+	ctxt "Fiero della sua"
+	nl   "forza"
 	done
 .Attack1:
-	ctxt "Likes to thrash"
-	nl   "about"
+	ctxt "Ama dimenarsi"
 	done
 .Attack2:
-	ctxt "A little quick"
-	nl   "tempered"
+	ctxt "Un po' collerico"
 	done
 .Attack3:
-	ctxt "Likes to fight"
+	ctxt "Ama combattere"
 	done
 .Attack4:
-	ctxt "Quick tempered"
+	ctxt "Collerico"
 	done
 
 .Defense0:
-	ctxt "Sturdy body"
+	ctxt "Corpo robusto"
 	done
 .Defense1:
-	ctxt "Capable of taking"
-	nl   "hits"
+	ctxt "Sa incassare"
+	nl   "i colpi"
 	done
 .Defense2:
-	ctxt "Highly persistent"
+	ctxt "Molto tenace"
 	done
 .Defense3:
-	ctxt "Good endurance"
+	ctxt "Buona resistenza"
 	done
 .Defense4:
-	ctxt "Good perseverance"
+	ctxt "Buona perseveranza"
 	done
 
 .SpecialAttack0:
-	ctxt "Highly curious"
+	ctxt "Molto curioso"
 	done
 .SpecialAttack1:
-	ctxt "Mischievous"
+	ctxt "Birichino"
 	done
 .SpecialAttack2:
-	ctxt "Thoroughly"
-	nl   "cunning"
+	ctxt "Molto astuto"
 	done
 .SpecialAttack3:
-	ctxt "Often lost in"
-	nl   "thought"
+	ctxt "Spesso"
+	nl   "soprappensiero"
 	done
 .SpecialAttack4:
-	ctxt "Very finicky"
+	ctxt "Molto esigente"
 	done
 
 .SpecialDefense0:
-	ctxt "Strong willed"
+	ctxt "Volitivo"
 	done
 .SpecialDefense1:
-	ctxt "Somewhat vain"
+	ctxt "Un po' vanitoso"
 	done
 .SpecialDefense2:
-	ctxt "Strongly defiant"
+	ctxt "Molto ribelle"
 	done
 .SpecialDefense3:
-	ctxt "Hates to lose"
+	ctxt "Odia perdere"
 	done
 .SpecialDefense4:
-	ctxt "Somewhat stubborn"
+	ctxt "Un po' testardo"
 	done
 
 .Speed0:
-	ctxt "Likes to run"
+	ctxt "Ama correre"
 	done
 .Speed1:
-	ctxt "Alert to sounds"
+	ctxt "Attento ai rumori"
 	done
 .Speed2:
-	ctxt "Impetuous and"
-	nl   "silly"
+	ctxt "Impetuoso e"
+	nl   "sciocco"
 	done
 .Speed3:
-	ctxt "Somewhat of a"
-	nl   "clown"
+	ctxt "Un po' buffone"
 	done
 .Speed4:
-	ctxt "Quick to flee"
+	ctxt "Lesto alla fuga"
 	done

@@ -1,15 +1,15 @@
-	ctxt "Leaf" ; species name
+	ctxt "Foglia" ; species name
 	done
 	dw 9, 64 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It loves to bask"
-	next "in the sunlight."
-	next "It uses the leaf"
+	ctxt "Adora crogiolarsi"
+	next "al sole. Usa la"
+	next "foglia sulla te-"
 	done
 .page2
-	ctxt "on its head to"
-	next "seek out warm"
-	next "places."
+	ctxt "sta per cercare"
+	next "i luoghi più"
+	next "caldi."
 	done

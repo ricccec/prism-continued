@@ -1,15 +1,15 @@
-	ctxt "Balloon" ; species name
+	ctxt "Palla" ; species name
 	done
 	dw 3, 10 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Instead of walking"
-	next "with its short"
-	next "legs, it moves"
+	ctxt "Invece di cammi-"
+	next "nare sulle corte"
+	next "zampe, si sposta"
 	done
 .page2
-	ctxt "around by bouncing"
-	next "on its soft,"
-	next "tender body."
+	ctxt "rimbalzando sul"
+	next "suo corpo morbido"
+	next "e tenero."
 	done

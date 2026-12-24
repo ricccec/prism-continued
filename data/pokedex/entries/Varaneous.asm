@@ -1,15 +1,15 @@
-	ctxt "Monitor" ; species name
+	ctxt "Varano" ; species name
 	done
 	dw 19, 1194 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Very protective"
-	next "of Naljo. It does"
-	next "anything necessary"
+	ctxt "Protegge Naljo con"
+	next "grande zelo. Fa"
+	next "qualsiasi cosa pur"
 	done
 .page2
-	ctxt "to prevent outsid-"
-	next "ers from entering"
-	next "Naljo."
+	ctxt "di impedire agli"
+	next "estranei di"
+	next "entrare a Naljo."
 	done

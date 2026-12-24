@@ -1,15 +1,15 @@
-	ctxt "Poisonmoth" ; species name
+	ctxt "Falena" ; species name
 	done
 	dw 15, 125 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The scales it"
-	next "scatters will"
-	next "paralyze anyone"
+	ctxt "Le scaglie che"
+	next "sparge paralizzano"
+	next "chi le tocca,"
 	done
 .page2
-	ctxt "who touches them,"
-	next "making that person"
-	next "unable to stand."
+	ctxt "impedendogli"
+	next "persino di stare"
+	next "in piedi."
 	done

@@ -1,15 +1,14 @@
-	ctxt "Tiny Bird" ; species name
+	ctxt "Uccellino" ; species name
 	done
 	dw 3, 20 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "To protect its"
-	next "territory, it"
-	next "flies around"
+	ctxt "Per difendere il"
+	next "territorio vola in"
+	next "giro senza sosta"
 	done
 .page2
-	ctxt "ceaselessly,"
-	next "making high-"
-	next "pitched cries."
+	ctxt "emettendo versi"
+	next "acuti."
 	done

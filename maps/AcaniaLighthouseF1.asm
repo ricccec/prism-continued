@@ -5,31 +5,31 @@ AcaniaLighthouseF1_MapScriptHeader:
 	db 0
 
 AcaniaLighthouseF1NPC:
-	ctxt "People are always"
-	line "throwing stuff in"
-	para "the fire at the"
-	line "top of this tower."
+	ctxt "La gente butta di"
+	line "tutto nel fuoco"
+	para "in cima a questa"
+	line "torre."
 
-	para "It's vital that"
-	line "the light keeps"
-	para "burning bright."
-	line "Otherwise, ships"
-	cont "will wreck here."
+	para "È vitale che la"
+	line "luce resti"
+	para "accesa, o le navi"
+	line "faranno naufragio"
+	cont "qui."
 
-	para "If fuel is low,"
-	line "people will just"
-	cont "throw anything in!"
+	para "Se il combustibile"
+	line "scarseggia, dentro"
+	cont "ci va di tutto!"
 
-	para "Some weirdos from"
-	line "the government"
-	para "want to replace it"
-	line "with an electronic"
-	cont "light."
+	para "Certi strambi del"
+	line "governo vogliono"
+	para "sostituirla con"
+	line "una luce"
+	cont "elettronica."
 
-	para "Ha!"
+	para "Ah!"
 
-	para "Newfangled techno"
-	line "nonsense!"
+	para "Diavolerie"
+	line "tecnologiche!"
 	done
 
 AcaniaLighthouseF1_MapEventHeader:: db 0, 0

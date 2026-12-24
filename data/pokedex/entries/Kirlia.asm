@@ -1,15 +1,15 @@
-	ctxt "Emotion" ; species name
+	ctxt "Emozione" ; species name
 	done
 	dw 8, 202 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It has a psychic"
-	next "power that enables"
-	next "it to distort the"
+	ctxt "Ha un potere psi-"
+	next "chico che distor-"
+	next "ce lo spazio"
 	done
 .page2
-	ctxt "space around it"
-	next "and see into the"
-	next "future."
+	ctxt "attorno a sé e"
+	next "gli fa vedere il"
+	next "futuro."
 	done

@@ -112,53 +112,53 @@ GoldenrodGameCornerCardFlip:
 	farjump SpurgeGameCornerCardFlip
 
 GoldenrodGameCornerNPC1:
-	ctxt "Hi, they call me"
+	ctxt "Ciao, mi chiamano"
 	line "DJ Ben!"
 
-	para "I used to host a"
-	line "rockin' #mon"
-	para "music show before"
-	line "that quake ruined"
-	cont "the Radio Tower."
+	para "Conducevo un pro-"
+	line "gramma di musica"
+	para "#mon, prima che"
+	line "il terremoto"
+	para "rovinasse la"
+	line "Radiotorre."
 
-	para "Now I spend most"
-	line "of my time playing"
-	cont "this card game."
+	para "Ora passo il tempo"
+	line "a giocare a"
+	cont "carte."
 
-	para "I'll continue to do"
-	line "so until I can"
-	cont "start DJing again!"
+	para "E così farò finché"
+	line "non potrò tornare"
+	cont "in console!"
 	done
 
 GoldenrodGameCornerNPC2:
-	ctxt "The TMs they offer"
-	line "here are"
-	cont "phenomenal!"
+	ctxt "Le MT che offrono"
+	line "qui sono"
+	cont "fenomenali!"
 
-	para "Make sure to grab"
-	line "them when you get"
-	cont "the chance."
+	para "Prendile appena ne"
+	line "hai l'occasione."
 	done
 
 GoldenrodGameCornerNPC3:
-	ctxt "I finally found my"
-	line "game: Blackjack!"
+	ctxt "Ho trovato il mio"
+	line "gioco: Blackjack!"
 
-	para "If you're looking"
-	line "for a Coin Case, a"
-	para "person in some"
-	line "faraway city sells"
-	para "them right in"
-	line "their Game Corner."
+	para "Se cerchi un Coin"
+	line "Case, in una città"
+	para "lontana c'è chi li"
+	line "vende direttamente"
+	para "nella sua Sala"
+	line "Giochi."
 
-	para "But you didn't hear"
-	line "that from me!"
+	para "Ma io non ti ho"
+	line "detto niente!"
 	done
 
 GoldenrodGameCornerNPC4:
-	ctxt "You can't beat the"
-	line "classic one-armed"
-	cont "bandit game."
+	ctxt "Niente batte la"
+	line "classica slot"
+	cont "machine."
 	done
 
 GoldenrodGameCorner_MapEventHeader:: db 0, 0

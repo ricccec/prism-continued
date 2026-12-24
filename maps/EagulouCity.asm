@@ -19,75 +19,79 @@ EagulouCityParkDirectionsSign:
 	done
 
 EagulouCityCitySign:
-	ctxt "Self-proclaimed"
-	next "underrated"
+	ctxt "Autoproclamata"
+	next "sottovalutata"
 	done
 
 EagulouCityExpansionSign:
-	ctxt "Expansion Project"
+	ctxt "Progetto di"
+	next "ampliamento"
 	nl   ""
-	next "Currently under"
-	next "construction."
+	next "Attualmente in"
+	next "costruzione."
 	done
 
 EagulouCityHousePlotSign:
-	ctxt "FOR SALE"
+	ctxt "VENDESI"
 	nl   ""
-	next "Beachfront plot."
-	next "For those who"
-	next "love the water!"
+	next "Lotto fronte mare."
+	next "Per chi ama"
+	next "l'acqua!"
 	done
 
 EagulouCity_NPC_1:
-	ctxt "We are hoping that"
-	line "this construction"
-	para "project will"
-	line "attract new people"
-	cont "to our city."
+	ctxt "Speriamo che"
+	line "questo progetto"
+	para "edilizio attiri"
+	line "nuova gente in"
+	cont "città."
 
-	para "Everyone moved out"
-	line "when they built"
-	cont "the prison<...>"
+	para "Se ne sono andati"
+	line "tutti quando hanno"
+	para "costruito la"
+	line "prigione<...>"
 	done
 
 EagulouCity_NPC_2:
-	ctxt "I'm trying to sell"
-	line "this choice plot,"
-	para "but nobody seems"
-	line "to want it<...>"
+	ctxt "Cerco di vendere"
+	line "questo bel lotto,"
+	para "ma nessuno sembra"
+	line "volerlo<...>"
 
-	para "Do you know anyone"
-	line "who would like to"
-	cont "live by the sea?"
+	para "Conosci qualcuno"
+	line "a cui piacerebbe"
+	cont "vivere sul mare?"
 
 	para "<...>"
 
-	para "<...>tch, as if you'd"
-	line "know."
+	para "<...>tsk, figurati"
+	line "se lo sapessi."
 
-	para "Beat it, kid."
+	para "Smamma, moccioso."
 	done
 
 EagulouCity_NPC_3:
-	ctxt "Have you been to"
-	line "the Battle Tower?"
+	ctxt "Hai mai visto la"
+	line "Torre Lotta?"
 
-	para "I'm hoping to"
-	line "build my own here!"
+	para "Spero di"
+	line "costruirne una"
+	cont "qui!"
 
-	para "Though getting the"
-	line "money together is"
-	cont "proving tricky<...>"
+	para "Ma mettere insieme"
+	line "i soldi si sta"
+	para "rivelando"
+	line "complicato<...>"
 
-	para "Perhaps I could"
-	line "start an Internet"
-	cont "crowd fund!"
+	para "Forse potrei fare"
+	line "una colletta su"
+	cont "Internet!"
 
-	para "<...>Nah, that will"
-	line "never work."
+	para "<...>Nah, non"
+	line "funzionerà mai."
 
-	para "No one on the web"
-	line "has any money<...>"
+	para "Sul web nessuno"
+	line "ha un soldo<...>"
 	done
 
 EagulouCity_MapEventHeader:: db 0, 0

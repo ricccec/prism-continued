@@ -5,16 +5,15 @@ GoldenrodHappinessMoveTeacher_MapScriptHeader:
 	db 0
 
 GoldenrodHappinessMoveTeacherNPC1:
-	ctxt "Using vitamins on"
-	line "#mon will make"
-	cont "them happy!"
+	ctxt "Le vitamine"
+	line "rendono felici i"
+	cont "#mon!"
 	done
 
 GoldenrodHappinessMoveTeacherNPC2:
-	ctxt "Your #mon won't"
-	line "be happy if it"
-	para "faints during"
-	line "battle."
+	ctxt "Un #mon che va"
+	line "KO in lotta non"
+	cont "sarà felice."
 	done
 
 GoldenrodHappinessMoveTeacherTutor:

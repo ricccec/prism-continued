@@ -18,33 +18,34 @@ EspoClearingSign:
 	done
 
 EspoClearingNPC1:
-	ctxt "My dad taught me"
-	line "how to fish here."
+	ctxt "Papà mi ha"
+	line "insegnato a"
+	cont "pescare qui."
 
-	para "He also always"
-	line "told me to keep"
-	para "away from the"
-	line "forest."
+	para "Mi diceva anche di"
+	line "stare lontana"
+	cont "dalla foresta."
 	done
 
 EspoClearing_Trainer_1:
 	trainer EVENT_ESPO_CLEARING_TRAINER_1, COOLTRAINERF, 6, .before_battle_text, .battle_won_text
 
-	ctxt "Anybody can be a"
-	line "Psychic."
+	ctxt "Chiunque può"
+	line "essere sensitivo."
 
-	para "It just takes"
-	line "concentration and"
-	cont "dedication."
+	para "Servono solo"
+	line "concentrazione e"
+	cont "dedizione."
 	done
 
 .before_battle_text
-	ctxt "Behold my psychic"
-	line "power!"
+	ctxt "Ammira il mio"
+	line "potere psichico!"
 	done
 
 .battle_won_text
-	ctxt "<...>Ow, my head<...>"
+	ctxt "<...>Ahi, la mia"
+	line "testa<...>"
 	done
 
 EspoClearing_MapEventHeader:: db 0, 0

@@ -11,67 +11,70 @@ AzaleaTown_MapScriptHeader:
 	return
 
 AzaleaTownKurtSign:
-	ctxt "Kurt's House"
+	ctxt "Casa di Kurt"
 	done
 
 AzaleaTownGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Bugsy"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	next "Bugsy"
 	nl   ""
-	next "The walking Bug"
-	next "#mon Encyclo-"
-	next "pedia"
+	next "L'enciclopedia"
+	next "vivente di #mon"
+	next "Coleottero"
 	done
 
 AzaleaTownTownSign:
-	ctxt "Where People and"
-	next "#mon Live in"
-	next "Happy Harmony"
+	ctxt "Dove persone e"
+	next "#mon vivono"
+	next "in piena armonia"
 	done
 
 AzaleaTownKilnSign:
-	ctxt "Charcoal Kiln"
+	ctxt "Carbonaia"
 	done
 
 AzaleaTownRoute33Sign:
-	ctxt "<RIGHT> Route 33"
-	next "  Closed due to"
-	next "  landslide."
+	ctxt "<RIGHT> Percorso 33"
+	next "  Chiuso per"
+	next "  frana."
 	done
 
 AzaleaTownIlexForestSign:
-	ctxt "<LEFT> Ilex Forest"
+	ctxt "<LEFT> Bosco di Lecci"
 	done
 
 AzaleaTownNPC1:
-	ctxt "The Slowpoke are"
-	line "goofing off"
-	cont "somewhere."
+	ctxt "Gli Slowpoke se la"
+	line "spassano da"
+	cont "qualche parte."
 
-	para "But where?"
+	para "Ma dove?"
 	done
 
 AzaleaTownNPC2:
-	ctxt "There was a quake"
-	line "close to here a"
-	para "couple of years"
-	line "ago."
+	ctxt "Un paio di anni fa"
+	line "c'è stato un"
+	para "sisma qui"
+	line "vicino."
 
-	para "Our town got a"
-	line "bit ruffled, but"
-	para "Goldenrod wasn't"
-	line "so lucky."
+	para "Il paese ha"
+	line "tremato un po',"
+	para "ma a Fiordoropoli"
+	line "è andata peggio."
 
-	para "Thankfully no one"
-	line "was hurt."
+	para "Per fortuna non"
+	line "si è fatto male"
+	cont "nessuno."
 	done
 
 AzaleaTownNPC3:
-	ctxt "Ilex Forest has a"
-	line "shrine that wards"
-	para "off evil spirits"
-	line "and is a symbol"
-	cont "of good luck."
+	ctxt "Nel Bosco di Lecci"
+	line "c'è un santuario"
+	para "che scaccia gli"
+	line "spiriti maligni"
+	para "ed è simbolo di"
+	line "buona fortuna."
 	done
 
 AzaleaTown_MapEventHeader:: db 0, 0

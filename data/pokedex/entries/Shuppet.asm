@@ -1,14 +1,15 @@
-	ctxt "Puppet" ; species name
+	ctxt "Burattino" ; species name
 	done
 	dw 6, 23 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It feeds on the"
-	next "dark emotions of"
-	next "sadness and hatred"
+	ctxt "Si nutre di"
+	next "emozioni oscure"
+	next "come tristezza e"
 	done
 .page2
-	ctxt "which make it grow"
-	next "steadily stronger."
+	ctxt "odio, che lo"
+	next "rendono sempre"
+	next "più forte."
 	done

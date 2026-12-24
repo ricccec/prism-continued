@@ -1,15 +1,15 @@
-	ctxt "Virtual" ; species name
+	ctxt "Virtuale" ; species name
 	done
 	dw 9, 340 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its programming"
-	next "was modified to"
-	next "enable work in"
+	ctxt "Il suo programma"
+	next "fu modificato per"
+	next "operare in altre"
 	done
 .page2
-	ctxt "alien dimensions."
-	next "It did not work"
-	next "as planned."
+	ctxt "dimensioni, ma"
+	next "qualcosa non andò"
+	next "come previsto."
 	done

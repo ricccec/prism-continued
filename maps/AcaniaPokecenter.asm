@@ -5,43 +5,44 @@ AcaniaPokecenter_MapScriptHeader:
 	db 0
 
 AcaniaPokecenterNPC1:
-	ctxt "If you surf east,"
-	line "you'll end up in"
-	cont "the Rijon region."
+	ctxt "Se surfi verso"
+	line "est, arrivi nella"
+	cont "regione di Rijon."
 
-	para "Somebody built a"
-	line "teleporter that"
-	para "takes Trainers"
-	line "who collected"
-	para "all the Naljo"
-	line "badges to the"
-	cont "Rijon League!"
+	para "Qualcuno ha fatto"
+	line "un teletrasporto"
+	para "che porta chi ha"
+	line "tutte le Medaglie"
+	para "di Naljo dritto"
+	line "alla Lega Rijon!"
 
-	para "Isn't that cool?"
+	para "Fico, no?"
 	done
 
 AcaniaPokecenterNPC2:
-	ctxt "My #mon and I"
-	line "are so tempted to"
-	cont "chop the docks."
+	ctxt "Io e i miei"
+	line "#mon moriamo"
+	cont "dalla voglia di"
+	cont "tagliare il molo."
 
-	para "That would impress"
-	line "Andre, right<...>?"
+	para "Così Andre si"
+	line "impressionerebbe,"
+	cont "no<...>?"
 	done
 
 AcaniaPokecenterNPC3:
-	ctxt "The Lighthouse is"
-	line "still under heavy"
-	cont "construction,"
-	para "but they're going"
-	line "to use the power"
-	para "of Fire #mon"
-	line "to keep it lit."
+	ctxt "Il faro è ancora"
+	line "in piena"
+	cont "costruzione,"
+	para "ma useranno la"
+	line "forza dei #mon"
+	para "Fuoco per"
+	line "tenerlo acceso."
 
-	para "Otherwise, it"
-	line "would be way too"
-	para "dangerous to head"
-	line "to the east."
+	para "Altrimenti andare"
+	line "a est sarebbe"
+	para "fin troppo"
+	line "pericoloso."
 	done
 
 AcaniaPokecenter_MapEventHeader:: db 0, 0

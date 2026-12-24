@@ -16,26 +16,26 @@ AcaniaTM63NPC:
 	closetextend
 
 .before_giving_TM_text
-	ctxt "Paralysis."
+	ctxt "La paralisi."
 
-	para "It can massively"
-	line "change the outcome"
+	para "Può cambiare"
+	line "completamente"
 
-	para "of battles with"
-	line "#mon."
+	para "l'esito delle"
+	line "lotte tra #mon."
 
-	para "See for yourself."
+	para "Prova e vedrai."
 	sdone
 
 .after_giving_TM_text
-	ctxt "TM63 contains"
-	line "Thunder Wave!"
+	ctxt "La MT63 contiene"
+	line "Tuononda!"
 
-	para "It'll paralyze the"
-	line "foe, unless - of"
+	para "Paralizza il"
+	line "nemico, a meno"
 
-	para "course - the foe"
-	line "is a Ground-type!"
+	para "che - ovvio - non"
+	line "sia di tipo Terra!"
 	done
 
 AcaniaTM63_MapEventHeader:: db 0, 0

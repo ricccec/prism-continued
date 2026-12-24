@@ -1,15 +1,15 @@
-	ctxt "Magnet Area" ; species name
+	ctxt "Magnetismo" ; species name
 	done
 	dw 12, 1800 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It evolved from"
-	next "exposure to a"
-	next "special magnetic"
+	ctxt "Si è evoluto"
+	next "esposto a uno"
+	next "speciale campo"
 	done
 .page2
-	ctxt "field. Three units"
-	next "generate magne-"
-	next "tism."
+	ctxt "magnetico. Tre"
+	next "unità generano"
+	next "magnetismo."
 	done

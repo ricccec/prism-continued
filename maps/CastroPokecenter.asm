@@ -5,23 +5,23 @@ CastroPokecenter_MapScriptHeader:
 	db 0
 
 CastroPokecenterNPC1:
-	ctxt "There's a ferry in"
-	line "town that'll take"
-	para "you to a place"
-	line "called the Battle"
-	cont "Arcade."
+	ctxt "In città c'è un"
+	line "traghetto che ti"
+	para "porta in un posto"
+	line "detto Arcade"
+	cont "Lotta."
 
-	para "I don't know where"
-	line "they sell ferry"
-	cont "tickets, though."
+	para "Però non so dove"
+	line "vendano i"
+	cont "biglietti."
 	done
 
 CastroPokecenterNPC2:
-	ctxt "I'm training to"
-	line "become part of"
-	cont "Koji's crew!"
+	ctxt "Mi alleno per"
+	line "entrare nella"
+	cont "squadra di Koji!"
 
-	para "HA!"
+	para "AH!"
 	done
 
 CastroPokecenter_MapEventHeader:: db 0, 0

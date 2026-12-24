@@ -5,8 +5,8 @@ GoldenrodCapeGate_MapScriptHeader:
 	db 0
 
 GoldenrodCapeGateNPC:
-	ctxt "I hope you enjoy"
-	line "the view!"
+	ctxt "Goditi il"
+	line "panorama!"
 	done
 
 GoldenrodCapeGate_MapEventHeader:: db 0, 0

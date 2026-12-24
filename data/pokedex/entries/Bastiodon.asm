@@ -1,15 +1,15 @@
-	ctxt "Shield" ; species name
+	ctxt "Scudo" ; species name
 	done
 	dw 13, 1495 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "When they lined up"
-	next "side by side, no"
-	next "foe could break"
+	ctxt "Schierati fianco"
+	next "a fianco, nessun"
+	next "nemico li poteva"
 	done
 .page2
-	ctxt "through. They"
-	next "shielded their"
-	next "young in that way."
+	ctxt "sfondare. Così"
+	next "proteggevano i"
+	next "loro piccoli."
 	done

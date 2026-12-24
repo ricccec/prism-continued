@@ -1,15 +1,15 @@
-	ctxt "Hermitcrab" ; species name
+	ctxt "Paguro" ; species name
 	done
 	dw 16, 785 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "An attached"
-	next "Shellder won't let"
-	next "go because of the"
+	ctxt "Lo Shellder"
+	next "attaccato non lo"
+	next "molla più per il"
 	done
 .page2
-	ctxt "tasty flavor that"
-	next "oozes out of its"
-	next "tail."
+	ctxt "sapore squisito"
+	next "che trasuda dalla"
+	next "sua coda."
 	done

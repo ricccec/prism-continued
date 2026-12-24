@@ -1,15 +1,14 @@
-	ctxt "Vine" ; species name
+	ctxt "Liana" ; species name
 	done
 	dw 20, 1286 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its arms are made"
-	next "of plants that"
-	next "bind themselves to"
+	ctxt "Le sue braccia"
+	next "sono piante che si"
+	next "avvinghiano alle"
 	done
 .page2
-	ctxt "things. They grow"
-	next "back right away if"
-	next "cut."
+	ctxt "cose. Se tagliate,"
+	next "ricrescono subito."
 	done

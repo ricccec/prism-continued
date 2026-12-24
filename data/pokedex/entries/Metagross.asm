@@ -1,15 +1,15 @@
-	ctxt "Iron Leg" ; species name
+	ctxt "Zampaferro" ; species name
 	done
 	dw 16, 5500 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It folds its four"
-	next "legs when flying."
-	next "Its four brains"
+	ctxt "Quando vola piega"
+	next "le quattro zampe."
+	next "Si dice che i suoi"
 	done
 .page2
-	ctxt "are said to be"
-	next "superior to a"
+	ctxt "quattro cervelli"
+	next "battano un"
 	next "supercomputer."
 	done

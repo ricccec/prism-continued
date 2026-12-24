@@ -4,12 +4,12 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "A highly skilled"
-	next "martial artist."
-	next "Its duty is to"
+	ctxt "Un artista marzi-"
+	next "ale provetto. Il"
+	next "suo compito è"
 	done
 .page2
-	ctxt "keep peace while"
-	next "protecting Naljo"
-	next "from threats."
+	ctxt "mantenere la pace"
+	next "proteggendo Naljo"
+	next "dalle minacce."
 	done

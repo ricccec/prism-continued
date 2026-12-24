@@ -5,8 +5,8 @@ BrownsHouseF2_MapScriptHeader:
 	db 0
 
 BrownsHouseF2Nintendo64:
-	ctxt "It's a dusty"
-	line "Nintendo 64."
+	ctxt "È un Nintendo 64"
+	line "impolverato."
 	done
 
 BrownsHouseF2_MapEventHeader:: db 0, 0

@@ -121,6 +121,19 @@ Da item_descriptions.asm:
 - **monete gioco** — «game coins» della Sala Giochi: verificare se l'ufficiale
   Gen 2 usa «gettoni» o «monete».
 
+### Da data/pokedex/entries lotto 2 (24/12/2026) — categorie dex da verificare
+Categorie rese a senso dove il nome ufficiale italiano non era certo (verificare su Pokémon Central Wiki):
+- Metang→«Artiglio» (Iron Claw), Mew→«Specie» (New Specie, «Nuova Specie» non entra), Magnezone→«Magnetismo» (Magnet Area)
+- Makuhita→«Grinta» (Guts), Mamoswine→«Duezanne», Masquerain→«Occhione» (Eyeball), Piloswine→«Suino», Pineco→«Larva» (Bagworm)
+- Ponyta/Rapidash→«Cavalfuoco» (Fire Horse), Rampardos→«Zuccata» (Head Butt), Rayquaza→«Cielo» (Sky High), Onix→«Serperoccia», Steelix→«Ferroserpe»
+- Slowpoke→«Tontolone» (Dopey), Snorunt→«Cappuccio» (Snow Hat), Squirtle→«Tartaruga» (Tinyturtle), Surskit→«Pattinatore»
+- Togepi→«Pallaspina» (Spike Ball), Trapinch→«Trappola» (Ant Pit; «Formicaleone» non entra), Vaporeon→«Bollagetto» (Bubble Jet)
+- Victreebel/Weepinbell→«Carnivoro» (Flycatcher; «Pigliamosche» = 12 char), Venomoth→«Falena» (Poisonmoth), Weezing→«Gasveleno»
+- Wailmer→«Balenpalla», Wailord→«Balenone» (Float Whale), Yanma→«Alichiare» (Clear Wing), Yanmega→«Libellogre» (Ogre Darner)
+- Fan species: Raiwato→«Folgorite» (Fulgurite), Varaneous→«Varano» (Monitor), Phancero→«Glitch» (Glitchbird)
+- Odd Keystone reso «Roccianima» (ufficiale Gen 4) in Spiritomb: allineare a item_names.asm se compare come strumento.
+- «tochukaso» (Paras) lasciato invariato come nelle voci ufficiali italiane.
+
 ### Da move_names.asm / item_names.asm (24/12/2026, limite 12 char + niente accentate VWF)
 - Agility → «Agilita» (ufficiale «Agilità», accento vietato nei nomi VWF; rimettere l'accento quando il VWF avrà i glifi).
 - X Speed → «Velocita X» (idem).
@@ -140,4 +153,106 @@ Da item_descriptions.asm:
 - Upgrade e Eagulou Ball lasciati invariati (Upgrade è il nome ufficiale; Eagulou è nome proprio Prism).
 - Guard di stato Prism (Poison/Burn/Freeze/Sleep/Prz/Confuse Guard) resi con schema «Para-»: Paraveleno, Parascottat., Paragelo, Parasonno, Paraparalisi, Paraconfus.
 - Apricorn Prism extra: schema «Ghicocca» + colore a 3 lettere (Ros/Blu/Gia/Ver/Bia/Ner/Rsa/Ara/Cia/Gri/Vio/Luc).
+### Da maps_01 (24/12/2026, primi 52 maps/)
+- **Haze Badge** → «Medaglia Foschia» (AcaniaGym). Evitato «Nebbia» (= mossa Haze) per non confondere con la MT Nebbiardente della stessa leader. Uniformare le altre medaglie Prism quando arriveranno.
+- **Hive Badge** → «Medaglia Alveare» (ufficiale Gen 2, AzaleaGym).
+- **Clathrite Tunnel**, **Saxifrage** (resa «l'isola prigione» come descrizione), **Fambaco**, **Varaneous** — nomi fan invariati; «Naljo Guardian» → «Guardiano di Naljo».
+- **Ilex Forest** → «Bosco di Lecci» (ufficiale Gen 2; AzaleaTown, AzaleaCharcoal).
+- **Charcoal Kiln** → «Carbonaia»; charcoal (mestiere) → «carbonella»; minecart → «carrello».
+- **Game Corner** → «Sala Giochi» (Apartments1B).
+- **Battle Arcade** → «Arcade Lotta» (ufficiale Gen 4 da confermare); **Arcade Ticket** → «Biglietto Arcade» (valuta custom, non in item_names.asm).
+- **Battle Tent** → «Tenda Lotta» (ufficiale Gen 3); «[SYSTEM READY]» lasciato in inglese (testo di macchina).
+- **Tower Tycoon** (singolare) → «Asso della Torre»; il capo = «Capo». Il glossario sopra riporta il plurale «Assi della Torre».
+- **BP** (Battle Points, Torre Lotta) → lasciato «BP»; l'ufficiale Gen 4 è «PL (Punti Lotta)», da decidere.
+- **Battle Room** → «Sala Lotta»; **Open Level** (menu) → «Liv. Libero»; winning streak → «striscia».
+- **Contest Hall** → «Sala Gare» (nome ufficiale Gen 3 da confermare).
+- **Love Ball** invariata (ufficiale IT, assente da item_names.asm); Fast Ball → «Rapid Ball» (da item_names.asm).
+- Versi adattati: «Rwar!» → «Groar!» (Aggron); «Grrr!» invariato.
+
+### Da engine/*.asm UI (24/12/2026, secondo lotto)
+- **OT** (Original Trainer) → «AO/» (stats_screen.asm): abbreviazione ufficiale Gen 2 IT da verificare (A.OR.? M.A.?).
+- **Bug** nel Pokédex (ricerca per tipo, campo fisso 8 char) → «Coleot.» — abbreviazione GBC ufficiale da verificare.
+- Menu voce Pokédex « Pag. Area Ver Stam» (pokedex.asm): posizioni cursore hardcodate a col 1/6/11/15, le etichette devono restare a quelle colonne; «Ver»=Verso (Cry) e «Stam»=Stampa (Prnt) sono compresse per forza — migliorabili solo spostando il cursore.
+- Naming screen: UPPER/lower/DEL/END → «MAIUSC»/«minusc»/«CANC»/«FINE» (righe griglia a 17 char fissi, zone di selezione per x<3/x<6, etichette solo display).
+- **Day-Care Dude / Day-Care Chick** (breeding.asm) → «tizio della Pensione» / «tipa della Pensione»: da allineare quando si tradurranno i dialoghi della Pensione.
+- Able/Not able (compatibilità MT nel menu squadra, col 12, max 8 char) → «Può» / «Non può».
+- ABLE/UNABLE/FIRST/SECOND/THIRD (selezione Torre Lotta) → IDONEO/ESCLUSO/PRIMO/SECONDO/TERZO.
+- **Equality River** (signpost.asm) — nome di luogo fan, lasciato in inglese come gli altri landmark Naljo.
+- Nomi default del giocatore (Adam, Jacob, Bruce, Caleb / Cyan, Maria, Laura, Bella) lasciati invariati; «New Name» → «Altro» (menu largo 8 char).
+- Pokédex Seen/Own → «Visti»/«Presi»; HT/WT → «ALT»/«PESO».
+- party_menu: «Teach which <PK><MN>?» reso standalone «Insegnare a chi?» (il prefisso componibile inglese non stava nei 18 char); unica modifica strutturale: text_jump → text+done.
+
+### Da engine/ landmarks, mart, billspc, scripting, print_types, trainer_notes, token_tracker (24/12/2026)
+- **Sevii (FRLG)**: Mt. Ember→«Monte Brace», Kindle Road→«Via Tizzone», One Island→«Primisola», Treasure Beach→«Lido del Tesoro» — da verificare su Pokémon Central Wiki. Ember Brook→«Rio Brace» e Treasure Cove→«Cala del Tesoro» sono luoghi fan resi sullo stesso schema.
+- **Old Route 47/48** → «Ex Percorso 47/48» («Vecchio Percorso NN» = 19 char, non entra nei 17 dei landmark).
+- **South Rijon Gate** → «Porta Rijon Sud»; «gate»→«Porta» (anche nel token tracker: «Porta Percorso 69/34», «Porta Nord Perc. 61») non verificato sull'ufficiale Gen 2.
+- **Battle Arcade** (landmark ChampionIsle) → «Arcade Lotta» (ufficiale Gen 4 da confermare); **Arcade Tickets** → «biglietti Arcade».
+- **BP (Battle Points)** → «PL» (Punti Lotta, ufficiale Gen 4). Nelle colonne prezzo dei negozi scambio: « PL», « bigl.», « gett.» (abbreviazioni nostre).
+- **Rijon Hideout** → «Covo Rijon»; **Silph Warehouse** → «Deposito Silph»; **Power Plant** → «Centrale» («Centrale Elettrica» = 18 > 17).
+- **Tipi** (print_types.asm): campo di 8 tile nella schermata statistiche (divisore a col 9) → Bug=«Coleot.», Ice=«Ghiaccio» (8 esatti); Bird=«Uccello», Fairy=«Folletto»; Gas/Tri/Prism invariati. Categoria mossa PH/SP/ST → FI/SP/ST.
+- **Plurali give-item** (scripting.asm): i suffissi inglesi («s», «es», «ies») sono neutralizzati — con quantità >1 il nome resta invariato («Hai ricevuto 3 Pozione»); i casi speciali che sostituiscono l'ultimo carattere sono stati adattati (Superguardie, Fogliargenti/Fogliadori, Barili Birra). Plurale italiano vero richiederebbe asm. ATTENZIONE: se si rinominano quegli item in item_names.asm vanno riallineati i suffissi.
+- **Tasche** (scripting.asm): Item/Key/Ball/TM Pocket → «Tasca Strumenti / Tasca Str. Base / Tasca Poké Ball / Tasca MT»; Treasure Bag → «Borsa Tesori». Da confrontare con la futura traduzione della Borsa.
+- **PC di Bill**: «Stored/Got <nick>!» → «Messo/Preso <nick>!» (prefisso+nick+! deve stare in 18); «Bye,» → «Addio,»; voci menu nei box stretti: Dati (Stats), Rilascia, Preleva, Deposita, Sposta, Cambia (Switch), Stampa, Esci, A presto! (See ya!).
+- **Menu Compra/Vendi/Esci** (mart.asm): il box era largo 5 char di testo, «Compra» ne vuole 6 → allargato il box di 1 tile (`db 08, 07` → `db 08, 08`). UNICA modifica fuori dalle stringhe: verificare a schermo che il bordo non collida col riquadro soldi.
+- **Mestieri crafting** (scripting.asm): mining=scavo, smelting=fusione, ball making=fabbricazione Ball, jeweling=gioielleria (nomi nostri).
+- **Trainer notes**: etichetta «Met» svuotata (campo di 4 char a col 1-4), frase intera nelle stringhe orario «Preso: mattina/giorno/notte/ignoto»; caratteristiche rese con le formule Gen 4 italiane plausibili ma NON verificate una per una (es. «Fa lunghe sieste», «Sparpaglia le cose», «Lesto alla fuga»).
+- **Token tracker**: Overworld Tokens→«Gettoni sparsi», Milestone→«Traguardo», «Phlox Bingo Card N»→«Bingo Phlox N»; piani B2F/B1F/B5F→2PS/1PS/5PS (stile ufficiale); «Happiness Rater»→«Giudice Felicità».
+- **Mystery Ticket** nel testo del mart → «Bigl.Mistero» (allineato a item_names.asm).
+
 - Mosse custom Prism tradotte: Final Chance=UltimaChance, Laughing Gas=Gas Esilar., Prism Spray=SpruzzoPrism, Power Ballad=Granballata, Freeze Burn=Gelustione, Lava Pool=Pozza Lavica, Storm Front=Tempesta, Dust Devil=Turbopolvere, Burning Mist=Nebbiardente, Shock Smog=Elettrosmog, Spring Buds=Germogli, Bass Tremor=Bassotremore, Void Sphere=Sfera Vuota, Crystal Bolt=Cristalampo, Metallurgy=Metallurgia, Miasma=Miasma, Vaporize=Vaporizza, Boil=Bollore, Steel Eater=Mangiacciaio, Ghost Hammer=Spettromazza, Noise Pulse=Rumorpulsar.
+
+### Da data/pokedex/entries batch dex_1 (24/12/2026) — categorie specie (max ~10 char)
+Usate le categorie ufficiali IT dove note e corte (Psico, Catastrofe, Gelo,
+Leggenda, Zampalunga, Acqualepre, Testadura, Marionetta, Mascellone, Topofuoco,
+Felicità, Superforza, Lungocorpo, Scorpivolo, Calciatore, Verticale, Arcobaleno,
+Genitore, Emozione, Cinguettio, Ferropalla, Cirripede, Crostaceo...). Scelte da
+verificare/abbreviazioni forzate:
+- Aron/Lairon/Aggron: ufficiale «Ferrocorazza» (12) non entra → «Corazza» (come Donphan).
+- Zubat line (Golbat/Crobat): «Pipistrello» (11) non entra → «Pipistrel.».
+- Gible: ufficiale «Squaloterra» (11) non entra → «Squalo».
+- Ditto: «Mutaforma» (ufficiale da verificare).
+- Cacturne (Scarecrow): «Fantoccio»; Chinchou (Angler): «Pescatore»;
+  Dusclops (Beckon): «Richiamo»; Dusknoir (Gripper): «Presa»;
+  Forretress (Bagworm): «Bozzolo»; Froslass (Snow Land): «Terraneve»;
+  Hariyama (Arm Thrust): «Spintone»; Koffing (Poison Gas): «Gasveleno»;
+  Kyogre (Sea Basin): «Bacinomare»; Larvitar (Rock Skin): «Pelledura»;
+  Leafeon (Verdant): «Verde»; Lombre (Jolly): «Allegro»; Lotad (Water Weed): «Alga»;
+  Ludicolo (Carefree): «Ottimista»; Lugia (Diving): «Tuffo»;
+  Luxray (Gleam Eyes): «Occhivivi»; Anorith (Old Shrimp): «Gambero»;
+  Armaldo (Plate): «Piastra»; Bronzong (qui «Bronze Ball»): «Bronzo» —
+  tutte da confrontare con le categorie ufficiali italiane quando possibile.
+- Fambaco/Libabeel (Prism custom): «Jiu-Jitsu» invariato, Needle→«Aculeo».
+- Voci con start_asm metrico/imperiale (Exploud, Flareon, Froslass, Golbat):
+  struttura asm intatta, tradotte entrambe le varianti (km/miglia, °C/°F, ml/once).
+
+### Da maps batch maps_02 (24/12/2026) — Castro/Clathrite/Dream/Eagulou/Ember/Espo/Faraway/Firelight/Goldenrod
+- **Badge fan di Prism** (Fist Badge di Koji, Star Badge di Silver) lasciate in
+  inglese come le altre Badge fan già presenti nei maps non tradotti (Haze/Hive/
+  Pyre/Sprout/Nature Badge); da decidere uno schema («Medaglia Pugno»?) e
+  uniformare tutte in un passaggio unico.
+- **Plain Badge** (Johto ufficiale) → «Medaglia Pianura» (nome HGSS; da
+  verificare per Gen 2).
+- **Whitney** lasciata invariata per la regola «personaggi invariati», ma
+  l'ufficiale italiano è **Chiara** (come Falkner=Valerio ecc.): decidere se i
+  Capipalestra Johto vanno localizzati, e in tal caso uniformare anche
+  trainers/.
+- **Battle Arcade** → «Arcade Lotta» (ufficiale Gen 4 Torre Lotta/Arcade Lotta).
+- **Magnet Pass** → «Magnetopass» (ufficiale Gen 2). Magnet Train→Magnetotreno.
+- **Game Corner** → «Sala Giochi» (ufficiale); Radio Tower → «Radiotorre»;
+  Underground di Fiordoropoli → «sotterranei».
+- **Mt. Ember** → «Monte Braciere», **Sevii Islands** → «Isole Sevii»,
+  **One Island** → «Primisola» (ufficiali Gen 3).
+- **Tin/Brass Tower** → «Torre di Latta» / «Torre d'Ottone» (nomi Gen 2;
+  HGSS usa Torre Campana/Torre Bruciata — verificare quale linea tenere).
+- **Sprout Tower** → «Torre Sprout» (ufficiale Gen 2).
+- **Psychic** (persona) → «sensitivo» (classe ufficiale Gen 2).
+- **Park Ball** invariato (ufficiale IT = Park Ball).
+- **Palette Patroller** (team cattivi di Prism) e i nomi in codice dei membri
+  (Red, Blue, Pink, Green, Yellow) lasciati invariati.
+- **Varaneous / Nobu / Koji / DJ Ben / Saxifrage Island / Ember Brook /
+  Southerly City / Stamina Challenge** invariati (fan content).
+- Goldenrod Cape → «Capo di Fiordoropoli» (fan, ma col nome città ufficiale;
+  sul cartello spezzato in due righe per i 18 char).
+- «-BELCH-» (Gengar) → «-RUTTO-»; «Myuu<...>» (verso di Mew) invariato.
+- Dream world: «dementia» reso «demenza» per mantenere il gioco di parole con
+  «dimensione» (DreamSequence).

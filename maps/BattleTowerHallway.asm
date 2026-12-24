@@ -32,10 +32,10 @@ BattleTowerHallway_MapScriptHeader:
 	step_end
 
 .here_is_your_room_text
-	ctxt "Here is your"
-	line "Battle Room."
+	ctxt "Ecco la tua Sala"
+	line "Lotta."
 
-	para "Best of luck!"
+	para "In bocca al lupo!"
 	sdone
 
 BattleTowerHallway_MapEventHeader:: db 0, 0

@@ -1,15 +1,15 @@
-	ctxt "Dark" ; species name
+	ctxt "Buio" ; species name
 	done
 	dw 14, 350 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The pungent-"
-	next "smelling flame"
-	next "that shoots from"
+	ctxt "La fiamma acre"
+	next "che spara dalla"
+	next "bocca nasce dalle"
 	done
 .page2
-	ctxt "its mouth results"
-	next "from toxins burn-"
-	next "ing in its body."
+	ctxt "tossine che bru-"
+	next "ciano nel suo"
+	next "corpo."
 	done

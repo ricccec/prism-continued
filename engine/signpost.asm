@@ -230,15 +230,15 @@ SignpostPals:
 
 SignpostFrontHeaders:
 	next_list_item
-	ctxt "Trainer Tips" ;0
+	ctxt "Consigli utili" ;0
 	done
 
 	next_list_item
-	ctxt "Notice!" ;1
+	ctxt "Avviso!" ;1
 	done
 
 	next_list_item
-	text "Route 68+1"
+	text "Percorso 68+1"
 	done
 
 	next_list_item
@@ -248,32 +248,32 @@ SignpostFrontHeaders:
 	; Island Signs
 
 	next_list_item ;5
-	ctxt "Naljo Region"
+	ctxt "Regione di Naljo"
 	nl   ""
-	next "Island of"
+	next "Isola di"
 	next "Raiwan"
 	done
 
 	next_list_item ;6
-	ctxt "Naljo Region"
+	ctxt "Regione di Naljo"
 	nl   ""
-	next "Island of"
+	next "Isola di"
 	next "Libellia"
 	done
 
 	next_list_item ;7
-	ctxt "Naljo Region"
+	ctxt "Regione di Naljo"
 	nl   ""
-	next "Island of"
+	next "Isola di"
 	next "Varanis"
 	done
 
 	next_list_item ;8
-	ctxt "Danger!"
+	ctxt "Attenzione!"
 	nl   ""
-	next "Look both ways"
-	next "and listen for"
-	next "oncoming trains."
+	next "Guarda da entrambi"
+	next "i lati e ascolta"
+	next "i treni in arrivo."
 	done
 
 	end_list_items

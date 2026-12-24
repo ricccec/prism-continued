@@ -5,13 +5,13 @@ EmberBrookGate_MapScriptHeader:
 	db 0
 
 EmberBrookGateNPC:
-	ctxt "Eastward is Mt."
-	line "Ember."
+	ctxt "A est c'è il"
+	line "Monte Braciere."
 
-	para "Its structure"
-	line "often changes"
-	para "due to its many"
-	line "eruptions."
+	para "La sua forma"
+	line "cambia spesso per"
+	para "via delle tante"
+	line "eruzioni."
 	done
 
 EmberBrookGate_MapEventHeader:: db 0, 0

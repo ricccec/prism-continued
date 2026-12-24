@@ -1,15 +1,15 @@
-	ctxt "Bell" ; species name
+	ctxt "Campanello" ; species name
 	done
 	dw 2, 6 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It emits cries by"
-	next "agitating an orb"
-	next "in its throat."
+	ctxt "Emette versi agi-"
+	next "tando una sfera"
+	next "che ha in gola."
 	done
 .page2
-	ctxt "Each time it hops,"
-	next "it makes a ringing"
-	next "sound."
+	ctxt "A ogni balzo pro-"
+	next "duce un suono"
+	next "squillante."
 	done

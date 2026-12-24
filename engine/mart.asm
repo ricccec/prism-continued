@@ -44,23 +44,24 @@ HerbShop:
 	jp MartTextBox
 
 .intro
-	ctxt "Hello, dear."
+	ctxt "Salve, tesoro."
 
-	para "I sell inexpensive"
-	line "herbal medicine."
+	para "Vendo medicine"
+	line "d'erbe economiche."
 
-	para "They're good, but a"
-	line "trifle bitter."
+	para "Sono buone, ma un"
+	line "po' amarognole."
 
-	para "Your #mon may"
-	line "not like them."
+	para "Ai tuoi #mon"
+	line "potrebbero non"
+	cont "piacere."
 
-	para "Hehehehe<...>"
+	para "Ehehehe<...>"
 	done
 
 .outro
-	ctxt "Come again, dear."
-	line "Hehehehe<...>"
+	ctxt "Torna presto."
+	line "Ehehehe<...>"
 	done
 
 BargainShop:
@@ -85,18 +86,18 @@ BargainShop:
 	jp MartTextBox
 
 .intro
-	ctxt "Hiya! Care to see"
-	line "some bargains?"
+	ctxt "Ehilà! Vuoi vedere"
+	line "le mie occasioni?"
 
-	para "I sell rare items"
-	line "that nobody else"
-	para "carries--but only"
-	line "one of each item."
+	para "Vendo roba rara"
+	line "che non trovi"
+	para "altrove, ma solo"
+	line "un pezzo per tipo."
 	done
 
 .outro
-	ctxt "Come by again"
-	line "sometime."
+	ctxt "Ripassa quando"
+	line "vuoi."
 	done
 
 Pharmacist:
@@ -111,13 +112,13 @@ Pharmacist:
 	jp MartTextBox
 
 .intro
-	ctxt "What's up? Need"
-	line "some medicine?"
+	ctxt "Come va? Ti serve"
+	line "qualche medicina?"
 	done
 
 .outro
-	ctxt "All right."
-	line "See you around."
+	ctxt "D'accordo."
+	line "Ci si vede."
 	done
 
 RooftopSale:
@@ -159,26 +160,24 @@ RooftopSaleData2:
 	db -1
 
 Text_BattleTowerExchange_Intro:
-	ctxt "Welcome!"
+	ctxt "Salve!"
 
-	para "You can exchange"
-	line "your Battle Points"
-	para "over here for some"
-	line "fabulous prizes!"
+	para "Qui puoi cambiare"
+	line "i tuoi Punti Lotta"
+	para "con dei premi"
+	line "favolosi!"
 
-	para "Which one would"
-	line "you like?"
+	para "Quale preferisci?"
 	done
 
 Text_BattleArcadeExchange_Intro:
-	ctxt "Welcome!"
+	ctxt "Salve!"
 
-	para "We can redeem your"
-	line "Arcade Tickets"
-	cont "for prizes here!"
+	para "Qui i tuoi"
+	line "biglietti Arcade"
+	cont "diventano premi!"
 
-	para "Which one would"
-	line "you like?"
+	para "Quale preferisci?"
 	done
 
 BattleTowerExchangeCorner:
@@ -204,7 +203,7 @@ BattleTowerArcade_PrintOutroText:
 	jp MartTextBox
 
 .text
-	ctxt "Come again!"
+	ctxt "A presto!"
 	done
 
 GoldTokenExchangeMart:
@@ -225,33 +224,29 @@ GoldTokenExchangeMart:
 	jr BattleTowerArcade_PrintOutroText
 
 .text
-	ctxt "Welcome!"
+	ctxt "Salve!"
 
-	para "You can exchange"
-	line "Gold Tokens you"
-	para "have found for"
-	line "prizes."
+	para "Puoi cambiare i"
+	line "Gettoni Oro che"
+	para "hai trovato con"
+	line "dei premi."
 
-	para "Which one do you"
-	line "want?"
+	para "Quale vuoi?"
 	done
 
 .jaeru_text
-	ctxt "Hello!"
+	ctxt "Ciao!"
 
-	para "I have these rare"
-	line "items that help"
-	para "train your #mon"
-	line "or boost your"
-	para "#mon's stats in"
-	line "battle."
+	para "Ho strumenti rari"
+	line "che allenano i"
+	para "#mon e alzano"
+	line "le statistiche"
+	cont "in lotta."
 
-	para "I'll let you have"
-	line "any of these for 5"
-	cont "Gold Tokens each!"
+	para "Te li do a 5"
+	line "Gettoni Oro l'uno!"
 
-	para "Which one would"
-	line "you like?"
+	para "Quale preferisci?"
 	done
 
 LoadMartPointer:
@@ -378,8 +373,8 @@ StandardMart:
 	ret
 
 .anything_else_text
-	ctxt "Can I do anything"
-	line "else for you?"
+	ctxt "Posso fare altro"
+	line "per te?"
 	done
 
 FarReadMart:
@@ -717,133 +712,129 @@ GetMartDialogGroup:
 	dw .already_bought_item
 
 .already_bought_item
-	ctxt "Sorry, only one"
-	line "<STRBF2> per"
-	cont "person."
+	ctxt "Spiacente, solo un"
+	line "<STRBF2>"
+	cont "a testa."
 	done
 
 .already_bought_mystery_ticket
-	ctxt "Sorry, only one"
-	line "Mystery Ticket per"
-	cont "person."
+	ctxt "Spiacente, solo un"
+	line "Bigl.Mistero"
+	cont "a testa."
 	done
 
 .bag_full
-	ctxt "You can't carry"
-	line "any more items."
+	ctxt "Non puoi portare"
+	line "altri strumenti."
 	done
 
 .costs_money
-	text "<STRBF2> costs"
+	text "<STRBF2> costa"
 	line "¥@"
 	deciram hMoneyTemp, 3, 7
-	ctxt ". Want it?"
+	ctxt ". Va bene?"
 	done
 
 .dont_have_the_money
-	ctxt "Hehehe<...> You don't"
-	line "have the money."
+	ctxt "Ehehe<...> Non hai"
+	line "abbastanza soldi."
 	done
 
 .here_you_go
-	ctxt "Here you are."
-	line "Thank you!"
+	ctxt "Ecco a te."
+	line "Grazie!"
 	done
 
 .huh_not_enough_money
-	ctxt "Huh? That's not"
-	line "enough money."
+	ctxt "Eh? Non ti bastano"
+	line "i soldi."
 	done
 
 .no_space
-	ctxt "You don't have any"
-	line "more space."
+	ctxt "Non hai più"
+	line "spazio."
 	done
 
 .not_enough_BP
-	ctxt "You don't have"
-	line "enough Battle"
-	cont "Points."
+	ctxt "Non ti bastano"
+	line "i Punti Lotta."
 	done
 
 .not_enough_money
-	ctxt "You don't have"
-	line "enough money."
+	ctxt "Non ti bastano"
+	line "i soldi."
 	done
 
 .not_enough_tickets
-	ctxt "You don't have"
-	line "enough Arcade"
-	cont "Tickets."
+	ctxt "Non ti bastano i"
+	line "biglietti Arcade."
 	done
 
 .not_enough_tokens
-	ctxt "You don't have"
-	line "enough Gold"
-	cont "Tokens."
+	ctxt "Non ti bastano"
+	line "i Gettoni Oro."
 	done
 
 .pack_full
-	ctxt "Uh-oh, your pack"
-	line "is chock-full."
+	ctxt "Ahi, la tua Borsa"
+	line "è strapiena."
 	done
 
 .pack_full_dear
-	ctxt "Oh? Your pack is"
-	line "full, dear."
+	ctxt "Oh? Hai la Borsa"
+	line "piena, tesoro."
 	done
 
 .short_on_funds
-	ctxt "Uh-oh, you're"
-	line "short on funds."
+	ctxt "Ahi, ti mancano"
+	line "i soldi."
 	done
 
 .sold_out
-	ctxt "You bought that"
-	line "already. I'm all"
-	cont "sold out of it."
+	ctxt "L'hai già preso e"
+	line "non ne ho altri."
 	done
 
 .thanks
-	ctxt "Thanks."
+	ctxt "Grazie."
 	done
 
 .thanks_a_lot
-	ctxt "Thanks a lot!"
+	ctxt "Grazie mille!"
 	done
 
 .thanks_dear
-	ctxt "Thank you, dear."
-	line "Hehehehe<...>"
+	ctxt "Grazie, tesoro."
+	line "Ehehehe<...>"
 	done
 
 .will_be_money
 	deciram wItemQuantityChangeBuffer, 1, 2
-	ctxt " <STRBF2>(s)"
-	line "will be ¥@"
+	ctxt " <STRBF2>:"
+	line "totale ¥@"
 	deciram hMoneyTemp, 3, 7
 	text "."
 	done
 
 .will_be_quantity_BP
-	ctxt "<STRBF2>"
-	line "will be @"
+	ctxt "<STRBF2> costa"
+	line "@"
 	deciram hMoneyTemp, 3, 6
-	ctxt " BP."
+	ctxt " PL."
 	done
 
 .will_be_quantity_tickets
-	ctxt "<STRBF2> will"
-	line "be @"
+	ctxt "<STRBF2> costa"
+	line "@"
 	deciram hMoneyTemp, 3, 6
-	ctxt " tickets."
+	ctxt " biglietti."
 	done
 
 .will_be_quantity_tokens
-	ctxt "<STRBF2> will"
-	line "be @"
+	ctxt "<STRBF2> costa"
+	line "@"
 	deciram wItemQuantityChangeBuffer, 1, 0
-	ctxt " tokens."
+	ctxt " Gettoni Oro."
 	done
 
 BuyMenuLoop:
@@ -1342,15 +1333,15 @@ PrintBCDPrice:
 	jp PlaceText
 
 BPString:
-	text " BP"
+	text " PL"
 	done
 
 TicketsString:
-	ctxt " tickets"
+	ctxt " bigl."
 	done
 
 TokensString:
-	ctxt " tokens"
+	ctxt " gett."
 	done
 
 SellMenu:
@@ -1387,8 +1378,8 @@ SellMenu:
 	ret
 
 .error_text
-	ctxt "Sorry, I can't buy"
-	line "that from you."
+	ctxt "Spiacente, non"
+	line "posso comprarlo."
 	prompt
 
 .okay_to_sell
@@ -1427,34 +1418,34 @@ SellMenu:
 	ret
 
 .can_pay_amount_text
-	ctxt "I can pay you"
+	ctxt "Posso darti"
 	line "¥@"
 	deciram hMoneyTemp, 3, 7
 	ctxt "."
 
-	para "Is that OK?"
+	para "Va bene?"
 	done
 
 .got_amount_for_items
-	text "Got ¥@"
+	text "Hai ¥@"
 	deciram hMoneyTemp, 3, 7
-	ctxt " for"
-	line "<STRBF2>(s)."
+	ctxt " per"
+	line "<STRBF2>."
 	done
 
 MenuHeader_BuySell:
 	db $40 ; flags
 	db 00, 00 ; start coords
-	db 08, 07 ; end coords
+	db 08, 08 ; end coords (+1 per "Compra")
 	dw .menudata2
 	db 1 ; default option
 
 .menudata2
 	db $80 ; strings
 	db 3 ; items
-	db "Buy@"
-	db "Sell@"
-	db "Quit@"
+	db "Compra@"
+	db "Vendi@"
+	db "Esci@"
 
 PlayTransactionSound:
 	call WaitSFX
@@ -1546,15 +1537,15 @@ GetFarMartByte:
 	jp GetFarByteAndIncrement
 
 Text_Mart_Intro:
-	ctxt "Welcome! How may I"
-	line "help you?"
+	ctxt "Salve! Come posso"
+	line "aiutarti?"
 	done
 
 Text_Mart_ComeAgain:
 FarText_PleaseComeAgain::
-	ctxt "Please come again!"
+	ctxt "Torna a trovarci!"
 	done
 
 Text_Mart_HowMany:
-	ctxt "How many?"
+	ctxt "Quanti?"
 	done

@@ -628,8 +628,8 @@ StatsScreen_LoadGFX:
 	ret
 
 .Status_Type
-	text "Status/"
-	next "Type/"
+	text "Stato/"
+	next "Tipo/"
 	done
 
 .OK_str
@@ -637,15 +637,15 @@ StatsScreen_LoadGFX:
 	done
 
 .ExpPointStr
-	ctxt "Exp Points"
+	ctxt "Punti Esp."
 	done
 
 .LevelUpStr
-	text "Level Up"
+	text "Per salire"
 	done
 
 .ToStr
-	text "to"
+	text "a "
 	done
 
 .PkrsStr
@@ -687,14 +687,14 @@ StatsScreen_LoadGFX:
 	jp GetItemName
 
 .Item
-	text "Item"
+	text "Strum."
 	done
 
 .ThreeDashes
 	db "---@"
 
 .Move
-	text "Move"
+	text "Mosse"
 	done
 
 .BluePage
@@ -790,7 +790,7 @@ IDNoString:
 	db "<ID>№.@"
 
 OTString:
-	db "OT/@"
+	db "AO/@"
 
 StatsScreen_PlaceFrontpic:
 	call StatsScreen_GetAnimationParam
@@ -961,34 +961,34 @@ EggStatsScreen:
 	jp PlaySFX
 
 EggString:
-	db "Egg@"
+	db "Uovo@"
 
 FiveQMarkString:
 	db "?????@"
 
 EggSoonString:
-	ctxt "It's making sounds"
-	next "inside. It's going"
-	next "to hatch soon!"
+	ctxt "Fa dei rumori!"
+	next "Ormai sta per"
+	next "schiudersi!"
 	done
 
 EggCloseString:
-	ctxt "It moves around"
-	next "inside sometimes."
-	next "It must be close"
-	next "to hatching."
+	ctxt "Ogni tanto si"
+	next "muove. La schiusa"
+	next "non deve essere"
+	next "lontana."
 	done
 
 EggMoreTimeString:
-	ctxt "Wonder what's"
-	next "inside? It needs"
-	next "more time, though."
+	ctxt "Chissà cosa c'è"
+	next "dentro! Ci vuole"
+	next "ancora tempo."
 	done
 
 EggALotMoreTimeString:
-	ctxt "This Egg needs a"
-	next "lot more time to"
-	next "hatch."
+	ctxt "Ci vorrà molto"
+	next "tempo prima che"
+	next "si schiuda."
 	done
 
 StatsScreen_AnimateEgg:

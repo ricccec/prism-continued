@@ -135,8 +135,8 @@ Pack:
 .MenuData2_1:
 	db $c0 ; flags
 	db 2 ; items
-	db "Use@"
-	db "Quit@"
+	db "Usa@"
+	db "Esci@"
 
 .UseItem:
 	callba AskTeachTMHM
@@ -272,11 +272,11 @@ ItemSubmenuDataHeader:
 	dw .Strings
 
 .Strings
-	db "Use@"
-	db "Give@"
-	db "Toss@"
-	db "Sel@"
-	db "Quit@"
+	db "Usa@"
+	db "Dai@"
+	db "Via@"
+	db "Reg.@"
+	db "Esci@"
 
 ItemsMenuJoypad:
 	call SetUpMenu
@@ -656,8 +656,8 @@ BattlePack_UsableMenuHeader:
 .UsableMenuData2:
 	db $c0 ; flags
 	db 2 ; items
-	db "Use@"
-	db "Quit@"
+	db "Usa@"
+	db "Esci@"
 
 BattlePack_UsableJumptable:
 	dw BattlePack_Use
@@ -673,7 +673,7 @@ BattlePack_UnusableMenuHeader:
 .UnusableMenuData2:
 	db $c0 ; flags
 	db 1 ; items
-	db "Quit@"
+	db "Esci@"
 
 BattlePack_UnusableJumptable:
 	dw GenericDummyFunction

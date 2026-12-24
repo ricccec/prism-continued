@@ -1,15 +1,15 @@
-	ctxt "Scout" ; species name
+	ctxt "Sentinella" ; species name
 	done
 	dw 8, 60 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "When acting as a"
-	next "lookout, it warns"
-	next "others of danger"
+	ctxt "Quando fa da"
+	next "vedetta, avverte"
+	next "gli altri del"
 	done
 .page2
-	ctxt "by screeching and"
-	next "hitting the ground"
-	next "with its tail."
+	ctxt "pericolo con urla"
+	next "e colpi di coda"
+	next "sul terreno."
 	done

@@ -1,15 +1,15 @@
-	ctxt "Iron Snake" ; species name
+	ctxt "Ferroserpe" ; species name
 	done
 	dw 92, 4000 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The many small"
-	next "metal particles"
-	next "that cover this"
+	ctxt "Le piccole"
+	next "particelle di"
+	next "metallo sul corpo"
 	done
 .page2
-	ctxt "#mon's body"
-	next "reflect bright"
-	next "light well."
+	ctxt "di questo #mon"
+	next "riflettono bene la"
+	next "luce intensa."
 	done

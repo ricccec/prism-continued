@@ -1,15 +1,15 @@
-	ctxt "Electric" ; species name
+	ctxt "Elettro" ; species name
 	done
 	dw 6, 235 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It loves violent"
-	next "thunder. The space"
-	next "between its horns"
+	ctxt "Adora i tuoni"
+	next "violenti. Lo spa-"
+	next "zio tra le corna"
 	done
 .page2
-	ctxt "flickers bluish-"
-	next "white when it is"
-	next "charging energy."
+	ctxt "brilla di luce"
+	next "bianco-blu mentre"
+	next "accumula energia."
 	done

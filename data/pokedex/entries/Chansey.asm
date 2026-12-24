@@ -1,15 +1,15 @@
-	ctxt "Egg" ; species name
+	ctxt "Uovo" ; species name
 	done
 	dw 11, 346 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "People try to"
-	next "catch it for its"
-	next "extremely"
+	ctxt "La gente prova a"
+	next "catturarlo per le"
+	next "sue uova molto"
 	done
 .page2
-	ctxt "nutritious eggs,"
-	next "but it rarely can"
-	next "be found."
+	ctxt "nutrienti, ma è"
+	next "molto raro da"
+	next "trovare."
 	done

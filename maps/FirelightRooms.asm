@@ -7,146 +7,148 @@ FirelightRooms_MapScriptHeader:
 FirelightRooms_Trainer_1:
 	trainer EVENT_FIRELIGHT_ROOMS_TRAINER_1, DELINQUENTM, 2, .before_battle_text, .battle_won_text
 
-	ctxt "If only they made"
-	line "shoes that let you"
-	cont "walk on lava<...>"
+	ctxt "Se solo facessero"
+	line "scarpe per"
+	para "camminare sulla"
+	line "lava<...>"
 
-	para "I bet they'd look"
-	line "wicked!"
+	para "Sarebbero"
+	line "stilosissime!"
 	done
 
 .before_battle_text
-	ctxt "The lava tide has"
-	line "been known to rise"
-	para "up to right where"
-	line "we're standing!"
+	ctxt "Pare che la marea"
+	line "di lava arrivi"
+	para "fino a dove siamo"
+	line "adesso!"
 
-	para "We're living on the"
-	line "edge here!"
+	para "Qui si vive sul"
+	line "filo del rasoio!"
 	done
 
 .battle_won_text
-	ctxt "Darn it all."
+	ctxt "Accidenti."
 	done
 
 FirelightRooms_Trainer_2:
 	trainer EVENT_FIRELIGHT_ROOMS_TRAINER_2, DELINQUENTF, 1, .before_battle_text, .battle_won_text
 
-	ctxt "I'm sweating<...>"
+	ctxt "Sto sudando<...>"
 
-	para "For all the wrong"
-	line "reasons!"
+	para "Per i motivi"
+	line "sbagliati!"
 	done
 
 .before_battle_text
-	ctxt "It's too humid in"
-	line "here; it's kinda"
-	cont "cramping my style!"
+	ctxt "Qui c'è troppa"
+	line "umidità: mi rovina"
+	cont "lo stile!"
 	done
 
 .battle_won_text
-	ctxt "Aaand<...> I'm offi-"
-	line "cially sweating."
+	ctxt "Eee<...> ora sudo"
+	line "ufficialmente."
 	done
 
 FirelightRooms_Trainer_3:
 	trainer EVENT_FIRELIGHT_ROOMS_TRAINER_3, COOLTRAINERM, 3, .before_battle_text, .battle_won_text
 
-	ctxt "But if I called"
-	line "myself lame<...>"
+	ctxt "Ma se mi dicessi"
+	line "sfigato<...>"
 
-	para "People would then"
-	line "think I'm lame!"
+	para "La gente mi"
+	line "crederebbe"
+	cont "sfigato!"
 	done
 
 .before_battle_text
-	ctxt "Calling yourself"
-	line "<``>cool<''> in your"
-	para "moniker<...> you'd see"
-	line "it as arrogant?"
+	ctxt "Mettersi <``>cool<''>"
+	line "nel soprannome<...>"
+	para "ti sembra da"
+	line "arroganti?"
 
-	para "Nope!"
+	para "Macché!"
 	done
 
 .battle_won_text
-	ctxt "It's ironic,"
-	line "really."
+	ctxt "È ironico, in"
+	line "realtà."
 
-	para "That's cool<...>"
+	para "Il che è cool<...>"
 
-	para "<...>right?"
+	para "<...>giusto?"
 	done
 
 FirelightRooms_Trainer_4:
 	trainer EVENT_FIRELIGHT_ROOMS_TRAINER_4, FIREBREATHER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "My Magmar and I"
-	line "like to get into"
-	para "firebreathing"
-	line "contests!"
+	ctxt "A me e al mio"
+	line "Magmar piace"
+	para "gareggiare a chi"
+	line "sputa più fuoco!"
 
-	para "It took me years"
-	line "to catch up to its"
-	cont "ability."
+	para "Mi ci sono voluti"
+	line "anni per stargli"
+	cont "dietro."
 	done
 
 .before_battle_text
-	ctxt "Nothing to burn"
-	line "here, so it's the"
-	para "perfect place to"
-	line "practice!"
+	ctxt "Qui non c'è nulla"
+	line "da bruciare: è il"
+	para "posto perfetto per"
+	line "allenarsi!"
 	done
 
 .battle_won_text
-	ctxt "Well, that's not"
-	line "the way I wanted"
-	cont "it, at all."
+	ctxt "Beh, non era"
+	line "proprio come"
+	cont "volevo."
 	done
 
 FirelightRooms_Trainer_5:
 	trainer EVENT_FIRELIGHT_ROOMS_TRAINER_5, FIREBREATHER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "To be fair, who"
-	line "creates a park"
-	para "that's above a"
-	line "volcano, anyway?"
+	ctxt "In fondo, chi è"
+	line "che costruisce un"
+	para "parco sopra un"
+	line "vulcano?"
 	done
 
 .before_battle_text
-	ctxt "I was kicked out"
-	line "of the park."
+	ctxt "Mi hanno cacciato"
+	line "dal parco."
 
-	para "They don't let me"
-	line "perform my fire-"
-	cont "breathing there."
+	para "Lì non mi lasciano"
+	line "esibirmi a sputare"
+	cont "fuoco."
 	done
 
 .battle_won_text
-	text "Oy."
+	text "Uffa."
 	done
 
 FirelightRooms_Trainer_6:
 	trainer EVENT_FIRELIGHT_ROOMS_TRAINER_6, COOLTRAINERF, 2, .before_battle_text, .battle_won_text
 
-	ctxt "To the southwest"
-	line "of here, there is"
-	cont "a real cold place."
+	ctxt "A sud-ovest di qui"
+	line "c'è un posto"
+	cont "freddissimo."
 
-	para "This region sure"
-	line "has interesting"
-	cont "geography."
+	para "Questa regione ha"
+	line "una geografia"
+	cont "interessante."
 	done
 
 .before_battle_text
-	ctxt "I heard this was a"
-	line "cool place to do"
-	cont "some training."
+	ctxt "Dicono che questo"
+	line "sia un posto cool"
+	cont "per allenarsi."
 	done
 
 .battle_won_text
-	ctxt "<``>Cool<''> meaning"
-	line "<``>informal<''>, not"
-	cont "temperature-wise."
+	ctxt "<``>Cool<''> in senso"
+	line "figurato, non di"
+	cont "temperatura."
 	done
 
 FirelightRooms_MapEventHeader:: db 0, 0

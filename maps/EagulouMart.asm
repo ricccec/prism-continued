@@ -5,14 +5,14 @@ EagulouMart_MapScriptHeader:
 	db 0
 
 EagulouMartNPC:
-	ctxt "Everyone who lived"
-	line "in the city moved"
-	cont "out."
+	ctxt "Tutti quelli che"
+	line "vivevano in città"
+	cont "se ne sono andati."
 
-	para "Seems like they"
-	line "didn't like a"
-	para "prison opening up"
-	line "here."
+	para "Sembra che la"
+	line "prigione aperta"
+	para "qui non piacesse"
+	line "a nessuno."
 	done
 
 EagulouMart_MapEventHeader:: db 0, 0

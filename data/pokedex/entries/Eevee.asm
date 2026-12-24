@@ -1,15 +1,15 @@
-	ctxt "Evolution" ; species name
+	ctxt "Evoluzione" ; species name
 	done
 	dw 3, 65 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its ability to"
-	next "evolve into many"
-	next "forms allows it to"
+	ctxt "La capacità di"
+	next "evolversi in più"
+	next "forme gli permet-"
 	done
 .page2
-	ctxt "adapt smoothly"
-	next "and perfectly to"
-	next "any environment."
+	ctxt "te di adattarsi"
+	next "alla perfezione a"
+	next "ogni ambiente."
 	done

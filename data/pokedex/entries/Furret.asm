@@ -1,15 +1,15 @@
-	ctxt "Long Body" ; species name
+	ctxt "Lungocorpo" ; species name
 	done
 	dw 18, 325 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It lives in narrow"
-	next "burrows that fit"
-	next "its slim body. The"
+	ctxt "Vive in strette"
+	next "tane su misura"
+	next "per il suo corpo"
 	done
 .page2
-	ctxt "deeper the nests"
-	next "go, the more maze-"
-	next "like they become."
+	ctxt "snello. Le più"
+	next "profonde sono"
+	next "veri labirinti."
 	done

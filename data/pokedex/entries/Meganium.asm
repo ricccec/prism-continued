@@ -1,15 +1,14 @@
-	ctxt "Herb" ; species name
+	ctxt "Erba" ; species name
 	done
 	dw 18, 1005 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Anyone who stands"
-	next "beside it becomes"
-	next "refreshed, just as"
+	ctxt "Chi gli sta"
+	next "accanto si sente"
+	next "rigenerato, come"
 	done
 .page2
-	ctxt "if they were"
-	next "relaxing in a"
-	next "sunny forest."
+	ctxt "se riposasse in un"
+	next "bosco assolato."
 	done

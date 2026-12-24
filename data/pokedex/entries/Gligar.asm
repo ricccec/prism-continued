@@ -1,15 +1,15 @@
-	ctxt "Flyscorpio" ; species name
+	ctxt "Scorpivolo" ; species name
 	done
 	dw 11, 648 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It builds its nest"
-	next "on a steep cliff."
-	next "When it is done"
+	ctxt "Fa il nido su una"
+	next "ripida scogliera."
+	next "Finito di planare,"
 	done
 .page2
-	ctxt "gliding, it hops"
-	next "along the ground"
-	next "back to its nest."
+	ctxt "torna al nido"
+	next "saltellando sul"
+	next "terreno."
 	done

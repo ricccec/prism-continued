@@ -1,15 +1,15 @@
-	ctxt "Head Butt" ; species name
+	ctxt "Testata" ; species name
 	done
 	dw 9, 315 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "A lifelong jungle"
-	next "dweller from 100"
-	next "million years ago,"
+	ctxt "Abitava la giungla"
+	next "100 milioni di"
+	next "anni fa. Spezzava"
 	done
 .page2
-	ctxt "it would snap"
-	next "obstructing trees"
-	next "with headbutts."
+	ctxt "a testate gli"
+	next "alberi che lo"
+	next "intralciavano."
 	done

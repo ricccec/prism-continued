@@ -1,14 +1,14 @@
-	ctxt "Float Whale" ; species name
+	ctxt "Balenone" ; species name
 	done
 	dw 145, 3980 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is the largest"
-	next "of all identified"
-	next "#mon. They"
+	ctxt "È il più grande"
+	next "tra i #mon"
+	next "conosciuti. In"
 	done
 .page2
-	ctxt "jump as a pack to"
-	next "herd their prey."
+	ctxt "branco saltano per"
+	next "radunare le prede."
 	done

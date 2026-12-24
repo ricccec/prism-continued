@@ -4,12 +4,11 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "If it finds bad"
-	next "children who won't"
-	next "listen to their"
+	ctxt "Si narra che por-"
+	next "ti via i bambini"
+	next "cattivi che non"
 	done
 .page2
-	ctxt "parents, it will"
-	next "spirit them away--"
-	next "or so it's said."
+	ctxt "ascoltano i loro"
+	next "genitori."
 	done

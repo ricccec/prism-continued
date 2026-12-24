@@ -37,7 +37,6 @@ ROMX $08
 ROMX $09
 	"Code 6"
 	"Songs small 13"
-	"Effect Commands (extra)"
 
 ROMX $0A
 	"Code 7"
@@ -75,7 +74,6 @@ ROMX $11
 ROMX $12
 	"Code 12"
 	"Map Scripts 2"
-	"Pachisi"
 
 ROMX $13
 	"Code 13"
@@ -501,11 +499,13 @@ ROMX $75
 	"Map Scripts small 1"
 
 ROMX $76
+	"Pachisi"
 	"Songs 1"
 	"Park Minigame"
 	"Enemy Trainers"
 
 ROMX $77
+	"Effect Commands (extra)"
 	"Sound Effects 1"
 	"Map Scripts 17"
 	

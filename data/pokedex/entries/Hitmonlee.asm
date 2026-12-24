@@ -1,15 +1,15 @@
-	ctxt "Kicking" ; species name
+	ctxt "Calciatore" ; species name
 	done
 	dw 15, 498 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is also called"
-	next "the Kick Master."
-	next "It uses its"
+	ctxt "È detto anche il"
+	next "Re del Calcio. Con"
+	next "le gambe elasti-"
 	done
 .page2
-	ctxt "elastic legs to"
-	next "execute every"
-	next "known kick."
+	ctxt "che esegue ogni"
+	next "calcio"
+	next "conosciuto."
 	done

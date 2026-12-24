@@ -149,23 +149,23 @@ BattleTowerBattleRoom_Script:
 	step_end
 
 .heal_party_text
-	ctxt "We will now heal"
-	line "your #mon."
+	ctxt "Ora curiamo i"
+	line "tuoi #mon."
 	done
 
 .ask_save_text
-	ctxt "Would you like to"
-	line "save and rest?"
+	ctxt "Vuoi salvare e"
+	line "riposare?"
 	done
 
 .ask_retire_text
-	ctxt "Do you wish to"
-	line "retire from this"
-	cont "challenge?"
+	ctxt "Vuoi ritirarti"
+	line "da questa"
+	cont "sfida?"
 	done
 
 .saving_text
-	ctxt "Saving<...>"
+	ctxt "Salvataggio<...>"
 	done
 
 BattleTowerBeforeMatchMenuHeader:
@@ -178,9 +178,9 @@ BattleTowerBeforeMatchMenuHeader:
 .menu_data ; 17d297
 	db %10000001 ; flags
 	db 3
-	db "Continue@"
-	db "Rest@"
-	db "Retire@"
+	db "Continua@"
+	db "Riposa@"
+	db "Ritirati@"
 
 BattleTowerText_AskNextBattle:
 	start_asm
@@ -202,7 +202,7 @@ BattleTowerText_AskNextBattle:
 	ret
 
 .normal_opponent
-	ctxt "Opponent no. @"
+	ctxt "Avversario n. @"
 	start_asm
 	ldh a, [rSVBK]
 	push af
@@ -218,24 +218,23 @@ BattleTowerText_AskNextBattle:
 
 .continue_text
 	ctxt ""
-	line "is up next."
+	line "è il prossimo."
 
-	para "Are you ready?"
+	para "Tutto pronto?"
 	done
 
 .tycoon_text
-	ctxt "Congratulations on"
-	line "winning thus far!"
+	ctxt "Congratulazioni"
+	line "per le vittorie!"
 
-	para "I've just been"
-	line "informed that our"
-	para "esteemed Tower"
-	line "Tycoon seeks an"
-	cont "audience with you."
+	para "Mi è giunta voce"
+	line "che un nostro"
+	para "stimato Asso"
+	line "della Torre vuole"
+	cont "vederti."
 
-	para "Are you ready to"
-	line "accept their"
-	cont "challenge?"
+	para "Accetti la"
+	line "sfida?"
 	done
 
 BattleTowerBattleRoom_MapEventHeader:: db 0, 0

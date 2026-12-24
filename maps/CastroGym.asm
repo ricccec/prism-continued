@@ -21,12 +21,12 @@ CastroGym_TripleSpinMovement:
 	step_end
 
 CastroGymHelperGuy:
-	ctxt "What's up?"
+	ctxt "Come va?"
 
-	para "All these Trainers"
-	line "look the same, but"
-	para "only one is the"
-	line "leader!"
+	para "Gli Allenatori"
+	line "sembrano tutti"
+	para "uguali, ma solo"
+	line "uno è il capo!"
 	done
 
 CastroGymLeader:
@@ -54,35 +54,35 @@ CastroGymLeader:
 	jumptextfaceplayer .after_battle_text
 
 .before_battle_text
-	ctxt "Am I Koji?"
+	ctxt "Se sono Koji?"
 
-	para "Why, yes, I am!"
+	para "Ma certo che sì!"
 	sdone
 
 .battle_won_text
-	ctxt "Well done!"
+	ctxt "Ben fatto!"
 
-	para "Here!"
+	para "Tieni!"
 
-	para "The Fist Badge!"
+	para "La Fist Badge!"
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> received"
-	line "Fist Badge."
+	ctxt "<PLAYER> ottiene"
+	line "la Fist Badge."
 	done
 
 .give_TM_text
-	ctxt "Here!"
+	ctxt "Tieni!"
 
-	para "Take this TM!"
+	para "Prendi questa MT!"
 	sdone
 
 .after_battle_text
-	ctxt "Hah!"
+	ctxt "Ah!"
 
-	para "That was some"
-	line "joyful sparring!"
+	para "Che allegra"
+	line "scazzottata!"
 	done
 
 CastroGymTrainer1:
@@ -105,9 +105,9 @@ CastroGymTrainer1:
 	end
 
 .before_battle_text
-	ctxt "Japanese"
-	line "onomatopoeia"
-	cont "are so kawaii!"
+	ctxt "Le onomatopee"
+	line "giapponesi sono"
+	cont "così kawaii!"
 	sdone
 
 .battle_won_text
@@ -138,17 +138,17 @@ CastroGymTrainer2:
 	end
 
 .before_battle_text
-	ctxt "Well, you chose"
-	line "unwisely."
+	ctxt "Beh, hai scelto"
+	line "male."
 	sdone
 
 .battle_won_text
-	text "Ack!"
+	text "Ahi!"
 	done
 
 .after_battle_text
-	ctxt "You have more"
-	line "chances."
+	ctxt "Hai ancora delle"
+	line "possibilità."
 	done
 
 CastroGymTrainer3:
@@ -171,22 +171,22 @@ CastroGymTrainer3:
 	end
 
 .before_battle_text
-	ctxt "Koji is hot."
+	ctxt "Koji è un figo."
 
-	para "Dressing like him"
-	line "is<...>"
+	para "Vestirsi come"
+	line "lui è<...>"
 
-	para "wonderful!"
+	para "meraviglioso!"
 	sdone
 
 .battle_won_text
-	ctxt "Wasn't supposed"
-	line "to happen!"
+	ctxt "Non doveva"
+	line "andare così!"
 	done
 
 .after_battle_text
-	ctxt "Can't wait for"
-	line "Halloween!"
+	ctxt "Non vedo l'ora"
+	line "di Halloween!"
 	done
 
 CastroGymTrainer4:
@@ -209,19 +209,19 @@ CastroGymTrainer4:
 	end
 
 .before_battle_text
-	ctxt "Ninjas are so"
-	line "cool!"
+	ctxt "I ninja sono"
+	line "fichissimi!"
 	sdone
 
 .battle_won_text
-	ctxt "Not skilled"
-	line "enough!"
+	ctxt "Mi manca ancora"
+	line "tecnica!"
 	done
 
 .after_battle_text
-	ctxt "Time to study"
-	line "ninjutsu instead"
-	cont "of pretending."
+	ctxt "Basta fingere:"
+	line "è ora di studiare"
+	cont "il ninjutsu."
 	done
 
 CastroGym_MapEventHeader:: db 0, 0

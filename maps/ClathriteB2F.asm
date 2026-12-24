@@ -21,45 +21,45 @@ ClathriteB2F_GoldToken:
 ClathriteB2F_Trainer_1:
 	trainer EVENT_CLATHRITE_B2F_TRAINER_1, BOARDER, 3, .before_battle_text, .defeated_text
 
-	ctxt "The city to the"
-	line "west used to be"
-	para "fully submerged"
-	line "underwater."
+	ctxt "La città a ovest"
+	line "una volta era del"
+	para "tutto sommersa"
+	line "dall'acqua."
 
-	para "How is that even"
-	line "remotely possible?"
+	para "Com'è anche solo"
+	line "possibile?"
 	done
 
 .before_battle_text:
-	ctxt "These puzzles are"
-	line "super exciting,"
-	cont "don't you think?"
+	ctxt "Questi enigmi sono"
+	line "entusiasmanti,"
+	cont "non trovi?"
 	done
 
 .defeated_text:
-	ctxt "You don't think"
-	line "they're exciting?"
+	ctxt "Non li trovi"
+	line "entusiasmanti?"
 	done
 
 ClathriteB2F_Trainer_2:
 	trainer EVENT_CLATHRITE_B2F_TRAINER_2, SKIER, 3, .before_battle_text, .defeated_text
 
-	ctxt "What about me, am"
-	line "I beautiful then?"
+	ctxt "E io, allora?"
+	line "Non sono bella?"
 
-	para "Come on!"
-	line "Talk to me!"
+	para "Dai!"
+	line "Parla con me!"
 	done
 
 .before_battle_text:
-	ctxt "This cave is oh"
-	line "so beautiful!"
+	ctxt "Questa grotta è"
+	line "così bella!"
 	done
 
 .defeated_text:
-	ctxt "My #mon are"
-	line "beautiful too,"
-	cont "right<...>?"
+	ctxt "Anche i miei"
+	line "#mon sono"
+	para "belli, vero<...>?"
 	done
 
 ClathriteB2F_MapEventHeader:: db 0, 0

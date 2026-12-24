@@ -1,15 +1,15 @@
-	ctxt "Poison Gas" ; species name
+	ctxt "Gasveleno" ; species name
 	done
 	dw 6, 10 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "If one gets close"
-	next "enough to it when"
-	next "it expels poison-"
+	ctxt "Avvicinandosi"
+	next "quando espelle il"
+	next "gas velenoso, si"
 	done
 .page2
-	ctxt "ous gas, the gas"
-	next "swirling inside it"
-	next "can be seen."
+	ctxt "vede il gas che"
+	next "gli vortica"
+	next "all'interno."
 	done

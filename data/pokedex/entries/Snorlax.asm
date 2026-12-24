@@ -1,15 +1,15 @@
-	ctxt "Sleeping" ; species name
+	ctxt "Dormiglione" ; species name
 	done
 	dw 21, 4600 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "This #mon's"
-	next "stomach is so"
-	next "strong, even"
+	ctxt "Lo stomaco di"
+	next "questo #mon è"
+	next "così robusto che"
 	done
 .page2
-	ctxt "eating moldy or"
-	next "rotten food will"
-	next "not affect it."
+	ctxt "neanche il cibo"
+	next "ammuffito o marcio"
+	next "gli fa effetto."
 	done

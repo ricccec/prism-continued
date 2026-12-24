@@ -109,126 +109,133 @@ FirelightPalletPath1FCutscene:
 	end
 
 .palette_text_1
-	ctxt "Blue: I'm still"
-	line "confused, Red;"
-	cont "why are we here?"
+	ctxt "Blue: Red, ancora"
+	line "non capisco:"
+	cont "perché siamo qui?"
 
-	para "And why do we"
-	line "have to keep on"
-	cont "wearing spandex?"
+	para "E perché dobbiamo"
+	line "continuare a"
+	para "indossare questa"
+	line "lycra?"
 	sdone
 
 .palette_text_2
-	ctxt "Red: AGAIN, THIS"
-	line "IS NOT SPANDEX!"
+	ctxt "Red: RIPETO, NON È"
+	line "LYCRA!"
 
-	para "It's a traditional"
-	line "Naljo garb."
+	para "È un abito"
+	line "tradizionale di"
+	cont "Naljo."
 
-	para "As I've already"
-	line "told you, Andy,"
-	para "we have finally"
-	line "finished searching"
-	para "the region for the"
-	line "orbs of the Naljo"
-	cont "Guardians."
+	para "Come ti ho già"
+	line "detto, Andy,"
+	para "abbiamo finito di"
+	line "cercare nella"
+	para "regione le sfere"
+	line "dei Guardiani di"
+	cont "Naljo."
 
-	para "Once Varaneous"
-	line "wakes up, Naljo"
-	para "will return to"
-	line "the paradise that"
-	para "our forefathers"
-	line "once experienced!"
+	para "Quando Varaneous"
+	line "si sveglierà,"
+	para "Naljo tornerà a"
+	line "essere il paradiso"
+	para "che vissero i"
+	line "nostri avi!"
 	sdone
 
 .palette_text_3
-	ctxt "Pink: Why is it"
-	line "just the three of"
-	cont "us here?"
+	ctxt "Pink: Perché qui"
+	line "ci siamo solo noi"
+	cont "tre?"
 
-	para "I heard one of the"
-	line "other guys got"
-	para "arrested, but what"
-	line "about the other"
-	cont "two?"
+	para "So che uno degli"
+	line "altri è stato"
+	para "arrestato, ma gli"
+	line "altri due che fine"
+	cont "hanno fatto?"
 	sdone
 
 .palette_text_4
-	ctxt "Red: They are also"
-	line "traitors."
+	ctxt "Red: Anche loro"
+	line "sono traditori."
 
-	para "They viewed us as"
-	line "criminals who just"
-	para "want money and"
-	line "rare #mon."
+	para "Ci credevano"
+	line "criminali in cerca"
+	para "di soldi e di"
+	line "#mon rari."
 
-	para "We're not Team"
-	line "Rocket; we just"
-	para "want outsiders to"
-	line "stop interfering"
-	para "with our almost"
-	line "forgotten culture."
+	para "Non siamo il Team"
+	line "Rocket: vogliamo"
+	para "solo che gli"
+	line "estranei smettano"
+	para "di intromettersi"
+	line "nella nostra"
+	para "cultura quasi"
+	line "dimenticata."
 	sdone
 
 .palette_text_5
-	ctxt "Pink: But<...> they"
-	line "were trying to"
-	para "help us get money,"
-	line "so we could cover"
-	cont "even more ground."
+	ctxt "Pink: Ma<...> loro"
+	line "cercavano di"
+	para "procurarci soldi"
+	line "per coprire più"
+	cont "terreno."
 
-	para "After all, the end"
-	line "jus-"
+	para "In fondo, il fine"
+	line "giustif-"
 	sdone
 
 .palette_text_6
-	ctxt "Red: Shut up!"
+	ctxt "Red: Zitto!"
 
-	para "Money doesn't"
-	line "interest me."
+	para "Il denaro non mi"
+	line "interessa."
 
-	para "Money is part of"
-	line "what ruined Naljo."
+	para "Il denaro è parte"
+	line "di ciò che ha"
+	cont "rovinato Naljo."
 	sdone
 
 .palette_text_7
-	ctxt "Blue: Eh<...> I don't"
-	line "know if this is a"
-	cont "good idea<...>"
+	ctxt "Blue: Eh<...> non so"
+	line "se sia una buona"
+	cont "idea<...>"
 
-	para "I might have to"
-	line "keep this gig off"
-	cont "my resume<...>"
+	para "Questo lavoretto"
+	line "meglio non"
+	para "metterlo nel"
+	line "curriculum<...>"
 	sdone
 
 .palette_text_8
-	ctxt "Red: <...>You're going"
-	line "to pay if you"
-	cont "betray me too."
+	ctxt "Red: <...>Se mi"
+	line "tradisci anche tu,"
+	cont "la pagherai."
 
-	para "My world has no"
-	line "such thing as a"
-	cont "<``>fire escape<''><...>"
+	para "Nel mio mondo non"
+	line "esistono le"
+	para "<``>uscite di"
+	line "sicurezza<''><...>"
 
-	para "<...>understood?"
+	para "<...>capito?"
 
-	para "Do you remember"
-	line "what I did to that"
-	para "Team Rocket, who"
-	line "tried to steal my"
-	cont "#mon before?"
+	para "Ricordi cosa ho"
+	line "fatto a quel Team"
+	para "Rocket che voleva"
+	line "rubarmi i"
+	cont "#mon?"
 	sdone
 
 .palette_text_9
-	ctxt "Pink: <...>Please, I'd"
-	line "like to forget all"
-	cont "about that."
+	ctxt "Pink: <...>Ti prego,"
+	line "preferirei"
+	cont "dimenticarlo."
 
 	para "<...>"
 
-	para "Wait, that kid"
-	line "actually followed"
-	cont "us back here."
+	para "Aspetta, quel"
+	line "ragazzino ci ha"
+	cont "seguiti fin qui."
 	sdone
 
 .player_approaches_palette_members
@@ -239,35 +246,37 @@ FirelightPalletPath1FCutscene:
 	step_end
 
 .before_awaking_varaneous_text
-	ctxt "Red: Why do you"
-	line "insist on standing"
-	cont "in our way?"
+	ctxt "Red: Perché"
+	line "insisti a metterti"
+	cont "sulla nostra via?"
 
-	para "This creature and"
-	line "its brethren are"
-	para "the key to Naljo's"
-	line "future safety."
+	para "Questa creatura e"
+	line "i suoi simili sono"
+	para "la chiave della"
+	line "futura sicurezza"
+	cont "di Naljo."
 
-	para "Varaneous itself"
-	line "could bring the"
-	para "seas to a boil if"
-	line "it so desired."
+	para "Varaneous da solo"
+	line "potrebbe far"
+	para "bollire i mari, se"
+	line "lo volesse."
 
-	para "At last, the power"
-	line "to protect Naljo"
-	cont "is within reach<...>"
+	para "Finalmente il"
+	line "potere di salvare"
+	para "Naljo è a portata"
+	line "di mano<...>"
 
-	para "While waking from"
-	line "its slumber, still"
-	para "weakened from its"
-	line "long sleep, it'll"
-	cont "be mine to catch!"
+	para "Appena sveglio,"
+	line "ancora debole per"
+	para "il lungo sonno,"
+	line "sarà mio!"
 
-	para "This embodiment of"
-	line "fire, war and"
-	cont "destruction<...>"
+	para "Questa incarnazio-"
+	line "ne di fuoco,"
+	para "guerra e"
+	line "distruzione<...>"
 
-	para "All mine!"
+	para "Tutta mia!"
 	sdone
 
 .varaneous_jumps_towards_palette_members
@@ -276,24 +285,26 @@ FirelightPalletPath1FCutscene:
 	step_end
 
 .after_awaking_varaneous_text
-	ctxt "Red: Varaneous,"
-	line "you've awakened!"
+	ctxt "Red: Varaneous, ti"
+	line "sei risvegliato!"
 
-	para "You've been asleep"
-	line "for centuries."
+	para "Hai dormito per"
+	line "secoli."
 
-	para "Naljo is in dire"
-	line "need of you and"
-	para "the three other"
-	line "Guardians."
+	para "Naljo ha un"
+	line "disperato bisogno"
+	para "di te e degli"
+	line "altri tre"
+	cont "Guardiani."
 
-	para "Naljo culture is"
-	line "vanishing, and"
-	para "Naljo descendants"
-	line "have given up your"
-	para "vision of old and"
-	line "accept foreigners"
-	cont "with open arms."
+	para "La cultura di"
+	line "Naljo svanisce, e"
+	para "i suoi discendenti"
+	line "hanno abbandonato"
+	para "la vostra visione:"
+	line "accolgono gli"
+	para "stranieri a"
+	line "braccia aperte."
 	sdone
 
 .varaneous_attacks_pink
@@ -304,18 +315,19 @@ FirelightPalletPath1FCutscene:
 	step_end
 
 .varaneous_attacks_red_text
-	ctxt "Red: What?!"
+	ctxt "Red: Cosa?!"
 
-	para "Why would you"
-	line "attack me<...>?"
+	para "Perché attacchi"
+	line "me<...>?"
 
-	para "I'm a descendant!"
+	para "Sono un"
+	line "discendente!"
 	prompt
 
 .varaneous_attacks_pink_text
-	ctxt "Pink: My leg<...>"
+	ctxt "Pink: La gamba<...>"
 
-	para "It's broken!"
+	para "È rotta!"
 	sdone
 
 .varaneous_approaches_player
@@ -326,7 +338,7 @@ FirelightPalletPath1FCutscene:
 
 .varaneous_sniffs_player_text
 	ctxt "Varaneous:"
-	line "-sniffs-"
+	line "-annusa-"
 	sdone
 
 .varaneous_leaves
@@ -338,12 +350,12 @@ FirelightPalletPath1FCutscene:
 	step_end
 
 .nobu_notices_palettes_text
-	ctxt "Red: That #mon"
-	line "stole the other"
-	cont "orbs!"
+	ctxt "Red: Quel #mon"
+	line "ha rubato le altre"
+	cont "sfere!"
 
-	para "Nobu: Officer,"
-	line "there they are!"
+	para "Nobu: Agente,"
+	line "eccoli là!"
 	sdone
 
 .officer_and_nobu_approach_player
@@ -357,24 +369,25 @@ FirelightPalletPath1FCutscene:
 	step_end
 
 .officer_arrests_palettes_text
-	ctxt "Officer: Looks"
-	line "like we were able"
-	para "to finally track"
-	line "you guys down."
+	ctxt "Agente: Pare che"
+	line "alla fine siamo"
+	para "riusciti a"
+	line "trovarvi."
 
-	para "We're locking you"
-	line "all up for good."
+	para "Vi sbattiamo tutti"
+	line "dentro per sempre."
 
-	para "Wait, where are"
-	line "the Green and"
-	cont "Yellow ones?"
+	para "Un momento, dove"
+	line "sono Green e"
+	cont "Yellow?"
 
-	para "No matter, we're"
-	line "making progress<...>"
+	para "Non importa,"
+	line "stiamo facendo"
+	cont "progressi<...>"
 
-	para "Hey, kid, are you"
-	line "a part of this"
-	cont "group as well?"
+	para "Ehi, anche tu fai"
+	line "parte di questo"
+	cont "gruppo?"
 	prompt
 
 .nobu_approaches_player
@@ -383,49 +396,52 @@ FirelightPalletPath1FCutscene:
 	step_end
 
 .nobu_talks_to_player_text
-	ctxt "Nobu: No, officer."
+	ctxt "Nobu: No, agente."
 
-	para "The fanatic in red"
-	line "has been plotting"
-	para "for years to wake"
-	line "up the Protectors."
+	para "Il fanatico in"
+	line "rosso complottava"
+	para "da anni per"
+	line "destare i"
+	cont "Protettori."
 
-	para "Officer: You mean"
-	line "the ones from all"
-	cont "the old stories?"
+	para "Agente: Quelli"
+	line "delle vecchie"
+	cont "storie?"
 
-	para "Nobu: Indeed."
+	para "Nobu: Esatto."
 
-	para "But wait!"
+	para "Ma aspetta!"
 
-	para "Why did Varaneous"
-	line "attack them, and"
-	cont "not you<...>?"
+	para "Perché Varaneous"
+	line "ha attaccato loro"
+	cont "e non te<...>?"
 
-	para "Wait a minute<...>"
+	para "Un momento<...>"
 
-	para "You remind me of"
-	line "someone I saw on"
-	cont "TV once."
+	para "Mi ricordi"
+	line "qualcuno che ho"
+	cont "visto in TV."
 
-	para "Wait!"
+	para "Aspetta!"
 
-	para "Lance is really"
-	line "your father?"
+	para "Lance è davvero"
+	line "tuo padre?"
 
-	para "The legendary"
-	line "Dragon Trainer?"
+	para "Il leggendario"
+	line "Allenatore di"
+	cont "Draghi?"
 
-	para "Well, it all makes"
-	line "sense now!"
+	para "Ora tutto ha"
+	line "senso!"
 
 	para "<...>"
 
-	para "You seem confused."
+	para "Mi sembri un po'"
+	line "in confusione."
 
-	para "Let's return home"
-	line "and I'll explain"
-	cont "everything to you."
+	para "Torniamo a casa e"
+	line "ti spiegherò"
+	cont "tutto."
 	prompt
 
 FirelightPalletPath1F_PalettePink:
@@ -451,30 +467,31 @@ FirelightPalletPath1F_PalettePink:
 	step_end
 
 .before_battle_text
-	ctxt "Wait, what are you"
-	line "doing here?"
+	ctxt "Ehi, tu che ci fai"
+	line "qui?"
 
-	para "You're not going to"
-	line "stop us!"
+	para "Non ci"
+	line "fermerai!"
 	done
 
 .battle_won_text
-	ctxt "Stubborn, huh?"
+	ctxt "Che testardaggine."
 	done
 
 .after_battle_text
-	ctxt "Look, we do what"
-	line "we have to do."
+	ctxt "Senti, facciamo"
+	line "ciò che va fatto."
 
-	para "Face it, it's over"
-	line "your head, kid."
+	para "Rassegnati, è roba"
+	line "più grande di te."
 
-	para "We'll do anything"
-	line "we have to do to"
-	cont "get our way."
+	para "Faremo qualunque"
+	line "cosa pur di"
+	para "ottenere ciò che"
+	line "vogliamo."
 
-	para "The end always ju-"
-	line "stifies the means."
+	para "Il fine giustifica"
+	line "sempre i mezzi."
 	sdone
 
 FirelightPalletPath1F_PaletteBlue:
@@ -502,31 +519,32 @@ FirelightPalletPath1F_PaletteBlue:
 	step_end
 
 .before_battle_text
-	ctxt "This the best gig"
-	line "I'll ever get;"
+	ctxt "È il miglior"
+	line "lavoro che avrò"
+	cont "mai:"
 
-	para "I'm not going to"
-	line "let you take it"
-	cont "away from me!"
+	para "non lascerò che tu"
+	line "me lo porti"
+	cont "via!"
 	done
 
 .battle_won_text
-	ctxt "No mercy, huh?"
+	ctxt "Niente pietà, eh?"
 	done
 
 .after_battle_text
-	ctxt "I'm not completely"
-	line "sure of what the"
-	para "boss has been up"
-	line "to, but he's called"
-	cont "all of us here."
+	ctxt "Non so bene cosa"
+	line "abbia in mente il"
+	para "capo, ma ci ha"
+	line "chiamati tutti"
+	cont "qui."
 
-	para "He's saying that"
-	line "everything he's"
-	para "done has led up to"
-	line "this moment."
+	para "Dice che tutto ciò"
+	line "che ha fatto"
+	para "portava a questo"
+	line "momento."
 
-	para "Color me curious."
+	para "Sono curioso."
 	sdone
 
 FirelightPalletPath1F_PaletteRed:
@@ -553,42 +571,42 @@ FirelightPalletPath1F_PaletteRed:
 	step_end
 
 .before_battle_text
-	ctxt "Guess what, idiot?"
+	ctxt "Indovina, idiota."
 
-	para "You're too late!"
+	para "Arrivi tardi!"
 
-	para "We already have"
-	line "everything that we"
-	cont "need<...>!"
+	para "Abbiamo già tutto"
+	line "ciò che ci"
+	cont "serve<...>!"
 	done
 
 .battle_won_text
-	ctxt "No matter."
+	ctxt "Non importa."
 	done
 
 .after_battle_text
 	ctxt "<...>"
 
-	para "You're just like"
-	line "your father."
+	para "Sei proprio come"
+	line "tuo padre."
 
-	para "He who disobeyed"
-	line "his roots to"
-	para "strive for"
-	line "popularity, as a"
-	para "self-proclaimed"
-	line "#mon Master."
+	para "Lui che ha rinne-"
+	line "gato le sue radici"
+	para "inseguendo la"
+	line "fama, da sedicente"
+	para "Maestro di"
+	line "#mon."
 
-	para "Well, now all that"
-	line "will change."
+	para "Beh, ora tutto"
+	line "questo cambierà."
 
-	para "Your family has"
-	line "betrayed Naljo for"
-	cont "the last time!"
+	para "La tua famiglia ha"
+	line "tradito Naljo per"
+	cont "l'ultima volta!"
 
-	para "The proud culture"
-	line "of Naljo will be"
-	cont "awoken once again!"
+	para "La fiera cultura"
+	line "di Naljo si"
+	cont "ridesterà!"
 	sdone
 
 FirelightPalletPath1F_MapEventHeader:: db 0, 0

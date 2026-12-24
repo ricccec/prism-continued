@@ -1,0 +1,13 @@
+maps/ToreniaMart.asm
+maps/ToreniaPachisi.asm
+maps/ToreniaPokecenter.asm
+maps/TradeCenter.asm
+maps/TrainerHouse.asm
+maps/TrainerHouseB1F.asm
+maps/TreasureBeach.asm
+maps/TunodWaterway.asm
+maps/blockdata.asm
+maps/map_headers.asm
+maps/map_scripts.asm
+maps/map_triggers.asm
+maps/second_map_headers.asm

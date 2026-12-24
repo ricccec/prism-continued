@@ -5,13 +5,13 @@ AcaniaGym_MapScriptHeader:
 	db 0
 
 AcaniaGym_ToxicCloudText:
-	ctxt "This toxic gas"
-	line "cloud is blocking"
-	cont "the way."
+	ctxt "Una nube di gas"
+	line "tossico blocca"
+	cont "la strada."
 
-	para "Trying to go"
-	line "through it could"
-	cont "be dangerous."
+	para "Attraversarla"
+	line "potrebbe essere"
+	cont "pericoloso."
 	done
 
 AcaniaGymGuide:
@@ -21,24 +21,24 @@ AcaniaGymGuide:
 	jumptextfaceplayer .intro_text
 
 .intro_text
-	ctxt "This Gym Leader's"
-	line "name is Ayaka."
+	ctxt "La Capopalestra"
+	line "si chiama Ayaka."
 
-	para "She specializes"
-	line "in Gas-types."
+	para "È specializzata"
+	line "nel tipo Gas."
 
-	para "Do refrain from"
-	line "breathing too"
-	cont "much in here<...>"
+	para "Evita di"
+	line "respirare troppo"
+	cont "qui dentro<...>"
 	done
 
 .after_badge_text
-	ctxt "Great, you managed"
-	line "to defeat her."
+	ctxt "Grande, l'hai"
+	line "battuta."
 
-	para "But sadly, the"
-	line "horrible scent of"
-	cont "this Gym remains!"
+	para "Purtroppo però il"
+	line "tanfo della"
+	cont "Palestra resta!"
 	done
 
 AcaniaGym_Trainer_1:
@@ -56,13 +56,13 @@ AcaniaGym_Trainer_1:
 .before_battle_text
 	ctxt "Uhhh<...>"
 
-	para "I'm -cough-"
+	para "Io<...> -cof-"
 
-	para "I'm all ready to"
-	line "battle since I"
+	para "Sono pronta a"
+	line "lottare perché"
 
-	para "-cough- have"
-	line "to or whatever."
+	para "-cof- devo"
+	line "farlo, mi sa."
 	done
 
 .battle_won_text
@@ -70,20 +70,20 @@ AcaniaGym_Trainer_1:
 	done
 
 .clearing_gas_text
-	ctxt "I'll clear the"
-	line "gas because I'm"
-	cont "supposed to<...>"
+	ctxt "Tolgo il gas"
+	line "perché così"
+	cont "devo fare<...>"
 
-	para "<...> because the"
-	line "leader told me"
-	cont "to do it<...> yeah."
+	para "<...> perché me"
+	line "l'ha detto la"
+	cont "Capopalestra<...> sì."
 	sdone
 
 .gas_cleared_text
-	ctxt "Uhhh, I don't know"
-	line "what else to say."
+	ctxt "Uhhh, non so"
+	line "che altro dire."
 
-	para "I'm sleepy<...>"
+	para "Ho sonno<...>"
 	done
 
 AcaniaGym_Trainer_2:
@@ -101,26 +101,27 @@ AcaniaGym_Trainer_2:
 .before_battle_text
 	ctxt "Uhhh<...>"
 
-	para "Oh yeah, let's"
-	line "battle, why not?"
+	para "Ah sì, lottiamo,"
+	line "perché no?"
 	done
 
 .battle_won_text
-	ctxt "Hmph!"
+	ctxt "Mpf!"
 	done
 
 .clearing_gas_text
-	ctxt "You know that gas"
-	line "blocking your way?"
+	ctxt "Hai presente il"
+	line "gas che ti"
+	cont "bloccava?"
 
-	para "That problem just"
-	line "got blown away."
+	para "Quel problema è"
+	line "appena svanito."
 	sdone
 
 .gas_cleared_text
-	ctxt "I'm going to"
-	line "-cough-"
-	cont "keep training."
+	ctxt "Io continuo a"
+	line "-cof-"
+	cont "allenarmi."
 	done
 
 AcaniaGymLeader:
@@ -145,91 +146,95 @@ AcaniaGymLeader:
 	jumptext .got_TM_text
 
 .intro_text
-	ctxt "Someone's here?"
+	ctxt "C'è qualcuno?"
 
-	para "OK, I see<...>"
+	para "OK, capisco<...>"
 
-	para "You're a knight"
-	line "wielding a shovel?"
+	para "Un cavaliere con"
+	line "la pala in mano?"
 
-	para "No<...> you're just a"
-	line "Trainer out to get"
-	cont "my Gym badge."
+	para "No<...> vuoi solo la"
+	line "Medaglia della"
+	cont "mia Palestra."
 
-	para "How boring<...>"
-	line "-yawn-"
+	para "Che noia<...>"
+	line "-sbadiglio-"
 
-	para "Well, according to"
-	line "my very demanding"
-	para "schedule, I have"
-	line "time for a battle."
-	cont "So, sure, OK."
+	para "Beh, secondo la"
+	line "mia fittissima"
+	para "agenda, ho tempo"
+	line "per una lotta."
+	cont "Quindi sì, OK."
 
-	para "I'm Ayaka, and I"
-	line "use Gas #mon."
+	para "Sono Ayaka e uso"
+	line "i #mon Gas."
 
-	para "OK, let's get this"
-	line "over with already."
+	para "OK, togliamoci"
+	line "il pensiero."
 	sdone
 
 .battle_won_text
-	ctxt "-cough-"
+	ctxt "-cof-"
 
-	para "Well, that was"
-	line "different."
+	para "Beh, questa è"
+	line "stata diversa."
 
-	para "Meh."
+	para "Mah."
 
-	para "Oh, fine, here is"
-	line "your, wait<...>"
+	para "Oh, va bene, ecco"
+	line "la tua, aspetta<...>"
 
-	para "What's the badge's"
-	line "name again?"
+	para "Com'è che si"
+	line "chiama questa"
+	cont "Medaglia?"
 
-	para "Haze?"
+	para "Foschia?"
 
-	para "Who came up with"
-	line "that stupid name?"
+	para "Chi ha scelto un"
+	line "nome così"
+	cont "stupido?"
 
-	para "Me?"
+	para "Io?"
 
-	para "Oh, OK then."
+	para "Ah, OK allora."
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> received"
-	line "Haze Badge."
+	ctxt "<PLAYER> riceve la"
+	line "Medaglia Foschia."
 	done
 
 .giving_TM_text
-	ctxt "Take this TM too."
+	ctxt "Prendi anche"
+	line "questa MT."
 	sdone
 
 .got_TM_text
-	ctxt "This TM is called"
-	line "Burning Mist."
+	ctxt "Questa MT è"
+	line "Nebbiardente."
 
-	para "It, uhh<...>"
+	para "Fa, uhh<...>"
 
-	para "My brain hurts."
-	line "You figure it out."
+	para "Mi fa male il"
+	line "cervello. Scoprilo"
+	cont "da te."
 	done
 
 .already_battled_text
-	ctxt "Well, I think I'm"
-	line "just going to lie"
-	para "down for a bit,"
-	line "until the next"
-	cont "Trainer comes in."
+	ctxt "Beh, ora mi"
+	line "sdraio un po',"
+	para "finché non arriva"
+	line "il prossimo"
+	cont "Allenatore."
 
-	para "That could be a"
-	line "while."
+	para "Potrebbe volerci"
+	line "un bel po'."
 
-	para "Oh, well!"
+	para "Pazienza!"
 
-	para "Just go battle"
-	line "other people,"
-	cont "please."
+	para "Vai a lottare con"
+	line "altra gente,"
+	cont "per favore."
 	done
 
 AcaniaGym_MapEventHeader:: db 0, 0

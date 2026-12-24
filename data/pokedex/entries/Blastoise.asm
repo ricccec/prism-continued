@@ -1,15 +1,15 @@
-	ctxt "Shellfish" ; species name
+	ctxt "Crostaceo" ; species name
 	done
 	dw 16, 855 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It firmly plants"
-	next "its feet on the"
-	next "ground before"
+	ctxt "Pianta saldamente"
+	next "i piedi a terra"
+	next "prima di sparare"
 	done
 .page2
-	ctxt "shooting water"
-	next "from the jets on"
-	next "its back."
+	ctxt "acqua dagli"
+	next "idrogetti sul"
+	next "suo dorso."
 	done

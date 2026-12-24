@@ -13,13 +13,13 @@ ClathriteB1FTrap:
 	end
 
 .text
-	ctxt "Wow, it's way too"
-	line "cold in here."
+	ctxt "Brr, qui dentro fa"
+	line "troppo freddo."
 
-	para "Unless I want to"
-	line "catch hypothermia,"
-	para "I'd better head"
-	line "back for now."
+	para "Se non voglio"
+	line "l'ipotermia, per"
+	para "ora meglio"
+	line "tornare indietro."
 	sdone
 
 .movement
@@ -29,41 +29,42 @@ ClathriteB1FTrap:
 ClathriteB1F_Trainer_1:
 	trainer EVENT_CLATHRITE_B1F_TRAINER_1, BOARDER, 1, .before_battle_text, .defeated_text
 
-	ctxt "At least it's fun"
-	line "sliding down this"
-	cont "maze on my board."
+	ctxt "Almeno scivolare"
+	line "qui con la tavola"
+	cont "è divertente."
 	done
 
 .before_battle_text:
-	ctxt "I'm lost, can you"
-	line "help me get out?"
+	ctxt "Mi sono perso, mi"
+	line "aiuti a uscire?"
 	done
 
 .defeated_text:
-	ctxt "I guess not."
+	ctxt "Direi di no."
 	done
 
 ClathriteB1F_Trainer_2:
 	trainer EVENT_CLATHRITE_B1F_TRAINER_2, BOARDER, 2, .before_battle_text, .defeated_text
 
-	ctxt "I heard a legend"
-	line "resides somewhere"
-	cont "in this very cave<...>"
+	ctxt "Dicono che in"
+	line "questa grotta viva"
+	cont "un leggendario<...>"
 
-	para "Well, it's probably"
-	line "just some rumor."
+	para "Beh, sarà solo"
+	line "una diceria."
 	done
 
 .before_battle_text:
-	ctxt "Just came in from"
-	line "outside, looking"
-	para "to catch some wild"
-	line "icy #mon!"
+	ctxt "Sono appena"
+	line "entrato: cerco"
+	para "#mon di"
+	line "Ghiaccio da"
+	cont "catturare!"
 	done
 
 .defeated_text:
-	ctxt "You see why I"
-	line "would need to."
+	ctxt "Capisci perché mi"
+	line "servirebbero."
 	done
 
 ClathriteB1F_MapEventHeader:: db 0, 0

@@ -1,15 +1,15 @@
-	ctxt "Atrocious" ; species name
+	ctxt "Atrocità" ; species name
 	done
 	dw 65, 2350 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It appears when-"
-	next "ever there is"
-	next "world conflict,"
+	ctxt "Appare ogni volta"
+	next "che scoppia un"
+	next "conflitto nel"
 	done
 .page2
-	ctxt "burning down any"
-	next "place it travels"
-	next "through."
+	ctxt "mondo, bruciando"
+	next "ogni luogo che"
+	next "attraversa."
 	done

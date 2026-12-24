@@ -11,37 +11,35 @@ GoldenrodMagnetTrainEmployee:
 	farjump MagnetTrainScript
 
 .no_pass_text
-	ctxt "Hello."
+	ctxt "Salve."
 
-	para "Unfortunately, you"
-	line "can't use this"
-	para "station without a"
-	line "Magnet Pass."
+	para "Purtroppo senza"
+	line "Magnetopass non"
+	para "puoi usare questa"
+	line "stazione."
 
-	para "Come back when you"
-	line "get one."
+	para "Torna quando ne"
+	line "avrai uno."
 	done
 
 GoldenrodMagnetTrainPresident:
-	ctxt "I'm the President"
-	line "of this railroad."
+	ctxt "Sono il Presidente"
+	line "della ferrovia."
 
-	para "This train is"
-	line "faster than any"
-	para "#mon, and it"
-	line "will take you to"
-	para "Rijon or Naljo"
-	line "in a flash!"
+	para "Questo treno è più"
+	line "veloce di ogni"
+	para "#mon e ti porta"
+	line "a Rijon o Naljo"
+	cont "in un lampo!"
 
-	para "If you have a"
-	line "special pass, it"
-	para "can also take you"
-	line "to Kanto."
+	para "Con un pass"
+	line "speciale può"
+	para "portarti anche a"
+	line "Kanto."
 
-	para "We have plans to"
-	line "expand to other"
-	para "regions in the"
-	line "future."
+	para "In futuro contiamo"
+	line "di espanderci in"
+	cont "altre regioni."
 	done
 
 GoldenrodMagnetTrain_MapEventHeader:: db 0, 0

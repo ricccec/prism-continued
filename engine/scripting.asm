@@ -603,21 +603,24 @@ GiveItemCheckPluralMain:
 	dbw KEG_OF_BEER,  .kegofbeer          ; Keg's' of Beer
 	db $ff
 
+; ITA: i plurali inglesi non si applicano ai nomi italiani; i suffissi generici
+; sono neutralizzati (il nome resta invariato dopo la quantità), i casi speciali
+; che SOSTITUISCONO l'ultimo carattere sono adattati ai nomi di item_names.asm.
 .ypluralsuffixtext:
-	db "i"
+	db "y" ; sostituisce la "y" finale con sé stessa (no-op)
 .spluralsuffixtext:
-	db "e"
+	db "@" ; non appende nulla
 .normalpluralsuffixtext:
-	db "s@"
+	db "@" ; non appende nulla
 
 .guardspecsuffixtext:
-	db "s.@"
+	db "e@" ; "Superguardia" -> "Superguardie"
 
 .fpluralsuffixtext:
-	db "ves@"
+	db "i@" ; "Fogliargento/Fogliadoro" -> "Fogliargenti/Fogliadori"
 
 .kegofbeersuffixtext:
-	db "s of Beer@"
+	db "li Birra@" ; "Barile Birra" -> "Barili Birra" (riscrive gli ultimi 8 char)
 
 GiveItemScript:
 	pushvar
@@ -635,7 +638,7 @@ GiveItemScript:
 	end
 
 .text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> ottiene"
 	line "<STRBF4>."
 	done
 
@@ -653,7 +656,7 @@ GiveItemScriptPlural:
 	end
 
 .text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> ottiene"
 	line "@"
 	deciram wItemQuantityChangeBuffer, 1, 2
 	text " <STRBF4>."
@@ -735,15 +738,15 @@ GetPocketName:
 	dw .TM
 
 .Item
-	db "Item Pocket@"
+	db "Tasca Strumenti@"
 .Key
-	db "Key Pocket@"
+	db "Tasca Str. Base@"
 .Ball
-	db "Ball Pocket@"
+	db "Tasca Poké Ball@"
 .TM
-	db "TM Pocket@"
+	db "Tasca MT@"
 .TreasureBag
-	db "Treasure Bag@"
+	db "Borsa Tesori@"
 
 CurItemName:
 	ld a, [wCurItem]
@@ -753,9 +756,9 @@ CurItemName:
 PutItemInPocketText:
 	text "<PLAYER>@"
 .continue
-	ctxt " put the"
-	line "<STRBF1> in"
-	cont "the <STRBF3>."
+	ctxt " mette"
+	line "<STRBF1> nella"
+	cont "<STRBF3>."
 	done
 
 PutItemInPocketText_Pokeonly:
@@ -763,8 +766,8 @@ PutItemInPocketText_Pokeonly:
 	text_jump PutItemInPocketText.continue
 
 PocketIsFullText:
-	ctxt "The <STRBF3>"
-	line "is full…"
+	ctxt "La <STRBF3>"
+	line "è piena…"
 	prompt
 
 Script_pokemart:
@@ -2520,24 +2523,24 @@ Script_giveTM:
 	jp CloseText
 
 .found_text
-	ctxt "<PLAYER> found"
+	ctxt "<PLAYER> trova"
 	line "<STRBF3>!"
 	done
 
 .received_text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> ottiene"
 	line "<STRBF3>!"
 	done
 
 .added_text
-	ctxt "<PLAYER> added <STRBF3>"
-	line "to the TM Case!"
+	ctxt "<PLAYER> mette"
+	line "<STRBF3> nel"
+	cont "Porta MT!"
 	done
 
 .duplicate_text
-	ctxt "But <PLAYER>"
-	line "already has a"
-	cont "<STRBF3>!"
+	ctxt "Ma <PLAYER> ha già"
+	line "una <STRBF3>!"
 	done
 
 Script_giveTMnomessage:
@@ -2582,32 +2585,32 @@ GiveCraftingEXPScript:
 	dw wJewelingLevel, .jeweling
 
 .mining
-	ctxt "Your mining level"
-	line "grew to @"
+	ctxt "Il tuo livello di"
+	line "scavo sale a @"
 	deciram wMiningLevel, 1, 0
 	text "!"
 	done
 
 .smelting
-	ctxt "Your smelting"
-	line "level grew to"
+	ctxt "Il tuo livello di"
+	line "fusione sale a"
 	cont "@"
 	deciram wSmeltingLevel, 1, 0
 	text "!"
 	done
 
 .ballmaking
-	ctxt "Your ball making"
-	line "level grew to"
-	cont "@"
+	ctxt "Il tuo livello di"
+	line "fabbricazione Ball"
+	cont "sale a @"
 	deciram wBallMakingLevel, 1, 0
 	text "!"
 	done
 
 .jeweling
-	ctxt "Your jeweling"
-	line "level grew to"
-	cont "@"
+	ctxt "Il tuo livello di"
+	line "gioielleria sale"
+	cont "a @"
 	deciram wJewelingLevel, 1, 0
 	text "!"
 	done

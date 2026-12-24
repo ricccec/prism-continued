@@ -5,27 +5,28 @@ EagulouParkGate_MapScriptHeader:
 	db 0
 
 EagulouParkGateAttendant:
-	ctxt "Welcome to the"
-	line "Eagulou Park!"
+	ctxt "Benvenuti"
+	line "all'Eagulou Park!"
 
-	para "The rules have"
-	line "changed recently."
+	para "Di recente le"
+	line "regole sono"
+	cont "cambiate."
 
-	para "Everyone is"
-	line "allowed to enter,"
-	cont "free of charge,"
-	para "but you must use"
-	line "Park Balls to"
-	para "catch #mon; you"
-	line "can buy some in"
-	cont "the local mart."
+	para "L'ingresso è"
+	line "libero e gratuito"
+	cont "per tutti,"
+	para "ma per catturare"
+	line "#mon servono"
+	para "le Park Ball: le"
+	line "trovi al market"
+	cont "locale."
 
-	para "You're also not"
-	line "allowed to hurt"
-	para "the #mon, even"
-	line "if they decide to"
-	para "attack you; so be"
-	line "careful!"
+	para "Inoltre è vietato"
+	line "ferire i #mon,"
+	para "anche se decidono"
+	line "di attaccarti,"
+	para "quindi fai"
+	line "attenzione!"
 	done
 
 EagulouParkGate_MapEventHeader:: db 0, 0

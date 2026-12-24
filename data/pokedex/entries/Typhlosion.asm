@@ -1,15 +1,15 @@
-	ctxt "Volcano" ; species name
+	ctxt "Vulcano" ; species name
 	done
 	dw 17, 795 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "When heat from its"
-	next "body causes the"
-	next "air around it to"
+	ctxt "Quando il calore"
+	next "del suo corpo fa"
+	next "tremolare l'aria,"
 	done
 .page2
-	ctxt "shimmer, this is a"
-	next "sign that it is"
-	next "ready to battle."
+	ctxt "vuol dire che è"
+	next "pronto a"
+	next "combattere."
 	done

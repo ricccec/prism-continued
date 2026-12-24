@@ -1,15 +1,15 @@
-	ctxt "Poison Gas" ; species name
+	ctxt "Gasveleno" ; species name
 	done
 	dw 12, 95 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "When it inhales"
-	next "poisonous gases"
-	next "from garbage, its"
+	ctxt "Quando inala gas"
+	next "velenosi dai"
+	next "rifiuti, il corpo"
 	done
 .page2
-	ctxt "body expands, and"
-	next "its insides smell"
-	next "much worse."
+	ctxt "si espande e il"
+	next "suo interno puzza"
+	next "ancora di più."
 	done

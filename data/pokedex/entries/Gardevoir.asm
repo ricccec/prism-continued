@@ -1,15 +1,15 @@
-	ctxt "Embrace" ; species name
+	ctxt "Abbraccio" ; species name
 	done
 	dw 16, 484 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It will try to"
-	next "guard its trusted"
-	next "Trainer with its"
+	ctxt "Protegge a costo"
+	next "della vita l'Alle-"
+	next "natore di cui si"
 	done
 .page2
-	ctxt "life. It has the"
-	next "ability to see the"
-	next "future."
+	ctxt "fida. Ha il pote-"
+	next "re di vedere il"
+	next "futuro."
 	done

@@ -5,18 +5,18 @@ BotanPokecenter_MapScriptHeader:
 	db 0
 
 BotanPokecenterNPC1:
-	ctxt "It's a secret to"
-	line "everybody."
+	ctxt "È un segreto per"
+	line "tutti quanti."
 	done
 
 BotanPokecenterNPC2:
-	ctxt "This is the world's"
-	line "first secret"
-	cont "#mon Center."
+	ctxt "Questo è il primo"
+	line "Centro #mon"
+	cont "segreto al mondo."
 
-	para "We just want our"
-	line "#mon to be"
-	cont "happy and healthy."
+	para "Vogliamo solo dei"
+	line "#mon felici e"
+	cont "in salute."
 	done
 
 BotanPokecenter_MapEventHeader:: db 0, 0

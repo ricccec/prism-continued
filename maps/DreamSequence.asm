@@ -20,23 +20,23 @@ DreamSequence_MapScriptHeader:
 	return
 
 DreamSequenceNPC1:
-	ctxt "It's Mom!"
+	ctxt "Sono la mamma!"
 
-	para "Where are you?"
+	para "Dove sei?"
 
-	para "I miss you, please"
-	line "come home!"
+	para "Mi manchi, torna"
+	line "a casa ti prego!"
 
-	para "You're all I have!"
+	para "Ho solo te!"
 	done
 
 DreamSequenceNPC2:
-	ctxt "Forsake and"
-	line "betrayal."
+	ctxt "Abbandono e"
+	line "tradimento."
 
-	para "That's all your"
-	line "family is known"
-	cont "for<...>"
+	para "La tua famiglia è"
+	line "nota solo per"
+	cont "questo<...>"
 	done
 
 DreamSequenceNPC3:
@@ -46,30 +46,31 @@ DreamSequenceNPC3:
 	jumptext .after_warp_text
 
 .after_warp_text
-	ctxt "Fiction or"
-	line "Non-fiction?"
+	ctxt "Realtà o"
+	line "finzione?"
 	done
 
 .text
-	ctxt "You are now in"
-	line "dementia."
+	ctxt "Ora ti trovi in"
+	line "demenza."
 
-	para "That is, the"
-	line "dream dimension."
+	para "Ossia, la"
+	line "dimensione dei"
+	cont "sogni."
 
-	para "You want to awaken"
-	line "from your slumber?"
+	para "Vuoi svegliarti"
+	line "dal tuo sonno?"
 
-	para "To do that, you"
-	line "must encounter a"
-	cont "strong epiphany."
+	para "Per farlo devi"
+	line "avere una forte"
+	cont "epifania."
 
-	para "I know where you"
-	line "can find that."
+	para "Io so dove puoi"
+	line "trovarla."
 
-	para "Relax and go"
-	line "wherever your mind"
-	cont "takes you<...>"
+	para "Rilassati e va'"
+	line "dove ti porta la"
+	cont "mente<...>"
 	sdone
 
 DreamSequence_MapEventHeader:: db 0, 0

@@ -1,15 +1,15 @@
-	ctxt "Fire Mouse" ; species name
+	ctxt "Topofuoco" ; species name
 	done
 	dw 5, 79 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The fire that"
-	next "spouts from its"
-	next "back burns hottest"
+	ctxt "Il fuoco sul suo"
+	next "dorso arde più"
+	next "forte quando è"
 	done
 .page2
-	ctxt "when it is angry."
-	next "The flaring flames"
-	next "intimidate foes."
+	ctxt "arrabbiato. Le"
+	next "vampe intimidi-"
+	next "scono i nemici."
 	done

@@ -28,8 +28,8 @@ AcquaTutorialSmallCaveExit:
 	end
 
 .text
-	ctxt "Return to your"
-	line "Trainer?"
+	ctxt "Torni dal tuo"
+	line "Allenatore?"
 	done
 
 AcquaTutorialButton:
@@ -44,19 +44,19 @@ AcquaTutorialButton:
 	end
 
 .found_button_text
-	ctxt "What is this"
-	line "button here for?"
+	ctxt "A cosa serve"
+	line "questo pulsante?"
 	sdone
 
 .pressed_button_text
-	ctxt "Sounds like"
-	line "something moved."
+	ctxt "Pare che qualcosa"
+	line "si sia mosso."
 	sdone
 
 .already_pressed_text
-	ctxt "You pressed the"
-	line "button again, but"
-	cont "nothing happened."
+	ctxt "Premi di nuovo il"
+	line "pulsante, ma non"
+	cont "succede niente."
 	sdone
 
 AcquaTutorialSmallCaveEntrance:
@@ -76,23 +76,24 @@ AcquaTutorialSmallCaveEntrance:
 	end
 
 .send_larvitar_instead
-	ctxt "It's too small for"
-	line "you to enter<...>"
+	ctxt "È troppo stretto"
+	line "per entrarci tu<...>"
 
-	para "Send @"
+	para "Mandi @"
 	text_from_ram wPartyMonNicknames
 	ctxt ""
-	line "instead?"
+	line "al posto tuo?"
 	done
 
 .room_collapsed_text
-	ctxt "The room"
-	line "collapsed."
+	ctxt "La stanza è"
+	line "crollata."
 	done
 
 AcquaTutorialBoulder:
-	ctxt "The boulder is"
-	line "too heavy to move!"
+	ctxt "Il masso è troppo"
+	line "pesante da"
+	cont "spostare!"
 	done
 
 AcquaTutorialFirstSoil:
@@ -105,8 +106,8 @@ AcquaTutorialSoil:
 
 AcquaTutorialFirstSoil_Text:
 	text_from_ram wPartyMonNicknames
-	ctxt " eagerly"
-	line "devoured the soil."
+	ctxt " divora"
+	line "avido il terreno."
 	sdone
 
 AcquaTutorialLarvitarInCave:
@@ -156,39 +157,39 @@ AcquaTutorialLarvitarInCave:
 .met_other_larvitar_text
 	ctxt "<...>"
 
-	para "Oh! Hello!"
+	para "Oh! Ciao!"
 
-	para "I'm sorry I ran"
-	line "away just now<...>"
+	para "Scusa se prima"
+	line "sono scappato<...>"
 
-	para "I'm really shy<...>"
+	para "Sono molto"
+	line "timido<...>"
 
-	para "If you keep your"
-	line "Trainer away,"
-	para "I'll give you a"
-	line "gift, as thanks!"
+	para "Se tieni lontano"
+	line "il tuo Allenatore,"
+	para "ti do un regalo"
+	line "per ringraziarti!"
 	prompt
 
 .gave_soft_sand_text
-	ctxt "The Larvitar gives"
-	line "you Soft Sand!"
+	ctxt "Il Larvitar ti dà"
+	line "Sabbia Fine!"
 	done
 
 .no_room_text
-	ctxt "Oh, you're holding"
-	line "an item already."
+	ctxt "Oh, hai già uno"
+	line "strumento con te."
 
-	para "I'll be staying"
-	line "here a bit longer;"
-	para "if you change your"
-	line "mind, I can give"
-	cont "you the gift."
+	para "Resto qui ancora"
+	line "per un po':"
+	para "se cambi idea,"
+	line "il regalo è qui."
 	done
 
 .other_larvitar_leaves_text
-	ctxt "I guess I should"
-	line "hide somewhere"
-	cont "else for now<...>"
+	ctxt "Mi sa che vado a"
+	line "nascondermi da"
+	cont "un'altra parte<...>"
 	sdone
 
 AcquaTutorialLarvitarOutsideCave:
@@ -214,12 +215,13 @@ AcquaTutorialLarvitarOutsideCave:
 	step_end
 
 .found_other_larvitar_text
-	ctxt "Hmm… another"
+	ctxt "Hmm<...> un altro"
 	line "Larvitar."
 	sdone
 
 .larvitar_fled_text
-	ctxt "The Larvitar fled!"
+	ctxt "Il Larvitar è"
+	line "fuggito!"
 	done
 
 AcquaTutorial_MapEventHeader:: db 0, 0

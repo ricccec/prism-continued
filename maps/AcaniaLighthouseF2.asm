@@ -16,56 +16,55 @@ AcaniaLighthouseF2OldMan:
 	jumptext .explain_HM_text
 
 .thanks_text
-	ctxt "I appreciate you"
-	line "taking your time"
-	para "to talk to an"
-	line "old man who has"
-	para "nothing but this"
-	line "lighthouse left<...>"
+	ctxt "Grazie per aver"
+	line "dedicato tempo a"
+	para "un vecchio a cui"
+	line "resta soltanto"
+	para "questo faro<...>"
 	done
 
 .give_HM_text
-	ctxt "Hello, young one!"
+	ctxt "Salve, giovane!"
 
-	para "Nobu sent you?"
+	para "Ti manda Nobu?"
 
 	para "<...>"
 
-	para "Have I seen the"
-	line "Naljo Guardian,"
-	cont "Varaneous?"
+	para "Se ho visto il"
+	line "Guardiano di"
+	cont "Naljo, Varaneous?"
 
-	para "Yes, I have."
+	para "Sì, l'ho visto."
 
-	para "I'm in charge of"
-	line "this lighthouse,"
-	cont "and I see all."
+	para "Mi occupo io di"
+	line "questo faro, e"
+	cont "vedo tutto."
 
-	para "Varaneous went"
-	line "to Saxifrage,"
-	para "the prison island"
-	line "in the southeast."
+	para "Varaneous è"
+	line "andato a"
+	cont "Saxifrage,"
+	para "l'isola prigione"
+	line "a sud-est."
 
-	para "It looks like it's"
-	line "going to awaken"
-	para "Fambaco, who's been"
-	line "sleeping there"
-	cont "for centuries."
+	para "Pare che voglia"
+	line "risvegliare"
+	para "Fambaco, che vi"
+	line "dorme da secoli."
 
-	para "Hmm<...> it looks"
-	line "like you need help"
-	cont "getting there."
+	para "Hmm<...> mi sa che ti"
+	line "serve aiuto per"
+	cont "arrivarci."
 
-	para "This HM should"
-	line "be of assistance."
+	para "Questa MN dovrebbe"
+	line "esserti utile."
 	sdone
 
 .explain_HM_text
-	ctxt "HM03 is Surf."
+	ctxt "La MN03 è Surf."
 
-	para "It's a move that"
-	line "lets #mon swim"
-	cont "across the water."
+	para "Con questa mossa"
+	line "i #mon nuotano"
+	cont "sull'acqua."
 	sdone
 
 AcaniaLighthouseF2FireWithDisc:
@@ -82,29 +81,30 @@ AcaniaLighthouseF2FireWithDisc:
 	dw .exit
 
 .askWater
-	ctxt "The fire's keeping"
-	line "the lighthouse"
-	cont "bright."
+	ctxt "Il fuoco tiene"
+	line "acceso il"
+	cont "faro."
 
-	para "Better not mess"
-	line "with it!"
+	para "Meglio non"
+	line "toccarlo!"
 
-	para "Wait a second<...>"
+	para "Un momento<...>"
 
-	para "There appears to"
-	line "be something"
-	cont "inside of this."
+	para "Sembra esserci"
+	line "qualcosa qui"
+	cont "dentro."
 
-	para "Douse the fire"
-	line "with a Water-type"
-	cont "#mon or move?"
+	para "Spegnere il fuoco"
+	line "con un #mon o"
+	cont "una mossa Acqua?"
 	done
 
 .notWater
 	jumptext .notWaterText
 .notWaterText
-	ctxt "This isn't a Water"
-	line "#mon or move."
+	ctxt "Non è un #mon"
+	line "o una mossa"
+	cont "Acqua."
 	done
 
 .foundWater
@@ -118,36 +118,36 @@ AcaniaLighthouseF2FireWithDisc:
 	jumptext .gotDisc
 
 .fullBagText
-	ctxt "Free up some"
-	line "space first."
+	ctxt "Prima fai un po'"
+	line "di spazio."
 	done
 
 .doused
-	ctxt "Doused the fire!"
+	ctxt "Fuoco spento!"
 	done
 
 .gotDisc
-	ctxt "Wow, it's a"
-	line "Dubious Disc!"
+	ctxt "Wow, è un"
+	line "Dubbiodisco!"
 
-	para "It must have been"
-	line "pretty sturdy to"
-	para "survive that"
-	line "harsh fire<...>"
+	para "Dev'essere molto"
+	line "resistente per"
+	para "sopravvivere a"
+	line "quel fuoco<...>"
 
-	para "There must be a"
-	line "reason as to why"
-	para "somebody tried to"
-	line "burn this<...>"
+	para "Ci sarà un motivo"
+	line "se qualcuno ha"
+	para "provato a"
+	line "bruciarlo<...>"
 	done
 
 AcaniaLighthouseF2Fire:
-	ctxt "The fire's keeping"
-	line "the lighthouse"
-	cont "bright."
+	ctxt "Il fuoco tiene"
+	line "acceso il"
+	cont "faro."
 
-	para "Better not mess"
-	line "with it!"
+	para "Meglio non"
+	line "toccarlo!"
 	done
 
 AcaniaLighthouseF2_MapEventHeader:: db 0, 0

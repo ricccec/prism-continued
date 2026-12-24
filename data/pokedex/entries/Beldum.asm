@@ -1,15 +1,15 @@
-	ctxt "Iron Ball" ; species name
+	ctxt "Ferropalla" ; species name
 	done
 	dw 6, 952 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It converses with"
-	next "others by using"
-	next "magnetic pulses."
+	ctxt "Comunica con gli"
+	next "altri tramite"
+	next "impulsi magnetici."
 	done
 .page2
-	ctxt "In a swarm, they"
-	next "move in perfect"
-	next "unison."
+	ctxt "In gruppo si muo-"
+	next "vono in perfetta"
+	next "sincronia."
 	done

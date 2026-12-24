@@ -1,16 +1,16 @@
-	ctxt "Flame" ; species name
+	ctxt "Fiamma" ; species name
 	done
 	dw 9, 250 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Once it has stored"
-	next "up enough heat,"
-	next "this #mon's"
+	ctxt "Una volta accumu-"
+	next "lato abbastanza"
+	next "calore, il suo"
 	done
 .page2
-	ctxt "body temperature"
-	next "can reach up to"
+	ctxt "corpo può raggiun-"
+	next "gere fino a"
 	next "@"
 	start_asm
 	ld a, [wOptions2]
@@ -20,8 +20,8 @@
 	ld hl, .imperial_entry
 	ret
 .metric_entry
-	ctxt "900 degrees C."
+	ctxt "900 gradi C."
 	done
 .imperial_entry
-	ctxt "1,650 degrees F."
+	ctxt "1.650 gradi F."
 	done

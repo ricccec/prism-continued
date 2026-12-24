@@ -39,18 +39,18 @@ BattleTowerEntrance_MapScriptHeader:
 	jump BattleTower_AbortedOrFinishedBattleTower
 
 .abort_text
-	ctxt "I'm sorry."
+	ctxt "Mi dispiace."
 
-	para "You did not save"
-	line "before ending your"
-	cont "last challenge."
+	para "Non hai salvato"
+	line "prima di chiudere"
+	cont "l'ultima sfida."
 
-	para "Because of this,"
-	line "your progress has"
-	cont "been lost."
+	para "Per questo i tuoi"
+	line "progressi sono"
+	cont "andati persi."
 
-	para "We will now save"
-	line "the game."
+	para "Ora salveremo"
+	line "la partita."
 	done
 
 .resume_script
@@ -66,38 +66,38 @@ BattleTowerEntrance_MapScriptHeader:
 	jump BattleTowerReceptionistScript_GoToBattleRoom
 
 .resume_text
-	ctxt "Welcome back!"
+	ctxt "Eccoti di nuovo!"
 
-	para "Before we resume,"
-	line "we must save the"
-	cont "game."
+	para "Prima di ripartire"
+	line "dobbiamo salvare"
+	cont "la partita."
 	done
 
 .reward_normal_text:
-	ctxt "Congratulations!"
+	ctxt "Congratulazioni!"
 
-	para "For beating all"
-	line "seven Trainers,"
-	cont "you win BP!"
+	para "Hai sconfitto i 7"
+	line "Allenatori: ecco"
+	cont "i tuoi BP!"
 
-	para "<PLAYER> received"
+	para "<PLAYER> riceve"
 	line "3 BP!"
 	done
 
 .reward_tycoon_text:
-	ctxt "Congratulations!"
+	ctxt "Congratulazioni!"
 
-	para "For beating all"
-	line "seven Trainers<...>"
+	para "Hai sconfitto i 7"
+	line "Allenatori<...>"
 
-	para "And for your"
-	line "amazing fight with"
-	cont "our Tycoon<...>"
+	para "E per la gran"
+	line "lotta col nostro"
+	cont "Asso della Torre<...>"
 
-	para "We hereby award"
-	line "you these BP!"
+	para "ti premiamo con"
+	line "questi BP!"
 
-	para "<PLAYER> received"
+	para "<PLAYER> riceve"
 	line "20 BP!"
 	done
 
@@ -193,46 +193,45 @@ ENDC
 .options
 	db $a0 ; flags
 	db 3
-	db "Challenge@"
-	db "Explanation@"
+	db "Sfida@"
+	db "Spiegazione@"
 IF DEF(DEBUG_MODE)
 	db "DEBUG @" ;trailing space so there are no shifts between debug and release
 ELSE
-	db "Cancel@"
+	db "Annulla@"
 ENDC
 
 .welcome_text
-	ctxt "Welcome to the"
-	line "Battle Tower!"
+	ctxt "Ti do il benvenuto"
+	line "alla Torre Lotta!"
 	prompt
 
 .intro_text
-	ctxt "Here you can"
-	line "participate in a"
-	para "series of conse-"
-	line "cutive battles."
+	ctxt "Qui puoi disputare"
+	line "una serie di lotte"
+	cont "consecutive."
 
-	para "When you enter,"
-	line "you will face 7"
-	cont "Trainers in a row."
+	para "Entrando sfiderai"
+	line "7 Allenatori uno"
+	cont "dopo l'altro."
 
-	para "Beat all of them"
-	line "to continue your"
-	cont "winning streak!"
+	para "Battili tutti per"
+	line "far proseguire la"
+	cont "tua striscia!"
 
-	para "Lose, and your"
-	line "streak is over."
+	para "Se perdi, la"
+	line "striscia finisce."
 
-	para "If you defeat"
-	line "enough Trainers,"
-	para "you may draw the"
-	line "attention of our"
-	cont "Chief!"
+	para "Batti abbastanza"
+	line "Allenatori e forse"
+	para "attirerai l'atten-"
+	line "zione del nostro"
+	cont "Capo!"
 	prompt
 
 .ask_start_challenge_text
-	ctxt "Would you like to"
-	line "start a challenge?"
+	ctxt "Vuoi iniziare una"
+	line "sfida?"
 	done
 
 BattleTowerReceptionistScript_Continue:
@@ -298,7 +297,7 @@ BattleTowerReceptionistScript_GoToBattleRoom:
 	end
 
 .follow_me_text
-	ctxt "Please follow me."
+	ctxt "Seguimi, prego."
 	sdone
 
 BattleTowerMovement_ReceptionistWalksUp:
@@ -319,56 +318,52 @@ BattleTower_LevelSetMenu:
 .options
 	db $a0 ; flags
 	db 3
-	db "Level 50@"
-	db "Open Level@"
-	db "Cancel@"
+	db "Livello 50@"
+	db "Liv. Libero@"
+	db "Annulla@"
 
 BattleTower_NotEnoughPokemonText:
-	ctxt "I'm sorry."
+	ctxt "Mi dispiace."
 
-	para "You need at least"
-	line "3 #mon in"
-	para "order to"
-	line "participate."
+	para "Servono almeno"
+	line "3 #mon per"
+	cont "partecipare."
 
-	para "Eggs and legendary"
-	line "#mon are not"
-	cont "permitted."
+	para "Uova e #mon"
+	line "leggendari non"
+	cont "sono ammessi."
 	done
 
 BattleTower_ChooseStrengthText:
-	ctxt "Which room do you"
-	line "wish to challenge?"
+	ctxt "Quale sala vuoi"
+	line "sfidare?"
 	done
 
 BattleTower_NotEnoughPokemonLevelText:
-	ctxt "I'm sorry."
+	ctxt "Mi dispiace."
 
-	para "You do not have"
-	line "enough #mon"
-	para "which are at or"
-	line "below the selected"
-	cont "level."
+	para "Non hai abbastanza"
+	line "#mon di livello"
+	cont "pari o inferiore"
+	cont "a quello scelto."
 
-	para "You need at least"
-	line "3 #mon in"
-	para "order to"
-	line "participate."
+	para "Servono almeno"
+	line "3 #mon per"
+	cont "partecipare."
 
-	para "Eggs and legendary"
-	line "#mon are not"
-	cont "permitted."
+	para "Uova e #mon"
+	line "leggendari non"
+	cont "sono ammessi."
 	done
 
 BattleTower_SelectThreePokemonText:
-	ctxt "Please select 3"
-	line "#mon."
+	ctxt "Scegli 3 #mon."
 	sdone
 
 BattleTower_SaveBeforeText:
-	ctxt "Before you begin,"
-	line "we must save the"
-	cont "game. Is that OK?"
+	ctxt "Prima di iniziare"
+	line "va salvata la"
+	cont "partita. Va bene?"
 	done
 
 BattleTowerReceptionistScript_WaitCancel:
@@ -377,8 +372,8 @@ BattleTowerReceptionistScript_Cancel:
 	jumptext .text
 
 .text
-	ctxt "We hope to see you"
-	line "again!"
+	ctxt "Speriamo di"
+	line "rivederti presto!"
 	sdone
 
 BattleTower_LegalityCheck:
@@ -406,46 +401,45 @@ BattleTower_LegalityCheck:
 	ret
 
 BattleTowerEntrance_Lass:
-	ctxt "Alright! My"
-	line "Azumarill and I"
-	para "are gonna roll"
-	line "over the"
-	cont "competition!"
+	ctxt "Sì! Io e il mio"
+	line "Azumarill"
+	para "spazzeremo via la"
+	line "concorrenza!"
 
-	para "With its cute"
-	line "looks, we'll be"
-	cont "unstoppable!"
+	para "Con il suo faccino"
+	line "saremo"
+	cont "inarrestabili!"
 
-	para "<...> <...> <...> Huh?"
-	line "This isn't a"
-	cont "Contest Hall?"
+	para "<...> <...> <...> Eh?"
+	line "Questa non è la"
+	cont "Sala Gare?"
 	done
 
 BattleTowerEntrance_CooltrainerM:
-	ctxt "They finally put"
-	line "a PC here."
+	ctxt "Finalmente hanno"
+	line "messo un PC qui."
 
-	para "Before, you had to"
-	line "go all the way"
-	cont "back to Phacelia"
-	para "just to change"
-	line "teams around!"
+	para "Prima dovevi"
+	line "tornare fino a"
+	cont "Phacelia solo per"
+	para "cambiare la"
+	line "squadra!"
 	done
 
 BattleTowerEntrance_CooltrainerF:
-	ctxt "There's a Battle"
-	line "Tower in Olivine"
-	cont "City, too."
+	ctxt "C'è una Torre"
+	line "Lotta anche a"
+	cont "Olivinopoli."
 
-	para "They don't allow"
-	line "#mon stronger"
-	cont "than level 40."
+	para "Lì non ammettono"
+	line "#mon oltre il"
+	cont "livello 40."
 
-	para "What a joke! How"
-	line "are you supposed"
-	para "to win if you can't"
-	line "use your strongest"
-	cont "#mon?"
+	para "Ridicolo! Come"
+	line "fai a vincere"
+	para "senza i tuoi"
+	line "#mon più"
+	cont "forti?"
 	done
 
 BattleTowerEntrance_MapEventHeader:: db 0, 0

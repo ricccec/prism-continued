@@ -23,14 +23,14 @@ ChrisNameMenuHeader:
 .MaleNames
 	db $91 ; flags
 	db 5 ; items
-	db "New Name@"
+	db "Altro@"
 MalePlayerNameArray:
 	db "Adam@"
 	db "Jacob@"
 	db "Bruce@"
 	db "Caleb@"
 	db 2 ; displacement
-	db " Name @" ; title
+	db " Nome @" ; title
 
 KrisNameMenuHeader:
 	db $40 ; flags
@@ -43,11 +43,11 @@ KrisNameMenuHeader:
 .FemaleNames
 	db $91 ; flags
 	db 5 ; items
-	db "New Name@"
+	db "Altro@"
 FemalePlayerNameArray:
 	db "Cyan@"
 	db "Maria@"
 	db "Laura@"
 	db "Bella@"
 	db 2 ; displacement
-	db " Name @" ; title
+	db " Nome @" ; title

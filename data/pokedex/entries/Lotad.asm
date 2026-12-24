@@ -1,14 +1,14 @@
-	ctxt "Water Weed" ; species name
+	ctxt "Alga" ; species name
 	done
 	dw 5, 26 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It looks like an"
-	next "aquatic plant and"
-	next "serves as a ferry"
+	ctxt "Sembra una pianta"
+	next "acquatica e fa da"
+	next "traghetto per i"
 	done
 .page2
-	ctxt "to #mon that"
-	next "can't swim."
+	ctxt "#mon che non"
+	next "sanno nuotare."
 	done

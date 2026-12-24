@@ -19,8 +19,8 @@ AcquaStartMinecart:
 	farjump MinecartScript
 
 .broken_cart_text
-	ctxt "The minecart is"
-	line "broken!"
+	ctxt "Il carrello è"
+	line "rotto!"
 	done
 
 AcquaStartLarvitar:
@@ -48,39 +48,38 @@ AcquaStartLarvitar:
 	closetextend
 
 .found_larvitar_text
-	ctxt "This Larvitar is"
-	line "blocking you."
+	ctxt "Questo Larvitar"
+	line "ti blocca."
 
 	para "<...>"
-	line "It looks lonely."
+	line "Sembra solo."
 
-	para "Maybe it wants to"
-	line "tag along<...>"
+	para "Forse vuole"
+	line "venire con te<...>"
 
-	para "Want to bring it"
-	line "along with you?"
+	para "Vuoi portarlo"
+	line "con te?"
 	done
 
 .holding_ball_text
-	ctxt "Odd<...>"
+	ctxt "Strano<...>"
 
-	para "The Larvitar"
-	line "is holding a"
+	para "Il Larvitar"
+	line "tiene una"
 	cont "# Ball."
 
-	para "<PLAYER> put"
-	line "Larvitar into the"
+	para "<PLAYER> mette"
+	line "Larvitar nella"
 	cont "# Ball."
 	done
 
 .got_larvitar_text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> riceve"
 	line "<STRBF1>!"
 	done
 
 .declined_text
-	ctxt "You're on your own,"
-	line "then."
+	ctxt "Come vuoi, allora."
 	done
 
 AcquaStart_MapEventHeader:: db 0, 0

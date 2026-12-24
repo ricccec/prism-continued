@@ -5,34 +5,34 @@ AzaleaMart_MapScriptHeader:
 	db 0
 
 AzaleaMartNPC1:
-	ctxt "Kurt had plans to"
-	line "supply the mart"
-	para "with his custom"
-	line "balls."
+	ctxt "Kurt voleva"
+	line "rifornire il"
+	para "Market con le"
+	line "sue Ball"
+	cont "speciali."
 
-	para "It seems like a"
-	line "loss due to his"
-	cont "retirement<...>"
+	para "Col suo ritiro,"
+	line "non se ne farà"
+	cont "più niente<...>"
 	done
 
 AzaleaMartNPC2:
-	ctxt "The prototype"
-	line "versions of"
-	para "Kurt's balls had"
-	line "some problems."
+	ctxt "I prototipi delle"
+	line "Ball di Kurt"
+	para "avevano qualche"
+	line "problema."
 
-	para "Love Balls used"
-	line "to catch #mon"
-	para "of the same"
-	line "gender, and Fast"
-	para "Balls only"
-	line "worked on three"
-	para "different"
-	line "species."
+	para "Le Love Ball"
+	line "prendevano i"
+	para "#mon dello"
+	line "stesso sesso, e"
+	para "le Rapid Ball"
+	line "funzionavano solo"
+	para "su tre specie"
+	line "diverse."
 
-	para "Thank goodness"
-	line "those problems"
-	cont "were fixed!"
+	para "Per fortuna li"
+	line "hanno sistemati!"
 	done
 
 AzaleaMart_MapEventHeader:: db 0, 0

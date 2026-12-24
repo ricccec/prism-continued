@@ -1,15 +1,15 @@
-	ctxt "Mushroom" ; species name
+	ctxt "Fungo" ; species name
 	done
 	dw 3, 54 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The tochukaso"
-	next "growing on this"
-	next "#mon's back"
+	ctxt "Il tochukaso che"
+	next "gli cresce sul"
+	next "dorso gli ordina"
 	done
 .page2
-	ctxt "orders it to"
-	next "extract juice from"
-	next "tree trunks."
+	ctxt "di estrarre linfa"
+	next "dai tronchi degli"
+	next "alberi."
 	done

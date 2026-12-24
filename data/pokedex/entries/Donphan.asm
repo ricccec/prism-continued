@@ -1,15 +1,15 @@
-	ctxt "Armor" ; species name
+	ctxt "Corazza" ; species name
 	done
 	dw 11, 1200 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Because this"
-	next "#mon's skin is"
-	next "so tough, a normal"
+	ctxt "La pelle di que-"
+	next "sto #mon è così"
+	next "dura che un at-"
 	done
 .page2
-	ctxt "attack won't even"
-	next "leave a scratch on"
-	next "it."
+	ctxt "tacco normale non"
+	next "gli lascia nemme-"
+	next "no un graffio."
 	done

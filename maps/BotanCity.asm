@@ -15,7 +15,7 @@ BotanCity_GoldToken:
 	db GOLD_TOKEN
 
 BotanCityCitySign:
-	ctxt "The city of"
+	ctxt "La città della"
 	next "nostalgia"
 	done
 
@@ -24,71 +24,72 @@ BotanCityMagnetTrainSign:
 	done
 
 BotanCityNPC1:
-	ctxt "The ghosts up to"
-	line "the north keep"
-	para "playing nasty"
-	line "pranks on people."
+	ctxt "I fantasmi a nord"
+	line "continuano a fare"
+	para "brutti scherzi"
+	line "alla gente."
 
-	para "I wish they'd mind"
-	line "their manners!"
+	para "Un po' di buone"
+	line "maniere, no?"
 	done
 
 BotanCityNPC2:
-	ctxt "You better not be"
-	line "from Naljo."
+	ctxt "Spero per te che"
+	line "tu non venga da"
+	cont "Naljo."
 	done
 
 BotanCityNPC3:
-	ctxt "#mon Centers"
-	line "aren't allowed to"
-	cont "exist here<...>"
+	ctxt "Qui i Centri"
+	line "#mon sono"
+	cont "vietati<...>"
 
-	para "It's a strong"
-	line "belief that<...>"
+	para "È convinzione"
+	line "diffusa che<...>"
 
-	para "<...><``>they<''><...>"
+	para "<...><``>loro<''><...>"
 
-	para "don't like #mon"
-	line "to be healed that"
-	cont "way."
+	para "non vogliano che i"
+	line "#mon vengano"
+	cont "curati così."
 	done
 
 BotanCityNPC4:
-	ctxt "We're the only"
-	line "town that still"
-	cont "bothers to farm."
+	ctxt "Siamo l'unica"
+	line "città che coltiva"
+	cont "ancora i campi."
 	done
 
 BotanCityNPC5:
-	ctxt "I was a construc-"
-	line "tion worker for"
-	cont "<``>that<''> building."
+	ctxt "Ho lavorato alla"
+	line "costruzione di"
+	cont "<``>quell'<''>edificio."
 
-	para "I now regret it."
+	para "Ora me ne pento."
 	done
 
 BotanCityNPC6:
-	ctxt "Quarantined, yet"
-	line "again."
+	ctxt "Di nuovo in"
+	line "quarantena."
 
 	para "Sigh<...>"
 	done
 
 BotanCityNPC7:
-	ctxt "Please don't tell"
-	line "anybody about this"
-	cont "place."
+	ctxt "Ti prego, non dire"
+	line "a nessuno di"
+	cont "questo posto."
 	done
 
 BotanCityNPC8:
-	ctxt "This city has to"
-	line "be Rijon's"
-	cont "strangest city."
+	ctxt "Questa dev'essere"
+	line "la città più"
+	cont "strana di Rijon."
 
-	para "No other cities"
-	line "have to deal with"
-	para "the surprises we"
-	line "always get."
+	para "Nessun'altra città"
+	line "ha a che fare con"
+	para "le sorprese che"
+	line "capitano a noi."
 	done
 
 BotanCity_MapEventHeader:: db 0, 0

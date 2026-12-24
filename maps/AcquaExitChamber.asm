@@ -28,39 +28,40 @@ AcquaExitChamberNPC:
 	jumptext .after_giving_berry_text
 
 .opening_text
-	ctxt "What ho and"
-	line "what ho!"
+	ctxt "Ehilà ed"
+	line "ehilà!"
 
-	para "A fellow traveler!"
+	para "Anche tu in"
+	line "viaggio!"
 
-	para "Would you like"
-	line "me to share one"
-	cont "of my treasures?"
+	para "Vuoi che divida"
+	line "con te uno dei"
+	cont "miei tesori?"
 	done
 
 .before_giving_berry_text
-	ctxt "It's a Berry!"
+	ctxt "È una Bacca!"
 
-	para "An Oran Berry, to"
-	line "be specific!"
+	para "Una Baccarancia,"
+	line "per la precisione!"
 
-	para "#mon love to"
-	line "eat these things!"
+	para "I #mon ne vanno"
+	line "matti!"
 	prompt
 
 .after_giving_berry_text
-	ctxt "Attaching Berries"
-	line "to your #mon"
-	cont "can help you"
-	cont "during a battle."
+	ctxt "Dare una Bacca ai"
+	line "tuoi #mon può"
+	cont "aiutarti durante"
+	cont "una lotta."
 
-	para "Using one won't"
-	line "even waste a turn!"
+	para "Usarla non costa"
+	line "nemmeno un turno!"
 	done
 
 .declined_text
-	ctxt "Gah, well I guess"
-	line "I'll keep it<...>"
+	ctxt "Gah, e va bene,"
+	line "me lo tengo<...>"
 	done
 
 AcquaExitChamber_MapEventHeader:: db 0, 0

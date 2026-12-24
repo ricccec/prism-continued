@@ -1,15 +1,15 @@
-	ctxt "Big Jaw" ; species name
+	ctxt "Mascellone" ; species name
 	done
 	dw 23, 888 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Although it has a"
-	next "massive body, its"
-	next "powerful hind legs"
+	ctxt "Nonostante la"
+	next "mole, le potenti"
+	next "zampe posteriori"
 	done
 .page2
-	ctxt "enable it to move"
-	next "quickly, even on"
-	next "the ground."
+	ctxt "gli permettono di"
+	next "muoversi veloce"
+	next "anche a terra."
 	done

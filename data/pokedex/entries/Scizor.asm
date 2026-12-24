@@ -1,15 +1,15 @@
-	ctxt "Scissors" ; species name
+	ctxt "Forbice" ; species name
 	done
 	dw 18, 1180 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "This #mon's"
-	next "pincers, which"
-	next "contain steel, can"
+	ctxt "Le chele di questo"
+	next "#mon contengono"
+	next "acciaio: possono"
 	done
 .page2
-	ctxt "crush any hard"
-	next "object it gets a"
-	next "hold of into bits."
+	ctxt "ridurre in pezzi"
+	next "qualsiasi oggetto"
+	next "duro afferrino."
 	done

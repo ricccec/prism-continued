@@ -112,185 +112,175 @@ BattleArcadeLobbyBattleNPC:
 .menu_options
 	db $a0 ;flags 2.0 (??)
 	db 3 ;option count
-	db "Enter arcade@"
-	db "Instructions@"
-	db "Cancel@"
+	db "Entra@"
+	db "Istruzioni@"
+	db "Annulla@"
 
 .enter_text
-	ctxt "Welcome to the"
-	line "Battle Arcade!"
+	ctxt "Questo è l'Arcade"
+	line "Lotta! Benvenuti!"
 
-	para "It costs ¥500"
-	line "per try."
+	para "Una sfida costa"
+	line "¥500."
 
-	para "Would you like"
-	line "to enter?"
+	para "Vuoi entrare?"
 	done
 
 .instructions_text
-	ctxt "You will face a"
-	line "series of random"
-	para "battles until"
-	line "your party is"
-	cont "defeated."
+	ctxt "Affronterai una"
+	line "serie di lotte"
+	para "casuali finché la"
+	line "tua squadra non"
+	cont "sarà sconfitta."
 
-	para "Your #mon's PP"
-	line "will be restored"
-	para "between battles,"
-	line "and their status"
-	para "conditions will be"
-	line "healed; however,"
-	cont "their HP won't be."
+	para "Tra una lotta e"
+	line "l'altra i #mon"
+	para "recuperano PP e"
+	line "problemi di"
+	cont "stato, ma non PS."
 
-	para "The battles will"
-	line "slowly rise in"
-	para "difficulty as"
-	line "you progress."
+	para "Le lotte saranno"
+	line "via via più"
+	cont "difficili."
 
-	para "At the end of"
-	line "every round, you"
-	para "will receive a"
-	line "number of points"
-	para "based on your"
-	line "performance."
+	para "Alla fine di ogni"
+	line "round ricevi"
+	para "punti in base"
+	line "alla prestazione."
 
-	para "The number of"
-	line "points you"
-	para "receive will be"
-	line "multiplied by the"
-	para "round number, so"
-	line "try to get a long"
-	cont "win streak!"
+	para "I punti vengono"
+	line "moltiplicati per"
+	para "il numero del"
+	line "round: cerca di"
+	para "vincerne tanti"
+	line "di fila!"
 
-	para "At the end, your"
-	line "total score will"
-	para "be shown and you"
-	line "will receive an"
-	para "Arcade Ticket for"
-	line "every 300 points."
+	para "Alla fine vedrai"
+	line "il punteggio"
+	para "totale e avrai un"
+	line "Biglietto Arcade"
+	cont "ogni 300 punti."
 
-	para "You can exchange"
-	line "those tickets on"
-	para "the counter on"
-	line "the right for"
-	cont "various prizes."
+	para "Puoi scambiare i"
+	line "biglietti al"
+	para "banco a destra"
+	line "con vari premi."
 
-	para "So, do you want to"
-	line "enter? It costs"
-	cont "¥500 per try."
+	para "Allora, vuoi"
+	line "entrare? Costa"
+	cont "¥500 a sfida."
 	done
 
 .come_back_later_text
-	ctxt "OK then, come"
-	line "back some other"
-	cont "time!"
+	ctxt "Va bene, torna"
+	line "quando vuoi!"
 	done
 
 .three_pokemon_text
-	ctxt "You must have"
-	line "at least three"
-	para "#mon in your"
-	line "team to enter."
+	ctxt "Servono almeno"
+	line "tre #mon in"
+	cont "squadra."
 
-	para "You can use the"
-	line "computer nearby"
-	para "to organize your"
-	line "team."
+	para "Puoi usare il"
+	line "computer qui"
+	para "vicino per"
+	line "sistemarla."
 	done
 
 .level_forty_text
-	ctxt "Sorry, but your"
-	line "#mon must be"
-	para "at least level 40"
-	line "to participate."
+	ctxt "Spiacente, i tuoi"
+	line "#mon devono"
+	para "essere almeno di"
+	line "livello 40."
 
-	para "You can use the"
-	line "computer nearby"
-	para "to organize your"
-	line "team."
+	para "Puoi usare il"
+	line "computer qui"
+	para "vicino per"
+	line "sistemare la"
+	cont "squadra."
 	done
 
 .not_enough_money_text
-	ctxt "Sorry, you don't"
-	line "have enough money"
-	cont "to enter."
+	ctxt "Spiacente, non"
+	line "hai abbastanza"
+	cont "soldi."
 	done
 
 .select_party_text
-	ctxt "Please select the"
-	line "#mon you want"
-	cont "to battle with."
+	ctxt "Scegli i #mon"
+	line "con cui vuoi"
+	cont "lottare."
 	sdone
 
 .cancel_challenge_text
-	ctxt "Are you sure you"
-	line "want to leave?"
+	ctxt "Vuoi davvero"
+	line "andartene?"
 	done
 
 .refund_text
-	ctxt "Your ¥500 will now"
-	line "be refunded."
+	ctxt "Ecco il rimborso"
+	line "dei tuoi ¥500."
 
-	para "We hope you enter"
-	line "the challenge next"
-	cont "time. Come again!"
+	para "Speriamo di"
+	line "vederti alla"
+	para "prossima sfida."
+	line "A presto!"
 	done
 
 .enter_to_begin_text
-	ctxt "Wonderful!"
+	ctxt "Magnifico!"
 
-	para "Please enter the"
-	line "arcade room to"
-	para "begin your"
-	line "battles!"
+	para "Entra nella sala"
+	line "arcade per"
+	para "iniziare le"
+	line "lotte!"
 	sdone
 
 .thanks_for_playing_text
-	ctxt "Thanks for"
-	line "playing, and come"
-	cont "again!"
+	ctxt "Grazie per aver"
+	line "giocato. Torna"
+	cont "a trovarci!"
 	done
 
 BattleArcadeLobbyInstructionsNPC:
-	ctxt "The battles you"
-	line "encounter are"
-	para "completely"
-	line "randomized!"
+	ctxt "Le lotte qui sono"
+	line "del tutto"
+	cont "casuali!"
 
-	para "The more fights"
-	line "you win in a"
-	para "row, the more"
-	line "Arcade Tickets"
-	cont "you get."
+	para "Più vittorie fai"
+	line "di fila, più"
+	para "Biglietti Arcade"
+	line "ricevi."
 
-	para "You can exchange"
-	line "them for some"
-	cont "cool stuff!"
+	para "Puoi scambiarli"
+	line "con roba"
+	cont "fantastica!"
 	done
 
 BattleArcadeLobby_Door:
-	ctxt "It's locked!"
-	line "A sign on it says,"
+	ctxt "È chiusa a chiave!"
+	line "Un cartello dice:"
 
-	para "BATTLE ARCADE"
-	line "PLAYERS ONLY"
+	para "RISERVATO AI"
+	line "GIOCATORI"
+	cont "DELL'ARCADE LOTTA"
 	done
 
 BattleArcadeLobby_Machines:
 	jumptext .text
 
 .text
-	ctxt "It's a machine used"
-	line "to generate a"
-	para "match for the"
-	line "Battle Arcade!"
+	ctxt "È la macchina che"
+	line "genera le sfide"
+	para "dell'Arcade"
+	line "Lotta!"
 
-	para "Hm? Some text is"
-	line "flashing here."
+	para "Hm? C'è del testo"
+	line "che lampeggia."
 
 	para "<...>"
 
-	para "BATTLE TENT v2.0"
+	para "TENDA LOTTA v2.0"
 	line "[SYSTEM READY]"
 
 	para "Copyright Bill"
@@ -330,11 +320,11 @@ BattleArcadeLobby_HighScoreDisplay:
 	ld hl, .text
 	ret
 .text
-	ctxt "Current Arcade"
-	line "high scores:"
+	ctxt "Record attuali"
+	line "dell'Arcade:"
 
-	para "Score: <STRBF1>"
-	line "Rounds won:   <STRBF3>"
+	para "Punti: <STRBF1>"
+	line "Round: <STRBF3>"
 	done
 
 BattleArcadeLobby_LegalityCheck:

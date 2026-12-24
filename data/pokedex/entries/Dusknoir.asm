@@ -1,14 +1,14 @@
-	ctxt "Gripper" ; species name
+	ctxt "Presa" ; species name
 	done
 	dw 22, 1066 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is said to take"
-	next "lost spirits into"
-	next "its pliant body"
+	ctxt "Si dice che rac-"
+	next "colga nel morbido"
+	next "corpo gli spiriti"
 	done
 .page2
-	ctxt "and guide them"
-	next "home."
+	ctxt "smarriti e li"
+	next "guidi verso casa."
 	done
