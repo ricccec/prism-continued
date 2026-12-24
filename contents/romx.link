@@ -60,7 +60,6 @@ ROMX $0D
 ROMX $0E
 	"Code 9"
 	"Map Scripts 1"
-	"DED small 7"
 
 ROMX $0F
 	"Battle Core"
@@ -93,21 +92,18 @@ ROMX $14
 ROMX $15
 	"Map Scripts 3"
 	"Battle Tower Map Scripts"
-	"Judge Text"
 
 ROMX $16
 	"Songs 8"
 	"DED small 4"
 
 ROMX $17
-	"Pic Pointers"
 	"Map Scripts 5"
 
 ROMX $18
 	"Code 15"
 	"Map Scripts 6"
 	"Pokeicons 1"
-	"Park Minigame"
 
 ROMX $19
 	"Map Scripts 7"
@@ -200,6 +196,7 @@ ROMX $2B
 	"Pokeicons 2"
 
 ROMX $2C
+	"Judge Text"
 	"Code 20"
 	"DED small 8"
 	"Map block data 6"
@@ -276,7 +273,6 @@ ROMX $3B
 ROMX $3C
 	"Code 26"
 	"Battle Text"
-	"Sound Effects 1"
 
 ROMX $3D
 	"Map Scripts 4"
@@ -496,6 +492,8 @@ ROMX $73
 	"Tilesets 10"
 
 ROMX $74
+	"DED small 7"
+	"Pic Pointers"
 	"Tilesets 11"
 
 ROMX $75
@@ -504,8 +502,10 @@ ROMX $75
 	"Map Scripts small 1"
 
 ROMX $76
+	"Park Minigame"
 	"Enemy Trainers"
 
 ROMX $77
+	"Sound Effects 1"
 	"Map Scripts 17"
 	

@@ -171,25 +171,24 @@ LEAST_TEXT_CHAR EQU $7f
 	ctxtmap "<BOLDB>",  $cb, {SPECIAL_64_HEADER}010100
 	ctxtmap "<DOT>",    $cc, {SPECIAL_64_HEADER}010101
 
-	ctxtmap "'d",       $d0, 11000110
-	ctxtmap "'l",       $d1, 011100001
-	ctxtmap "'m",       $d2, 00101100
-	ctxtmap "'r",       $d3, 00101110
-	ctxtmap "'s",       $d4, 1100010
-	ctxtmap "'t",       $d5, 101001100
-	ctxtmap "'v",       $d6, 01100000
+	ctxtmap "à" ,       $d0, 11000110
+	ctxtmap "è" ,       $d1, 011100001
+	ctxtmap "ì" ,       $d2, 00101100
+	ctxtmap "ò" ,       $d3, 00101110
+	ctxtmap "ù" ,       $d4, 1100010
+	ctxtmap "È" ,       $d5, 101001100
+	ctxtmap "'",        $d6, 01100000
 
 	ctxtmap "<9>",      $d7, {SPECIAL_16_HEADER}0001 ; necessary for trainer names, since "9" is $ff
 	ctxtmap "<BLANK>",  $d8, {SPECIAL_16_HEADER}0010
 	ctxtmap "▲",        $d9, {SPECIAL_16_HEADER}0011
 	ctxtmap "%",        $da, 00010011010110100 ; unused?
 	ctxtmap "+",        $db, {SPECIAL_64_HEADER}010110
-	ctxtmap "<MINUS>",  $dc, {SPECIAL_64_HEADER}010111 ; unused?
+	ctxtmap "É",        $dc, {SPECIAL_64_HEADER}010111
 	ctxtmap "<DOWN>",   $dd, {SPECIAL_64_HEADER}011000
 	ctxtmap "<UP>",     $de, {SPECIAL_64_HEADER}011001
 	ctxtmap "<LEFT>",   $df, {SPECIAL_64_HEADER}011010
-	ctxtmap "'",        $e0, {SPECIAL_64_HEADER}011011
-	charmap "<'>",      $e0
+	ctxtmap "<'>",      $e0, {SPECIAL_64_HEADER}011011
 	ctxtmap "<PK>",     $e1, {SPECIAL_64_HEADER}011100
 	ctxtmap "<MN>",     $e2, {SPECIAL_64_HEADER}011101
 	ctxtmap "-",        $e3, 0000001
