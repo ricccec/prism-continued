@@ -19,33 +19,34 @@ LaurelStickGrandma:
 	jumptext .after_giving_stick_text
 
 .before_giving_stick_text
-	ctxt "Hehehe<...>"
+	ctxt "Ehehe<...>"
 
-	para "I collect sticks."
+	para "Colleziono"
+	line "rametti."
 
 	para "<...>"
 
-	para "What's that?"
-	line "Stickers?"
+	para "Come dici?"
+	line "Fumetti?"
 
-	para "Oh my, younglings"
-	line "these day<...>"
+	para "Mamma mia, i"
+	line "giovani d'oggi<...>"
 
-	para "Here, you can have"
-	line "one of my sticks."
+	para "Tieni, puoi avere"
+	line "un mio ramoscello."
 	prompt
 
 .after_giving_stick_text
-	ctxt "Sticks can be"
-	line "useful in the"
-	cont "right place."
+	ctxt "Un ramoscello può"
+	line "servire, al posto"
+	cont "giusto."
 	done
 
 LaurelStickNPC:
-	ctxt "Oh, grandma<...>"
+	ctxt "Oh, nonna<...>"
 
-	para "Is your memory"
-	line "really gone?"
+	para "Hai davvero perso"
+	line "la memoria?"
 	done
 
 LaurelStick_MapEventHeader:: db 0, 0

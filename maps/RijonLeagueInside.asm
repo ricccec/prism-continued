@@ -16,43 +16,47 @@ RijonLeagueInside_MapScriptHeader:
 	return
 
 RijonLeagueInsideNPC1:
-	ctxt "Stock on supplies"
-	line "before heading"
-	cont "in."
+	ctxt "Fai scorta di"
+	line "provviste prima"
+	cont "di entrare."
 
-	para "You'll need them!"
+	para "Ti serviranno!"
 	done
 
 RijonLeagueInsideNPC2:
-	ctxt "Yo, Champ in the"
-	line "making!"
+	ctxt "Yo, futuro"
+	line "Campione!"
 
-	para "The Champion here"
-	line "is no pushover!"
+	para "Il Campione qui"
+	line "non è uno"
+	cont "qualunque!"
 
-	para "The Trainer known"
-	line "as Brown was once"
-	cont "the Champion."
+	para "L'Allenatore noto"
+	line "come Brown un"
+	para "tempo era il"
+	line "Campione."
 
-	para "But!"
+	para "Però!"
 
-	para "Another legendary"
-	line "Trainer bested"
-	cont "him!"
+	para "Un altro"
+	line "Allenatore"
+	para "leggendario lo ha"
+	line "battuto!"
 	done
 
 RijonLeagueInsideGuard:
-	ctxt "The Rijon League"
-	line "is temporarily"
-	cont "closed."
+	ctxt "La Lega di Rijon"
+	line "è momentaneamente"
+	cont "chiusa."
 
-	para "The league members"
-	line "are taking a well-"
-	para "deserved vacation"
-	line "after a crushing"
-	cont "defeat."
+	para "I membri della"
+	line "Lega sono in"
+	para "meritata vacanza"
+	line "dopo una sconfitta"
+	cont "bruciante."
 
-	para "Come back later."
+	para "Ripassa più"
+	line "tardi."
 	done
 
 RijonLeagueInside_MapEventHeader:: db 0, 0

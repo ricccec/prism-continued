@@ -5,16 +5,15 @@ JaeruGoldTokenVendor_MapScriptHeader:
 	db 0
 
 JaeruGoldTokenVendorNPC:
-	ctxt "My dad became a"
-	line "Gold Token"
-	cont "collector."
+	ctxt "Mio padre fa il"
+	line "collezionista di"
+	cont "Gettoni d'Oro."
 
-	para "They made a finite"
-	line "amount of them, so"
-	para "they're incredibly"
-	line "sought after by"
-	para "collectors from"
-	line "around the world."
+	para "Ne hanno fatti"
+	line "pochi, quindi i"
+	para "collezionisti di"
+	line "tutto il mondo"
+	para "se li contendono."
 	done
 
 JaeruGoldTokenVendor_MapEventHeader:: db 0, 0

@@ -12,117 +12,123 @@ MoundMinecart:
 MoundB3F_PaletteGreen:
 	trainer EVENT_MOUND_B3F_PALETTE_GREEN, PATROLLER, 12, .before_battle_text, .battle_won_text
 
-	ctxt "Look, you earned"
-	line "your dynamite,"
-	para "so go get it and"
-	line "leave me alone."
+	ctxt "Senti, la dinamite"
+	line "te la sei"
+	para "guadagnata: va' a"
+	line "prenderla e"
+	cont "lasciami in pace."
 
-	para "We'll come back to"
-	line "meet you again,"
-	para "when the time"
-	line "is more suitable."
+	para "Ci rincontreremo,"
+	line "quando sarà il"
+	cont "momento giusto."
 	done
 
 .before_battle_text
-	ctxt "I'm amazed you've"
-	line "made it this far<...>"
+	ctxt "Mi stupisce"
+	line "vederti fin"
+	cont "qui<...>"
 
 	para "<...><PLAYER>!"
 
-	para "Yes, I know your"
-	line "name<...> and plenty"
-	cont "of other things."
+	para "Sì, so il tuo"
+	line "nome<...> e molte"
+	cont "altre cose."
 
-	para "You can't run from"
-	line "us, we'll find you!"
+	para "Non puoi"
+	line "sfuggirci: ti"
+	cont "troveremo!"
 
-	para "Now, young one,"
-	line "let's fight!"
+	para "E ora, giovane,"
+	line "lottiamo!"
 	done
 
 .battle_won_text
-	ctxt "Darn you!"
+	ctxt "Maledizione!"
 
-	para "You might have"
-	line "won this time<...>"
-	para "<...>but you can't use"
-	line "your #mon as a"
-	cont "shield forever!"
+	para "Avrai vinto"
+	line "stavolta<...>"
+	para "<...>ma non puoi fare"
+	line "dei #mon il tuo"
+	cont "scudo per sempre!"
 
-	para "Behind your loyal"
-	line "#mon is just"
-	cont "a helpless child."
+	para "Dietro i tuoi"
+	line "fedeli #mon c'è"
+	para "solo una creatura"
+	line "indifesa."
 
-	para "But, like humans,"
-	line "#mon are total-"
-	cont "ly disposable."
+	para "Ma, come gli"
+	line "umani, i #mon"
+	cont "sono usa e getta."
 
-	para "When it is upon"
-	line "us, the world will"
-	para "see just how vul-"
-	line "nerable you are!"
+	para "Quando sarà il"
+	line "momento, il mondo"
+	para "vedrà quanto siete"
+	line "vulnerabili!"
 	done
 
 MoundB3F_PaletteBlue:
 	trainer EVENT_MOUND_B3F_PALETTE_BLUE, PATROLLER, 9, .before_battle_text, .battle_won_text
 
-	ctxt "Everybody needs a"
-	line "way to make money,"
-	cont "and this is mine."
+	ctxt "Tutti devono pur"
+	line "campare, e io"
+	cont "campo così."
 
-	para "I agree, it is"
-	line "a bit unorthodox."
+	para "Lo ammetto, non è"
+	line "molto ortodosso."
 	done
 
 .before_battle_text
-	ctxt "Oh, it's you."
+	ctxt "Oh, sei tu."
 
-	para "You're the kid"
-	line "we're looking for."
+	para "Sei chi stiamo"
+	line "cercando."
 
-	para "Well, Patroller"
-	line "Red is, anyways<...>"
+	para "Beh, è Patroller"
+	line "Red a cercarti,"
+	cont "in realtà<...>"
 
-	para "I just needed a"
-	line "gig, and this is"
-	cont "all I could get."
+	para "Mi serviva un"
+	line "impiego: ho"
+	para "trovato solo"
+	line "questo."
 
-	para "I hope I do a"
-	line "good enough job."
+	para "Spero di cavarmela"
+	line "bene."
 	done
 
 .battle_won_text
-	ctxt "They can't blame"
-	line "me! It's my first"
-	cont "day, after all."
+	ctxt "Non possono"
+	line "incolparmi: è il"
+	para "mio primo giorno,"
+	line "dopotutto."
 	done
 
 MoundB3F_PalettePink:
 	trainer EVENT_MOUND_B3F_PALETTE_PINK, PATROLLER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "We haven't seen"
-	line "Red Patroller"
-	para "all day, so we"
-	line "had to do this"
-	cont "mission solo."
+	ctxt "Non vediamo Red"
+	line "Patroller da"
+	para "stamattina: tocca"
+	line "fare la missione"
+	cont "da soli."
 
-	para "If you see him,"
-	line "tell him Pink"
-	para "wants some real"
-	line "Pink-to-Red talk!"
+	para "Se lo vedi, digli"
+	line "che Pink esige un"
+	para "discorsetto a tu"
+	line "per tu con Red!"
 	done
 
 .before_battle_text
-	ctxt "Hey."
+	ctxt "Ehi."
 
-	para "Hey!"
+	para "Ehi!"
 
-	para "Don't ignore me!"
+	para "Non ignorarmi!"
 	done
 
 .battle_won_text
-	ctxt "Gah, you're just"
-	line "like Red!"
+	ctxt "Gah, sei proprio"
+	line "come Red!"
 	done
 
 MoundB3F_MapEventHeader::

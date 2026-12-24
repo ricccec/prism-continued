@@ -103,111 +103,109 @@ OrphanageDonationLady:
 	ret
 
 .only_mon_text
-	ctxt "You can't donate"
-	line "your only #mon."
-	done
-
-.which_mon_text
-	ctxt "Welcome to the"
-	line "#mon orphanage."
-
-	para "Which #mon"
-	line "would you like to"
-	cont "donate?"
-	sdone
-
-.cancelled_text
-	ctxt "Changed your mind?"
-
-	para "If you have a"
-	line "change of heart,"
-	para "please consider"
-	line "donating."
-	done
-
-.invalid_mon_text
-	ctxt "I'm sorry, but we"
-	line "cannot accept this"
+	ctxt "Non puoi donare"
+	line "il tuo unico"
 	cont "#mon."
 	done
 
+.which_mon_text
+	ctxt "Questo è l'orfa-"
+	line "notrofio #mon."
+
+	para "Quale #mon"
+	line "vorresti donare?"
+	sdone
+
+.cancelled_text
+	ctxt "Hai cambiato"
+	line "idea?"
+
+	para "Se ci ripensi,"
+	line "considera una"
+	cont "donazione."
+	done
+
+.invalid_mon_text
+	ctxt "Mi spiace, non"
+	line "possiamo accettare"
+	cont "questo #mon."
+	done
+
 .egg_text
-	ctxt "I'm sorry, but we"
-	line "don't accept eggs."
+	ctxt "Mi spiace, non"
+	line "accettiamo Uova."
 	done
 
 .confirmation_text
-	ctxt "Are you sure you"
-	line "want to donate"
+	ctxt "Vuoi davvero"
+	line "donare"
 	cont "<STRBF1>?"
 	done
 
 .thank_you_text
-	ctxt "Thank you for your"
-	line "donation."
+	ctxt "Grazie per la"
+	line "donazione."
 
-	para "I have put @"
+	para "Ho messo @"
 	deciram wTempNumber, 2, 0
 	ctxt ""
-	line "points on your"
-	cont "card."
+	line "punti sulla tua"
+	cont "carta."
 
-	para "We will also heal"
-	line "your party, as a"
-	para "complimentary"
-	line "service."
+	para "Inoltre curiamo"
+	line "la tua squadra:"
+	para "è un servizio"
+	line "omaggio."
 	sdone
 
 .parting_text
-	ctxt "We hope to see you"
-	line "again!"
+	ctxt "Speriamo di"
+	line "rivederti!"
 	done
 
 .first_welcome_text
-	ctxt "Welcome to the"
-	line "#mon orphanage."
+	ctxt "Questo è l'orfa-"
+	line "notrofio #mon."
 
-	para "Many people catch"
-	line "#mon and leave"
-	para "the poor things in"
-	line "their PCs forever."
+	para "Molti catturano"
+	line "#mon e lasciano"
+	para "quei poverini nel"
+	line "PC per sempre."
 
-	para "We are here to"
-	line "prevent that, and"
-	para "give the unwanted"
-	line "#mon to people"
-	para "who actually care"
-	line "about them."
+	para "Noi siamo qui per"
+	line "evitarlo, e diamo"
+	para "i #mon indesi-"
+	line "derati a chi ci"
+	cont "tiene davvero."
 
-	para "Since this is your"
-	line "first time here,"
-	para "I will give you"
-	line "your very own"
-	cont "Orphan Card."
+	para "Visto che è la"
+	line "tua prima visita,"
+	para "ti darò la tua"
+	line "CartaOrfano"
+	cont "personale."
 	sdone
 
 .received_orphan_card_text
-	ctxt "Every time you"
-	line "donate a #mon,"
-	para "I will put points"
-	line "on your card."
+	ctxt "Ogni volta che"
+	line "doni un #mon,"
+	para "metterò dei punti"
+	line "sulla tua carta."
 
-	para "The number of"
-	line "points is based on"
-	para "various aspects of"
-	line "the #mon."
+	para "Il numero di"
+	line "punti dipende da"
+	para "vari aspetti del"
+	line "#mon."
 
-	para "Once you get"
-	line "enough points, you"
-	para "can exchange"
-	line "points for a"
-	para "#mon that's up"
-	line "for adoption."
+	para "Con abbastanza"
+	line "punti, potrai"
+	para "scambiare i punti"
+	line "con un #mon in"
+	para "cerca di"
+	line "adozione."
 
-	para "If you are truly"
-	line "interested in"
-	para "donating to us,"
-	line "talk to me again."
+	para "Se vuoi davvero"
+	line "fare una dona-"
+	cont "zione, riparlami."
 	done
 
 IsThisPokemonPlayerLarvitar:
@@ -374,56 +372,54 @@ OrphanageAdoptionLady:
 	db "Eevee        250@"
 	db "Togepi       500@"
 	db "Riolu       1000@"
-	db "Cancel@"
+	db "Annulla@"
 
 .introduction_text
-	ctxt "Hello, you can"
-	line "exchange your"
-	para "Orphan Points for"
-	line "#mon up for"
-	cont "adoption."
+	ctxt "Salve! Puoi scam-"
+	line "biare i tuoi"
+	para "Punti Orfano con"
+	line "#mon in cerca"
+	cont "di adozione."
 	sdone
 
 .which_mon_text
-	ctxt "Which #mon do"
-	line "you want?"
+	ctxt "Quale #mon"
+	line "desideri?"
 	done
 
 .come_again_text
-	ctxt "Come again if you"
-	line "want to adopt a"
+	ctxt "Torna se vorrai"
+	line "adottare un"
 	cont "#mon."
 	done
 
 .already_received_text
-	ctxt "You already"
-	line "received this"
-	cont "#mon!"
+	ctxt "Hai già ricevuto"
+	line "questo #mon!"
 	done
 
 .not_enough_points_text
-	ctxt "You need more"
-	line "points for this"
+	ctxt "Ti servono più"
+	line "punti per questo"
 	cont "#mon."
 	done
 
 .no_room_text
-	ctxt "I'm sorry, but your"
-	line "party and box are"
-	cont "both full."
+	ctxt "Mi spiace, ma"
+	line "squadra e Box"
+	cont "sono pieni."
 	done
 
 .confirmation_text
-	ctxt "Are you sure you"
-	line "want to adopt this"
+	ctxt "Vuoi davvero"
+	line "adottare questo"
 	cont "#mon?"
 	done
 
 .received_mon_text
-	ctxt "Thank you!"
+	ctxt "Grazie!"
 
-	para "Please take good"
-	line "care of it!"
+	para "Prenditene cura!"
 	sdone
 
 Orphanage_MapEventHeader:

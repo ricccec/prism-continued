@@ -29,28 +29,30 @@ OwsauriStatEXPNPC:
 	closetextend
 
 .introduction_text
-	ctxt "For ¥500 I can"
-	line "tell you the Stat"
-	para "Experience of one"
-	line "of your #mon."
+	ctxt "Per ¥500 posso"
+	line "dirti l'Esp."
+	para "Statistiche di"
+	line "uno dei tuoi"
+	cont "#mon."
 
-	para "Interested?"
+	para "Ti interessa?"
 	done
 
 .not_enough_money_text
-	ctxt "Sorry, you don't"
-	line "have enough money."
+	ctxt "Spiacente, non"
+	line "hai abbastanza"
+	cont "soldi."
 	done
 
 .choose_a_mon_text
-	ctxt "Choose a #mon"
-	line "you want me to"
-	cont "check."
+	ctxt "Scegli il #mon"
+	line "che devo"
+	cont "esaminare."
 	sdone
 
 .which_stat_text
-	ctxt "Which stat do you"
-	line "want me to check?"
+	ctxt "Quale statistica"
+	line "devo controllare?"
 	done
 
 .menu
@@ -64,11 +66,11 @@ OwsauriStatEXPNPC:
 	db $80
 	db $5
 StatExpStatNames:
-	db "HP@"
-	db "Attack@"
-	db "Defense@"
-	db "Speed@"
-	db "Special@"
+	db "PS@"
+	db "Attacco@"
+	db "Difesa@"
+	db "Velocità@"
+	db "Speciale@"
 
 OwsauriStatEXP_ShowEXP:
 	start_asm
@@ -107,7 +109,7 @@ OwsauriStatEXP_ShowEXP:
 	ret
 
 .text
-	text "<STRBF1> EXP:"
+	text "<STRBF1> Esp.:"
 	line "@"
 	deciram wTempNumber, 2, 5
 	text "/65535"

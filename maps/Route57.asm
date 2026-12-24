@@ -10,12 +10,12 @@ Route57HiddenItem:
 
 Route57GymSign:
 	signpostheader 4
-	ctxt "#mon Gym"
-	next "Leader: Joe"
+	ctxt "Palestra #mon"
+	next "Capopalestra: Joe"
 	nl   ""
-	next "The most normal"
-	next "Trainer you'll"
-	next "ever meet!"
+	next "L'Allenatore più"
+	next "normale che mai"
+	next "incontrerai!"
 	done
 
 Route57_MapEventHeader:

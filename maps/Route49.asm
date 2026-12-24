@@ -14,44 +14,46 @@ Route49HiddenItem:
 	db GOLD_TOKEN
 
 Route49DirectionsSign:
-	ctxt "Cycling Foothill"
-	next "<UP><LEFT> Rijoh Bridge"
+	ctxt "Colle Ciclabile"
+	next "<UP><LEFT> Ponte Rijoh"
 	next "<RIGHT>  Owsauri City"
 	done
 
 Route49_Trainer_1:
 	trainer EVENT_ROUTE_49_TRAINER_1, BIRD_KEEPER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "My Fearow shall"
-	line "grow stronger!"
+	ctxt "Il mio Fearow"
+	line "diventerà più"
+	cont "forte!"
 	done
 
 .before_battle_text
-	ctxt "Fear my ferocious"
-	line "Fearow force!"
+	ctxt "Fuggi dalla furia"
+	line "del mio feroce"
+	cont "Fearow!"
 	done
 
 .battle_won_text
-	ctxt "Try saying that"
-	line "five times fast!"
+	ctxt "Prova a dirlo"
+	line "cinque volte di"
+	cont "fila!"
 	done
 
 Route49_Trainer_2:
 	trainer EVENT_ROUTE_49_TRAINER_2, BIKER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Get some wheels!"
+	ctxt "Trovati due ruote!"
 	done
 
 .before_battle_text
-	ctxt "You don't have the"
-	line "legs to get to"
+	ctxt "Non hai le gambe"
+	line "per arrivare a"
 	cont "Johto!"
 	done
 
 .battle_won_text
-	ctxt "At least I have my"
-	line "motorcycle to move"
-	cont "me around."
+	ctxt "Almeno ho la moto"
+	line "per spostarmi."
 	done
 
 Route49_MapEventHeader:

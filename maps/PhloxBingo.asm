@@ -270,106 +270,106 @@ PhloxBingoGranny_Text_NoCard:
 	ctxt "Bingo! Bingo!"
 	line "BINGO!"
 
-	para "It's great to play"
-	line "some bingo."
+	para "È bello giocare"
+	line "a bingo."
 
-	para "It would mean the"
-	line "world to me if you"
-	para "played a quick"
-	line "round of bingo"
-	cont "with me!"
+	para "Mi faresti"
+	line "felicissima se"
+	para "facessi una"
+	line "partita veloce"
+	cont "con me!"
 
-	para "You can mark a"
-	line "square for every"
-	para "accomplishment you"
-	line "fulfill. And don't"
-	para "think you can lie"
-	line "to me<...>"
+	para "Puoi segnare una"
+	line "casella per ogni"
+	para "impresa che"
+	line "compi. E non"
+	para "pensare di potermi"
+	line "mentire<...>"
 
-	para "I'm a mother, a"
-	line "grandmother, and a"
-	para "great-grandmother"
-	line "too, hehehe<...>"
+	para "Sono mamma,"
+	line "nonna e anche"
+	para "bisnonna,"
+	line "eh eh eh<...>"
 
-	para "<...>so I can tell"
-	line "when young kids"
-	para "like you are lying"
-	line "about something!"
+	para "<...>quindi capisco"
+	line "quando i ragazzini"
+	para "come te dicono"
+	line "le bugie!"
 
-	para "So, do you want a"
-	line "card?"
+	para "Allora, vuoi una"
+	line "cartella?"
 	done
 
 PhloxBingoGranny_Text_GiveCard:
-	ctxt "Thanks for playing"
-	line "with me! Here is"
-	cont "your card!"
+	ctxt "Grazie di giocare"
+	line "con me! Ecco la"
+	cont "tua cartella!"
 	done
 
 PhloxBingoGranny_Text_Instructions:
-	ctxt "When you complete"
-	line "a line, talk to"
-	para "the man behind the"
-	line "counter to get"
-	cont "your prize."
+	ctxt "Quando completi"
+	line "una linea, parla"
+	para "con l'uomo al"
+	line "bancone per avere"
+	cont "il tuo premio."
 	done
 
 PhloxBingoGranny_Text_WontPlay:
-	ctxt "Won't you play with"
-	line "me? I have nothing"
-	cont "else to do<...>"
+	ctxt "Non giochi con me?"
+	line "Non ho nient'altro"
+	cont "da fare<...>"
 	done
 
 PhloxBingoGranny_Text_PrizeWaiting:
-	ctxt "You made a line!"
-	line "Congratulations!"
+	ctxt "Hai fatto linea!"
+	line "Complimenti!"
 
-	para "Head to the coun-"
-	line "ter over there to"
-	cont "claim your prize!"
+	para "Vai al bancone"
+	line "laggiù a ritirare"
+	cont "il tuo premio!"
 	done
 
 PhloxBingoGranny_Text_CompletedCard:
-	ctxt "Wow! You completed"
-	line "the whole card and"
-	para "claimed all the"
-	line "prizes! Well done!"
+	ctxt "Wow! Hai finito"
+	line "tutta la cartella"
+	para "e ritirato tutti"
+	line "i premi! Ottimo!"
 
-	para "Let me put this"
-	line "card away now."
+	para "Ora metto via"
+	line "questa cartella."
 	prompt
 
 PhloxBingoGranny_Text_WantAnotherCard:
-	ctxt "I can give you"
-	line "another card with"
-	para "more goals for you"
-	line "to complete."
+	ctxt "Posso darti"
+	line "un'altra cartella"
+	para "con nuove imprese"
+	line "da compiere."
 
-	para "Do you want"
-	line "another card?"
+	para "Vuoi un'altra"
+	line "cartella?"
 	done
 
 PhloxBingoGranny_Text_NoMoreCards:
-	ctxt "I'm all out of"
-	line "cards!"
+	ctxt "Ho finito le"
+	line "cartelle!"
 
-	para "Thanks for playing"
-	line "bingo with me!"
+	para "Grazie di aver"
+	line "giocato con me!"
 	done
 
 PhloxBingoAttendant_Text_NoCard:
-	ctxt "Welcome to the"
-	line "Bingo Hall!"
+	ctxt "Ti do il benvenuto"
+	line "alla Sala Bingo!"
 
-	para "Grab yourself a"
-	line "card, and win some"
-	cont "fabulous prizes!"
+	para "Prendi una"
+	line "cartella e vinci"
+	cont "premi favolosi!"
 
-	para "The lady sitting"
-	line "over there grabbed"
-	para "our last cards<...>"
-	line "but she'll probably"
-	cont "share some."
+	para "La signora seduta"
+	line "laggiù ha preso"
+	para "le nostre ultime"
+	line "cartelle<...> ma te"
+	cont "ne darà qualcuna."
 	done
 
 PhloxBingoAttendant_Text_GotPrize:
@@ -411,38 +411,38 @@ PhloxBingoAttendant_Text_GotPrize:
 	ret
 
 .text
-	ctxt "Congratulations!"
-	line "You completed the"
-	para "<STRBF1> <STRBF2>!"
+	ctxt "Complimenti!"
+	line "Hai completato la"
+	para "<STRBF2> <STRBF1>!"
 	sdone
 
 .full_card_text
-	ctxt "You finished the"
-	line "whole card! Well"
-	cont "done!"
+	ctxt "Hai finito tutta"
+	line "la cartella!"
+	cont "Ottimo!"
 	sdone
 
 .ordinals
-	db "first@"
-	db "second@"
-	db "third@"
-	db "fourth@"
-	db "fifth@"
+	db "prima@"
+	db "seconda@"
+	db "terza@"
+	db "quarta@"
+	db "quinta@"
 
 .kinds
-	db "row@"
-	db "column@"
-	db "diagonal@"
+	db "riga@"
+	db "colonna@"
+	db "diagonale@"
 
 .diagonal_names
-	db "down@"
-	db "up@"
+	db "giù@"
+	db "su@"
 
 PhloxBingoAttendant_Text_NoPrize:
-	ctxt "If you complete a"
-	line "line in your card,"
-	para "come here to get"
-	line "your prize!"
+	ctxt "Se completi una"
+	line "linea, vieni qui"
+	para "a ritirare il"
+	line "tuo premio!"
 	done
 
 PhloxBingoAttendant_Text_GotItem:
@@ -468,25 +468,25 @@ PhloxBingoAttendant_Text_GotItem:
 .vowels
 	db "AEIOUaeiou", -1
 .text
-	ctxt "You won <STRBF1>"
+	ctxt "Hai vinto"
 	line "<STRBF3>!"
 	done
 
 PhloxBingoAttendant_Text_EndPrize:
-	ctxt "Come back when you"
-	line "complete another"
-	cont "line!"
+	ctxt "Torna quando"
+	line "completi un'altra"
+	cont "linea!"
 	done
 
 PhloxBingoAttendant_Text_NoRoomForPrize:
-	ctxt "But you have no"
-	line "room for your"
-	cont "prize<...>"
+	ctxt "Ma non hai posto"
+	line "per il tuo"
+	cont "premio<...>"
 
-	para "I'll keep it for"
-	line "you for a while,"
-	para "so come back after"
-	line "making some room."
+	para "Te lo tengo io"
+	line "per un po': torna"
+	para "dopo aver fatto"
+	line "un po' di spazio."
 	done
 
 PhloxBingoAttendant_Text_GotTM:
@@ -509,18 +509,19 @@ PhloxBingoAttendant_Text_GotTM:
 	ret
 
 .text
-	ctxt "You won a TM<STRBF1>!"
+	ctxt "Hai vinto"
+	line "la MT<STRBF1>!"
 	done
 
 PhloxBingoAttendant_Text_GotGoldToken:
-	ctxt "You won a Gold"
-	line "Token!"
+	ctxt "Hai vinto un"
+	line "Gettone d'Oro!"
 	done
 
 PhloxBingoAttendant_Text_Congratulations:
-	ctxt "Congratulations on"
-	line "finishing your"
-	cont "bingo card!"
+	ctxt "Complimenti per"
+	line "aver completato"
+	cont "la cartella!"
 	done
 
 PhloxBingo_MapEventHeader:

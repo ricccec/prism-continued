@@ -20,19 +20,19 @@ LaurelForest_Spiritualist:
 	jumptext .farewell_text
 
 .encounter_text
-	ctxt "My child!"
-	line "May the spirit of"
-	para "Laurel Forest heal"
-	line "thy ailments!"
+	ctxt "Creatura mia!"
+	line "Che lo spirito di"
+	para "Laurel Forest"
+	line "sani i tuoi mali!"
 	sdone
 
 .farewell_text
-	ctxt "Behold, the deed"
-	line "is done!"
-	para "May the spirit"
-	line "watch over you and"
-	para "protect you from"
-	line "danger and harm."
+	ctxt "Ecco, il rito"
+	line "è compiuto!"
+	para "Che lo spirito"
+	line "vegli su di te e"
+	para "ti protegga da"
+	line "pericoli e mali."
 	done
 
 LaurelForestGates_MapEventHeader:: db 0, 0

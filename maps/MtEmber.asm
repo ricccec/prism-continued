@@ -26,179 +26,181 @@ MtEmberMoltres:
 MtEmber_Trainer_1:
 	trainer EVENT_MT_EMBER_TRAINER_1, MINER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "The volcanic rock"
-	line "in this area is"
-	para "very rich in rare"
-	line "minerals."
+	ctxt "La roccia lavica"
+	line "di questa zona è"
+	para "ricca di minerali"
+	line "rari."
 
-	para "I'll mine myself a"
-	line "fortune in a"
-	cont "flash!"
+	para "Mi scaverò una"
+	line "fortuna in un"
+	cont "lampo!"
 	done
 
 .before_battle_text
-	ctxt "Phew, that was a"
-	line "long session."
+	ctxt "Uff, che turno"
+	line "lungo."
 
-	para "Fancy a break?"
+	para "Ti va una pausa?"
 	done
 
 .battle_won_text
-	ctxt "Ah, well, back to"
-	line "work."
+	ctxt "Vabbè, torno al"
+	line "lavoro."
 	done
 
 MtEmber_Trainer_2:
 	trainer EVENT_MT_EMBER_TRAINER_2, PICNICKER, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Our government"
-	line "recently stripped"
-	para "this place of its"
-	line "environmental"
-	cont "protection status."
+	ctxt "Il governo ha"
+	line "appena tolto a"
+	para "questo posto la"
+	line "tutela ambientale."
 
-	para "I urge you, please"
-	line "don't mine here."
+	para "Ti prego, non"
+	line "scavare qui."
 	done
 
 .before_battle_text
-	ctxt "Stop right there!"
+	ctxt "Fermati subito!"
 	done
 
 .battle_won_text
-	ctxt "Please<...> just"
-	line "listen to me."
+	ctxt "Ti prego<...>"
+	line "ascoltami."
 	done
 
 MtEmber_Trainer_3:
 	trainer EVENT_MT_EMBER_TRAINER_3, MINER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "This is my mining"
-	line "patch."
+	ctxt "Questo è il mio"
+	line "filone."
 
-	para "Go find your own!"
+	para "Trovatene uno"
+	line "tuo!"
 	done
 
 .before_battle_text
-	ctxt "What do you think"
-	line "you're playing at?"
+	ctxt "Si può sapere che"
+	line "combini?"
 	done
 
 .battle_won_text
-	ctxt "I can't believe"
-	line "your impudence!"
+	ctxt "Che sfacciataggine"
+	line "incredibile!"
 	done
 
 MtEmber_Trainer_4:
 	trainer EVENT_MT_EMBER_TRAINER_4, BIRD_KEEPER, 9, .before_battle_text, .battle_won_text
 
-	ctxt "How can you defend"
-	line "your actions to"
-	cont "yourself?"
+	ctxt "Come fai a"
+	line "giustificare le"
+	cont "tue azioni?"
 
-	para "You are destroying"
-	line "your children's"
-	cont "future!"
+	para "Stai distruggendo"
+	line "il futuro dei"
+	cont "tuoi figli!"
 
-	para "Does our natural"
-	line "ecologic balance"
-	para "mean anything to"
-	line "you?"
+	para "L'equilibrio"
+	line "naturale non"
+	para "significa niente"
+	line "per te?"
 	done
 
 .before_battle_text
-	ctxt "I won't let you"
-	line "destroy our"
-	cont "beautiful planet!"
+	ctxt "Non ti lascerò"
+	line "distruggere il"
+	para "nostro splendido"
+	line "pianeta!"
 	done
 
 .battle_won_text
-	ctxt "There's no point in"
-	line "talking to you."
+	ctxt "Parlare con te non"
+	line "serve a niente."
 	done
 
 MtEmber_Trainer_5:
 	trainer EVENT_MT_EMBER_TRAINER_5, MINER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "And then of course"
-	line "I've got this"
-	para "terrible pain down"
-	line "my left-hand side."
+	ctxt "E poi, ovviamente,"
+	line "ho questo dolore"
+	para "terribile a tutto"
+	line "il fianco"
+	cont "sinistro."
 	done
 
 .before_battle_text
-	ctxt "I think you ought"
-	line "to know I'm feeling"
-	cont "very depressed<...>"
+	ctxt "Devi sapere che mi"
+	line "sento molto"
+	cont "depresso<...>"
 	done
 
 .battle_won_text
-	ctxt "Why stop now, just"
-	line "when I'm hating it?"
+	ctxt "Perché smettere"
+	line "ora, proprio sul"
+	cont "peggio?"
 	done
 
 MtEmber_Trainer_6:
 	trainer EVENT_MT_EMBER_TRAINER_6, OFFICER, 8, .before_battle_text, .battle_won_text
 
-	ctxt "It is perfectly"
-	line "legal to mine in"
-	cont "this area."
+	ctxt "Scavare in questa"
+	line "zona è del tutto"
+	cont "legale."
 
-	para "If those eco-nuts"
-	line "don't like it, they"
-	para "can vote for"
-	line "someone else."
+	para "Se ai fanatici"
+	line "verdi non va bene,"
+	para "votino qualcun"
+	line "altro."
 	done
 
 .before_battle_text
-	ctxt "Halt!"
+	ctxt "Alt!"
 
-	para "I'll no longer"
-	line "tolerate you eco"
-	para "activists causing"
-	line "trouble on my"
-	cont "turf!"
+	para "Basta con voi"
+	line "ecoattivisti che"
+	para "piantate grane nel"
+	line "mio settore!"
 	done
 
 .battle_won_text
-	ctxt "Wait, you're not a"
-	line "protester?"
+	ctxt "Un attimo: non sei"
+	line "qui per protesta?"
 	done
 
 MtEmber_NPC_1:
-	ctxt "This is the rest"
-	line "place of the great"
-	cont "phoenix."
+	ctxt "Questo è il luogo"
+	line "di riposo della"
+	cont "grande fenice."
 
-	para "It is said to only"
-	line "appear to those"
-	cont "pure of spirit."
+	para "Si dice che appaia"
+	line "solo ai puri di"
+	cont "spirito."
 
-	para "And then journey"
-	line "with that one"
-	para "until they depart"
-	line "this world."
+	para "E che viaggi al"
+	line "loro fianco finché"
+	para "non lasciano"
+	line "questo mondo."
 
-	para "And after, it"
-	line "shall appear once"
-	cont "again."
+	para "E dopo, apparirà"
+	line "di nuovo."
 
-	para "This is the way of"
-	line "reincarnation."
+	para "È la via della"
+	line "reincarnazione."
 	done
 
 MtEmber_NPC_2:
-	ctxt "I'm trying to pro-"
-	line "test peacefully."
+	ctxt "Cerco di"
+	line "protestare in modo"
+	cont "pacifico."
 
-	para "My #mon should"
-	line "not have to suffer"
-	para "for mankind's"
-	line "arrogance."
+	para "I miei #mon non"
+	line "devono soffrire"
+	para "per l'arroganza"
+	line "dell'uomo."
 
-	para "Please, consider"
-	line "them before you"
-	cont "use your pickaxe."
+	para "Pensa a loro,"
+	line "prima di usare il"
+	cont "piccone."
 	done
 
 MtEmber_MapEventHeader:: db 0, 0

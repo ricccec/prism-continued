@@ -5,15 +5,15 @@ JaeruGym_MapScriptHeader:
 	db 0
 
 JaeruGymTrash:
-	ctxt "Nope! Nothing here"
-	line "but trash."
+	ctxt "No! Qui non c'è"
+	line "che spazzatura."
 	done
 
 JaeruGymStatue:
 	ctxt "Jaeru Town"
-	line "#mon Gym"
+	line "Palestra #mon"
 
-	para "Leader: Sparky"
+	para "Capo: Sparky"
 	done
 
 JaeruGymGuide:
@@ -24,81 +24,85 @@ JaeruGymGuide:
 	jumptext .before_defeating_gym_text
 
 .before_defeating_gym_text
-	ctxt "What's up?"
+	ctxt "Come va?"
 
-	para "Sparky has grown"
-	line "up over the years,"
-	para "and converted his"
-	line "Gym into an"
-	cont "office."
+	para "Sparky è maturato"
+	line "negli anni e ha"
+	para "trasformato la"
+	line "Palestra in un"
+	cont "ufficio."
 
-	para "Not sure what his"
-	line "home business"
-	para "does, but I don't"
-	line "want to find out."
+	para "Non so che faccia"
+	line "la sua azienda, e"
+	para "non voglio"
+	line "scoprirlo."
 	done
 
 .after_defeating_gym_text
-	ctxt "Whew! That was an"
-	line "electrifying bout!"
-	para "It sure made me"
-	line "nervous."
+	ctxt "Fiuu! Che incontro"
+	line "elettrizzante!"
+	para "Mi ha messo"
+	line "agitazione."
 	done
 
 JaeruGym_Trainer_1:
 	trainer EVENT_JAERU_GYM_TRAINER_1, GENTLEMAN, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I get paid more"
-	line "than you, hahaha!"
+	ctxt "Mi pagano più di"
+	line "te, ahahah!"
 	done
 
 .before_battle_text
-	ctxt "I'm on my break."
-	line "Go ahead, kid!"
+	ctxt "Sono in pausa."
+	line "Vai pure!"
 	done
 
 .battle_won_text
-	ctxt "Better get"
-	line "overtime for this!"
+	ctxt "Questo me lo"
+	line "pagano come"
+	cont "straordinario!"
 	done
 
 JaeruGym_Trainer_2:
 	trainer EVENT_JAERU_GYM_TRAINER_2, COOLTRAINERM, 6, .before_battle_text, .battle_won_text
 
-	ctxt "The boss won't be"
-	line "happy about this!"
+	ctxt "Il capo non ne"
+	line "sarà contento!"
 	done
 
 .before_battle_text
-	ctxt "The boss is not"
-	line "accepting meetings"
-	cont "right now."
+	ctxt "Il capo non"
+	line "riceve, al"
+	cont "momento."
 
-	para "Go away!"
+	para "Vattene!"
 	done
 
 .battle_won_text
-	text "Fine!"
+	text "E va bene!"
 	done
 
 JaeruGym_Trainer_3:
 	trainer EVENT_JAERU_GYM_TRAINER_3, SUPER_NERD, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Battles with me"
-	line "are now optional."
+	ctxt "Le lotte con me"
+	line "ora sono"
+	cont "facoltative."
 
-	para "Union rules."
+	para "Regole del"
+	line "sindacato."
 	done
 
 .before_battle_text
-	ctxt "You don't work"
-	line "here!"
+	ctxt "Tu non lavori"
+	line "qui!"
 
-	para "Begone!"
+	para "Sparisci!"
 	done
 
 .battle_won_text
-	ctxt "Too much overtime!"
+	ctxt "Troppi"
+	line "straordinari!"
 	done
 
 JaeruGymLeader:
@@ -120,44 +124,44 @@ JaeruGymLeader:
 	jumptext .after_badge_text
 
 .introduction_text
-	ctxt "What do you want?"
-	line "I'm working towards"
-	para "outsourcing my"
-	line "workforce."
+	ctxt "Che vuoi? Sto"
+	line "lavorando per"
+	para "esternalizzare il"
+	line "mio personale."
 
-	para "Don't tell them"
-	line "that, please."
+	para "Non dirglielo,"
+	line "ti prego."
 
-	para "Oh, a battle?"
+	para "Oh, una lotta?"
 
-	para "I suppose."
+	para "E va bene."
 	sdone
 
 .battle_won_text
-	ctxt "Fine, you get the"
-	line "Sparky Badge; now"
-	para "let me get back to"
-	line "work."
+	ctxt "E va bene, la"
+	line "Sparky Badge è"
+	para "tua; ora fammi"
+	line "tornare al lavoro."
 	done
 
 .get_badge_text
-	ctxt "<PLAYER> received"
-	line "Sparky Badge!"
+	ctxt "<PLAYER> ottiene"
+	line "la Sparky Badge!"
 	done
 
 .after_badge_text
-	ctxt "This badge raises"
-	line "the speed of your"
-	cont "#mon."
+	ctxt "Questa Medaglia"
+	line "alza la Velocità"
+	cont "dei tuoi #mon."
 
-	para "Use that to get"
-	line "out of here."
+	para "Usala per andare"
+	line "via di qui."
 	done
 
 .already_defeated_text
-	ctxt "What?"
+	ctxt "Che c'è?"
 
-	para "I'm busy!"
+	para "Ho da fare!"
 	done
 
 JaeruGym_MapEventHeader:: db 0, 0

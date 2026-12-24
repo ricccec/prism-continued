@@ -16,41 +16,39 @@ MagikarpCavernsEndNPC:
 	closetextend
 
 .text
-	ctxt "There's something"
-	line "different about"
-	cont "you now<...>"
+	ctxt "C'è qualcosa di"
+	line "diverso in te,"
+	cont "ora<...>"
 
-	para "You appear to have"
-	line "gained great"
-	para "respect for the"
-	line "many hardships of"
-	para "#mon, much like"
-	line "the natives of"
-	cont "Naljo have."
+	para "Sembri aver"
+	line "maturato un gran"
+	para "rispetto per le"
+	line "fatiche dei"
+	para "#mon, come i"
+	line "nativi di Naljo."
 
-	para "People who moved"
-	line "here from many"
-	para "lands solely use"
-	line "their #mon as"
-	cont "mere tools!"
+	para "Chi è arrivato qui"
+	line "da altre terre"
+	para "usa i #mon come"
+	line "semplici arnesi!"
 
-	para "You may want to"
-	line "speak to the last"
-	para "remaining"
-	line "descendant of"
-	para "<``>The Messenger<''>,"
-	line "on Route 80."
+	para "Dovresti parlare"
+	line "con l'ultimo"
+	para "discendente del"
+	line "<``>Messaggero<''>,"
+	cont "sul Percorso 80."
 
-	para "For you both share"
-	line "the same vision of"
-	cont "life with #mon."
+	para "Condividete la"
+	line "stessa visione"
+	para "della vita coi"
+	line "#mon."
 
-	para "Well done!"
+	para "Ben fatto!"
 
-	para "I give you my"
-	line "permission to go"
-	para "south of the"
-	line "Laurel Forest."
+	para "Ti do il permesso"
+	line "di andare a sud"
+	para "del Bosco"
+	line "Laurel."
 	sdone
 
 MagikarpCavernsEnd_MapEventHeader:: db 0, 0

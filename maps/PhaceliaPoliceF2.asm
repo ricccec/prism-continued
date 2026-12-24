@@ -5,10 +5,10 @@ PhaceliaPoliceF2_MapScriptHeader:
 	db 0
 
 PhaceliaPoliceF2Sign:
-	ctxt "Naljo Police"
+	ctxt "Polizia di Naljo"
 
-	para "To Protect and to"
-	line "Serve"
+	para "Proteggere e"
+	line "servire"
 	done
 
 PhaceliaPoliceF2Officer:
@@ -20,17 +20,19 @@ PhaceliaPoliceF2Officer:
 	jumptext .before_arresting_black_text
 
 .before_arresting_black_text
-	ctxt "Please find a"
-	line "Palette Patroller."
+	ctxt "Per favore, trova"
+	line "un Palette"
+	cont "Patroller."
 	done
 
 .after_arresting_black_text
-	ctxt "Hey, thanks for"
-	line "helping me out."
+	ctxt "Ehi, grazie per"
+	line "l'aiuto."
 
-	para "Hopefully we can"
-	line "lock them all up"
-	cont "one day very soon."
+	para "Spero che presto"
+	line "riusciremo a rin-"
+	para "chiuderli tutti"
+	line "quanti."
 	done
 
 PhaceliaPoliceF2_MapEventHeader:

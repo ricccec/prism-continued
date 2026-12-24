@@ -44,43 +44,42 @@ MilosGreenOrbRayquazaServant:
 	step_end
 
 .describe_rayquaza_text
-	ctxt "There's a #mon"
-	line "that ceased the"
-	para "war between Groud-"
-	line "on and Kyogre."
+	ctxt "C'è un #mon che"
+	line "pose fine alla"
+	para "guerra tra Groudon"
+	line "e Kyogre."
 
-	para "This sky god now"
-	line "resides on this"
-	cont "tower."
+	para "Questo dio del"
+	line "cielo ora dimora"
+	cont "su questa torre."
 
-	para "It is very"
-	line "aggressive, and"
-	para "the only way for"
-	line "it to agree to a"
-	para "battle is to hold"
-	line "the Green Orb."
+	para "È molto"
+	line "aggressivo: per"
+	para "farsi sfidare"
+	line "esige che tu"
+	para "abbia con te la"
+	line "Sfera Verde."
 	done
 
 .took_green_orb_text
-	ctxt "Good, please come"
-	line "with me."
+	ctxt "Bene, seguimi,"
+	line "prego."
 	sdone
 
 .request_battle_text
-	ctxt "Master, a child"
-	line "has requested a"
-	cont "battle."
+	ctxt "Maestro, un"
+	line "giovane chiede di"
+	cont "sfidarvi."
 	sdone
 
 .met_requirements_text
-	ctxt "The child has"
-	line "also met the"
-	cont "requirements."
+	ctxt "E soddisfa anche"
+	line "i requisiti."
 	sdone
 
 .already_battled_text
-	ctxt "The challenge has"
-	line "ended."
+	ctxt "La sfida si è"
+	line "conclusa."
 	done
 
 MilosGreenOrb_MapEventHeader:: db 0, 0

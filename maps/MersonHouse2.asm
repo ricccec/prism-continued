@@ -5,10 +5,10 @@ MersonHouse2_MapScriptHeader:
 	db 0
 
 MersonHouse2NPC:
-	ctxt "Who said you"
-	line "could come in?"
+	ctxt "Chi ti ha detto"
+	line "di entrare?"
 
-	para "SCRAM!"
+	para "SPARISCI!"
 	done
 
 MersonHouse2_MapEventHeader:: db 0, 0

@@ -29,45 +29,47 @@ LaurelForestPokemonOnlyMotherButterfree:
 	closetextend
 
 .after_rescuing_caterpie_text
-	ctxt "I always worry"
-	line "about my baby."
+	ctxt "Mi preoccupo"
+	line "sempre per il mio"
+	cont "piccolo."
 
-	para "I don't know what"
-	line "I would do if"
-	cont "something awful"
-	cont "happened to it."
+	para "Non so cosa farei"
+	line "se gli succedesse"
+	cont "qualcosa di"
+	cont "brutto."
 	done
 
 .cant_find_caterpie_text
 	ctxt "Oh no!"
 
-	para "Where in the world"
-	line "did my baby go?"
+	para "Dov'è finito il"
+	line "mio piccolo?"
 	done
 
 .asking_for_help_text
-	ctxt "Please help me"
-	line "find it, please!"
+	ctxt "Ti prego, aiutami"
+	line "a trovarlo!"
 	done
 
 .denied_butterfree_text
 	ctxt "No?"
 
-	para "But anything could"
-	line "be happening to"
-	cont "my baby right now!"
+	para "Ma potrebbe"
+	line "essergli successo"
+	cont "di tutto ormai!"
 	done
 
 .lets_look_for_it_text
-	ctxt "Oh, thank you."
+	ctxt "Oh, grazie."
 
-	para "Let's look for my"
-	line "baby!"
+	para "Cerchiamo il mio"
+	line "piccolo!"
 	sdone
 
 .butterfree_joined_party_text
-	ctxt "Butterfree joined"
-	line "the party!"
+	ctxt "Butterfree si"
+	line "unisce alla"
+	cont "squadra!"
 	done
 
 .butterfree_name
@@ -119,9 +121,10 @@ LaurelForestPokemonOnlyMotherButterfree:
 	end
 
 .caterpie_explains_text
-	ctxt "Mommy! This nice"
-	line "#mon helped me"
-	cont "find you!"
+	ctxt "Mamma! Questo"
+	line "#mon gentile mi"
+	cont "ha aiutato a"
+	cont "trovarti!"
 	sdone
 
 .CaterpieEndMovementArray
@@ -189,39 +192,43 @@ LaurelForestPokemonOnlyCaterpie:
 	closetextend
 
 .cant_find_mommy_text
-	ctxt "Help!"
+	ctxt "Aiuto!"
 
-	para "I can't find my"
-	line "mommy anywhere!"
+	para "Non trovo la mia"
+	line "mamma da nessuna"
+	cont "parte!"
 	done
 
 .asking_for_help_text
-	ctxt "Can you please"
-	line "help me find my"
-	cont "mommy?"
+	ctxt "Mi aiuti a"
+	line "trovare la mia"
+	cont "mamma, per favore?"
 	done
 
 .denied_text
-	ctxt "No? But I'm lost!"
+	ctxt "No? Ma mi sono"
+	line "perso!"
 
-	para "Please don't leave"
-	line "me here alone!"
+	para "Ti prego, non"
+	line "lasciarmi qui da"
+	cont "solo!"
 	done
 
 .no_room_in_party_text
-	ctxt "Oh, I can't join"
-	line "you if you're with"
-	cont "someone already<...>"
+	ctxt "Oh, non posso"
+	line "venire se sei già"
+	cont "in compagnia<...>"
 	done
 
 .joined_party_text
-	ctxt "Oh, thank you!"
+	ctxt "Oh, grazie!"
 
-	para "Please find my"
-	line "mommy for me!"
+	para "Trova la mia"
+	line "mamma, ti prego!"
 
-	para "Caterpie joined"
-	line "the party!"
+	para "Caterpie si"
+	line "unisce alla"
+	cont "squadra!"
 	done
 
 .caterpie_name
@@ -320,8 +327,8 @@ LaurelForestPokemonOnlyCaterpie:
 	step_end
 
 .mommy_you_found_me_text
-	ctxt "Mommy! You found"
-	line "me!"
+	ctxt "Mamma! Mi hai"
+	line "trovato!"
 	sdone
 
 LaurelForestPokemonOnly_ButterfreeTryGiveCuroShard:
@@ -339,22 +346,25 @@ LaurelForestPokemonOnly_ButterfreeTryGiveCuroShard:
 	closetextend
 
 .thanks_text
-	ctxt "Thank you for"
-	line "finding my baby!"
+	ctxt "Grazie per aver"
+	line "trovato il mio"
+	cont "piccolo!"
 
-	para "I was so worried."
+	para "Ero così in"
+	line "pensiero."
 
-	para "Here is a Curo"
-	line "Shard!"
+	para "Ecco una Scaglia"
+	line "Curo!"
 	done
 
 .no_room_text
-	ctxt "You have no room"
-	line "for this item."
+	ctxt "Non hai spazio"
+	line "per questo"
+	cont "strumento."
 
-	para "Come to me later"
-	line "when you have"
-	cont "space."
+	para "Torna da me"
+	line "quando avrai"
+	cont "posto."
 	sdone
 
 LaurelForestPokemonOnlyRescuedCaterpie:
@@ -363,9 +373,9 @@ LaurelForestPokemonOnlyRescuedCaterpie:
 	jumptext .text
 
 .text
-	ctxt "I hope one day"
-	line "I can become as"
-	cont "strong as you."
+	ctxt "Spero un giorno"
+	line "di diventare"
+	cont "forte come te."
 	done
 
 LaurelForestPokemonOnlyRescuedMetapod:
@@ -374,14 +384,14 @@ LaurelForestPokemonOnlyRescuedMetapod:
 	jumptext .text
 
 .text
-	ctxt "I feel this hard"
-	line "shell suits me"
-	cont "better anyway!"
+	ctxt "Questo guscio"
+	line "duro mi dona,"
+	cont "tutto sommato!"
 
-	para "That was one great"
-	line "adventure, and"
-	para "it sure made me"
-	line "stronger!"
+	para "Che grande"
+	line "avventura: mi ha"
+	para "reso davvero più"
+	line "forte!"
 	done
 
 LaurelForestPokemonOnlyRescuedButterfree:
@@ -390,17 +400,18 @@ LaurelForestPokemonOnlyRescuedButterfree:
 	jumptext .text
 
 .text
-	ctxt "Whee!"
+	ctxt "Wiii!"
 
-	para "I love these"
-	line "beautiful wings!"
+	para "Adoro queste ali"
+	line "bellissime!"
 
-	para "I can fly around"
-	line "just like mommy!"
+	para "Posso volare"
+	line "proprio come la"
+	cont "mamma!"
 	done
 
 LaurelForestPokemonOnly_Text_ButterfreeFoundCaterpie:
 	ctxt "Oh!"
 
-	para "It's my baby!"
+	para "Il mio piccolo!"
 	sdone

@@ -9,10 +9,10 @@ RijonHiddenBasementHiddenItem:
 	db MAX_REVIVE
 
 RijonHiddenBasementNPC:
-	ctxt "A bunch of Diglett"
-	line "popped out of the"
-	para "ground! That was"
-	line "shocking."
+	ctxt "Un mucchio di"
+	line "Diglett è sbucato"
+	para "dal terreno! Che"
+	line "spavento!"
 	done
 
 RijonHiddenBasement_MapEventHeader:

@@ -5,17 +5,18 @@ OxalisMart_MapScriptHeader:
 	db 0
 
 OxalisMartNPC1:
-	ctxt "Escape Ropes come"
-	line "in handy inside"
-	cont "caves!"
+	ctxt "Le Funi di Fuga"
+	line "sono utilissime"
+	cont "nelle grotte!"
 	done
 
 OxalisMartNPC2:
-	ctxt "Why do they sell"
-	line "brick pieces?"
+	ctxt "Perché vendono"
+	line "pezzi di mattone?"
 
-	para "I'd like a whole"
-	line "brick, not pieces."
+	para "Io vorrei un mat-"
+	line "tone intero, non"
+	cont "i pezzi."
 	done
 
 OxalisMart_MapEventHeader:

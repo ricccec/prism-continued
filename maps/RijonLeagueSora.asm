@@ -32,59 +32,55 @@ RijonLeagueSora_Sora:
 	step_end
 
 .before_battle_text
-	ctxt "How ya doin',"
-	line "Trainer?"
+	ctxt "Come va,"
+	line "Allenatore?"
 
-	para "Or should I say<...>"
-	line "CHALLENGER!"
+	para "O dovrei dire<...>"
+	line "SFIDANTE!"
 
-	para "There we go, that"
-	line "has a better sound"
-	cont "to it."
+	para "Ecco, suona già"
+	line "molto meglio."
 
-	para "I'm Sora, the"
-	line "flying #mon"
-	para "Trainer of the"
-	line "Rijon League!"
+	para "Sono Sora: alleno"
+	line "i #mon volanti"
+	para "per la Lega di"
+	line "Rijon!"
 
-	para "You've made it"
-	line "past the first"
-	para "gate, but it's only"
-	line "going to get more"
-	para "difficult from"
-	line "here on out,"
-	cont "buck-o!"
+	para "Hai superato il"
+	line "primo cancello,"
+	para "ma da qui in poi"
+	line "si fa sempre più"
+	cont "dura, chiaro?"
 
-	para "Try not to get"
-	line "blown away by my"
-	cont "sheer power!"
+	para "Cerca di non farti"
+	line "spazzare via dalla"
+	cont "mia potenza!"
 	sdone
 
 .battle_won_text
-	ctxt "I'm breathless!"
+	ctxt "Sono senza fiato!"
 	done
 
 .after_battle_text
-	ctxt "Seriously, not"
-	line "many Trainers can"
-	para "overpower me, but"
-	line "I'm glad, you got a"
-	cont "good vibe."
+	ctxt "Sul serio, pochi"
+	line "Allenatori sanno"
+	para "sopraffarmi, ma mi"
+	line "fa piacere: dai"
+	cont "buone vibrazioni."
 
-	para "If you've defeated"
-	line "me, then you and"
-	para "your #mon have"
-	line "the inner strength"
-	para "and power to"
-	line "overcome the"
-	para "challenges of the"
-	line "League."
+	para "Se mi hai battuto,"
+	line "tu e i tuoi"
+	para "#mon avete la"
+	line "forza interiore"
+	para "per superare le"
+	line "sfide della Lega."
 
-	para "Congratulations,"
-	line "challenger!"
+	para "Congratulazioni,"
+	line "sfidante!"
 
-	para "Move on to your"
-	line "next opponent."
+	para "Avanti, al"
+	line "prossimo"
+	cont "avversario."
 	sdone
 
 RijonLeagueSora_MapEventHeader:

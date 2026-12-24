@@ -9,7 +9,7 @@ Route53HiddenItem:
 	db GOLD_TOKEN
 
 Route53Sign:
-	ctxt "Gravel Canyon"
+	ctxt "Canyon Gravel"
 	next "<UP> Seashore City"
 	next "<DOWN> Gravel Town"
 	done
@@ -29,25 +29,24 @@ Route53ElixirGiveawayDude:
 	closetextend
 
 .before_giving_item_text
-	ctxt "Hi there!"
+	ctxt "Ciao!"
 
-	para "Gravel Town mart"
-	line "is giving out free"
-	cont "samples today!"
+	para "Oggi il Market di"
+	line "Gravel Town regala"
+	cont "campioni gratuiti!"
 
-	para "Don't hesitate to"
-	line "enjoy your gift!"
+	para "Non esitare a"
+	line "goderti il regalo!"
 	sdone
 
 .already_gave_item_text
-	ctxt "Sorry, no more"
-	line "free samples!"
+	ctxt "Spiacente, niente"
+	line "più campioni!"
 	done
 
 .no_room_for_item_text
-	ctxt "Actually, come"
-	line "back when you"
-	cont "have more room."
+	ctxt "Anzi, torna quando"
+	line "hai più spazio."
 	done
 
 Route53_MapEventHeader:

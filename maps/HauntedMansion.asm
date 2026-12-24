@@ -5,55 +5,59 @@ HauntedMansion_MapScriptHeader:
 	db 0
 
 HauntedMansionGranddaughter:
-	ctxt "My grandmother"
-	line "used to own this"
-	cont "very mansion."
+	ctxt "Questo maniero"
+	line "apparteneva a mia"
+	cont "nonna."
 
-	para "She always told"
-	line "me that the"
-	para "colors of the"
-	line "rainbow in order"
-	para "were Red, Grey,"
-	line "Blue, Yellow,"
-	cont "Brown and Teal."
+	para "Mi diceva sempre"
+	line "che i colori"
+	para "dell'arcobaleno"
+	line "in ordine sono"
+	para "rosso, grigio,"
+	line "blu, giallo,"
+	para "marrone e verde"
+	line "acqua."
 
-	para "I'm not sure why"
-	line "she always told"
-	cont "me that though<...>"
+	para "Però non so"
+	line "perché me lo"
+	cont "ripetesse<...>"
 	done
 
 HauntedMansionBlockingBasementGranny:
-	ctxt "You're not ready to"
-	line "come down here."
+	ctxt "Non puoi ancora"
+	line "scendere qui."
 
-	para "The #mon"
-	line "downstairs are too"
+	para "I #mon di"
+	line "sotto sono troppo"
 
-	para "strong for you"
-	line "right now."
+	para "forti per te, al"
+	line "momento."
 
-	para "Come back later."
+	para "Ripassa più"
+	line "avanti."
 	done
 
 HauntedMansion_Trainer_1:
 	trainer EVENT_HAUNTED_MANSION_TRAINER_1, MEDIUM, 2, .before_battle_text, .battle_won_text
 
-	ctxt "We're not leaving,"
-	line "even if the ghosts"
-	para "continue pranking"
-	line "us every day."
+	ctxt "Non ce ne andremo,"
+	line "anche se i"
+	para "fantasmi ci fanno"
+	line "scherzi ogni"
+	cont "giorno."
 	done
 
 .before_battle_text
-	ctxt "Just how did you"
-	line "figure out how to"
-	cont "get the spare key?"
+	ctxt "Ma come hai fatto"
+	line "a trovare la"
+	para "chiave di"
+	line "riserva?"
 	done
 
 .battle_won_text
-	ctxt "Oh, my blabber"
-	line "mouth of a"
-	cont "granddaughter<...>"
+	ctxt "Oh, quella"
+	line "chiacchierona di"
+	cont "mia nipote<...>"
 	done
 
 HauntedMansion_Trainer_2:
@@ -66,21 +70,23 @@ HauntedMansion_Trainer_2:
 HauntedMansion_Trainer_3:
 	trainer EVENT_HAUNTED_MANSION_TRAINER_3, SAGE, 3, .before_battle_text, .battle_won_text
 
-	ctxt "The ghosts that"
-	line "dwell here are"
-	para "annoying, yet they"
-	line "are all harmless."
+	ctxt "I fantasmi che"
+	line "abitano qui sono"
+	para "fastidiosi, ma"
+	line "tutti innocui."
 	done
 
 .before_battle_text
-	ctxt "The ghosts are"
-	line "reclaiming their"
-	cont "rightful land<...>"
+	ctxt "I fantasmi si"
+	line "riprendono la"
+	para "terra che spetta"
+	line "loro<...>"
 	done
 
 .battle_won_text
-	ctxt "These ghosts sure"
-	line "cannot fight!"
+	ctxt "Questi fantasmi"
+	line "non sanno proprio"
+	cont "lottare!"
 	done
 
 HauntedMansionChestKey1:
@@ -102,13 +108,13 @@ HauntedMansionChestKey2:
 	endtext
 
 .opened_text
-	ctxt "<PLAYER> opened"
-	line "the chest<...>"
+	ctxt "<PLAYER> apre il"
+	line "baule<...>"
 	sdone
 
 .empty_text
-	ctxt "The chest is"
-	line "empty!"
+	ctxt "Il baule è"
+	line "vuoto!"
 	done
 
 HauntedMansionGengar:
@@ -121,14 +127,15 @@ HauntedMansionGengar:
 	end
 
 .text
-	ctxt "Hehehe, the dreams"
-	line "come to me now!"
+	ctxt "Ihihih, i sogni"
+	line "ora vengono da"
+	cont "me!"
 
-	para "I was starving!"
+	para "Morivo di fame!"
 
-	para "Ready for bedtime?"
+	para "Si va a nanna?"
 
-	para "Hehehe!"
+	para "Ihihih!"
 	sdone
 
 HauntedMansionMansionDoor:
@@ -144,13 +151,13 @@ HauntedMansionMansionDoor:
 	closetextend
 
 .locked_text
-	ctxt "The door is"
-	line "locked."
+	ctxt "La porta è"
+	line "chiusa a chiave."
 	done
 
 .opened_text
-	ctxt "<PLAYER> opened"
-	line "the door with the"
+	ctxt "<PLAYER> apre la"
+	line "porta con la"
 	cont "Mansion Key."
 	sdone
 
@@ -170,15 +177,14 @@ HauntedMansionBedroomDoor:
 	closetextend
 
 .locked_text
-	ctxt "This door is"
-	line "locked by two"
-	cont "locks."
+	ctxt "Questa porta ha"
+	line "due serrature."
 	done
 
 .opened_text
-	ctxt "<PLAYER> unlocked"
-	line "the door with the"
-	cont "pair of keys."
+	ctxt "<PLAYER> apre la"
+	line "porta con le due"
+	cont "chiavi."
 	sdone
 
 HauntedMansion_MapEventHeader:: db 0, 0

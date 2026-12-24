@@ -15,59 +15,59 @@ LaurelCity_GoldToken:
 	db GOLD_TOKEN
 
 LaurelCityMagikarpCavernsSign:
-	ctxt "Magikarp"
-	next "Caverns"
+	ctxt "Caverne"
+	next "Magikarp"
 	done
 
 LaurelCityLabSign:
-	ctxt "We are"
-	next "scientists!"
+	ctxt "Siamo"
+	next "scienziati!"
 	done
 
 LaurelCityNameRaterSign:
-	ctxt "Name Rater's"
-	next "home"
+	ctxt "Casa dell'esperto"
+	next "di nomi"
 	done
 
 LaurelCityCitySign:
-	ctxt "The city of"
-	next "royalty"
+	ctxt "La città"
+	next "della regalità"
 	done
 
 LaurelCityNPC1:
-	ctxt "There's a lab"
-	line "nearby that can"
-	cont "revive fossils."
+	ctxt "Qui vicino c'è un"
+	line "laboratorio che"
+	cont "rianima i fossili."
 	done
 
 LaurelCityNPC2:
-	ctxt "Brooklyn, the"
-	line "local Gym Leader,"
-	cont "is too entitled."
+	ctxt "Brooklyn, la"
+	line "Capopalestra, è"
+	cont "troppo viziata."
 
-	para "I fear for this"
-	line "generation<...>"
+	para "Temo per questa"
+	line "generazione<...>"
 	done
 
 LaurelCityNPC3:
-	ctxt "A new shop opened"
-	line "here recently."
+	ctxt "Da poco ha aperto"
+	line "un nuovo negozio."
 	done
 
 LaurelCityNPC4:
-	ctxt "It's so silly!"
+	ctxt "Che assurdità!"
 
-	para "The Gym Leader"
-	line "thinks she's some"
-	cont "sort of queen<...>"
+	para "La Capopalestra"
+	line "si crede una"
+	cont "specie di regina<...>"
 
-	para "I can't stand it!"
+	para "Non la sopporto!"
 	done
 
 LaurelCityMagikarpCavernsGuard:
-	ctxt "The city's badge is"
-	line "needed to enter"
-	cont "this cave."
+	ctxt "Serve la Medaglia"
+	line "della città per"
+	cont "entrare qui."
 	done
 
 LaurelCityTotodileRunsFromGym:
@@ -105,36 +105,37 @@ LaurelCityTotodileRunsFromGym:
 	step_end
 
 .totodile_whines_text
-	ctxt "-whines-"
+	ctxt "-piagnucola-"
 	sdone
 
 .totodile_joins_party_text
-	ctxt "Totodile has"
-	line "decided to join"
-	cont "your party!"
+	ctxt "Totodile ha"
+	line "deciso di unirsi"
+	cont "alla tua squadra!"
 	done
 
 LaurelCityMagnetTrainPoster:
-	ctxt "It's an old,"
-	line "peeling poster."
+	ctxt "È un vecchio"
+	line "poster scrostato."
 
 	para "<...>"
 
-	para "Naljo opens to the"
-	line "world at last!"
+	para "Naljo si apre"
+	line "finalmente al"
+	cont "mondo!"
 
-	para "Discover the new"
-	line "Magnet Train!"
+	para "Scopri il nuovo"
+	line "Magnetotreno!"
 
-	para "Travel to other"
-	line "regions in a"
-	cont "flash!"
+	para "Viaggia in altre"
+	line "regioni in un"
+	cont "lampo!"
 
-	para "Opening soon in"
-	line "Torenia City."
+	para "Prossima apertura"
+	line "a Torenia City."
 
-	para "Naljo's new"
-	line "gateway!"
+	para "La nuova porta"
+	line "di Naljo!"
 	done
 
 LaurelCity_MapEventHeader:: db 0, 0

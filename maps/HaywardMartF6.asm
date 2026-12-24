@@ -28,9 +28,9 @@ HaywardMartVendingMachine:
 .MenuData2
 	db %10000000 ; flags
 	db 3
-	db "Fresh Water@"
-	db "Soda Pop@"
-	db "Lemonade@"
+	db "Acqua Fresca@"
+	db "Gassosa@"
+	db "Limonata@"
 
 .fresh_water
 	checkmoney 0, 200
@@ -91,25 +91,26 @@ HaywardMartVendingMachine:
 	jump .loop
 
 .vending_machine_text
-	ctxt "A vending machine!"
-	line "Here's the menu."
+	ctxt "Un distributore!"
+	line "Ecco il menù."
 	done
 
 .no_money_text
-	ctxt "Oops, not enough"
-	line "money<...>"
+	ctxt "Ops, soldi non"
+	line "sufficienti<...>"
 	sdone
 
 .no_room_text
-	ctxt "There's no more"
-	line "room for stuff<...>"
+	ctxt "Non c'è più"
+	line "spazio per la"
+	cont "roba<...>"
 	sdone
 
 .got_item_text
 	ctxt "Clang!"
 
-	para "<STRBF1>"
-	line "popped out."
+	para "È uscito:"
+	line "<STRBF1>."
 	done
 
 HaywardMartF6OrbGirl:
@@ -181,117 +182,117 @@ HaywardMartF6OrbGirl:
 	jumptext .dont_have_eggs_text
 
 .introduction_text
-	ctxt "Oh, hello."
+	ctxt "Oh, ciao."
 
-	para "I'm looking for"
-	line "some special eggs."
+	para "Cerco delle uova"
+	line "speciali."
 
-	para "Not #mon eggs,"
-	line "but secret eggs."
+	para "Non uova di"
+	line "#mon, ma uova"
+	cont "segrete."
 
-	para "They're difficult"
-	line "to find."
+	para "Sono difficili da"
+	line "trovare."
 
-	para "If you find one"
-	line "that I want, I'll"
-	para "give you a shiny"
-	line "orb I received"
-	para "five years ago"
-	line "from some Trainer."
+	para "Se ne trovi una"
+	line "che mi serve, ti"
+	para "darò una sfera"
+	line "lucente avuta"
+	para "cinque anni fa da"
+	line "un Allenatore."
 
-	para "The Trainer later"
-	line "became the Rijon"
-	cont "Champion<...>"
+	para "Quell'Allenatore"
+	line "poi diventò il"
+	para "Campione di"
+	line "Rijon<...>"
 
-	para "<...>but he vanished"
-	line "a year later."
+	para "<...>ma sparì un"
+	line "anno dopo."
 	sdone
 
 .have_ruby_egg_text
-	ctxt "You have a"
-	line "luxurious Ruby"
-	cont "Egg!"
+	ctxt "Hai un lussuoso"
+	line "Uovo Rubino!"
 
-	para "I'll trade you it"
-	line "for my Red Orb!"
+	para "Te lo scambio con"
+	line "la mia Sfera"
+	cont "Rossa!"
 
-	para "Will you trade?"
+	para "Scambiamo?"
 	done
 
 .have_sapphire_egg_text
-	ctxt "You have a"
-	line "beautiful"
-	cont "Sapphire Egg!"
+	ctxt "Hai uno splendido"
+	line "Uovo Zaffiro!"
 
-	para "I'll trade you it"
-	line "for my Blue Orb!"
+	para "Te lo scambio con"
+	line "la mia Sfera Blu!"
 
-	para "Want to trade?"
+	para "Scambiamo?"
 	done
 
 .have_emerald_egg_text
-	ctxt "You have a shiny"
-	line "Emerald Egg!"
+	ctxt "Hai un brillante"
+	line "UovoSmeraldo!"
 
-	para "I'll trade you it"
-	line "for my Green"
-	cont "Orb!"
+	para "Te lo scambio con"
+	line "la mia Sfera"
+	cont "Verde!"
 
-	para "Want to trade?"
+	para "Scambiamo?"
 	done
 
 .receive_red_orb_text
-	ctxt "Great, here's"
-	line "your Red Orb!"
+	ctxt "Bene, ecco la tua"
+	line "Sfera Rossa!"
 	sdone
 
 .receive_blue_orb_text
-	ctxt "Wonderful, here's"
-	line "your Blue Orb!"
+	ctxt "Magnifico, ecco"
+	line "la tua Sfera Blu!"
 	sdone
 
 .receive_green_orb_text
-	ctxt "Nice, here's your"
-	line "Green Orb!"
+	ctxt "Ecco la tua Sfera"
+	line "Verde!"
 	sdone
 
 .refused_to_give_egg_text
-	ctxt "Come on, that egg"
-	line "isn't any use to"
-	cont "you!"
+	ctxt "Dai, quell'uovo"
+	line "non ti serve a"
+	cont "niente!"
 	sdone
 
 .dont_have_eggs_text
-	ctxt "You don't have"
-	line "any eggs that I"
-	cont "want."
+	ctxt "Non hai uova che"
+	line "mi interessano."
 
-	para "Come back when you"
-	line "do."
+	para "Torna quando ne"
+	line "avrai."
 	done
 
 .come_back_text
-	ctxt "Come back when"
-	line "you have more"
-	cont "special eggs."
+	ctxt "Torna quando"
+	line "avrai altre uova"
+	cont "speciali."
 	done
 
 .already_gave_all_eggs_text
-	ctxt "What? I'm all out"
-	line "of orbs."
+	ctxt "Come? Ho finito"
+	line "le sfere."
 
-	para "I already have all"
-	line "the eggs that I"
-	cont "want."
+	para "Ho già tutte le"
+	line "uova che"
+	cont "desideravo."
 	done
 
 HaywardMartF6NPC:
-	ctxt "That girl there"
-	line "is trying to get"
-	cont "rid of her orbs."
+	ctxt "Quella ragazza"
+	line "vuole liberarsi"
+	cont "delle sue sfere."
 
-	para "If I were her, I'd"
-	line "hold onto them."
+	para "Al posto suo me"
+	line "le terrei strette."
 	done
 
 HaywardMartF6_MapEventHeader:: db 0, 0

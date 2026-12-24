@@ -7,42 +7,41 @@ OxalisGym_MapScriptHeader:
 OxalisGym_Trainer_1:
 	trainer EVENT_OXALIS_GYM_TRAINER_1, COOLTRAINERM, 1, .before_battle_text, .battle_won_text
 
-	ctxt "My shame can only"
-	line "be rinsed with a"
-	cont "proper lava bath."
+	ctxt "Solo un bel bagno"
+	line "di lava laverà la"
+	cont "mia vergogna."
 	done
 
 .before_battle_text
-	ctxt "<...>a kid?"
+	ctxt "<...>una recluta?"
 
-	para "Is this a joke?"
+	para "È uno scherzo?"
 
-	para "Well, this should"
-	line "be a blast<...>"
+	para "Beh, sarà uno"
+	line "spasso<...>"
 
-	para "For me!"
+	para "Per me!"
 	done
 
 .battle_won_text
-	ctxt "Preposterous!"
+	ctxt "Assurdo!"
 	done
 
 OxalisGym_Trainer_2:
 	trainer EVENT_OXALIS_GYM_TRAINER_2, DELINQUENTM, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Seems you can"
-	line "handle the heat."
+	ctxt "Pare che il caldo"
+	line "non ti spaventi."
 
-	para "But<...> can you"
-	line "handle Josiah?"
+	para "Ma<...> saprai"
+	line "reggere Josiah?"
 	done
 
 .before_battle_text
-	ctxt "What's the matter?"
+	ctxt "Che c'è?"
 
-	para "Can't handle being"
-	line "around steaming"
-	para "lava at @"
+	para "Non sopporti la"
+	line "lava fumante a @"
 	start_asm
 	ld a, [wOptions2]
 	and 1 << 2
@@ -52,11 +51,11 @@ OxalisGym_Trainer_2:
 	ret
 .metric_text
 	ctxt "700"
-	line "degrees C?"
+	line "gradi C?"
 	done
 .imperial_text
 	ctxt "1,300"
-	line "degrees F?"
+	line "gradi F?"
 	done
 
 .battle_won_text
@@ -70,43 +69,46 @@ OxalisGymGuide:
 	jumptextfaceplayer .before_badge_text
 
 .before_badge_text
-	ctxt "Hello there!"
-	line "I've been waiting"
-	cont "for your arrival."
+	ctxt "Salve! Stavo"
+	line "aspettando il tuo"
+	cont "arrivo."
 
-	para "Prof. Ilk has"
-	line "asked of me to"
-	cont "assist you."
+	para "Il Prof. Ilk mi"
+	line "ha chiesto di"
+	cont "assisterti."
 
-	para "I'll give you all"
-	line "the inside info"
-	cont "you need!"
+	para "Ti darò tutte le"
+	line "dritte che ti"
+	cont "servono!"
 
-	para "Alright, Josiah"
-	line "has fire #mon,"
-	para "but you can tell"
-	line "by the scenery,"
-	cont "right? Blazing!"
+	para "Dunque, Josiah ha"
+	line "#mon di Fuoco,"
+	para "ma si capisce dal"
+	line "paesaggio, no?"
+	cont "Rovente!"
 
-	para "Water would be a"
-	line "good choice of"
-	cont "#mon to use."
+	para "I #mon d'Acqua"
+	line "sono una buona"
+	cont "scelta."
 
-	para "Rock is another"
-	line "excellent choice!"
+	para "Anche Roccia è"
+	line "una scelta"
+	cont "eccellente!"
 
-	para "If you're getting"
-	line "burned too often,"
-	para "try buying a Burn"
-	line "Heal at the Mart."
+	para "Se ti scotti"
+	line "troppo spesso,"
+	para "compra un Anti-"
+	line "scottat. al"
+	cont "Market."
 	done
 
 .after_badge_text
-	ctxt "Good job!"
+	ctxt "Ottimo lavoro!"
 
-	para "You couldn't have"
-	line "done it without my"
-	cont "advice, though!"
+	para "Ma senza i miei"
+	line "consigli non ce"
+	para "l'avresti mai"
+	line "fatta!"
 	done
 
 OxalisGymLeader:
@@ -130,72 +132,74 @@ OxalisGymLeader:
 	jumptext .after_giving_TM_text
 
 .before_battle_text
-	ctxt "Sup."
+	ctxt "Bella."
 
-	para "It's Josiah."
+	para "Sono Josiah."
 
-	para "Yo dawg, I'm not"
-	line "going to make it"
-	cont "easy for you."
+	para "Yo, non ti"
+	line "renderò la vita"
+	cont "facile."
 
-	para "Let's make this"
-	line "battle erupt!"
+	para "Facciamo eruttare"
+	line "questa lotta!"
 	sdone
 
 .battle_won_text
 	ctxt "<...>Whoa!"
 
-	para "You are the bomb!"
+	para "Sei una bomba!"
 
-	para "You have earned my"
-	line "badge."
+	para "La mia Medaglia"
+	line "è tua: meritata."
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> received"
-	line "Pyre Badge!"
+	ctxt "<PLAYER> riceve"
+	line "la Pyre Badge!"
 	done
 
 .before_giving_TM_text
-	ctxt "Pyre Badge"
-	line "increases da"
-	cont "attack power."
+	ctxt "La Pyre Badge"
+	line "aumenta la"
+	cont "potenza d'attacco."
 
-	para "It also lets ya"
-	line "use Flash out of"
-	cont "battle!"
+	para "E ti fa usare"
+	line "Flash fuori dalla"
+	cont "lotta!"
 
-	para "Now that's thug!"
+	para "Mica male, eh!"
 
-	para "Also take this."
+	para "Prendi anche"
+	line "questo."
 	sdone
 
 .after_giving_TM_text
-	ctxt "Yo, so that's a TM,"
-	line "and it means"
-	para "somethin'<...> uhm,"
-	line "Technical Machine?"
-	cont "Yeh, that's it."
+	ctxt "Yo, quella è una"
+	line "MT, che vuol dire"
+	para "tipo<...> uhm,"
+	line "Macchina Tecnica?"
+	cont "Sì, ecco."
 
-	para "Yer #mon can"
-	line "learn moves from"
-	para "it, and it has"
-	line "unlimited uses!"
+	para "I tuoi #mon ci"
+	line "imparano mosse, e"
+	para "ha usi"
+	line "illimitati!"
 
-	para "This TM is for"
-	line "Will-O-Wisp."
+	para "Questa MT è"
+	line "Fuocofatuo."
 
-	para "It inflicts a burn"
-	line "on the foe!"
+	para "Scotta il"
+	line "nemico!"
 	done
 
 .already_battled_text
-	ctxt "So ya, the Rijon"
-	line "League requires"
-	cont "eight badges, so<...>"
+	ctxt "Quindi sì, la"
+	line "Lega di Rijon"
+	para "richiede otto"
+	line "Medaglie, perciò<...>"
 
-	para "Go for it, bro,"
-	line "get them all."
+	para "Vai, bro,"
+	line "prendile tutte."
 	done
 
 OxalisGym_MapEventHeader:: db 0, 0

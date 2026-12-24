@@ -5,9 +5,10 @@ Route57Gym_MapScriptHeader:
 	db 0
 
 Route57GymInsideSign:
-	ctxt "Equality River Gym"
+	ctxt "Palestra di"
+	line "Equality River"
 
-	para "Leader: Joe"
+	para "Capopalestra: Joe"
 	done
 
 Route57GymLeader:
@@ -34,56 +35,58 @@ Route57GymLeader:
 	jumptext .after_TM_text
 
 .before_battle_text
-	ctxt "Hello there, my"
-	line "name is Joe, the"
-	para "Normal Gym leader"
-	line "of Rijon!"
+	ctxt "Salve, mi chiamo"
+	line "Joe, Capopalestra"
+	para "di tipo Normale"
+	line "di Rijon!"
 
-	para "I am so normal,"
-	line "that all of the"
-	para "abnormal people"
-	line "left my Gym."
+	para "Sono così normale"
+	line "che tutte le"
+	para "persone anormali"
+	line "hanno lasciato la"
+	cont "mia Palestra."
 
-	para "This place is now"
-	line "all mine and very"
-	cont "normal."
+	para "Ora è tutta mia e"
+	line "molto normale."
 
-	para "Well, are you"
-	line "ready for a Normal"
-	cont "Battle?"
+	para "Allora, tutto"
+	line "pronto per una"
+	cont "Lotta Normale?"
 	sdone
 
 .battle_won_text
-	ctxt "This is abnormal!"
+	ctxt "Non è normale!"
 
-	para "You are killing my"
-	line "normal vibes!"
+	para "Stai uccidendo le"
+	line "mie vibrazioni"
+	cont "normali!"
 
-	para "Please, take this"
-	line "badge and leave!"
+	para "Prendi questa"
+	line "Medaglia e"
+	cont "vattene!"
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "White Badge."
+	ctxt "<PLAYER> riceve"
+	line "la White Badge."
 	done
 
 .after_badge_text
-	ctxt "Take some of the"
-	line "normal home with"
-	cont "you!"
+	ctxt "Portati a casa un"
+	line "po' di normalità!"
 	sdone
 
 .after_TM_text
-	ctxt "TM15 is Hyper"
-	line "Beam!"
+	ctxt "La MT15 è Iper"
+	line "Raggio!"
 
-	para "A strong, but"
-	line "normal attack!"
+	para "Un attacco forte,"
+	line "ma normale!"
 	done
 
 .already_defeated_text
-	ctxt "I'm being normal!"
+	ctxt "Sto facendo il"
+	line "normale!"
 	done
 
 Route57Gym_MapEventHeader:

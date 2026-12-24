@@ -5,35 +5,37 @@ HeathGymUnderground_MapScriptHeader:
 	db 0
 
 HeathGymUndergroundInstructionsGuy:
-	ctxt "Hah!"
+	ctxt "Ah!"
 
-	para "Lava may seem"
-	line "useless to some,"
-	para "but to me, it's a"
-	line "big money maker!"
+	para "La lava sembrerà"
+	line "inutile a molti,"
+	para "ma per me è una"
+	line "miniera di soldi!"
 
-	para "Interact with the"
-	line "lava to smelt"
-	para "whatever ore you"
-	line "may have mined."
+	para "Usa la lava per"
+	line "fondere i"
+	para "Minerali che hai"
+	line "scavato."
 
-	para "Or turn your coal"
-	line "into ash."
+	para "O per ridurre il"
+	line "Carbone in"
+	cont "cenere."
 
-	para "Just make sure you"
-	line "have your Soot"
-	para "Sack before you"
-	line "put your coal in"
-	cont "there!"
+	para "Ma assicurati di"
+	line "avere la Sacca"
+	para "Cenere prima di"
+	line "metterci il"
+	cont "Carbone!"
 
-	para "Oh, and you'll need"
-	line "an Ore Case to"
-	para "store your smelted"
-	line "Ores."
+	para "Ah, e ti servirà"
+	line "un PortaMineral"
+	para "per conservare i"
+	line "Minerali fusi."
 
-	para "Talk to my dealer"
-	line "over there to"
-	cont "receive one."
+	para "Parla col mio"
+	line "venditore laggiù"
+	para "per riceverne"
+	line "uno."
 	done
 
 HeathGymUndergroundOreBuyer:
@@ -74,60 +76,59 @@ HeathGymUndergroundOreBuyer:
 	jp ByteFill
 
 .introduction_text
-	ctxt "Hehehe<...>"
+	ctxt "Ehehe<...>"
 
-	para "You can sell your"
-	line "ores to me for"
-	cont "big money."
+	para "Puoi vendermi i"
+	line "tuoi Minerali per"
+	cont "un bel gruzzolo."
 
-	para "Take this Ore Case"
-	line "so you have a"
-	para "place to store all"
-	line "of the ores you"
-	cont "smelt."
+	para "Prendi questo"
+	line "PortaMineral: ci"
+	para "conserverai i"
+	line "Minerali che"
+	cont "fondi."
 	prompt
 
 .want_to_sell_ores_text
-	ctxt "Ah, you wish to"
-	line "sell me some ores?"
+	ctxt "Ah, vuoi vendermi"
+	line "dei Minerali?"
 
 	para "Hmm<...>"
 
-	para "All your ores sum"
-	line "up to a total of"
+	para "I tuoi Minerali"
+	line "valgono in tutto"
 	cont "¥@"
 	deciram wTotalOrePrices, 3, 7
 	ctxt "."
 
-	para "Will you sell"
-	line "these ores to me?"
+	para "Me li vendi?"
 	done
 
 .sold_ores_text
-	ctxt "Very well. In"
-	line "exchange for your"
-	para "ores, here are"
-	line "your ¥@"
+	ctxt "Molto bene. In"
+	line "cambio dei tuoi"
+	para "Minerali, ecco i"
+	line "tuoi ¥@"
 	deciram wTotalOrePrices, 3, 7
 	text "."
 	done
 
 .refused_text
-	ctxt "Very well. Please"
-	line "come again when"
-	para "you feel the need"
-	line "to sell some ores."
+	ctxt "Molto bene. Torna"
+	line "pure quando vuoi"
+	para "vendere qualche"
+	line "Minerale."
 	done
 
 .no_ores_text
-	ctxt "What? You don't"
-	line "have any ores in"
-	cont "your Ore Case."
+	ctxt "Come? Non hai"
+	line "Minerali nel"
+	cont "PortaMineral."
 
-	para "Smelt some ores"
-	line "first, then talk"
-	para "to me to sell"
-	line "them."
+	para "Prima fondi"
+	line "qualche Minerale,"
+	para "poi torna da me"
+	line "per venderli."
 	done
 
 HeathGymUnderground_MapEventHeader:: db 0, 0

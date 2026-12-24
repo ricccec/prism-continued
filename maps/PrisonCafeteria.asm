@@ -9,48 +9,48 @@ PrisonCafeteriaHiddenItem:
 	db CAGE_KEY
 
 PrisonCafeteriaNPC1:
-	ctxt "I prepare the food"
-	line "in the Cafeteria."
+	ctxt "Preparo da mangia-"
+	line "re per la mensa."
 
-	para "I wouldn't eat this"
-	line "slop myself, haha."
+	para "Io questa sbobba"
+	line "non la mangerei!"
 	done
 
 PrisonCafeteriaNPC2:
-	ctxt "-coughs-"
+	ctxt "-coff-"
 
-	para "The food got stuck"
-	line "in my throat again"
-	cont "due to my cold."
+	para "Il cibo mi è anda-"
+	line "to di traverso, è"
+	cont "il raffreddore."
 
-	para "I've heard rumors"
-	line "of something warm"
-	para "and fluffy being"
-	line "hidden somewhere"
-	cont "in the prison."
+	para "Dicono che da"
+	line "qualche parte in"
+	para "prigione sia na-"
+	line "scosto qualcosa di"
+	cont "caldo e soffice."
 
-	para "Maybe it would"
-	line "keep me warm."
+	para "Magari mi"
+	line "terrebbe caldo."
 	done
 
 PrisonCafeteriaNPC3:
-	ctxt "It's tough to stay"
-	line "healthy with the"
-	cont "slop they give us."
+	ctxt "Dura restare sani"
+	line "con la sbobba che"
+	cont "ci danno."
 
-	para "It's very greasy,"
-	line "and often gives me"
-	cont "heartburn."
+	para "È unta e spesso mi"
+	line "fa venire il bru-"
+	cont "ciore di stomaco."
 	done
 
 PrisonCafeteriaNPC4:
-	ctxt "Munch<...>"
+	ctxt "Gnam<...>"
 
-	para "I'm surprised the"
-	line "food is so good."
+	para "Che sorpresa, il"
+	line "cibo è buonissimo."
 
-	para "After all, we're"
-	line "mere inmates!"
+	para "Eppure siamo solo"
+	line "detenuti!"
 	done
 
 PrisonCafeteria_MapEventHeader:: db 0, 0

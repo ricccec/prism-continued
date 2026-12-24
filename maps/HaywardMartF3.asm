@@ -5,30 +5,31 @@ HaywardMartF3_MapScriptHeader:
 	db 0
 
 HaywardMartF3NPC1:
-	ctxt "This floor used"
-	line "to sell video"
-	cont "games."
+	ctxt "Una volta a"
+	line "questo piano"
+	para "vendevano i"
+	line "videogiochi."
 	done
 
 HaywardMartF3NPC2:
-	text "MUST"
+	text "DEVO"
 
-	para "PLAY"
+	para "GIOCARE"
 
-	para "VIDEO"
+	para "AI"
 
-	para "GAMES!"
+	para "VIDEOGIOCHI!"
 	done
 
 HaywardMartF3NPC3:
-	ctxt "Go away, I almost"
-	line "have that high"
-	cont "score!"
+	ctxt "Vattene, sto per"
+	line "battere il"
+	cont "record!"
 	done
 
 HaywardMartF3NPC4:
-	ctxt "Where did the"
-	line "video games go?"
+	ctxt "Dove sono finiti"
+	line "i videogiochi?"
 	done
 
 HaywardMartF3_MapEventHeader:: db 0, 0

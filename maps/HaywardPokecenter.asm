@@ -5,22 +5,24 @@ HaywardPokecenter_MapScriptHeader:
 	db 0
 
 HaywardPokecenterNPC1:
-	ctxt "Hayward is right"
-	line "on the Rijon fault"
-	cont "line."
+	ctxt "Hayward è proprio"
+	line "sulla faglia di"
+	cont "Rijon."
 
-	para "We can only hope"
-	line "that the next big"
-	para "one doesn't destroy"
-	line "the earthquake"
-	cont "lab."
+	para "Speriamo che la"
+	line "prossima grande"
+	para "scossa non"
+	line "distrugga il"
+	cont "laboratorio"
+	cont "sismico."
 	done
 
 HaywardPokecenterNPC2:
-	ctxt "Route 51 goes all"
-	line "the way to Old"
-	para "Route 47, which is"
-	line "in Johto."
+	ctxt "Il Percorso 51"
+	line "arriva fino"
+	para "all'Ex Percorso"
+	line "47, che è in"
+	cont "Johto."
 	done
 
 HaywardPokecenter_MapEventHeader:: db 0, 0

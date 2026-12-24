@@ -5,15 +5,15 @@ PowerPlant1F_MapScriptHeader:
 	db 0
 
 PowerPlant1FNPC1:
-	ctxt "There's an ice Gym"
-	line "that uses way too"
-	para "many air"
-	line "conditioners."
+	ctxt "C'è una Palestra"
+	line "di tipo Ghiaccio"
+	para "che usa troppi"
+	line "condizionatori."
 
-	para "That's one of the"
-	line "reasons why this"
-	para "place is being"
-	line "maintained again."
+	para "È uno dei motivi"
+	line "per cui questo"
+	para "posto è di nuovo"
+	line "in funzione."
 	done
 
 PowerPlant1F_MapEventHeader:

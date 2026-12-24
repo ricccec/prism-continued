@@ -81,68 +81,71 @@ EggAppraiserScript:
 	end
 
 .introduction_text
-	ctxt "Welcome, welcome!"
+	ctxt "Benvenuti,"
+	line "benvenuti!"
 
-	para "I am the Egg"
-	line "Appraiser!"
+	para "Sono il"
+	line "Valutatore di"
+	cont "Uova!"
 
-	para "Certain special"
-	line "eggs are actually"
-	cont "#mon."
+	para "Certe uova"
+	line "speciali sono in"
+	para "realtà dei"
+	line "#mon."
 
-	para "Bring me an egg"
-	line "and I'll see if"
-	para "it's actually a"
-	line "rare #mon!"
+	para "Portami un uovo e"
+	line "vedrò se è un"
+	para "raro #mon!"
 	sdone
 
 .egg_text
-	ctxt "Incredible!"
+	ctxt "Incredibile!"
 
-	para "This <STRBF3> is"
-	line "actually a #mon"
-	cont "egg!"
+	para "Questo <STRBF3>"
+	line "è in realtà un"
+	cont "Uovo di #mon!"
 	sdone
 
 .got_egg_text
-	ctxt "<PLAYER> added"
-	line "the egg to the"
-	cont "party!"
+	ctxt "<PLAYER> ha messo"
+	line "l'Uovo in"
+	cont "squadra!"
 	done
 
 .invalid_egg_text
-	ctxt "This egg<...>"
+	ctxt "Quest'uovo<...>"
 
-	para "It's special all"
-	line "right."
+	para "Speciale lo è,"
+	line "per carità."
 
-	para "But it's not a"
-	line "#mon, sorry!"
+	para "Ma non è un"
+	line "#mon, scusa!"
 	done
 
 .come_back_text
-	ctxt "Come back if you"
-	line "find more special"
-	cont "eggs."
+	ctxt "Torna se trovi"
+	line "altre uova"
+	cont "speciali."
 	done
 
 .no_more_eggs_text
-	ctxt "I don't think you"
-	line "will be able to"
+	ctxt "Non credo che"
+	line "troverai altre"
 
-	para "find more special"
-	line "#mon eggs."
+	para "uova speciali di"
+	line "#mon."
 
-	para "How I could help!"
+	para "Vorrei poterti"
+	line "aiutare ancora!"
 	done
 
 .no_room_in_party_text
-	ctxt "You don't have any"
-	line "room for this."
+	ctxt "Non hai spazio"
+	line "per questo."
 
-	para "Please free some"
-	line "space in your"
-	cont "party."
+	para "Libera un posto"
+	line "nella tua"
+	cont "squadra."
 	done
 
 HaywardHouse_MapEventHeader:: db 0, 0

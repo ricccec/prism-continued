@@ -80,9 +80,11 @@ MtEmberGateway_PlayMusic:
 	step_end
 
 .rival_sees_player_text
-	ctxt "Well, well, well<...>"
+	ctxt "Bene, bene,"
+	line "bene<...>"
 
-	para "Look who's here!"
+	para "Guarda chi si"
+	line "vede!"
 	done
 
 ; ── BG events ──────────────────────────────────────────────────────────────

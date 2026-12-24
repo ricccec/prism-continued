@@ -104,7 +104,6 @@ ROMX $18
 
 ROMX $19
 	"Map Scripts 7"
-	"Pokemon Overworld Sprites small 1"
 
 ROMX $1A
 	"Map Scripts 8"
@@ -489,6 +488,7 @@ ROMX $73
 	"Tilesets 10"
 
 ROMX $74
+	"Pokemon Overworld Sprites small 1"
 	"DED small 7"
 	"Pic Pointers"
 	"Tilesets 11"

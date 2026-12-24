@@ -9,33 +9,34 @@ OxalisPokecenterNPC1:
 
 	para "<...>"
 
-	para "I'm beating my"
-	line "old high score!"
+	para "Sto battendo il"
+	line "mio record!"
 	done
 
 OxalisPokecenterNPC2:
-	ctxt "I'm from Sinnoh,"
-	line "and the #mon"
-	para "here are really"
-	line "different."
+	ctxt "Vengo da Sinnoh,"
+	line "e i #mon qui"
+	para "sono davvero"
+	line "diversi."
 
-	para "I see a few"
-	line "familiar faces,"
-	para "but the wild is"
-	line "mostly different."
+	para "Qualche faccia la"
+	line "conosco, ma in"
+	para "natura cambia"
+	line "quasi tutto."
 	done
 
 OxalisPokecenterNPC3:
-	ctxt "A Trainer laughed"
-	line "at my #mon<...>"
+	ctxt "Un Allenatore ha"
+	line "riso dei miei"
+	cont "#mon<...>"
 
-	para "But I think my"
-	line "Jigglypuff is"
-	cont "the cutest!"
+	para "Ma per me il mio"
+	line "Jigglypuff è il"
+	cont "più carino!"
 
-	para "Maybe it's because"
-	line "they don't live in"
-	cont "the wild in Rijon?"
+	para "Forse è perché a"
+	line "Rijon non vivono"
+	cont "allo stato brado?"
 	done
 
 OxalisPokecenter_MapEventHeader:

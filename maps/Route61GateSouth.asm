@@ -5,13 +5,13 @@ Route61GateSouth_MapScriptHeader:
 	db 0
 
 Route61GateSouthGuard:
-	ctxt "Wild #mon"
-	line "still roam the"
-	cont "Power Plant!"
+	ctxt "Nella Centrale"
+	line "girano ancora"
+	para "#mon"
+	line "selvatici!"
 
-	para "Convenient, am I"
-	line "right or am I"
-	cont "right?"
+	para "Comodo, ho ragione"
+	line "o ho ragione?"
 	done
 
 Route61GateSouth_MapEventHeader:: db 0, 0

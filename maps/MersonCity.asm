@@ -15,45 +15,46 @@ MersonCity_GoldToken:
 	db GOLD_TOKEN
 
 MersonCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Karpman"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	next "Karpman"
 	done
 
 MersonCityCitySign:
-	ctxt "The little rocky"
-	next "crevice"
+	ctxt "Il piccolo"
+	next "crepaccio roccioso"
 	done
 
 MersonCityNPC1:
-	ctxt "Karpman's been"
-	line "getting stronger"
-	cont "over the years."
+	ctxt "Karpman è sempre"
+	line "più forte, anno"
+	cont "dopo anno."
 	done
 
 MersonCityNPC2:
-	ctxt "I planted a tree"
-	line "in front of the"
-	cont "#mon Center."
+	ctxt "Ho piantato un"
+	line "albero davanti al"
+	cont "Centro #mon."
 
-	para "I'm sure nobody"
-	line "will mind."
+	para "Di certo nessuno"
+	line "si lamenterà."
 	done
 
 MersonCityNPC3:
-	ctxt "This town is known"
-	line "as the gateway to"
-	cont "South Rijon."
+	ctxt "Questa città è la"
+	line "porta verso Rijon"
+	cont "Sud."
 
-	para "Or at least it"
-	line "would be, if they"
-	para "opened the gate at"
-	line "the border<...>"
+	para "O almeno lo"
+	line "sarebbe, se al"
+	para "confine aprissero"
+	line "il varco<...>"
 
-	para "We've lost so much"
-	line "tourism."
+	para "Abbiamo perso"
+	line "tanto turismo."
 
-	para "They'd better open"
-	line "it soon<...>"
+	para "Che si sbrighino"
+	line "ad aprirlo<...>"
 	done
 
 MersonCity_MapEventHeader:: db 0, 0

@@ -5,17 +5,16 @@ GravelMart_MapScriptHeader:
 	db 0
 
 GravelMartNPC1:
-	ctxt "I'm worried about"
-	line "Prof. Tim."
+	ctxt "Sono in pensiero"
+	line "per il Prof. Tim."
 
-	para "He's never been"
-	line "gone for this"
-	cont "long before."
+	para "Non era mai stato"
+	line "via così a lungo."
 	done
 
 GravelMartNPC2:
-	ctxt "Elixirs are great,"
-	line "but expensive!"
+	ctxt "Gli Elisir sono"
+	line "ottimi, ma cari!"
 	done
 
 GravelMart_MapEventHeader:: db 0, 0

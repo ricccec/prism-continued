@@ -88,100 +88,103 @@ LaurelForestPokemonOnlyPikachu:
 	closetextend
 
 .thanks_for_the_adventure_text
-	ctxt "Thanks for the"
-	line "adventure!"
+	ctxt "Grazie per"
+	line "l'avventura!"
 
-	para "Those roots were"
-	line "very tasty too!"
+	para "E quelle radici"
+	line "erano squisite!"
 	done
 
 .heres_my_light_ball_text
-	ctxt "Oh, you want my"
-	line "Light Ball?"
+	ctxt "Oh, vuoi la mia"
+	line "Elettropalla?"
 
-	para "OK! Here you go!"
+	para "Ok! Eccola qui!"
 	prompt
 
 .what_are_you_doing_here_text
-	ctxt "<...>Uhm, what are you"
-	line "still doing here?"
+	ctxt "<...>Ehm, che ci fai"
+	line "ancora qui?"
 	done
 
 .heres_the_junk_you_wanted_text
-	ctxt "You really want"
-	line "that junk I found?"
+	ctxt "Vuoi davvero quel"
+	line "ciarpame che ho"
+	cont "trovato?"
 
-	para "Fine then, but"
-	line "only because I'm"
-	cont "being nice."
+	para "E va bene, ma"
+	line "solo perché sono"
+	cont "gentile."
 	prompt
 
 .full_for_now_text
-	ctxt "I'm full for now!"
+	ctxt "Per ora sono"
+	line "sazio!"
 	done
 
 .after_defeated_text
-	ctxt "Please, let me be."
+	ctxt "Ti prego,"
+	line "lasciami in pace."
 	done
 
 .asking_for_burnt_berries_text
-	ctxt "Oh, hello there!"
+	ctxt "Oh, ciao!"
 
 	para "Uh<...>"
 
-	para "It seems like I'm"
-	line "pretty hungry!"
+	para "Mi sa che ho una"
+	line "bella fame!"
 
-	para "Will you go and"
-	line "get me something"
-	cont "tasty to eat?"
+	para "Mi vai a prendere"
+	line "qualcosa di buono"
+	cont "da mangiare?"
 
-	para "Also, I only eat"
-	line "Burnt Berries."
+	para "Ah, mangio solo"
+	line "Baccarse."
 	done
 
 .cant_wait_to_eat_text
-	ctxt "Wonderful!"
+	ctxt "Magnifico!"
 
-	para "I can't wait to"
-	line "eat, eat, eat!"
+	para "Non vedo l'ora di"
+	line "mangiare, gnam!"
 	done
 
 .wanna_fight_text
-	ctxt "OK, that's it!"
+	ctxt "Ok, adesso basta!"
 
-	para "You wanna fight?"
+	para "Vuoi lottare?"
 
-	para "We'll fight!"
+	para "E lottiamo!"
 	sdone
 
 .defeated_text
-	ctxt "OK, OK, OK, sorry!"
+	ctxt "Ok, ok, ok, scusa!"
 
-	para "You don't have to"
-	line "get me anything<...>"
+	para "Non devi portarmi"
+	line "niente<...>"
 
-	para "For going easy on"
-	line "me, here's a Curo"
-	cont "Shard."
+	para "Non hai infierito:"
+	line "ecco una Scaglia"
+	cont "Curo."
 	done
 
 .must_deliver_two_burnt_berries_text
-	ctxt "YEAH!"
+	ctxt "EVVAI!"
 
-	para "If you don't want"
-	line "to get hurt, you"
-	para "better deliver two"
-	line "Burnt Berries<...>"
+	para "Se non vuoi"
+	line "farti male, vedi"
+	para "di portarmi due"
+	line "Baccarse<...>"
 
-	para "<...>or else!"
+	para "<...>o guai a te!"
 	done
 
 .cant_give_curo_shard_nice_text
-	ctxt "Hey, I can't give"
-	line "you the Curo Shard"
-	para "if your bag is"
-	line "full."
+	ctxt "Ehi, non posso"
+	line "darti la Scaglia"
+	para "Curo se hai la"
+	line "borsa piena."
 	sdone
 
 .pikachuAsksForAdventure
@@ -200,25 +203,25 @@ LaurelForestPokemonOnlyPikachu:
 	closetextend
 
 .adventure_request_text
-	ctxt "How would you"
-	line "like to go on"
-	cont "adventure with me?"
+	ctxt "Che ne dici di"
+	line "venire in"
+	cont "avventura con me?"
 	done
 
 .accepted_adventure_text
-	ctxt "Great!"
+	ctxt "Grande!"
 
-	para "Let's find some"
-	line "tasty Berries!"
+	para "Troviamo delle"
+	line "Bacche squisite!"
 
-	para "Pikachu joined"
-	line "the party!"
+	para "Pikachu si"
+	line "unisce alla"
+	cont "squadra!"
 	done
 
 .no_adventure_text
-	ctxt "Aww, I was really"
-	line "looking forward"
-	cont "to it!"
+	ctxt "Uffa, ci tenevo"
+	line "tanto!"
 	done
 
 .pikachu_name
@@ -243,27 +246,27 @@ LaurelForestPokemonOnlyPikachu:
 	closetextend
 
 .where_is_burnt_berry_text
-	ctxt "Where is the"
-	line "Burnt Berry?"
+	ctxt "Dov'è la"
+	line "Baccarsa?"
 
-	para "I can't see it."
+	para "Non la vedo."
 	done
 
 .delivered_burnt_berry_text
-	ctxt "Thank you for the"
-	line "Burnt Berry!"
+	ctxt "Grazie per la"
+	line "Baccarsa!"
 
-	para "As thanks, here's"
-	line "a Curo Shard."
+	para "In cambio, ecco"
+	line "una Scaglia Curo."
 	done
 
 .happy_pikachu_full_bag_text
-	ctxt "Oh, your bag is"
-	line "full."
+	ctxt "Oh, hai la borsa"
+	line "piena."
 
-	para "I'll be waiting"
-	line "here if you want"
-	cont "this Curo Shard."
+	para "Ti aspetto qui se"
+	line "vuoi questa"
+	cont "Scaglia Curo."
 	sdone
 
 .pikachuMadWantsBurntBerries
@@ -286,32 +289,32 @@ LaurelForestPokemonOnlyPikachu:
 	closetextend
 
 .delivered_two_burnt_berries_text
-	ctxt "Finally!"
+	ctxt "Finalmente!"
 
-	para "I'll let you go"
-	line "for now, and take"
-	para "this junk I found"
-	line "earlier."
+	para "Per stavolta ti"
+	line "lascio andare, e"
+	para "prenditi questo"
+	line "ciarpame che ho"
+	cont "trovato."
 	prompt
 
 .handed_over_text
-	ctxt "Pikachu willfully"
-	line "handed over the"
-	cont "Curo Shard!"
+	ctxt "Pikachu consegna"
+	line "spontaneamente la"
+	cont "Scaglia Curo!"
 	done
 
 .dont_come_back_without_burnt_berries_text
-	ctxt "Hey, don't come"
-	line "back without"
-	para "the two Burnt"
-	line "Berries!"
+	ctxt "Ehi, non tornare"
+	line "senza le due"
+	cont "Baccarse!"
 	done
 
 .angry_pikachu_cant_deliver_curo_shard_text
-	ctxt "Hey, I can't give"
-	line "this junk to you"
-	para "if your bag is"
-	line "full!"
+	ctxt "Ehi, non posso"
+	line "darti il ciarpame"
+	para "se hai la borsa"
+	line "piena!"
 	sdone
 
 .CheckIfMainMonIsInPikachuLine
@@ -334,18 +337,18 @@ LaurelForestPokemonOnlyPikachu:
 	end
 
 .another_pikachu_text
-	ctxt "Wow, another"
+	ctxt "Wow, un altro"
 	line "Pikachu!"
 	prompt
 
 .raichu_text
-	ctxt "Wow, a Raichu!"
-	line "That's so cool!"
+	ctxt "Wow, un Raichu!"
+	line "Fantastico!"
 	prompt
 
 .pichu_text
-	ctxt "Oh, how cute,"
-	line "a little Pichu!"
+	ctxt "Oh, che carino,"
+	line "un piccolo Pichu!"
 	prompt
 
 LaurelForestPokemonOnly_PikachuTryGiveLightBallToPlayer:
@@ -380,20 +383,20 @@ LaurelForestPokemonOnly_PikachuTryGiveLightBallToPlayer:
 	db $ff
 
 .already_holding_item_text
-	ctxt "Oh, you're holding"
-	line "another item."
+	ctxt "Oh, hai già un"
+	line "altro strumento."
 
-	para "I'll be waiting"
-	line "for when you'll"
-	para "be able to receive"
-	line "my Light Ball."
+	para "Ti aspetto qui"
+	line "per quando potrai"
+	para "ricevere la mia"
+	line "Elettropalla."
 	done
 
 .gave_light_ball_text
 	text_from_ram wPartyMonNicknames
 	ctxt ""
-	line "received a Light"
-	cont "Ball!"
+	line "riceve"
+	cont "un'Elettropalla!"
 	done
 
 LaurelForestPokemonOnlyFruitTree:
@@ -410,21 +413,21 @@ LaurelForestPokemonOnlyFruitTree:
 	closetextend
 
 .out_of_berries_text
-	ctxt "This tree won't"
-	line "grow any more"
-	cont "Berries<...>"
+	ctxt "Questo albero non"
+	line "darà più"
+	cont "Bacche<...>"
 	done
 
 .picked_berry_text
-	ctxt "This tree appears"
-	line "damaged<...>"
+	ctxt "L'albero sembra"
+	line "danneggiato<...>"
 
-	para "There's one Oran"
-	line "Berry left, might"
-	cont "as well pick it!"
+	para "È rimasta una"
+	line "Baccarancia,"
+	cont "coglila!"
 
-	para "You picked the"
-	line "Berry."
+	para "Hai colto la"
+	line "Bacca."
 	done
 
 .pikachuGnawsOnRoot
@@ -506,72 +509,74 @@ LaurelForestPokemonOnlyFruitTree:
 	step_end
 
 .good_fruit_tree_text
-	ctxt "This looks like a"
-	line "good fruit tree!"
+	ctxt "Questo sembra un"
+	line "buon albero da"
+	cont "frutto!"
 
-	para "I'll see how good"
-	line "the berry is."
+	para "Vediamo com'è la"
+	line "bacca."
 	sdone
 
 .look_at_root_text
-	ctxt "Actually, forget"
-	line "the berries, just"
-	para "take a look at"
-	line "that root!"
+	ctxt "Anzi, lascia"
+	line "stare le bacche:"
+	para "guarda che"
+	line "radice!"
 
-	para "Let me gnaw on it"
-	line "for a few seconds."
+	para "Fammela"
+	line "rosicchiare un"
+	cont "attimo."
 
-	para "<...>gnaw<...>"
+	para "<...>gnam<...>"
 
-	para "<...>gnaw<...>"
+	para "<...>gnam<...>"
 
-	para "<...>gnaw<...>"
+	para "<...>gnam<...>"
 	sdone
 
 .satisfied_from_root_text
-	ctxt "OK<...> I'm good."
+	ctxt "Ok<...> sono a posto."
 
-	para "Thanks for taking"
-	line "me here, I'm"
-	para "afraid to leave"
-	line "my beach alone."
+	para "Grazie di avermi"
+	line "portato qui: ho"
+	para "paura a lasciare"
+	line "la mia spiaggia"
+	cont "da sola."
 	prompt
 
 .heres_a_curo_shard_text
-	ctxt "Here's a Curo"
-	line "Shard."
+	ctxt "Ecco una Scaglia"
+	line "Curo."
 	sdone
 
 .something_extra_text
-	ctxt "Oh, as something"
-	line "extra, you can"
-	para "have my Light"
-	line "Ball!"
+	ctxt "Oh, come extra,"
+	line "prenditi la mia"
+	cont "Elettropalla!"
 	prompt
 
 .light_ball_substitute_reward_text
-	ctxt "Hmm, I'd give you"
-	line "a Curo Shard as"
-	para "thanks, but"
-	line "I already gave"
-	para "the only one I had"
-	line "to another"
-	cont "#mon."
+	ctxt "Mmm, ti darei una"
+	line "Scaglia Curo, ma"
+	para "l'unica che avevo"
+	line "l'ho già data a"
+	para "un altro"
+	line "#mon."
 
-	para "Oh, I know!"
+	para "Oh, ho trovato!"
 
-	para "You can have my"
-	line "Light Ball!"
+	para "Prenditi la mia"
+	line "Elettropalla!"
 	prompt
 
 .dont_worry_text
-	ctxt "Don't worry, I'll be"
-	line "fine without it."
+	ctxt "Non preoccuparti,"
+	line "starò bene anche"
+	cont "senza."
 
-	para "I rarely need to"
-	line "battle in this"
-	cont "forest anyway."
+	para "Tanto in questa"
+	line "foresta lotto di"
+	cont "rado."
 	prompt
 
 LaurelForestPokemonOnlyFlammableStump:
@@ -595,18 +600,18 @@ LaurelForestPokemonOnlyFlammableStump:
 	closetextend
 
 .start_a_fire_text
-	ctxt "Want to start a"
-	line "fire here?"
+	ctxt "Vuoi accendere un"
+	line "fuoco qui?"
 	sdone
 
 .fire_started_text
-	ctxt "You started a"
-	line "scorching fire!"
+	ctxt "Hai acceso un"
+	line "fuoco ardente!"
 	done
 
 .its_a_stump_text
-	ctxt "It's a highly"
-	line "flammable stump."
+	ctxt "È un ceppo molto"
+	line "infiammabile."
 	done
 
 LaurelForestPokemonOnlyFire:
@@ -626,16 +631,16 @@ LaurelForestPokemonOnlyFire:
 	closetextend
 
 .use_oran_berry_text
-	ctxt "Use Oran Berry"
-	line "here?"
+	ctxt "Usare qui la"
+	line "Baccarancia?"
 	done
 
 .you_dont_have_one_text
-	ctxt "You don't have an"
-	line "Oran Berry."
+	ctxt "Non hai una"
+	line "Baccarancia."
 	done
 
 .burnt_berry_text
-	ctxt "The Oran Berry was"
-	line "burnt!"
+	ctxt "La Baccarancia si"
+	line "è bruciata!"
 	prompt

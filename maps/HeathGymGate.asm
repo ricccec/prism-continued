@@ -5,24 +5,27 @@ HeathGymGate_MapScriptHeader:
 	db 0
 
 HeathGymGateNPC:
-	ctxt "Ages ago, this"
-	line "region was watched"
-	para "over by the so-"
-	line "called Guardians."
+	ctxt "Tempo fa questa"
+	line "regione era"
+	para "protetta dai"
+	line "cosiddetti"
+	cont "Guardiani."
 
-	para "Only descendants"
-	line "of The Messenger"
-	para "would be able to"
-	line "tame them."
+	para "Solo i"
+	line "discendenti del"
+	para "Messaggero"
+	line "potevano"
+	cont "domarli."
 
-	para "The only known"
-	line "descendant is a"
-	cont "strong Trainer."
+	para "L'unico"
+	line "discendente noto"
+	para "è un Allenatore"
+	line "molto forte."
 
-	para "He moved away a"
-	line "long time ago,"
-	para "along with his"
-	line "family."
+	para "Si è trasferito"
+	line "tanto tempo fa,"
+	para "insieme alla sua"
+	line "famiglia."
 	done
 
 HeathGymGate_MapEventHeader:: db 0, 0

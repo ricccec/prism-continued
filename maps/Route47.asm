@@ -14,40 +14,41 @@ Route47HiddenItem:
 	db GOLD_TOKEN
 
 Route47DirectionsSign:
-	ctxt "Cycling Peak"
-	next "<RIGHT><UP> Route 34"
-	next "<RIGHT><DOWN> Ilex Forest"
-	next "<DOWN>  Rijoh Bridge"
+	ctxt "Picco Ciclabile"
+	next "<RIGHT><UP> Percorso 34"
+	next "<RIGHT><DOWN> Bosco di Lecci"
+	next "<DOWN>  Ponte Rijoh"
 	done
 
 Route47_Trainer_1:
 	trainer EVENT_ROUTE_47_TRAINER_1, BIKER, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Don't push it."
+	ctxt "Non esagerare."
 	done
 
 .before_battle_text
-	ctxt "You cannot enter"
-	line "this gate."
+	ctxt "Non puoi passare"
+	line "da questa porta."
 	done
 
 .battle_won_text
-	ctxt "Well, now you can."
+	ctxt "Beh, ora puoi."
 	done
 
 Route47_Trainer_2:
 	trainer EVENT_ROUTE_47_TRAINER_2, BIKER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "Just gonna chill."
+	ctxt "Me ne sto qui in"
+	line "relax."
 	done
 
 .before_battle_text
-	ctxt "I'm about to"
-	line "coast down."
+	ctxt "Sto per lanciarmi"
+	line "in discesa."
 	done
 
 .battle_won_text
-	ctxt "Screw it."
+	ctxt "Al diavolo."
 	done
 
 Route47_MapEventHeader:

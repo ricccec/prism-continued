@@ -41,133 +41,130 @@ MagikarpCavernsMainTrialNPC:
 	ret
 
 .introduction_text
-	ctxt "Welcome!"
+	ctxt "Benvenuto!"
 
-	para "I see you found"
-	line "your way around"
-	cont "the sacred fish?"
-
-	para "<...>"
-
-	para "Oh, so you failed"
-	line "to notice how this"
-	cont "cave is designed?"
-
-	para "I have aligned the"
-	line "rocks in here to"
-	para "look like the"
-	line "#mon I idolize."
-
-	para "Yes, the majestic"
-	line "fish #mon"
-	cont "called Magikarp!"
-
-	para "Tales of its past"
-	line "have shown it to"
-	para "be more powerful"
-	line "than it is now."
-
-	para "In my family, it"
-	line "is told that my"
-	para "ancestors would"
-	line "pray on a daily"
-	para "basis for the fish"
-	line "to return to its"
-	cont "former glory days."
+	para "Hai trovato la"
+	line "strada in mezzo al"
+	cont "pesce sacro?"
 
 	para "<...>"
 
-	para "What do you mean,"
+	para "Oh, non hai notato"
+	line "la forma di questa"
+	cont "grotta?"
+
+	para "Ho disposto le"
+	line "rocce a immagine"
+	para "del #mon che"
+	line "io venero."
+
+	para "Sì, il maestoso"
+	line "#mon pesce"
+	cont "detto Magikarp!"
+
+	para "Le storie del"
+	line "passato lo dicono"
+	para "più potente di"
+	line "quanto sia oggi."
+
+	para "Nella mia famiglia"
+	line "si narra che gli"
+	para "avi pregassero"
+	line "ogni giorno perché"
+	para "il pesce tornasse"
+	line "agli antichi"
+	cont "fasti."
+
+	para "<...>"
+
+	para "Che vuol dire"
 	line "<``>Gyarados<''>?"
 
-	para "BLASPHEMY!"
+	para "BLASFEMIA!"
 
-	para "I talk about its"
-	line "former birth form."
+	para "Parlo della sua"
+	line "forma originaria."
 
-	para "OK, you know what?"
-	line "I'm done arguing"
-	cont "with nonbelievers."
+	para "Sai che c'è? Ho"
+	line "chiuso coi"
+	cont "miscredenti."
 
 	para "<...>"
 
-	para "What's that?"
+	para "Come dici?"
 
-	para "The path in the"
-	line "forest is blocked?"
+	para "Il passaggio nella"
+	line "foresta è chiuso?"
 
-	para "HAHA!"
+	para "AHAH!"
 
-	para "<...>You know what?"
+	para "<...>Sai che ti dico?"
 
-	para "I'll tell that"
-	line "fellow to move<...>"
+	para "Dirò a quel tizio"
+	line "di spostarsi<...>"
 
-	para "<...>if you complete a"
-	line "small task for me."
+	para "<...>se farai un"
+	line "piccolo compito"
+	cont "per me."
 
-	para "I have the ability"
-	line "to change you into"
-	cont "a real Magikarp."
+	para "Io ho il potere di"
+	line "trasformarti in un"
+	cont "vero Magikarp."
 
-	para "-- Really!"
-	line "I do not lie!"
+	para "Davvero!"
+	line "Non mento mai!"
 
-	para "In that legendary"
-	line "form, you'll get"
-	para "to experience what"
-	line "Magikarp around"
-	para "the world have to"
-	line "deal with daily."
+	para "In quella forma"
+	line "leggendaria,"
+	para "proverai ciò che i"
+	line "Magikarp di tutto"
+	para "il mondo vivono"
+	line "ogni giorno."
 
-	para "That is, navigat-"
-	line "ing in the rapids."
+	para "Ovvero: navigare"
+	line "nelle rapide."
 
-	para "Then, maybe you"
-	line "won't think they"
-	cont "are so <``>weak<''>."
+	para "Così forse non li"
+	line "riterrai più tanto"
+	cont "<``>deboli<''>."
 
-	para "Also, keep in mind"
-	line "that, once the"
-	para "task begins, I"
-	line "will not change"
-	para "you back until you"
-	line "fully complete the"
-	cont "task."
+	para "E ricorda: una"
+	line "volta iniziata la"
+	para "prova, non ti"
+	line "ritrasformerò"
+	para "finché non l'avrai"
+	line "completata."
 
-	para "Do we have a deal?"
+	para "Affare fatto?"
 	done
 
 .accepted_text
-	ctxt "Good<...>"
+	ctxt "Bene<...>"
 
-	para "Go for it!"
+	para "Vai!"
 	sdone
 
 .already_completed_text
-	ctxt "A well done job,"
-	line "indeed."
+	ctxt "Un ottimo lavoro,"
+	line "davvero."
 	done
 
 .refused_text
-	ctxt "Suit yourself."
+	ctxt "Come preferisci."
 
-	para "Keep in mind, my"
-	line "fellow worshipper"
-	para "isn't going to"
-	line "move without my"
-	cont "permission."
+	para "Ma ricorda: il mio"
+	line "confratello non si"
+	para "sposterà senza il"
+	line "mio permesso."
 	done
 
 .big_bag
-	ctxt "You intend to"
-	line "carry such a"
-	para "large, full bag"
-	line "as a Magikarp?"
+	ctxt "Vuoi portare una"
+	line "Borsa così piena,"
+	cont "da Magikarp?"
 
-	para "You should leave"
-	line "some stuff in your"
-	cont "PC."
+	para "Lascia un po' di"
+	line "roba nel PC."
 	done
 
 MagikarpCavernsMainSage:
@@ -197,77 +194,77 @@ MagikarpCavernsMainSage:
 	end
 
 .block_text
-	ctxt "Hold on."
+	ctxt "Un momento."
 
-	para "North of the cave"
-	line "lie the regions of"
-	cont "Tunod and Rankor."
+	para "A nord della"
+	line "grotta si trovano"
+	para "le regioni di"
+	line "Tunod e Rankor."
 
-	para "You're not strong"
-	line "enough to handle"
-	para "the Trainers there"
-	line "yet."
+	para "Non hai la forza"
+	line "per affrontare gli"
+	para "Allenatori di"
+	line "quelle terre."
 
-	para "Come back when you"
-	line "have explored the"
-	cont "world, my child!"
+	para "Torna dopo aver"
+	line "esplorato il"
+	para "mondo, creatura"
+	line "mia!"
 	done
 
 .before_battle_text
-	ctxt "My child!"
+	ctxt "Creatura mia!"
 
-	para "I see from your"
-	line "travel-worn feet"
-	para "and experience in"
-	line "your eyes that you"
-	para "have indeed"
-	line "witnessed the"
-	para "magnificence of a"
-	line "world in all its"
-	cont "phantasmagoria."
+	para "Dai tuoi piedi"
+	line "provati e dai"
+	para "tuoi occhi esperti"
+	line "vedo che hai"
+	para "ammirato il mondo"
+	line "in tutta la sua"
+	cont "fantasmagoria."
 
-	para "Please, I yearn to"
-	line "see what you have"
-	cont "gleaned."
+	para "Ti prego, ardo dal"
+	line "desiderio di veder"
+	cont "ciò che hai colto."
 
-	para "Go, my faithful!"
+	para "Andate, miei"
+	line "fedeli!"
 	done
 
 .battle_won_text
-	ctxt "Egad!"
+	ctxt "Perbacco!"
 
-	para "My faithful have"
-	line "truly been bested!"
+	para "I miei fedeli sono"
+	line "stati sconfitti!"
 	done
 
 .after_battle_text
-	ctxt "It is clear that"
-	line "you have learned"
-	para "all you can from"
-	line "this world."
+	ctxt "È chiaro che hai"
+	line "imparato tutto ciò"
+	para "che questo mondo"
+	line "può insegnarti."
 
-	para "But there is much"
-	line "more that the"
-	para "wider universe can"
-	line "teach us!"
+	para "Ma l'universo ha"
+	line "molto altro da"
+	cont "insegnarci!"
 
-	para "You must remember,"
-	line "young one<...>"
+	para "Ricorda, giovane"
+	line "creatura<...>"
 
-	para "The Magikarp will"
-	line "always be by your"
-	para "side, guiding you,"
-	line "moulding you,"
-	cont "shaping you<...>"
+	para "I Magikarp saranno"
+	line "sempre al tuo"
+	para "fianco: ti"
+	line "guideranno, ti"
+	cont "plasmeranno<...>"
 
-	para "They are in every"
-	line "being!"
+	para "Sono in ogni"
+	line "essere vivente!"
 
-	para "Go forth, learn"
-	line "more of the world!"
+	para "Va', impara altro"
+	line "sul mondo!"
 
-	para "I shall always be"
-	line "watching over you<...>"
+	para "Io veglierò sempre"
+	line "su di te<...>"
 	done
 
 

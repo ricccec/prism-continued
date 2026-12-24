@@ -16,26 +16,27 @@ HeathHouseTM30NPC:
 	closetextend
 
 .give_TM_text
-	ctxt "You are quite the"
-	line "young swimmer."
+	ctxt "Nuoti proprio"
+	line "bene per la tua"
+	cont "età."
 
-	para "I have already"
-	line "used this item"
-	para "on all of my"
-	line "ghost #mon;"
-	para "let me pass it"
-	line "down to you!"
+	para "Ho già usato"
+	line "questo strumento"
+	para "su tutti i miei"
+	line "#mon spettro;"
+	para "lascia che lo"
+	line "passi a te!"
 	sdone
 
 .already_gave_TM_text
-	ctxt "TM30 is Shadow"
-	line "Ball."
+	ctxt "La MT30 è"
+	line "Palla Ombra."
 
-	para "It's a powerful"
-	line "ghost attack"
-	para "that can even"
-	line "lower your foe's"
-	cont "special defense!"
+	para "È un potente"
+	line "attacco spettro"
+	para "che può anche"
+	line "ridurre la Dif."
+	cont "Spec. nemica!"
 	done
 
 HeathHouseTM30_MapEventHeader:: db 0, 0

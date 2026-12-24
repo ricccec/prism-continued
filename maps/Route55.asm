@@ -15,10 +15,10 @@ Route55HiddenItem:
 	db GOLD_TOKEN
 
 Route55DirectionsSign:
-	ctxt "Mt. Boulder Range"
-	next "<UP>  Dock Underpass"
-	next "<UP><LEFT> Rainbow Tower"
-	next "<UP><RIGHT> Mt. Boulder"
+	ctxt "Catena del Boulder"
+	next "<UP>  Sottopasso moli"
+	next "<UP><LEFT> TorreArcobaleno"
+	next "<UP><RIGHT> Monte Boulder"
 	next "<DOWN>  Merson City"
 	done
 
@@ -37,30 +37,30 @@ Route55TowerSign:
 
 .FacingUp ; cannot read sign facing up
 .FacingDown
-	ctxt "Rainbow"
-	nl   "   Tower"
+	ctxt "Torre"
+	nl   "   Arcobaleno"
 	nl   "    <UP>"
 	nl   "    <UP>"
 	nl   "    <UP>"
 	nl   "    <LEFT>@"
 .facingLeftEntryPoint
-	stxt "<LEFT><LEFT><LEFT><LEFT><LEFT><LEFT> You"
+	stxt "<LEFT><LEFT><LEFT><LEFT><LEFT><LEFT> Tu"
 	done
 
 .FacingLeft
-	stxt "Rainbow"
-	nl   "   Tower"
+	stxt "Torre"
+	nl   "   Arcobaleno"
 	nl   "    <UP>"
 	nl   "    <UP>"
 	nl   "    <UP>"
 	nl   "    <LEFT><LEFT><LEFT><LEFT><LEFT><LEFT><LEFT><LEFT>"
 	nl   "           <UP>"
-	nl   "          You@"
+	nl   "          Tu@"
 	done
 
 .FacingRight
-	ctxt "Rainbow"
-	nl   "   Tower"
+	ctxt "Torre"
+	nl   "   Arcobaleno"
 	nl   "    <UP>"
 	nl   "    <UP>"
 	nl   "    <UP>"
@@ -72,76 +72,78 @@ Route55TowerSign:
 Route55_Trainer_1:
 	trainer EVENT_ROUTE_55_TRAINER_1, HIKER, 5, .before_battle_text, Route55_Trainers_1_2_BattleWon_Text
 
-	ctxt "Why fly with your"
-	line "#mon when you"
-	para "can walk with"
-	line "them?"
+	ctxt "Perché volare coi"
+	line "tuoi #mon"
+	para "quando puoi"
+	line "camminare con"
+	cont "loro?"
 	done
 
 .before_battle_text
-	ctxt "Taking the long"
-	line "way is always"
-	cont "refreshing!"
+	ctxt "La strada lunga"
+	line "rinfresca sempre"
+	cont "le idee!"
 	done
 
 Route55_Trainer_2:
 	trainer EVENT_ROUTE_55_TRAINER_2, HIKER, 6, .before_battle_text, Route55_Trainers_1_2_BattleWon_Text
 
-	ctxt "Guess those crazy"
-	line "guys up north want"
-	para "their Tower to be"
-	line "secluded."
+	ctxt "Forse quei matti a"
+	line "nord vogliono una"
+	para "Torre isolata da"
+	line "tutto."
 	done
 
 .before_battle_text
-	ctxt "Why hasn't anyone"
-	line "bothered to clear"
-	cont "this path?"
+	ctxt "Perché nessuno si"
+	line "degna di ripulire"
+	cont "questo sentiero?"
 	done
 
 Route55_Trainer_3:
 	trainer EVENT_ROUTE_55_TRAINER_3, GENTLEMAN, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Those guys believe"
-	line "that our world is"
-	para "nothing more than"
-	line "a game that they"
-	cont "created."
+	ctxt "Quelli lì credono"
+	line "che il nostro"
+	para "mondo non sia che"
+	line "un gioco creato"
+	cont "da loro."
 
-	para "I can't stand"
-	line "egomaniacs<...>"
+	para "Non sopporto gli"
+	line "egocentrici<...>"
 	done
 
 .before_battle_text
-	ctxt "Enter this"
-	line "building at your"
-	cont "own risk!"
+	ctxt "Entra in questo"
+	line "edificio a tuo"
+	cont "rischio!"
 	done
 
 .battle_won_text
-	ctxt "Don't listen to"
-	line "false prophets."
+	ctxt "Non ascoltare i"
+	line "falsi profeti."
 	done
 
 Route55_Trainers_1_2_BattleWon_Text:
-	ctxt "Good exercise!"
+	ctxt "Che bel"
+	line "allenamento!"
 	done
 
 Route55_Dev:
-	ctxt "Hi!"
+	ctxt "Ciao!"
 
-	para "We have just taken"
-	line "over this"
-	cont "building."
+	para "Abbiamo appena"
+	line "rilevato questo"
+	cont "edificio."
 
-	para "It needs some"
-	line "renovation, as it"
-	para "seems the last"
-	line "tenants left in a"
-	cont "hurry<...>"
+	para "Va ristrutturato:"
+	line "pare che gli"
+	para "ultimi inquilini"
+	line "se ne siano andati"
+	cont "di fretta<...>"
 
-	para "We plan to open"
-	line "real soon!"
+	para "Contiamo di aprire"
+	line "prestissimo!"
 	done
 
 Route55_MapEventHeader:: db 0, 0

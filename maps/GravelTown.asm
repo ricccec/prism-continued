@@ -16,67 +16,69 @@ GravelTown_GoldToken:
 	db GOLD_TOKEN
 
 GravelTown_LabSign:
-	ctxt "Professor Tim's"
-	next "Lab"
+	ctxt "Laboratorio del"
+	next "Prof. Tim"
 	done
 
 GravelTown_TownSign:
-	ctxt "A quiet mountain"
-	next "town."
+	ctxt "Un tranquillo"
+	next "paese di montagna."
 	done
 
 GravelTown_CaveSign:
-	ctxt "Merson Cave"
-	next "Entrance"
+	ctxt "Ingresso della"
+	next "Grotta Merson"
 	done
 
 GravelTownNPC1:
-	ctxt "The crisp mountain"
-	line "air makes me feel"
-	cont "so alive!"
+	ctxt "L'aria frizzante"
+	line "di montagna mi fa"
+	cont "sentire vivo!"
 	done
 
 GravelTownNPC2:
-	ctxt "Someone planted"
-	line "these flowers in"
-	para "the middle of this"
-	line "path."
+	ctxt "Qualcuno ha"
+	line "piantato questi"
+	para "fiori in mezzo"
+	line "al sentiero."
 
-	para "Even though people"
-	line "walk on them all"
-	para "the time, they're"
-	line "inexplicably"
-	cont "staying strong."
+	para "Anche se tutti ci"
+	line "camminano sopra,"
+	para "restano belli"
+	line "senza spiegazione."
 	done
 
 GravelTownNPC3:
-	ctxt "The professor in"
-	line "that lab is away"
-	cont "on business."
+	ctxt "Il professore di"
+	line "quel laboratorio"
+	para "è via per"
+	line "lavoro."
 
-	para "It must be lonely,"
-	line "the job that he"
-	cont "does."
+	para "Dev'essere un"
+	line "lavoro solitario,"
+	cont "il suo."
 
-	para "And, you know, it"
-	line "doesn't have to"
-	cont "be."
+	para "Ma sai, non è"
+	line "detto che lo sia."
 
-	para "Have you heard of"
-	line "Phillip Ilk?"
+	para "Hai mai sentito"
+	line "di Phillip Ilk?"
 
-	para "He grew up here"
-	line "and married a"
-	para "professor in a"
-	line "faraway region."
+	para "È cresciuto qui e"
+	line "ha sposato una"
+	para "professoressa di"
+	line "una regione"
+	cont "lontana."
 
-	para "Plus, he cooks a"
-	line "mean Pecha Berry"
-	cont "pie!"
+	para "E poi cucina una"
+	line "torta di"
+	para "Baccapesca"
+	line "squisita!"
 
-	para "So, you see, even"
-	line "professors don't"
-	cont "have to be lonely."
+	para "Vedi? Nemmeno i"
+	line "professori devono"
+	para "essere soli per"
+	line "forza."
 	done
 
 GravelTown_MapEventHeader:: db 0, 0

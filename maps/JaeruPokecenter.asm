@@ -5,21 +5,21 @@ JaeruPokecenter_MapScriptHeader:
 	db 0
 
 JaeruPokecenterNPC1:
-	ctxt "Sparky used to fix"
-	line "cars in a faraway"
-	para "city called"
+	ctxt "Sparky riparava"
+	line "auto in una città"
+	para "lontana, chiamata"
 	line "Oceanview."
 
-	para "Now he's managing"
-	line "his own company"
-	para "right here in"
+	para "Ora dirige la sua"
+	line "azienda proprio"
+	para "qui a"
 	line "Jaeru!"
 	done
 
 JaeruPokecenterNPC2:
-	ctxt "This city is the"
-	line "pathway to the"
-	cont "Rijon League!"
+	ctxt "Questa città è la"
+	line "porta per la Lega"
+	cont "di Rijon!"
 	done
 
 JaeruPokecenter_MapEventHeader:: db 0, 0

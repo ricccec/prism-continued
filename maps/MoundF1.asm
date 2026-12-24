@@ -49,58 +49,58 @@ MoundF1Rival:
 	step_end
 
 .during_phone_call_text
-	ctxt "I can't hear you<...>"
+	ctxt "Non ti sento<...>"
 
-	para "OK, now I get you."
+	para "OK, ora ti sento."
 
-	para "Alright, you want"
-	line "me to go where?"
+	para "Va bene, dove devo"
+	line "andare?"
 	sdone
 
 .noticed_player_text
 	ctxt "<...>"
 
-	para "I'll call you back."
+	para "Ti richiamo."
 	done
 
 .engaged_player_text
-	ctxt "I told you to stay"
-	line "out of my way."
+	ctxt "Ti avevo detto di"
+	line "starmi alla larga."
 
-	para "Can't you follow"
-	line "the most basic"
-	cont "instructions?"
+	para "Non sai seguire"
+	line "neanche un ordine"
+	cont "semplice?"
 
 	para "<...>"
 
-	para "I guess it's time"
-	line "to see if these"
-	para "new #mon can"
-	line "slice your team up"
-	cont "real good!"
+	para "È ora di vedere se"
+	line "i miei nuovi"
+	para "#mon sanno"
+	line "fare a fettine la"
+	cont "tua squadra!"
 	sdone
 
 .battle_won_text
-	ctxt "What was that for,"
-	line "huh?"
+	ctxt "E questo a che"
+	line "pro, eh?"
 	done
 
 .after_battle_text
-	ctxt "These worthless"
-	line "pests are just a"
-	cont "waste of my time."
+	ctxt "Questi parassiti"
+	line "sono solo una"
+	cont "perdita di tempo."
 
-	para "Now I am off to"
-	line "find new #mon"
-	para "that suit my"
-	line "specific needs."
+	para "Ora vado a cercare"
+	line "nuovi #mon"
+	para "adatti alle mie"
+	line "esigenze."
 
 	para "<...>"
 
-	para "What those are?"
+	para "Quali sono?"
 
-	para "Hah! That's not"
-	line "your concern."
+	para "Ah! Non sono"
+	line "affari tuoi."
 	sdone
 
 MoundF1DynamiteGuy:
@@ -209,103 +209,103 @@ MoundF1DynamiteGuy:
 	step_end
 
 .intro_text
-	ctxt "Ah, hello there!"
+	ctxt "Ah, salve!"
 
-	para "I'd like to leave"
-	line "this place."
+	para "Vorrei andarmene"
+	line "da questo posto."
 
-	para "However<...>"
+	para "Però<...>"
 
-	para "These rocks are"
-	line "blocking the exit."
+	para "Queste rocce"
+	line "bloccano l'uscita."
 
-	para "I almost have"
-	line "enough dynamite to"
-	para "get rid of these"
-	line "darn things, but"
-	para "I'd need about five"
-	line "more to get them"
-	cont "out of my way<...>"
+	para "Mi manca poca"
+	line "dinamite per far"
+	para "fuori quei dannati"
+	line "massi: me ne"
+	para "servono altri"
+	line "cinque candelotti"
+	cont "per levarli<...>"
 
-	para "Forever. Hehe."
+	para "Per sempre. Ehehe."
 	sdone
 
 .theres_dynamite_left_text
-	ctxt "Hmm. If I'm not"
-	line "mistaken, there"
-	para "should be some"
-	line "dynamite left."
+	ctxt "Hmm. Se non"
+	line "sbaglio, dovrebbe"
+	para "esserci ancora"
+	line "della dinamite."
 
-	para "It should be"
-	line "spread out on the"
-	cont "bottom floors."
+	para "È sparsa nei piani"
+	line "più in basso."
 
-	para "However, I saw a"
-	line "bunch of multi-"
-	para "colored freaks"
-	line "hang around there."
+	para "Però ci gironzola"
+	line "un branco di tizi"
+	cont "multicolori."
 
-	para "If you want to"
-	line "help me out and"
-	para "deal with them, be"
-	line "my guest."
+	para "Se vuoi darmi una"
+	line "mano e occuparti"
+	para "di loro, fai"
+	line "pure."
 	sdone
 
 .still_waiting_text
-	ctxt "I'm still waiting"
-	line "for the dynamite."
+	ctxt "Aspetto ancora la"
+	line "dinamite."
 
-	para "I need 5 sticks to"
-	line "blast us through."
+	para "Mi servono 5"
+	line "candelotti per"
+	cont "aprirci la via."
 	done
 
 .no_balls_text
-	ctxt "You don't have any"
-	line "#balls?"
+	ctxt "Non hai nessuna"
+	line "#ball?"
 
-	para "Well<...>"
+	para "Beh<...>"
 
-	para "To get through the"
-	line "cave, you're going"
-	para "to need Electric"
-	line "and Fire #mon."
+	para "Per superare la"
+	line "grotta ti servono"
+	para "#mon di tipo"
+	line "Elettro e Fuoco."
 
-	para "Here."
+	para "Tieni."
 
-	para "Have a couple of"
-	line "#balls!"
+	para "Eccoti un paio di"
+	line "#ball!"
 	sdone
 
 .need_fire_mon_text
-	ctxt "Great, you got all"
-	line "of the sticks!"
+	ctxt "Ottimo, hai tutti"
+	line "i candelotti!"
 
-	para "However, we need"
-	line "some real fire to"
-	cont "light the fuse."
+	para "Però serve del"
+	line "fuoco vero per"
+	para "accendere la"
+	line "miccia."
 
-	para "Maybe a Fire-type"
-	line "#mon or move"
-	cont "could do it<...>"
+	para "Magari un #mon"
+	line "o una mossa di"
+	cont "tipo Fuoco<...>"
 	done
 
 .try_mon_text
-	ctxt "Try with"
+	ctxt "Provare con"
 	line "<STRBF2>?"
 	done
 
 .lit_the_fuse_text
-	ctxt "Great, it lit the"
-	line "fuse! Let's stand"
-	cont "back!"
+	ctxt "Bene, la miccia è"
+	line "accesa! Mettiamoci"
+	cont "al riparo!"
 	sdone
 
 .after_blowing_up_text
-	ctxt "Whoo hoo!"
+	ctxt "Evviva!"
 
-	para "I'm free!"
+	para "Sono libero!"
 
-	para "Thanks, kid."
+	para "Grazie, giovane."
 	sdone
 
 MoundF1_BlownUp_BlockData: INCBIN "./maps/blk/MoundF1_BlownUp_BlockData.ablk.lz"

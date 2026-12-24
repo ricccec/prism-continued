@@ -15,112 +15,113 @@ Route48HiddenItem:
 	db GOLD_TOKEN
 
 Route48BorderSign:
-	ctxt "Johto - Rijon"
-	next "border"
+	ctxt "Confine"
+	next "Johto - Rijon"
 	done
 
 Route48IlexForestSign:
-	ctxt "Rijoh Bridge"
-	next "<UP> Ilex Forest"
-	next "<DOWN> Route 49"
+	ctxt "Ponte Rijoh"
+	next "<UP> Bosco di Lecci"
+	next "<DOWN> Percorso 49"
 	done
 
 Route48UphillSign:
-	ctxt "Going uphill!"
+	ctxt "Inizio salita!"
 	done
 
 Route48_Trainer_1:
 	trainer EVENT_ROUTE_48_TRAINER_1, BIKER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Why should the"
-	line "media control you?"
+	ctxt "Perché farti"
+	line "controllare dai"
+	cont "media?"
 
-	para "Listen to what I"
-	line "have to say, not"
-	cont "to what they say."
+	para "Ascolta quello che"
+	line "dico io, non"
+	cont "quello che dicono."
 	done
 
 .before_battle_text
-	ctxt "Conformist!"
+	ctxt "Conformista!"
 	done
 
 .battle_won_text
-	ctxt "Aaargy."
+	ctxt "Aaargh."
 	done
 
 Route48_Trainer_2:
 	trainer EVENT_ROUTE_48_TRAINER_2, BIKER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Too scared to"
-	line "bike, huh?"
+	ctxt "Troppa paura di"
+	line "pedalare, eh?"
 	done
 
 .before_battle_text
-	ctxt "Biking on docks,"
-	line "safe, huh?"
+	ctxt "Pedalare sul molo,"
+	line "che sicurezza, eh?"
 	done
 
 .battle_won_text
-	ctxt "You're a wimp!"
+	ctxt "Che fifone!"
 	done
 
 Route48_Trainer_3:
 	trainer EVENT_ROUTE_48_TRAINER_3, BIKER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "One time my bike"
-	line "rolled into the"
-	cont "bay."
+	ctxt "Una volta la mia"
+	line "bici è rotolata"
+	cont "nella baia."
 
-	para "Needless to say, I"
-	line "was furious!"
+	para "Inutile dire che"
+	line "ero furioso!"
 	done
 
 .before_battle_text
-	ctxt "I'm going to do"
-	line "some donuts on"
-	cont "this dock!"
+	ctxt "Ora faccio un po'"
+	line "di sgommate su"
+	cont "questo molo!"
 	done
 
 .battle_won_text
-	ctxt "That burned me"
-	line "out."
+	ctxt "Mi sono bruciato."
 	done
 
 Route48_Trainer_4:
 	trainer EVENT_ROUTE_48_TRAINER_4, BIKER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "Azalea Town's"
-	line "boring people can't"
-	para "appreciate my wild"
-	line "lifestyle."
+	ctxt "I noiosi abitanti"
+	line "di Azalina non"
+	para "capiscono il mio"
+	line "stile di vita"
+	cont "selvaggio."
 	done
 
 .before_battle_text
-	ctxt "I'm not allowed to"
-	line "go through the"
-	cont "Johto gate."
+	ctxt "Non mi lasciano"
+	line "passare dalla"
+	cont "porta per Johto."
 	done
 
 .battle_won_text
-	ctxt "It's 'cause I'm"
-	line "hostile!"
+	ctxt "È perché sono"
+	line "ostile!"
 	done
 
 Route48_Trainer_5:
 	trainer EVENT_ROUTE_48_TRAINER_5, BIKER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I still don't like"
-	line "you!"
+	ctxt "Continui a non"
+	line "piacermi!"
 	done
 
 .before_battle_text
-	ctxt "I don't like you,"
-	line "but let's battle."
+	ctxt "Non mi piaci, ma"
+	line "lottiamo."
 	done
 
 .battle_won_text
-	ctxt "Now I really don't"
-	line "like you."
+	ctxt "Ora mi piaci"
+	line "ancora meno."
 	done
 
 Route48_MapEventHeader:: db 0, 0

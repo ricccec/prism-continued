@@ -9,13 +9,13 @@ PrisonBathsHiddenItem:
 	db CAGE_KEY
 
 PrisonBathsNPC:
-	ctxt "People often lose"
-	line "stuff in the bath."
+	ctxt "In bagno la gente"
+	line "perde sempre roba."
 
-	para "If you're looking"
-	line "for something, it's"
-	para "worth it to look"
-	line "inside those."
+	para "Se cerchi qualco-"
+	line "sa, conviene guar-"
+	para "dare dentro le"
+	line "vasche."
 	done
 
 PrisonBathsCigaretteGuy:
@@ -40,55 +40,55 @@ PrisonBathsCigaretteGuy:
 	jumptext .gave_cigarette_text
 
 .already_got_metal_coat_text
-	ctxt "I'm in flavor"
-	line "country<...>"
+	ctxt "Sono nel paese del"
+	line "gusto<...>"
 	done
 
 .intro_text
-	ctxt "Hey man, you think"
-	line "you could sneak me"
-	para "in something from"
-	line "the Mart?"
+	ctxt "Ehi, dici che"
+	line "potresti portarmi"
+	para "di nascosto una"
+	line "cosa dal Market?"
 
-	para "I could really use"
-	line "a Cigarette."
+	para "Mi servirebbe"
+	line "una Sigaretta."
 
-	para "I promise I'll"
-	line "make it worth your"
-	cont "while<...>"
+	para "Prometto che ne"
+	line "varrà la pena,"
+	cont "fidati<...>"
 	done
 
 .said_no_text
-	ctxt "Aw man, pretty"
-	line "please?"
+	ctxt "Dai, per favore,"
+	line "ti supplico!"
 	done
 
 .no_cigarette_text
-	ctxt "Just head over to"
-	line "the Mart. It's only"
+	ctxt "Basta andare al"
+	line "Market. Costa solo"
 	cont "¥1000."
 	done
 
 .gave_cigarette_text
-	ctxt "Thanks a dozen,"
-	line "mate."
+	ctxt "Grazie mille,"
+	line "amico."
 
-	para "I found this in"
-	line "the lower cells."
+	para "Ho trovato questa"
+	line "nelle celle giù."
 
-	para "It's of no use to"
-	line "me in here."
+	para "Qui dentro non mi"
+	line "serve a niente."
 	done
 
 .no_room_text
-	ctxt "Aw, what?"
-	line "You don't have"
-	cont "room for it."
+	ctxt "Eh, come? Non hai"
+	line "spazio per"
+	cont "prenderla."
 
-	para "I can't accept your"
-	line "efforts without"
-	para "giving back. It's"
-	line "bad karma."
+	para "Non posso accetta-"
+	line "re il favore senza"
+	para "ricambiare. Porta"
+	line "sfortuna."
 	done
 
 PrisonBaths_MapEventHeader:

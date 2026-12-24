@@ -67,8 +67,8 @@ OwsauriGameCornerMonExchange:
 	end
 
 GameCornerMonExchange_Text_WhichMon::
-	ctxt "Which #mon"
-	line "would you like?"
+	ctxt "Quale #mon"
+	line "desideri?"
 	done
 
 OwsauriGameCornerTMExchange:
@@ -143,28 +143,28 @@ OwsauriGameCorner_TMExchange_DoExchange::
 	jumptext .already_have_TM_text
 
 .this_TM_is_move_text
-	ctxt "This TM is"
+	ctxt "Questa MT è"
 	line "<STRBF1>!"
 
-	para "Want it?"
+	para "La vuoi?"
 	done
 
 .already_have_TM_text
-	ctxt "You already have"
-	line "this TM!"
+	ctxt "Hai già questa"
+	line "MT!"
 	done
 
 GameCornerTMExchange_Text_WhichTM::
-	ctxt "Which TM would"
-	line "you like?"
+	ctxt "Quale MT"
+	line "desideri?"
 	done
 
 GameCorner_Text_ExchangeGameCoins::
-	ctxt "Welcome!"
+	ctxt "Benvenuti!"
 
-	para "We exchange your"
-	line "game coins for"
-	cont "fabulous prizes!"
+	para "Scambiamo le tue"
+	line "monete gioco con"
+	cont "premi favolosi!"
 	sdone
 
 GameCornerSlots::
@@ -193,82 +193,82 @@ OwsauriMemoryGame:
 	farjump GameCornerMemoryGame
 
 OwsauriGameCornerNPC1:
-	ctxt "I make a living"
-	line "with this!"
+	ctxt "Io ci vivo, con"
+	line "questo!"
 
-	para "I found a guy"
-	line "who'll exchange"
-	para "coins for real"
-	line "money."
+	para "Ho trovato un"
+	line "tizio che cambia"
+	para "le monete in"
+	line "soldi veri."
 
-	para "They'd kick me"
-	line "out of here if"
-	para "they knew I did"
-	line "that though."
+	para "Se lo sapessero,"
+	line "però, mi cacce-"
+	para "rebbero via da"
+	line "qui."
 	done
 
 OwsauriGameCornerNPC2:
-	ctxt "A royal flush"
-	line "will give you"
-	cont "2500 coins."
+	ctxt "Una scala reale"
+	line "ti frutta 2500"
+	cont "monete."
 
-	para "If you think you"
-	line "have a shot at a"
-	para "royal flush,"
-	line "go for that no"
-	cont "matter what."
+	para "Se pensi di avere"
+	line "una chance di"
+	para "scala reale,"
+	line "puntaci a ogni"
+	cont "costo."
 	done
 
 OwsauriGameCornerNPC3:
-	ctxt "If you don't have"
-	line "a Coin Case"
-	para "already, get one"
-	line "in Spurge City"
-	cont "in Naljo."
+	ctxt "Se non hai ancora"
+	line "un Coin Case,"
+	para "prendine uno a"
+	line "Spurge City, in"
+	cont "Naljo."
 
-	para "Some shady guy"
-	line "sells them there."
+	para "Lì li vende un"
+	line "tipo losco."
 	done
 
 OwsauriGameCornerNPC4:
-	ctxt "Watching the reels"
-	line "close enough will"
-	para "help you reach"
-	line "your goal."
+	ctxt "Osservare bene i"
+	line "rulli ti aiuterà"
+	para "a raggiungere il"
+	line "tuo obiettivo."
 	done
 
 OwsauriGameCornerNPC5:
-	ctxt "These new card"
-	line "games are so"
-	cont "addicting!"
+	ctxt "Questi nuovi gio-"
+	line "chi di carte dan-"
+	cont "no dipendenza!"
 
-	para "It's absolutely"
-	line "crazy!"
+	para "È una cosa"
+	line "pazzesca!"
 	done
 
 OwsauriGameCornerNPC6:
-	ctxt "Some people say"
-	line "that different"
-	para "game corners have"
-	line "different odds,"
-	para "but I don't believe"
-	line "it."
+	ctxt "Qualcuno dice che"
+	line "ogni Sala Giochi"
+	para "ha probabilità"
+	line "diverse, ma io"
+	para "non ci credo"
+	line "affatto."
 	done
 
 GameCorner_Text_HereYouGo::
-	ctxt "Here you go!"
+	ctxt "Ecco a te!"
 	sdone
 
 GameCorner_Text_NeedMoreCoins::
-	ctxt "Looks like you"
-	line "need more coins"
-	cont "for that."
+	ctxt "Pare che ti ser-"
+	line "vano più monete"
+	cont "per quello."
 	done
 
 GameCorner_Text_NoRoomInParty::
-	ctxt "Free up some"
-	line "space in your"
-	cont "party first!"
+	ctxt "Prima libera un"
+	line "posto nella tua"
+	cont "squadra!"
 	done
 
 OwsauriGameCorner_MapEventHeader:: db 0, 0

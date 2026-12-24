@@ -180,77 +180,80 @@ MilosB2FbJumpingShoes:
 	jumptext .all_switches_flipped_text
 
 .found_item_text
-	ctxt "You found the"
-	line "Jumping Shoes!"
+	ctxt "Hai trovato le"
+	line "Scarpe da Salto!"
 	done
 
 .description_text
-	ctxt "When you reach a"
-	line "small gap, press"
-	para "A to jump over"
-	line "it!"
+	ctxt "Davanti a un"
+	line "piccolo varco,"
+	para "premi A per"
+	line "saltarlo!"
 	sdone
 
 .all_switches_flipped_text
-	ctxt "Uh oh!"
+	ctxt "Oh no!"
 
-	para "Picking up the"
-	line "shoes reversed"
-	para "all of the"
-	line "switches!"
+	para "Prendendo le"
+	line "scarpe si sono"
+	para "invertiti tutti"
+	line "gli interruttori!"
 	done
 
 MilosB2Fb_GreenPatroller:
 	trainer EVENT_MILOS_B2FB_TRAINER_1, PATROLLER, 13, .before_battle_text, .battle_won_text
 
-	ctxt "Cut the optimism;"
-	line "you need a real"
-	cont "reality check."
+	ctxt "Risparmiati"
+	line "l'ottimismo: ti"
+	para "serve un bagno di"
+	line "realtà."
 
-	para "Just who are you"
-	line "without your dear"
-	cont "#mon, huh?"
+	para "Chi sei tu, senza"
+	line "i tuoi cari"
+	cont "#mon, eh?"
 	done
 
 .before_battle_text
-	ctxt "Oh, it's you again."
+	ctxt "Oh, ancora tu."
 
-	para "I saw this coming."
+	para "Me l'aspettavo."
 
-	para "We all did."
+	para "Tutti noi, anzi."
 
-	para "If you think for"
-	line "a second you're"
-	cont "getting past me,"
+	para "Se pensi anche"
+	line "solo per un attimo"
+	cont "di superarmi,"
 
-	para "then you'll be"
-	line "sadly mistaken."
+	para "ti sbagli di"
+	line "grosso."
 	done
 
 .battle_won_text
-	ctxt "That's pathetic."
+	ctxt "Che scena"
+	line "patetica."
 
-	para "You're pathetic."
+	para "Tu fai pena."
 	done
 
 MilosB2Fb_BlackPatroller:
 	trainer EVENT_MILOS_B2FB_TRAINER_2, PATROLLER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I'm intriguing, but"
-	line "nobody wants to"
-	cont "understand me<...>"
+	ctxt "Sono una persona"
+	line "affascinante, ma"
+	para "nessuno vuole"
+	line "capirmi<...>"
 	done
 
 .before_battle_text
-	ctxt "Can you pay some"
-	line "attention to me"
-	para "while I pretend"
-	line "that I don't care?"
+	ctxt "Puoi darmi un po'"
+	line "di attenzione,"
+	para "mentre fingo che"
+	line "non mi importi?"
 	done
 
 .battle_won_text
-	ctxt "Real talk, that's"
-	line "kinda unfair<...>"
+	ctxt "Detto tra noi, non"
+	line "è mica giusto<...>"
 	done
 
 MilosB2Fb_MapEventHeader:: db 0, 0

@@ -11,26 +11,30 @@ HeathInn_MapScriptHeader:
 	return
 
 HeathInnNPC:
-	ctxt "This village is"
-	line "purely family-run."
+	ctxt "Questo villaggio"
+	line "è a conduzione"
+	cont "familiare."
 
-	para "It only consists"
-	line "of family members"
-	para "and has stayed"
-	line "that way for"
-	cont "centuries now."
+	para "Ci vive solo la"
+	line "nostra famiglia,"
+	para "ed è così da"
+	line "secoli ormai."
 
-	para "My cousin Rinji"
-	line "often takes our"
-	para "children into his"
-	line "forest to become"
-	cont "#mon Trainers."
+	para "Mio cugino Rinji"
+	line "porta spesso i"
+	para "nostri bambini"
+	line "nel suo bosco a"
+	para "diventare"
+	line "Allenatori di"
+	cont "#mon."
 
-	para "My grandmother"
-	line "manages the rooms"
-	cont "in this very inn,"
-	para "and my brother"
-	line "runs the shop."
+	para "Mia nonna"
+	line "gestisce le"
+	para "stanze di questa"
+	line "locanda e mio"
+	para "fratello manda"
+	line "avanti il"
+	cont "negozio."
 	done
 
 HeathInnAttendant:
@@ -57,36 +61,36 @@ HeathInnAttendant:
 	jumptext .after_healing_text
 
 .opening_text
-	ctxt "Oh dear, you and"
-	line "your #mon look"
-	cont "tired."
+	ctxt "Oh, tu e i tuoi"
+	line "#mon sembrate"
+	cont "stanchi."
 
-	para "I'll let you rent"
-	line "a room for ¥100."
+	para "Ti affitto una"
+	line "stanza per ¥100."
 	done
 
 .declined_text
-	ctxt "Oh, OK then, you're"
-	line "always welcome"
-	para "to stay if you'd"
-	line "like."
+	ctxt "Oh, va bene. Qui"
+	line "le porte sono"
+	para "sempre aperte,"
+	line "se vuoi."
 	done
 
 .accepted_text
-	ctxt "Thank you, have"
-	line "a good rest!"
+	ctxt "Grazie, riposati"
+	line "bene!"
 	prompt
 
 .after_healing_text
-	ctxt "Welcome back, I"
-	line "hope you enjoyed"
-	cont "your stay."
+	ctxt "Rieccoti! Spero"
+	line "che il soggiorno"
+	cont "ti sia piaciuto."
 	done
 
 .not_enough_money_text
-	ctxt "I'm afraid your"
-	line "wallet is nearly"
-	cont "empty."
+	ctxt "Temo che il tuo"
+	line "portafoglio sia"
+	cont "quasi vuoto."
 	done
 
 HeathInn_MapEventHeader:: db 0, 0

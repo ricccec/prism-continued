@@ -11,38 +11,37 @@ OxalisCity_MapScriptHeader:
 	return
 
 OxalisCitySalonSign:
-	ctxt "Get some"
-	next "clothes that"
-	next "are just right"
-	next "for you!"
+	ctxt "Trova i vestiti"
+	next "fatti apposta"
+	next "per te!"
 	done
 
 OxalisCityCitySign:
-	ctxt "The city for"
-	next "young, growing"
-	next "trainers"
+	ctxt "La città degli"
+	next "Allenatori"
+	next "in erba"
 	done
 
 OxalisCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Josiah"
+	ctxt "Palestra #mon"
+	next "Capo: Josiah"
 	next ""
-	next "Too hot to"
-	next "handle!"
+	next "Troppo caldo da"
+	next "maneggiare!"
 	done
 
 OxalisCityHappinessRaterSign:
-	ctxt "Find out how"
-	next "happy your"
+	ctxt "Scopri quanto"
+	next "sono davvero"
+	next "felici i tuoi"
 	next "#mon"
-	next "really are"
 	done
 
 OxalisCityTrainerHallSign:
-	ctxt "Rookie trainer"
-	next "hall."
-	next "Just the place"
-	next "for beginners!"
+	ctxt "Sala Allenatori"
+	next "esordienti."
+	next "Il posto giusto"
+	next "per iniziare!"
 	done
 
 OxalisCityIslandSign:
@@ -50,112 +49,116 @@ OxalisCityIslandSign:
 	done
 
 OxalisCityNPC1:
-	ctxt "There's some real"
-	line "arrogant people"
-	cont "this day and age."
+	ctxt "C'è gente proprio"
+	line "arrogante, di"
+	cont "questi tempi."
 
-	para "Josiah is our"
-	line "local Gym Leader,"
-	para "and he can be"
-	line "described with one"
-	cont "single word."
+	para "Josiah è il"
+	line "nostro Capopale-"
+	para "stra, e lo si può"
+	line "descrivere con"
+	cont "una sola parola."
 
 	para "<...>"
 
-	para "Idiot."
+	para "Idiota."
 	done
 
 OxalisCityNPC2:
-	ctxt "See my pink dress?"
+	ctxt "Vedi il mio"
+	line "vestito rosa?"
 
-	para "Rad, isn't it!?"
+	para "Favoloso, vero!?"
 
-	para "I got it made for"
-	line "me from our local"
-	cont "Salon."
+	para "Me l'hanno fatto"
+	line "su misura al"
+	cont "Salone locale."
 
-	para "It's the most"
-	line "stylish Salon in"
-	cont "all of Naljo!"
+	para "È il Salone più"
+	line "alla moda di"
+	cont "tutta Naljo!"
 
-	para "They even do your"
-	line "makeup!"
+	para "Ti fanno anche il"
+	line "trucco!"
 
-	para "Give it a try!"
+	para "Provalo!"
 	done
 
 OxalisCityNPC3:
-	ctxt "There's a woman"
-	line "living here."
+	ctxt "Qui vive una"
+	line "donna."
 
-	para "She can check how"
-	line "happy your #mon"
-	cont "are."
+	para "Sa dirti quanto"
+	line "sono felici i"
+	cont "tuoi #mon."
 	done
 
 OxalisCityNPC4:
 	ctxt "Hmm<...>"
 
-	para "This town sure has"
-	line "grown<...>"
+	para "Questa città è"
+	line "proprio"
+	cont "cresciuta<...>"
 	done
 
 OxalisCityNPC5:
-	ctxt "There has to be"
-	line "more out there"
-	para "than what we're"
-	line "told about<...>"
+	ctxt "Là fuori deve"
+	line "esserci di più"
+	para "di quello che ci"
+	line "raccontano<...>"
 	done
 
 OxalisCityNPC6:
-	ctxt "This house has two"
-	line "underground"
-	cont "passageways."
+	ctxt "Questa casa ha"
+	line "due passaggi"
+	cont "sotterranei."
 
-	para "It was built to"
-	line "connect Oxalis"
-	para "with the mountains"
-	line "on Route 73."
+	para "Fu costruita per"
+	line "collegare Oxalis"
+	para "ai monti del"
+	line "Percorso 73."
 
-	para "Lately, Trainers"
-	line "have started to"
-	cont "gather inside."
+	para "Ultimamente gli"
+	line "Allenatori si"
+	para "radunano lì"
+	line "dentro."
 
-	para "One guy even gives"
-	line "away free #mon"
-	cont "from time to time!"
+	para "Un tizio ogni"
+	line "tanto regala"
+	cont "perfino #mon!"
 	done
 
 OxalisCityNPC7:
-	ctxt "I tell you, this"
-	line "place<...>"
+	ctxt "Te lo dico io,"
+	line "questo posto<...>"
 
-	para "Like, if you tryna"
-	line "be a nice person"
-	cont "<'>round here<...>"
+	para "Cioè, se provi a"
+	line "essere gentile da"
+	cont "queste parti<...>"
 
-	para "Y'know, like you"
-	line "say <``>hello!<''><...>"
-	para "<...>or <``>good"
-	line "morning!<''><...>"
-	para "<...>and it just blows"
-	line "up in your face."
+	para "Tipo, dici"
+	line "<``>ciao!<''><...>"
+	para "<...>o <``>buon-"
+	line "giorno!<''><...>"
+	para "<...>e ti si ritorce"
+	line "tutto contro."
 
-	para "<``>Leave me alone!<''>"
-	line "<``>Get lost, scrub!<''>"
-	cont "<``>Don't touch me!<''>"
+	para "<``>Lasciami stare!<''>"
+	line "<``>Sparisci!<''>"
+	cont "<``>Non toccarmi!<''>"
 
-	para "I know peeps from"
-	line "Johto and Rijon."
+	para "Conosco gente di"
+	line "Johto e Rijon."
 
-	para "Way more chill."
+	para "Molto più"
+	line "tranquilla."
 
-	para "You say <``>yo!<''> and"
-	line "they reply <``>ey!<''>"
+	para "Dici <``>yo!<''> e ti"
+	line "rispondono <``>ehi!<''>"
 
-	para "So, why are Naljo"
-	line "people so stuck up"
-	cont "all the time?"
+	para "Allora perché a"
+	line "Naljo sono tutti"
+	cont "così snob?"
 	done
 
 OxalisCity_MapEventHeader:: db 0, 0

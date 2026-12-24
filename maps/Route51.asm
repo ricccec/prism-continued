@@ -9,35 +9,36 @@ Route51HiddenItem:
 	db GOLD_TOKEN
 
 Route51DirectionsSign:
-	ctxt "Nugget Pass"
-	next "<RIGHT> Route 50"
+	ctxt "Passo Pepita"
+	next "<RIGHT> Percorso 50"
 	next "<DOWN> Hayward City"
 	done
 
 Route51_Trainer:
 	trainer EVENT_ROUTE_51_TRAINER_1, SUPER_NERD, 4, .before_battle_text, .battle_won_text
 
-	ctxt "I guess I wouldn't"
-	line "have found these"
-	para "great #mon if"
-	line "it wasn't for this"
-	cont "grassy path."
+	ctxt "Senza questo"
+	line "sentiero erboso"
+	para "non avrei trovato"
+	line "questi gran"
+	cont "#mon."
 	done
 
 .before_battle_text
-	ctxt "Someone should"
-	line "clear this path."
+	ctxt "Qualcuno dovrebbe"
+	line "ripulire questo"
+	cont "sentiero."
 
-	para "Forcing people to"
-	line "walk through so"
-	para "much grass is just"
-	line "poor road design."
+	para "Costringere la"
+	line "gente in mezzo a"
+	para "tutta quest'erba è"
+	line "pessima viabilità."
 	done
 
 .battle_won_text
-	ctxt "Well, this puts"
-	line "things into"
-	cont "perspective."
+	ctxt "Beh, questo mette"
+	line "le cose in"
+	cont "prospettiva."
 	done
 
 Route51_MapEventHeader:

@@ -5,16 +5,17 @@ HaywardMartF2_MapScriptHeader:
 	db 0
 
 HaywardMartF2NPC1:
-	ctxt "Max Repel is"
-	line "mankind's greatest"
-	cont "invention!"
+	ctxt "Il Repell. Max è"
+	line "la più grande"
+	cont "invenzione"
+	cont "dell'umanità!"
 	done
 
 HaywardMartF2NPC2:
-	ctxt "This store's gone"
-	line "three days without"
-	para "people arguing"
-	line "over shoes."
+	ctxt "Sono tre giorni"
+	line "che qui nessuno"
+	para "litiga per le"
+	line "scarpe."
 	done
 
 HaywardMartF2_MapEventHeader:: db 0, 0

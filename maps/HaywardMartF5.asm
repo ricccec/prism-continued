@@ -5,23 +5,24 @@ HaywardMartF5_MapScriptHeader:
 	db 0
 
 HaywardMartF5NPC1:
-	ctxt "Got any cash?"
+	ctxt "Hai dei soldi?"
 
-	para "My #mon need"
-	line "their vitamins."
+	para "I miei #mon"
+	line "hanno bisogno di"
+	cont "vitamine."
 	done
 
 HaywardMartF5NPC2:
-	ctxt "My #mon loves"
-	line "these enhancers,"
-	para "but I'm not sure"
-	line "why<...>"
+	ctxt "Il mio #mon"
+	line "adora questi"
+	para "potenziatori, ma"
+	line "non so perché<...>"
 	done
 
 HaywardMartF5NPC3:
-	ctxt "X Accuracy works"
-	line "well with low"
-	cont "accuracy moves."
+	ctxt "Precisione X va"
+	line "bene con le mosse"
+	cont "poco precise."
 	done
 
 HaywardMartF5_MapEventHeader:: db 0, 0

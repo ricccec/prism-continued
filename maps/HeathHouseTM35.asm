@@ -20,24 +20,24 @@ HeathHouseTM35NPC:
 .before_giving_TM
 	ctxt "zzz<...>"
 
-	para "Wha?"
+	para "Eh?"
 
-	para "Oh, I've been"
-	line "dozing off for"
-	cont "too long!"
+	para "Oh, mi sono"
+	line "appisolato per"
+	cont "troppo tempo!"
 
-	para "As an apology,"
-	line "take this TM."
+	para "Per scusarmi,"
+	line "prendi questa MT."
 	done
 
 .after_giving_TM
-	ctxt "This TM is"
-	line "Sleep Talk."
+	ctxt "Questa MT è"
+	line "Sonnolalia."
 
-	para "Your #mon will"
-	line "use a random"
-	para "attack while"
-	line "it's sleeping!"
+	para "Il tuo #mon"
+	line "userà una mossa"
+	para "a caso mentre"
+	line "dorme!"
 	done
 
 HeathHouseTM35_MapEventHeader:: db 0, 0

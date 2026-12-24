@@ -5,32 +5,33 @@ PhaceliaGym_MapScriptHeader:
 	db 0
 
 PhaceliaGymGuide:
-	ctxt "Andre's the kind of"
-	line "Gym Leader who"
-	para "lets his fists do"
-	line "the talking."
+	ctxt "Andre è il tipo di"
+	line "Capopalestra che"
+	para "lascia parlare i"
+	line "pugni."
 
-	para "He can be very"
-	line "hostile, so be"
-	para "careful when"
-	line "talking to him."
+	para "Può essere molto"
+	line "ostile, quindi"
+	para "attenzione quando"
+	line "gli parli."
 	done
 
 PhaceliaGym_Trainer_1:
 	trainer EVENT_PHACELIA_GYM_TRAINER_1, BLACKBELT_T, 3, .before_battle_text, .battle_won_text
 
-	ctxt "I need to take my"
-	line "training itinerary"
-	cont "more seriously!"
+	ctxt "Devo prendere più"
+	line "sul serio il mio"
+	para "programma di"
+	line "allenamento!"
 	done
 
 .before_battle_text
-	ctxt "It takes years of"
-	line "intense training"
-	para "before you even"
-	line "get considered to"
-	para "be one of Andre's"
-	line "lowly disciples!"
+	ctxt "Servono anni di"
+	line "duro allenamento"
+	para "anche solo per"
+	line "essere considerati"
+	para "umili discepoli"
+	line "di Andre!"
 	done
 
 .battle_won_text
@@ -40,54 +41,55 @@ PhaceliaGym_Trainer_1:
 PhaceliaGym_Trainer_2:
 	trainer EVENT_PHACELIA_GYM_TRAINER_2, BLACKBELT_T, 4, .before_battle_text, .battle_won_text
 
-	ctxt "I'm going to start"
-	line "waking up at 3 AM"
-	para "and training non-"
-	line "stop until 9 PM!"
+	ctxt "Inizierò a"
+	line "svegliarmi alle 3"
+	para "e ad allenarmi"
+	line "fino alle 21!"
 
-	para "I must become more"
-	line "powerful than you"
-	para "could ever"
-	line "imagine!"
+	para "Diventerò più"
+	line "potente di quanto"
+	para "tu possa mai"
+	line "immaginare!"
 	done
 
 .before_battle_text
-	ctxt "Up at 4 AM, 16"
-	line "hours of training,"
-	para "with only three"
-	line "10-minute breaks."
+	ctxt "Sveglia alle 4, 16"
+	line "ore di allenamento"
+	para "e solo tre pause"
+	line "da 10 minuti."
 
-	para "Day after day."
+	para "Giorno dopo"
+	line "giorno."
 
-	para "Thus is the life"
-	line "of a warrior."
+	para "Questa è la vita"
+	line "del guerriero."
 	done
 
 .battle_won_text
-	ctxt "I need more!"
+	ctxt "Me ne serve di"
+	line "più!"
 	done
 
 PhaceliaGym_Trainer_3:
 	trainer EVENT_PHACELIA_GYM_TRAINER_3, BLACKBELT_T, 5, .before_battle_text, .battle_won_text
 
-	ctxt "I wore you down"
-	line "enough. You won't"
-	para "stand a chance"
-	line "against Andre!"
+	ctxt "Ti ho sfiancato"
+	line "abbastanza. Non"
+	para "avrai chance"
+	line "contro Andre!"
 	done
 
 .before_battle_text
-	ctxt "I may only be"
-	line "second-in-command"
-	para "here<...> But it"
-	line "doesn't matter."
+	ctxt "Sarò pure solo il"
+	line "vice, qui<...> Ma"
+	cont "non importa."
 
-	para "You're not going"
-	line "any farther."
+	para "Tu non vai da"
+	line "nessuna parte."
 	done
 
 .battle_won_text
-	ctxt "Inequitable!"
+	ctxt "Iniquo!"
 	done
 
 PhaceliaGymLeader:
@@ -115,101 +117,105 @@ PhaceliaGymLeader:
 	jumptext .after_giving_TM_text
 
 .already_defeated_text
-	ctxt "Technology and"
-	line "civilization is"
-	para "going to fail us"
-	line "in the end."
+	ctxt "Tecnologia e"
+	line "civiltà alla fine"
+	para "ci tradiranno,"
+	line "vedrai."
 
-	para "When that happens,"
-	line "my crew along with"
-	para "our #mon teams"
-	line "will be the most"
-	para "powerful force in"
-	line "the world!"
+	para "Quel giorno, la"
+	line "mia squadra e i"
+	para "nostri #mon sa-"
+	line "ranno la forza"
+	para "più potente del"
+	line "mondo!"
 	done
 
 .introduction_text
-	ctxt "Hey, how did you"
-	line "get this far?"
+	ctxt "Ehi, come hai"
+	line "fatto ad arrivare"
+	cont "fin qui?"
 
-	para "My followers need"
-	line "to train more."
+	para "I miei seguaci"
+	line "devono allenarsi"
+	cont "di più."
 
-	para "I'm Andre."
+	para "Sono Andre."
 
-	para "This cave, right"
-	line "here, is our home."
+	para "Questa grotta,"
+	line "proprio qui, è"
+	cont "casa nostra."
 
-	para "My #mon and I"
-	line "carved it using"
-	para "nothing but our"
-	line "BARE HANDS!"
+	para "Coi miei #mon"
+	line "l'abbiamo scavata"
+	para "solo a MANI"
+	line "NUDE!"
 
-	para "These construction"
-	line "workers are so"
-	para "pathetic, relying"
-	line "on technology to"
-	para "achieve tasks,"
-	line "rather than simply"
-	para "making their body"
-	line "an indestructible"
-	cont "war machine!"
+	para "Quegli operai"
+	line "sono patetici:"
+	para "si affidano alla"
+	line "tecnologia invece"
+	para "di rendere il"
+	line "proprio corpo una"
+	para "macchina da"
+	line "guerra indistrut-"
+	cont "tibile!"
 
-	para "Think I'm crazy?"
+	para "Pensi che io sia"
+	line "pazzo?"
 
-	para "Just watch!"
+	para "Sta' a vedere!"
 	sdone
 
 .battle_won_text
 	ctxt "No!"
 
-	para "You may be strong"
-	line "now, but what will"
-	para "happen when"
-	line "society can no"
-	para "longer produce"
-	line "things to fill"
-	cont "your item pack?"
+	para "Sarai pure forte"
+	line "ora, ma che farai"
+	para "quando la società"
+	line "non produrrà più"
+	para "nulla con cui"
+	line "riempire la"
+	cont "Borsa?"
 
-	para "I'll give you a"
-	line "badge for now, but"
-	para "when the world"
-	line "ends, don't come"
-	cont "crying to me."
+	para "Per ora ti do la"
+	line "Medaglia, ma alla"
+	para "fine del mondo"
+	line "non venire a"
+	cont "piangere da me."
 	done
 
 .received_badge_text
 	ctxt "<PLAYER>"
-	line "received Muscle"
+	line "riceve la Muscle"
 	cont "Badge."
 	done
 
 .before_giving_TM_text
-	ctxt "I need to rid"
-	line "myself of such"
-	para "foul shortcuts"
-	line "that technology"
-	cont "has created."
+	ctxt "Devo liberarmi"
+	line "delle vili scor-"
+	para "ciatoie create"
+	line "dalla tecnologia."
 
-	para "Take this."
+	para "Prendi questa."
 	done
 
 .after_giving_TM_text
-	ctxt "This TM is called"
-	line "DynamicPunch."
+	ctxt "Questa MT si"
+	line "chiama Dinami-"
+	cont "pugno."
 
-	para "It's an inaccurate"
-	line "move, but if it"
-	para "hits, the foe"
-	line "becomes confused!"
+	para "È una mossa poco"
+	line "precisa, ma se"
+	para "colpisce, confonde"
+	line "il nemico!"
 
-	para "You may see it as"
-	line "an advantage, but"
-	para "I only see it as a"
-	line "way to cripple you"
-	para "and your team's"
-	line "ability to survive"
-	cont "without help."
+	para "Per te sarà un"
+	line "vantaggio, ma per"
+	para "me è solo un modo"
+	line "per rendere te e"
+	para "la tua squadra"
+	line "incapaci di cavar-"
+	cont "vela da soli."
 	done
 
 PhaceliaGym_MapEventHeader:

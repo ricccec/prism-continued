@@ -37,39 +37,42 @@ IntroOutside_MapScriptHeader:
 	jumptext .mom_intro_text
 
 .mom_intro_text
-	ctxt "It's so beautiful"
-	line "here, isn't it?"
+	ctxt "È così bello qui,"
+	line "non trovi?"
 
-	para "I'm glad we could"
-	line "have a relaxing"
-	cont "time together<...>"
+	para "Sono felice di"
+	line "questo momento di"
+	cont "relax insieme<...>"
 
-	para "I'm sorry you had"
-	line "to deal with your"
-	cont "father moving on."
+	para "Mi dispiace che"
+	line "tu abbia dovuto"
+	para "affrontare la"
+	line "perdita di papà."
 
-	para "No child wants to"
-	line "go through that<...>"
+	para "Nessun figlio"
+	line "vorrebbe passarci<...>"
 
-	para "<PLAYER>, your"
-	line "father has always"
-	para "been a great man,"
-	line "and, while he's had"
-	para "many fans, you're"
-	line "still his biggest."
+	para "<PLAYER>, tuo"
+	line "padre è sempre"
+	para "stato un grande"
+	line "uomo e, tra i"
+	para "suoi tanti fan,"
+	line "nessuno lo ammira"
+	cont "più di te."
 
-	para "I know you want to"
-	line "follow in his"
-	cont "footsteps<...>"
+	para "So che vuoi"
+	line "seguire le sue"
+	cont "orme<...>"
 
-	para "But promise me, no"
-	line "matter where you"
-	para "go in life<...> never"
-	line "forget about your"
-	cont "dear mother."
+	para "Ma promettimi:"
+	line "ovunque ti porti"
+	para "la vita<...> non"
+	line "dimenticare mai"
+	cont "la tua cara mamma."
 
-	para "Thanks for coming"
-	line "with me, <PLAYER>."
+	para "Grazie di essere"
+	line "qui con me,"
+	cont "<PLAYER>."
 	done
 
 StartingGameEarthquake:
@@ -87,20 +90,22 @@ StartingGameEarthquake:
 	end
 
 IntroCampsiteFire:
-	ctxt "Looks hot!"
-	line "Better not touch<...>"
+	ctxt "Che caldo!"
+	line "Meglio non"
+	cont "toccare<...>"
 	done
 
 IntroCampsiteMom:
-	ctxt "It's so beautiful"
-	line "here, isn't it?"
+	ctxt "È così bello qui,"
+	line "non trovi?"
 
-	para "I've missed just"
-	line "escaping into the"
-	cont "wilderness<...>"
+	para "Mi mancava"
+	line "rifugiarmi nella"
+	cont "natura selvaggia<...>"
 
-	para "Thanks for coming"
-	line "with me, <PLAYER>."
+	para "Grazie di essere"
+	line "qui con me,"
+	cont "<PLAYER>."
 	done
 
 IntroMomLeavingDialogue:
@@ -125,23 +130,24 @@ IntroMomLeavingDialogue:
 	sdone
 
 .leaving_text_2
-	ctxt "<...>Oh, heading out"
-	line "for a walk?"
+	ctxt "<...>Oh, vai a fare"
+	line "due passi?"
 
-	para "Could you try to"
-	line "get some firewood"
-	cont "for us?"
+	para "Potresti cercare"
+	line "un po' di legna"
+	cont "per il fuoco?"
 
-	para "The fire will need"
-	line "some soon to keep"
-	para "us nice and warm"
-	line "tonight!"
+	para "Presto servirà,"
+	line "per tenerci al"
+	para "caldo questa"
+	line "notte!"
 
-	para "<...>And, <PLAYER><...>"
+	para "<...>E, <PLAYER><...>"
 
 	para "<...>"
 
-	para "<...>Just, be safe!"
+	para "<...>Mi raccomando,"
+	line "fai attenzione!"
 	sdone
 
 .approach_far
@@ -179,14 +185,14 @@ BackOffAfterEarthquake:
 	end
 
 .text
-	ctxt "These rocks could"
-	line "keep sliding down"
-	cont "at any time<...>"
+	ctxt "Queste rocce"
+	line "potrebbero franare"
+	cont "ancora<...>"
 
-	para "Better to back off"
-	line "for now. Maybe"
-	para "there is another"
-	line "exit?"
+	para "Meglio stare"
+	line "indietro, per ora."
+	para "Ci sarà un'altra"
+	line "uscita?"
 	prompt
 
 .backoff

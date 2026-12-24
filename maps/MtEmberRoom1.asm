@@ -7,51 +7,54 @@ MtEmberRoom1_MapScriptHeader:
 MtEmberRoom1_Trainer_1:
 	trainer EVENT_MT_EMBER_ROOM1_TRAINER, COOLTRAINERM, 13, .before_battle_text, .battle_won_text
 
-	ctxt "Great, now I have"
-	line "no #mon, no"
-	para "healing items, and"
-	line "no way home."
+	ctxt "Bene, ora non ho"
+	line "più #mon, né"
+	para "cure, e nessun"
+	line "modo di tornare."
 
-	para "You've stranded me"
-	line "here until I"
-	cont "starve."
+	para "Mi hai lasciato"
+	line "qui a morire di"
+	cont "fame."
 
-	para "Hope you're proud"
-	line "of yourself."
+	para "Beh, complimenti!"
 	done
 
 .before_battle_text
-	ctxt "I was on my way to"
-	line "Kindle Road to"
-	para "test my skills and"
-	line "#mon."
+	ctxt "Stavo andando a"
+	line "Via Tizzone per"
+	para "mettere alla"
+	line "prova me e i"
+	cont "miei #mon."
 
-	para "But the path is"
-	line "blocked!"
+	para "Ma il sentiero è"
+	line "bloccato!"
 
-	para "You'll have to do."
+	para "Mi accontenterò"
+	line "di te."
 	done
 
 .battle_won_text
-	ctxt "Don't tell me this"
-	line "is my fault!"
+	ctxt "Non dirmi che è"
+	line "colpa mia!"
 	done
 
 ; FIXME Remove this
 MtEmberRoom1NPC:
-	ctxt "Oh<...> hello!"
+	ctxt "Oh<...> ciao!"
 
-	para "I'm trying to get"
-	line "to Kindle Road."
+	para "Sto cercando di"
+	line "andare a Via"
+	cont "Tizzone."
 
-	para "This rock is very"
-	line "hard, though."
+	para "Però questa"
+	line "roccia è proprio"
+	cont "dura."
 
-	para "If the devs help"
-	line "me, you'll be able"
-	para "to travel to"
-	line "Kindle Road, and"
-	cont "other places too!"
+	para "Se i dev mi"
+	line "aiutano, potrai"
+	para "andare a Via"
+	line "Tizzone e anche"
+	cont "altrove!"
 	done
 
 MtEmberRoom1_MapEventHeader:: db 0, 0

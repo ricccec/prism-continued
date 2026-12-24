@@ -66,7 +66,7 @@ LaurelForestPokemonOnlyGatekeepingClefairy:
 	end
 
 .want_to_leave_text
-	ctxt "Want to leave?"
+	ctxt "Vuoi uscire?"
 	done
 
 RemoveSecondPartyMember:
@@ -117,8 +117,8 @@ LaurelForestPokemonOnly_NotEnoughRoomInParty:
 	jumptext .text
 
 .text
-	ctxt "Make more room in"
-	line "your party!"
+	ctxt "Fai spazio nella"
+	line "tua squadra!"
 	done
 
 LaurelForestPokemonOnly_MapEventHeader:: db 0, 0

@@ -5,28 +5,28 @@ OwsauriPokecenter_MapScriptHeader:
 	db 0
 
 OwsauriPokecenterNPC1:
-	ctxt "North of Jaeru"
-	line "City's the league"
-	cont "of this region."
+	ctxt "A nord di Jaeru"
+	line "City c'è la Lega"
+	cont "della regione."
 
-	para "But you already"
-	line "knew that, right?"
+	para "Ma lo sapevi già,"
+	line "vero?"
 	done
 
 OwsauriPokecenterNPC2:
-	ctxt "Don't go into that"
-	line "Gym without a"
-	cont "sweater!"
+	ctxt "Non entrare in"
+	line "quella Palestra"
+	cont "senza maglione!"
 	done
 
 OwsauriPokecenterNPC3:
-	ctxt "They opened up a"
-	line "place in Hayward"
-	para "City for geolo-"
-	line "gists to study the"
-	para "earthquakes that"
-	line "have been striking"
-	cont "the region."
+	ctxt "Hanno aperto un"
+	line "centro a Hayward"
+	para "City dove i geo-"
+	line "logi studiano i"
+	para "terremoti che"
+	line "stanno colpendo"
+	cont "la regione."
 	done
 
 OwsauriPokecenter_MapEventHeader:

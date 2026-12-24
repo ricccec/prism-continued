@@ -5,31 +5,32 @@ LaurelGate_MapScriptHeader:
 	db 0
 
 LaurelGateGuard:
-	ctxt "Being a gate guard"
-	line "pays very well."
+	ctxt "Fare la guardia"
+	line "paga benissimo."
 
-	para "And what do I do?"
+	para "E cosa faccio?"
 
-	para "Stand here all"
-	line "day doing nothing!"
+	para "Sto qui tutto il"
+	line "giorno a far"
+	cont "niente!"
 
-	para "Hooray for"
-	line "capitalism!"
+	para "Viva il"
+	line "capitalismo!"
 	done
 
 LaurelGateNPC1:
-	ctxt "They are building"
-	line "these route gates"
-	cont "everywhere<...>"
+	ctxt "Stanno costruendo"
+	line "queste porte sui"
+	cont "percorsi ovunque<...>"
 	done
 
 LaurelGateNPC2:
-	ctxt "Humans didn't live"
-	line "in Naljo until"
-	para "the Protectors"
-	line "brought in those"
-	para "who were pure"
-	line "of heart."
+	ctxt "Gli umani non"
+	line "vivevano a Naljo"
+	para "finché i"
+	line "Protettori non vi"
+	para "portarono i puri"
+	line "di cuore."
 	done
 
 LaurelGate_MapEventHeader:: db 0, 0

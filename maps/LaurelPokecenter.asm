@@ -5,30 +5,30 @@ LaurelPokecenter_MapScriptHeader:
 	db 0
 
 LaurelPokecenterNPC1:
-	ctxt "Magikarp are"
-	line "so pathetic!"
+	ctxt "I Magikarp sono"
+	line "così patetici!"
 
-	para "Why would anyone"
-	line "worship them!?"
+	para "Perché mai"
+	line "venerarli!?"
 	done
 
 LaurelPokecenterNPC2:
-	ctxt "Why is that man"
-	line "upset about this"
-	cont "city growing?"
+	ctxt "Perché quell'uomo"
+	line "odia che la città"
+	cont "cresca?"
 
-	para "I find that notion"
-	line "very exciting!"
+	para "A me l'idea"
+	line "entusiasma!"
 	done
 
 LaurelPokecenterNPC3:
-	ctxt "This city keeps"
-	line "moving gradually"
-	para "towards becoming"
-	line "just another typ-"
-	cont "ical urban town."
+	ctxt "Questa città sta"
+	line "diventando a poco"
+	para "a poco l'ennesimo"
+	line "centro urbano"
+	cont "qualunque."
 
-	para "It makes me sick."
+	para "Mi fa star male."
 	done
 
 LaurelPokecenter_MapEventHeader:: db 0, 0

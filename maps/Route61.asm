@@ -5,9 +5,9 @@ Route61_MapScriptHeader:
 	db 0
 
 Route61Sign:
-	ctxt "Yuva Mila Lake"
-	next "The path to many"
-	next "cities!"
+	ctxt "Lago Yuva Mila"
+	next "La via per molte"
+	next "città!"
 	done
 
 Route61MagnetTrainSign:
@@ -17,61 +17,64 @@ Route61MagnetTrainSign:
 Route61_Trainer_1:
 	trainer EVENT_ROUTE_61_TRAINER_1, FISHER, 8, .before_battle_text, .battle_won_text
 
-	ctxt "The fish are"
-	line "always biting"
-	cont "here."
+	ctxt "Qui i pesci"
+	line "abboccano sempre."
 	done
 
 .before_battle_text
-	ctxt "This is my secret"
-	line "fishing spot."
+	ctxt "Questo è il mio"
+	line "angolo di pesca"
+	cont "segreto."
 	done
 
 .battle_won_text
-	ctxt "Don't tell anyone!"
+	ctxt "Non dirlo a"
+	line "nessuno!"
 	done
 
 Route61_Trainer_2:
 	trainer EVENT_ROUTE_61_TRAINER_2, FISHER, 9, .before_battle_text, .battle_won_text
 
-	ctxt "Maybe I should let"
-	line "them dangle around"
-	para "the hook a bit"
-	line "before I decide"
-	para "that they should"
-	line "go to town with"
-	cont "me."
+	ctxt "Forse dovrei"
+	line "lasciarli"
+	para "penzolare un po'"
+	line "all'amo prima di"
+	para "decidere se"
+	line "portarli in città"
+	cont "con me."
 	done
 
 .before_battle_text
-	ctxt "I have a rod that's"
+	ctxt "Ho un amo che è"
 	line "super."
 	done
 
 .battle_won_text
-	ctxt "That's how I caught"
-	line "these #mon!"
+	ctxt "È così che ho"
+	line "preso questi"
+	cont "#mon!"
 	done
 
 Route61_Trainer_3:
 	trainer EVENT_ROUTE_61_TRAINER_3, FISHER, 10, .before_battle_text, .battle_won_text
 
-	ctxt "It'd be a good idea"
-	line "to sleep with the"
-	cont "fishes."
+	ctxt "Sarebbe una buona"
+	line "idea dormire coi"
+	cont "pesci."
 
-	para "Still wrong?"
+	para "Sbagliato anche"
+	line "questo?"
 	done
 
 .before_battle_text
-	ctxt "Hook, line and"
-	line "sinker!"
+	ctxt "Abboccato: amo,"
+	line "lenza e piombo!"
 	done
 
 .battle_won_text
-	ctxt "What, that idiom"
-	line "doesn't apply"
-	cont "here?"
+	ctxt "Che c'è, il modo"
+	line "di dire qui non"
+	cont "vale?"
 	done
 
 Route61_MapEventHeader:: db 0, 0

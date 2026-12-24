@@ -32,83 +32,84 @@ LaurelLabFossilCaseNPC:
 	jumptext .case_given_text
 
 .give_fossil_case_text
-	ctxt "I know about four"
-	line "#mon fossils."
+	ctxt "Conosco quattro"
+	line "fossili di"
+	cont "#mon."
 
-	para "Anorith comes from"
-	line "a Claw Fossil."
+	para "Anorith nasce dal"
+	line "Fossile Artiglio."
 
-	para "Lileep comes from"
-	line "a Root Fossil."
+	para "Lileep nasce dal"
+	line "Fossile Radice."
 
-	para "Cranidos comes"
-	line "from a Skull"
-	cont "Fossil."
+	para "Cranidos nasce"
+	line "dal Fossile"
+	cont "Cranio."
 
-	para "And Shieldon comes"
-	line "from an Armor"
-	cont "Fossil."
+	para "E Shieldon nasce"
+	line "dal Fossile"
+	cont "Scudo."
 
-	para "You can find"
-	line "fossils by mining,"
-	cont "so, good luck!"
+	para "I fossili si"
+	line "trovano scavando:"
+	cont "buona fortuna!"
 
-	para "Oh, but you need"
-	line "somewhere safe to"
-	cont "carry them."
+	para "Ah, ma ti serve un"
+	line "posto sicuro dove"
+	cont "tenerli."
 
-	para "Here, try this."
+	para "Tieni, prova"
+	line "questo."
 	sdone
 
 .case_given_text
-	ctxt "If you mine up a"
-	line "fossil, put it in"
-	para "that Fossil Case"
-	line "and bring it here!"
+	ctxt "Se scavando trovi"
+	line "un fossile,"
+	para "mettilo nel"
+	line "PortaFossili e"
+	cont "portalo qui!"
 	done
 
 .have_one_fossil_text
-	ctxt "You have a fossil"
-	line "in your Fossil"
-	cont "Case!"
+	ctxt "Hai un fossile"
+	line "nel tuo"
+	cont "PortaFossili!"
 
-	para "If you want to try"
-	line "to revive it, take"
-	cont "it to my partner."
+	para "Se vuoi provare a"
+	line "rianimarlo, va'"
+	cont "dal mio collega."
 
-	para "Or would you"
-	line "rather donate it"
-	cont "for research?"
+	para "O preferisci"
+	line "donarlo alla"
+	cont "ricerca?"
 	prompt
 
 .have_many_fossils_text
-	ctxt "You have @"
+	ctxt "Hai @"
 	deciram wFossilCaseCount, 1, 2
 	ctxt ""
-	line "fossils in your"
-	cont "Fossil Case!"
+	line "fossili nel tuo"
+	cont "PortaFossili!"
 
-	para "If you want to try"
-	line "to revive them,"
-	para "pick one and take"
-	line "it to my partner."
+	para "Se vuoi provare a"
+	line "rianimarli,"
+	para "scegline uno e"
+	line "va' dal collega."
 
-	para "Or would you"
-	line "rather donate one"
-	para "of your fossils"
-	line "for research?"
+	para "O preferisci"
+	line "donarne uno alla"
+	cont "ricerca?"
 	prompt
 
 .refused_text
-	ctxt "Oh well, come back"
-	line "later if you"
-	cont "change your mind."
+	ctxt "Pazienza, torna"
+	line "pure se cambi"
+	cont "idea."
 	done
 
 .donated_text
-	ctxt "Thank you very"
-	line "much for your"
-	cont "donation!"
+	ctxt "Grazie mille per"
+	line "la donazione!"
 	done
 
 .count_donation_and_take_fossil
@@ -232,68 +233,70 @@ LaurelLabRevivalScientist:
 	step_end
 
 .this_is_a_mon_text
-	ctxt "Ah! This is a"
+	ctxt "Ah! Ecco un"
 	line "<STRBF1>!"
 	sdone
 
 .help_me_text
-	ctxt "I need you to help"
-	line "me complete the"
-	cont "process. Come!"
+	ctxt "Aiutami a"
+	line "completare il"
+	cont "processo. Vieni!"
 	prompt
 
 .introduction_text
-	ctxt "I am a scientist."
+	ctxt "Sono uno"
+	line "scienziato."
 
-	para "That's right, a"
-	line "SCIENTIST!"
+	para "Proprio così, uno"
+	line "SCIENZIATO!"
 
-	para "I invented a"
-	line "machine to revive"
-	cont "#mon fossils."
+	para "Ho inventato una"
+	line "macchina che"
+	para "rianima i fossili"
+	line "di #mon."
 
-	para "Want me to try the"
-	line "machine on yours?"
+	para "Vuoi che la provi"
+	line "sui tuoi?"
 	done
 
 .rejected_text
-	ctxt "What, you don't"
-	line "trust<...>"
+	ctxt "Cosa, non ti fidi"
+	line "di<...>"
 
-	para "A SCIENTIST?!"
+	para "UNO SCIENZIATO?!"
 	done
 
 .no_fossil_text
-	ctxt "You don't have any"
-	line "fossils. You can't"
-	cont "fool a scientist!"
+	ctxt "Non hai fossili."
+	line "Non si inganna"
+	cont "uno scienziato!"
 	done
 
 .aborted_puzzle_text
-	ctxt "What? You want to"
-	line "stop?"
+	ctxt "Cosa? Vuoi"
+	line "smettere?"
 
-	para "Alright, come back"
-	line "later then if you"
-	para "want to revive a"
-	line "fossil."
+	para "Va bene, torna"
+	line "più tardi se vuoi"
+	para "rianimare un"
+	line "fossile."
 	done
 
 .here_is_your_mon_text
-	ctxt "I was successful!"
+	ctxt "Ha funzionato!"
 
-	para "Here is your"
+	para "Ecco il tuo"
 	line "<STRBF1>!"
 	done
 
 .no_room_text
-	ctxt "You don't have room"
-	line "in your party or"
-	para "box for another"
+	ctxt "Non hai posto in"
+	line "squadra o nel Box"
+	para "per un altro"
 	line "#mon!"
 
-	para "Were you expecting"
-	line "me to fail?!"
+	para "Ti aspettavi che"
+	line "fallissi?!"
 	done
 
 LaurelLab_MapEventHeader:: db 0, 0

@@ -18,15 +18,15 @@ PrisonRoof_Trainer_1:
 	jumptextfaceplayer .after_battle_text
 
 .before_battle_text
-	ctxt "What, what, what?"
+	ctxt "Che, che, che?"
 	done
 
 .battle_won_text
-	text "Uh<...>"
+	text "Ehm<...>"
 	done
 
 .after_battle_text
-	ctxt "What happened?"
+	ctxt "Che è successo?"
 	done
 
 PrisonRoof_Trainer_2:
@@ -39,59 +39,58 @@ PrisonRoof_Trainer_2:
 	jumptext .after_battle_text_3
 
 .before_battle_text
-	ctxt "Dangit, Grady,"
-	line "stay focused."
+	ctxt "Uffa, Grady,"
+	line "concentrati."
 
-	para "I hate taking care"
-	line "of this guy<...>"
+	para "Odio dover badare"
+	line "a questo tizio<...>"
 	done
 
 .battle_won_text
-	ctxt "Wait, aren't you"
-	line "an inmate?"
+	ctxt "Un attimo, non"
+	line "sei qui in cella?"
 	done
 
 .after_battle_text_1
-	ctxt "This is seriously"
-	line "one of the worst"
-	cont "prisons ever."
+	ctxt "Questa è davvero"
+	line "una delle carceri"
+	cont "peggiori in giro."
 
-	para "These prisoners"
-	line "could break out"
-	para "at any time if"
-	line "they wanted to."
+	para "I detenuti"
+	line "potrebbero evadere"
+	cont "quando gli pare."
 
-	para "Grady and I dang"
-	line "near run the whole"
-	para "security in this"
-	line "place nowadays."
+	para "Ormai io e Grady"
+	line "mandiamo avanti"
+	para "quasi da soli la"
+	line "sicurezza qui."
 
-	para "Isn't that right,"
-	line "huh, Grady?"
+	para "Non è vero,"
+	line "eh, Grady?"
 	sdone
 
 .after_battle_text_2
-	ctxt "Grady: Huh?"
+	ctxt "Grady: Eh?"
 	sdone
 
 .after_battle_text_3
-	ctxt "Anyway, you're just"
-	line "a kid."
+	ctxt "Comunque, tu sei"
+	line "solo un moccioso."
 
-	para "They should've sent"
-	line "you to juvie."
+	para "Dovevano mandarti"
+	line "al riformatorio."
 
-	para "Go down to the"
-	line "workout room and"
-	para "ask Paulie for"
-	line "the new password"
-	cont "to the basement."
+	para "Vai alla sala"
+	line "pesi e chiedi a"
+	para "Paulie la nuova"
+	line "password del"
+	cont "seminterrato."
 
-	para "It's because of"
-	line "his incompetence"
-	para "that we gotta"
-	line "keep changing the"
-	cont "darn password<...>"
+	para "È per colpa della"
+	line "sua incompetenza"
+	para "che dobbiamo"
+	line "continuare a"
+	cont "cambiarla<...>"
 	done
 
 PrisonRoof_MapEventHeader:

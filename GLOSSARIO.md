@@ -225,6 +225,44 @@ verificare/abbreviazioni forzate:
 - Voci con start_asm metrico/imperiale (Exploud, Flareon, Froslass, Golbat):
   struttura asm intatta, tradotte entrambe le varianti (km/miglia, °C/°F, ml/once).
 
+### Da maps batch maps_05 (24/12/2026) — Magikarp Caverns/Merson/Milos/Moraga/Mound/Mt Boulder/Mt Ember
+- **Marine Badge / Sprout Badge** (Rijon, fan) lasciate in inglese come Fist/Star Badge (decisione maps_02: uniformare tutte le Badge fan in un passaggio unico).
+- **Move Relearner** → «Ricordamosse» (ufficiale Gen 4; MoragaMoveRelearner).
+- **Jumping Shoes** (strumento evento custom, non in item_names.asm) → «Scarpe da Salto» (MilosB2Fb).
+- **Green Orb** → «Sfera Verde» (da item_names.asm); Razor Fang→«Affilodente», Lemonade→«Limonata», Heart Scale→«Squama Cuore», Mystic Water→«Acquamagica», Giga Drain→«Gigassorbim.» (tutti da file nomi già tradotti).
+- **The Messenger** (figura leggendaria fan, MagikarpCavernsEnd) → «Messaggero» (descrittivo).
+- **switch** dei puzzle Milos → «leva» («<PLAYER> aziona la leva verde!»); i cartelli latini (INVICTVS MANEO ecc.) lasciati in latino.
+- **No. 08 / No. 13** (scienziati numerati, cutscene MilosB1F) → «N. 08 / N. 13».
+- Ordinali del Gold Token man (db "first@"…) → «primo@…ottavo@»: il buffer è di 8 byte, «settimo@» entra esatto; la riga «<STRBF1> traguardo!» vale al massimo 18 char reali (il checker la segnala per il worst case 10 di STRBF).
+- Insegna palestra: schema «Palestra #mon» / «di <città>» / «Capopalestra: <nome>» (coerente con AzaleaTown).
+- **Tunod / Rankor** (regioni fan), **Karpman / Lois / Josiah / Erin / Botan / Red-Yellow-Green-Black-Pink Patroller** invariati.
+- «BLA» e «TBA.» (placeholder di debug, MtEmberGateway) lasciati invariati.
+- Trainer_5 di MtEmber cita i Monty Python («I'm feeling very depressed»): resa letterale, gag mantenuta a senso.
+
+### Da maps batch maps_04 (24/12/2026) — Intro/Jaeru/Laurel/LongTunnel
+- **Sparky Badge / Charm Badge** — badge fan di Prism lasciate in inglese (come da convenzione maps_02); «This badge» nel testo descrittivo → «Questa Medaglia».
+- **Protectors** (lore Naljo, LaurelGate) → «Protettori»; «Naljo opens to the world» (poster Magnetotreno) con Magnet Train→«Magnetotreno».
+- **Name Rater** (insegna LaurelCity) → «esperto di nomi» — nome ufficiale Gen 2 IT da verificare, allineare quando si tradurrà `special NameRater`.
+- **Fossili** (LaurelLab): Claw/Root/Skull/Armor Fossil → «Fossile Artiglio/Radice/Cranio/Scudo» (ufficiali Gen 3/4); Fossil Case = «PortaFossili» (item_names).
+- **sticks/stickers** (LaurelStick): gioco di parole reso «rametti»/«fumetti»; l'item Stick = «Ramoscello» (item_names).
+- **joined the party** (#mon che si uniscono in Laurel Forest) → «si unisce alla squadra!».
+- **Curo Shards** → «Scaglie Curo» (item_names: Scaglia Curo); Light Ball → «Elettropalla»; Burnt Berry → «Baccarsa» (plurale colloquiale «Baccarse» nei dialoghi di Pikachu).
+- **Oceanview** (città fan citata a JaeruPokecenter) invariata.
+- «be a wimp» → «coniglio» (epiteto neutro rispetto al genere del giocatore).
+
+### Da maps batch maps_07 (24/12/2026) — Phacelia/Phancero/Phlox/PowerPlant/Prison
+- **Cable Club** → «Cavoclub» (ufficiale Gen 2); Colosseum→«Colosseo», Trade Center→«Sala Scambi», **Time Capsule → «Giratempo»** (ufficiale Gen 2); Trade/Battle Machine → «Macchina Scambi/Lotte» (PokecenterBackroom).
+- **Phenac City** (Orre, Colosseum) lasciata invariata: nome IT ufficiale da verificare.
+- **Veilstone City → «Memoride»**, **Lavaridge Town → «Cuordilava»**, **Unova → «Unima»** (ufficiali; porte PhloxLab2F).
+- **Devon Corp → «Devon SpA»** (sullo schema Silph SpA; l'ufficiale RSE è «Devon S.p.A.», da verificare la grafia).
+- Bingo (PhloxBingo): card→«cartella», line→«linea»; premi composti riordinati «<STRBF2> <STRBF1>» = riga/colonna/diagonale + prima..quinta / giù/su. GotItem: tolto l'articolo inglese «a/an» (<STRBF1>) dal testo, l'asm che lo calcola resta ma è inerte.
+- Interruttori PhloxLab1F: colori tradotti (Rosso/Blu/Verde/Giallo/Marrone) — NON sono i nomi in codice dei Palette Patroller, che restano inglesi.
+- **Wigglyjelly!** (password della prigione) lasciata invariata.
+- Testi glitch di PhanceroRoom (cartelli Glitch City, versi di Phancero) lasciati invariati di proposito.
+- **Exe-gutivo degli Exeggutor**: resa del pun «Executive of Exeggutor» (PhloxLab3F).
+- **Acqua Mines / Lonely Caverns / Laurel Forest / Saxifrage** invariati (fan); «Officer:» (dialogo) → «Agente:».
+- Lance al figlio: «My child!» → «Figlio mio!» (maschile inevitabile, PowerPlantLobby).
+
 ### Da maps batch maps_02 (24/12/2026) — Castro/Clathrite/Dream/Eagulou/Ember/Espo/Faraway/Firelight/Goldenrod
 - **Badge fan di Prism** (Fist Badge di Koji, Star Badge di Silver) lasciate in
   inglese come le altre Badge fan già presenti nei maps non tradotti (Haze/Hive/
@@ -256,3 +294,73 @@ verificare/abbreviazioni forzate:
 - «-BELCH-» (Gengar) → «-RUTTO-»; «Myuu<...>» (verso di Mew) invariato.
 - Dream world: «dementia» reso «demenza» per mantenere il gioco di parole con
   «dimensione» (DreamSequence).
+
+### Da maps batch maps_03 (24/12/2026) — Goldenrod sotterranei/Gravel/Haunted/Hayward/Heath/Ilex/IlksLab/IntroCave
+- **Southland Mall** (grande magazzino di Hayward) — nome fan, invariato.
+- **The Messenger** (HeathGymGate) → «il Messaggero»; **Guardians** → «Guardiani»
+  (coerente con «Guardiano di Naljo»); **legends** → «i leggendari».
+- **Ore Case** → «PortaMineral» (da item_names.asm); Ore→Minerale/i, Coal→Carbone,
+  Soot Sack→Sacca Cenere, smelt→fondere (coerenti con item_names/glossario).
+- **Egg Appraiser** (HaywardHouse) → «Valutatore di Uova» (nome nostro).
+- **Happiness rater** (HappinessRater) → «Giudice Felicità» (già nel token tracker);
+  «Grade: S/A/B/C/D» → «Voto: …».
+- **Haircut Brothers** (GoldenrodUnderground) → «fratelli parrucchieri»;
+  «#mon Salon» → «Salone #mon». Nelle frasi esito taglio il nickname è stampato
+  da `text_from_ram`: il testo dopo inizia con « sembra» per stare nei 18.
+- **Paleoseismology lab** → «Laboratorio di paleosismologia»; earthquake lab →
+  «laboratorio sismico».
+- Distributore HaywardMartF6: menu `db` allineato a item_names (Acqua Fresca,
+  Gassosa, Limonata); sfere → Sfera Rossa/Blu/Verde, uova → Uovo Rubino/
+  Uovo Zaffiro/UovoSmeraldo (da item_names.asm).
+- **Mansion Key / Nature Badge / Pink Patroller / Rinji / Phillip Ilk /
+  Mr. Spandex → sig. Spandex** — nomi fan invariati (Badge come da decisione
+  maps_02); Cage Key non citato nei testi.
+- Unità di misura in HaywardEarthquakeLab (`db` in start_asm):
+  kilometers→«chilometri», miles→«miglia» (<STRBF2>, 10 char max rispettato).
+- Citazioni Buddha dei SAGE/MEDIUM in HauntedForest: rese in italiano standard
+  (non sono testi ufficiali Pokémon).
+- **teal gravestone** → «lapide verde acqua» (enigma colori del Maniero: l'ordine
+  rosso, grigio, blu, giallo, marrone, verde acqua è un indizio, mantenuto).
+
+### Da maps batch maps_06 (24/12/2026) — MtEmber/MysteryZone/NaljoBorder/Olcan/Owsauri/Oxalis/Phacelia
+- **Mt. Ember** → «Monte Brace» (così in engine/landmarks.asm; maps_02 citava
+  «Monte Braciere»: da uniformare su «Monte Brace»).
+- **Seagallop Ferry** lasciato invariato (insegna OlcanIsle); il nome IT
+  ufficiale FRLG del servizio traghetti è da verificare.
+- **Kin Island** invariato (MtEmberSmallRoom): isola Sevii, nome IT ufficiale
+  da verificare.
+- **Protect Pads** → «Paracolpi» (ufficiale Gen 4; MtEmberWest, item solo
+  citato nel testo, il give è commentato e la costante non esiste).
+- **Battle Girl** → «Lottatrice» (classe ufficiale; MtEmberWest).
+- **Chuck** lasciato invariato (ufficiale IT: Furio) — stessa scelta di Whitney.
+- **Mystery Zone/League** → «Zona Misteriosa» / «Lega Misteriosa».
+- **Hail Badge, Pyre Badge, Muscle Badge** lasciate in inglese come le altre
+  Badge fan di Prism (vedi nota maps_02).
+- **Name Rater** (insegna OwsauriCity) → «Esperto di nomi»; ufficiale Gen 2 da
+  verificare, allineare quando si tradurrà OwsauriNamerater.
+- **Stat Experience** → «Esp. Statistiche» (OwsauriStatEXP); menu statistiche
+  PS/Attacco/Difesa/Velocità/Speciale.
+- **Freeze Burn** → «Gelustione», **Will-O-Wisp** → «Fuocofatuo»,
+  **DynamicPunch** → «Dinamipugno» (MT delle palestre Owsauri/Oxalis/Phacelia).
+- **Rankor** (regione fan) invariato; «Rankor Archipelago» → «arcipelago di
+  Rankor»; **Mt. Tritorch** → «Monte Tritorch»; Olcan Isle/Southerly City/
+  Jaeru City/Hayward City/Spurge City invariati.
+- **Orphan Card** → «CartaOrfano» (da item_names.asm); Orphan Points →
+  «Punti Orfano»; menu adozione: «Cancel» → «Annulla».
+- **Lucky Punch** → «Pugnofortuna», **Shiny Stone** → «Pietrabrillo»
+  (da item_names.asm).
+- «BLA»/«<...>» placeholder di debug lasciati invariati (MtEmberSouth,
+  MtEmberWest, MysteryZoneLeagueGold/Red).
+- **game coins** → «monete gioco» (OwsauriGameCorner), coerente col dubbio già
+  aperto su gettoni/monete; **Coin Case** ancora invariato.
+
+### Da maps batch maps_08 (24/12/2026) — Prison/ProvincialPark/RijonLeague/Route34-65
+- **Roof Card** → «Carta Tetto», **Cage Key** → «Chiave Cella» (da item_names.asm).
+- **White Badge** (Joe, Route57Gym) lasciata in inglese come le altre Badge fan.
+- **Hall of Fame** → «Sala d'Onore» (ufficiale).
+- **Equality River** invariato (coerente con signpost.asm); «Equality River Gym» → «Palestra di Equality River».
+- Landmark fan resi descrittivi: Cycling Peak→«Picco Ciclabile», Cycling Foothill→«Colle Ciclabile», Rijoh Bridge→«Ponte Rijoh», Origal Maze→«Labirinto Origal», Nugget Pass→«Passo Pepita», Hayward Docks→«Moli di Hayward», Dock Underpass→«Sottopasso moli», Gravel Canyon→«Canyon Gravel», Merson Pass→«Passo Merson», Mt. Boulder Range→«Catena del Boulder», Rainbow Tower→«Torre Arcobaleno» (sul cartello direzioni «TorreArcobaleno» per i 18 char), Southedge Bay→«Baia Southedge», Tan Boat Creek→«Rio Tan Boat», Jaeru Plains→«Piana di Jaeru», Powerline Road→«Via dei Tralicci», Yuva Mila Lake→«Lago Yuva Mila», Castro Field→«Campi Castro», Moraward Path→«Sentiero Moraward», Western Docks→«Moli Occidentali», Naljo Border→«Confine Naljo», Acania Docks→«Moli di Acania», Talrus Foothill→«Pendici Talrus».
+- **Talrus Heights** (cartello Lega, con motto latino «E pluribus unum») lasciato invariato.
+- **Wigglyjelly / Jigglydoughnut** (password prigione) invariati: giochi di parole su nomi specie, che non si traducono.
+- **#bucks** → «#dollari» (ProvincialParkGate).
+- Menu ProvincialParkGate ≤15 char (coordinate box hardcodate): «Partecipa», «Offerta weekend», «Istruzioni», «No, grazie», «NN minuti ¥XXXX».

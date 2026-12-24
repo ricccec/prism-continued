@@ -5,21 +5,21 @@ MersonPokecenter_MapScriptHeader:
 	db 0
 
 MersonPokecenterNPC1:
-	ctxt "That path to South"
-	line "Rijon should have"
-	para "been cleared a"
-	line "long time ago."
+	ctxt "Il passaggio per"
+	line "Rijon Sud andava"
+	para "sgomberato molto"
+	line "tempo fa."
 	done
 
 MersonPokecenterNPC2:
-	ctxt "There's a man who"
-	line "is very interested"
-	cont "in a full #dex."
+	ctxt "C'è un uomo molto"
+	line "interessato a un"
+	cont "#dex completo."
 
-	para "He gave me four"
-	line "Gold Tokens"
-	para "because I own more"
-	line "than 30 #mon!"
+	para "Mi ha dato quattro"
+	line "Gettoni d'Oro"
+	para "perché ho più di"
+	line "30 #mon!"
 	done
 
 MersonPokecenter_MapEventHeader:: db 0, 0

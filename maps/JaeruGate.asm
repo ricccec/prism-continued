@@ -5,12 +5,12 @@ JaeruGate_MapScriptHeader:
 	db 0
 
 JaeruGateGuard:
-	ctxt "If you got here by"
-	line "taking the portal,"
-	para "we can't let you"
-	line "pass."
+	ctxt "Se arrivi qui"
+	line "dal portale,"
+	para "non possiamo"
+	line "farti passare."
 
-	para "Sorry."
+	para "Spiacenti."
 	done
 
 JaeruGate_MapEventHeader:: db 0, 0

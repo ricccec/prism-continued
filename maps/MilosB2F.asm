@@ -123,11 +123,11 @@ MilosB2FColorSwitchExplanationSign:
 	jumptext .text
 
 .text
-	ctxt "Colored switches"
-	line "will change"
-	para "whether blocks of"
-	line "the same color"
-	cont "appear or not."
+	ctxt "Gli interruttori"
+	line "colorati fanno"
+	para "apparire o sparire"
+	line "i blocchi dello"
+	cont "stesso colore."
 	done
 
 MilosB2FGreenSwitch:
@@ -139,8 +139,8 @@ MilosB2FGreenSwitch:
 	closetextend
 
 MilosB2F_Text_PulledGreenSwitch::
-	ctxt "<PLAYER> pulled the"
-	line "green switch!"
+	ctxt "<PLAYER> aziona"
+	line "la leva verde!"
 	sdone
 
 MilosB2FRedSwitch:
@@ -152,8 +152,8 @@ MilosB2FRedSwitch:
 	closetextend
 
 MilosB2F_Text_PulledRedSwitch::
-	ctxt "<PLAYER> pulled the"
-	line "red switch!"
+	ctxt "<PLAYER> aziona"
+	line "la leva rossa!"
 	sdone
 
 MilosB2FYellowSwitch:
@@ -165,8 +165,8 @@ MilosB2FYellowSwitch:
 	closetextend
 
 MilosB2F_Text_PulledYellowSwitch::
-	ctxt "<PLAYER> pulled the"
-	line "yellow switch!"
+	ctxt "<PLAYER> aziona"
+	line "la leva gialla!"
 	sdone
 
 MilosB2FBrownSwitch:
@@ -178,8 +178,8 @@ MilosB2FBrownSwitch:
 	closetextend
 
 MilosB2F_Text_PulledBrownSwitch::
-	ctxt "<PLAYER> pulled the"
-	line "brown switch!"
+	ctxt "<PLAYER> aziona"
+	line "la leva marrone!"
 	sdone
 
 MilosB2FLatinSign1:
@@ -236,54 +236,57 @@ MilosB2FJump:
 MilosB2F_PurplePatroller:
 	trainer EVENT_MILOS_B2F_PURPLE_PATROLLER, PATROLLER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "Red is trying to"
-	line "collect strange"
-	para "orb shards from"
-	line "around the region."
+	ctxt "Red sta cercando"
+	line "strani frammenti"
+	para "di sfera in giro"
+	line "per la regione."
 	done
 
 .before_battle_text
-	ctxt "There's a rare item"
-	line "somewhere in this"
-	cont "dump!"
+	ctxt "In questo letamaio"
+	line "c'è un oggetto"
+	cont "raro!"
 
-	para "If we get that,"
-	line "Red will be very"
-	cont "pleased with us."
+	para "Se lo troviamo,"
+	line "Red sarà molto"
+	para "soddisfatto di"
+	line "noi."
 	done
 
 .battle_won_text
-	ctxt "I don't get it."
+	ctxt "Non capisco."
 
-	para "You don't even see"
-	line "us as a threat<...>"
+	para "Non ci vedi"
+	line "nemmeno come una"
+	cont "minaccia<...>"
 	done
 
 MilosB2F_BluePatroller:
 	trainer EVENT_MILOS_B2F_BLUE_PATROLLER, PATROLLER, 10, .before_battle_text, .battle_won_text
 
-	ctxt "I won't gain any"
-	line "respect if I keep"
-	cont "losing to kids!"
+	ctxt "Non mi rispetterà"
+	line "nessuno, se perdo"
+	cont "coi ragazzini!"
 	done
 
 .before_battle_text
-	ctxt "I'm much better"
-	line "prepared this time"
-	cont "around."
+	ctxt "Stavolta sono"
+	line "molto più"
+	cont "preparato."
 
-	para "You better stop"
-	line "pestering us, so"
-	para "Red may continue"
-	line "with his plans."
+	para "Smettila di darci"
+	line "il tormento: Red"
+	para "deve portare"
+	line "avanti i suoi"
+	cont "piani."
 	done
 
 .battle_won_text
-	ctxt "Can't you just let"
-	line "me win?"
+	ctxt "Non potevi"
+	line "lasciarmi vincere?"
 
-	para "I don't wanna be an"
-	line "intern forever."
+	para "Non voglio fare lo"
+	line "stagista a vita."
 	done
 
 MilosB2F_MapEventHeader:: db 0, 0

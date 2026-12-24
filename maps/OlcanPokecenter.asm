@@ -11,37 +11,37 @@ OlcanPokecenter_MapScriptHeader:
 	return
 
 OlcanPokecenterNPC1:
-	ctxt "A small quake hit"
-	line "the island"
-	cont "recently."
+	ctxt "Di recente una"
+	line "piccola scossa ha"
+	cont "colpito l'isola."
 
-	para "The dock was"
-	line "damaged, so we're"
-	para "stranded here for"
-	line "the time being."
+	para "Il molo è"
+	line "danneggiato: per"
+	para "ora siamo"
+	line "bloccati qui."
 	done
 
 OlcanPokecenterNPC2:
-	ctxt "I could reach"
-	line "Southerly by"
-	para "surfing, but the"
-	line "high sea is"
-	para "infested with sea"
-	line "monsters!"
+	ctxt "Potrei arrivare a"
+	line "Southerly a nuoto,"
+	para "ma il mare aperto"
+	line "è infestato di"
+	para "mostri marini!"
 
-	para "At least this"
-	line "Center is cozy."
+	para "Almeno questo"
+	line "Centro è"
+	cont "accogliente."
 	done
 
 OlcanPokecenterNPC3:
-	ctxt "Rankor residents"
-	line "are such a nice"
-	para "and hospitable"
-	line "community."
+	ctxt "Gli abitanti di"
+	line "Rankor sono una"
+	para "comunità gentile"
+	line "e ospitale."
 
-	para "I hope for them"
-	line "they get to keep"
-	cont "their sovereignty."
+	para "Spero che possano"
+	line "mantenere la loro"
+	cont "sovranità."
 	done
 
 OlcanPokecenter_MapEventHeader:

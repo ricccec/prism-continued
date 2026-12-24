@@ -95,74 +95,73 @@ PhloxLabB1FGuard:
 .before_battle_text
 	ctxt "zzz<...>"
 
-	para "Ah, uh, what?"
+	para "Ah, eh, cosa?"
 
-	para "What time is it?"
+	para "Che ore sono?"
 
-	para "Oh wait, are you"
-	line "really supposed to"
-	cont "be in here?"
+	para "Un momento, tu"
+	line "avresti davvero il"
+	cont "permesso di stare"
+	para "qui?"
 
-	para "Trying to steal"
-	line "equipment off of"
-	para "private property,"
-	line "are you now?"
+	para "Volevi rubare"
+	line "attrezzature da"
+	para "una proprietà"
+	line "privata, eh?"
 
-	para "I'm afraid you have"
-	line "to leave, pronto."
+	para "Temo che tu debba"
+	line "andartene, subito."
 
 	para "<...>"
 
-	para "Why do you just"
-	line "stand there?"
+	para "Perché stai lì"
+	line "senza muoverti?"
 
-	para "All silent?"
+	para "Tutto muto?"
 
-	para "You're not going to"
-	line "play any mind"
-	para "games on me. This"
-	line "ends now!"
+	para "Con me i giochetti"
+	line "mentali non"
+	para "funzionano. Fini-"
+	line "sce qui!"
 	sdone
 
 .battle_won_text
-	text "What?"
+	text "Cosa?"
 	done
 
 .after_battle_text
-	ctxt "OK, I'll be honest"
-	line "with you here."
+	ctxt "OK, sarò sincero"
+	line "con te."
 
-	para "I have nothing"
-	line "else to defend"
-	cont "myself with now."
+	para "Non mi è rimasto"
+	line "altro con cui"
+	cont "difendermi."
 
-	para "I have something"
-	line "you might want<...>"
+	para "Ho una cosa che"
+	line "potrebbe servirti<...>"
 
-	para "I'll give it to you"
-	line "if you just turn"
-	cont "around and leave."
+	para "Te la do se ti"
+	line "giri e te ne vai."
 
-	para "When problems"
-	line "happen here, it's"
-	para "never ever"
-	line "anybody's fault."
+	para "Quando qui succede"
+	line "un guaio, non è"
+	para "mai e poi mai"
+	line "colpa di nessuno."
 	sdone
 
 .gave_lab_card_text
-	ctxt "That should get"
-	line "you into the lab,"
-	para "where you won't be"
-	line "my problem<...>"
+	ctxt "Con quella entri"
+	line "nel laboratorio,"
+	para "dove non sarai più"
+	line "un problema mio<...>"
 	sdone
 
 .already_battled_text
-	ctxt "I don't have"
-	line "anything else but"
-	para "the clothes on my"
-	line "back, and I haven't"
-	para "washed those in"
-	line "weeks."
+	ctxt "Non mi resta altro"
+	line "che i vestiti che"
+	para "ho addosso, e non"
+	line "li lavo da"
+	para "settimane."
 	done
 
 PhloxLabB1F_MapEventHeader:

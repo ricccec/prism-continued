@@ -9,19 +9,19 @@ Route64HiddenItem:
 	db GOLD_TOKEN
 
 Route64SilphWarehouseSign:
-	ctxt "Silph Warehouse"
+	ctxt "Deposito Silph"
 	done
 
 Route64NaljoBorderSign:
-	ctxt "<UP> Naljo Border"
-	next "  (Acania Docks)"
+	ctxt "<UP> Confine Naljo"
+	next "  (Moli di Acania)"
 	next "<RIGHT> Hayward City"
 	done
 
 Route64NaljoBorderInfoSign:
-	ctxt "Western Docks"
-	next "<LEFT> Naljo Border"
-	next "  (Acania Docks)"
+	ctxt "Moli Occidentali"
+	next "<LEFT> Confine Naljo"
+	next "  (Moli di Acania)"
 	next "<RIGHT> Hayward City"
 	done
 

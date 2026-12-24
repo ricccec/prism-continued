@@ -8,8 +8,8 @@ RijonLeagueMuraStatue:
 	jumptext .text
 
 .text
-	ctxt "It's a statue of"
-	line "Mura's Tyranitar!"
+	ctxt "È una statua del"
+	line "Tyranitar di Mura!"
 	done
 
 RijonLeagueMura_Mura:
@@ -40,95 +40,92 @@ RijonLeagueMura_Mura:
 	step_end
 
 .before_battle_text
-	ctxt "Whoa there, a"
-	line "Challenger?"
+	ctxt "Ehi ehi, uno"
+	line "sfidante?"
 
-	para "I didn't see that"
-	line "coming."
+	para "Questa non me"
+	line "l'aspettavo."
 
-	para "Usually people"
-	line "either get beaten"
-	para "by Sora or put to"
-	line "sleep by Daichi's"
-	cont "meditation lesson."
+	para "Di solito la gente"
+	line "o viene battuta da"
+	para "Sora o si"
+	line "addormenta alla"
+	para "lezione di"
+	line "meditazione di"
+	cont "Daichi."
 
-	para "But that's what"
-	line "being a Trainer is"
-	cont "all about!"
+	para "Ma essere"
+	line "Allenatori è"
+	cont "proprio questo!"
 
-	para "Expecting the"
-	line "unexpected and"
-	para "adapting to any"
-	line "given situation."
+	para "Aspettarsi"
+	line "l'imprevisto e"
+	para "adattarsi a ogni"
+	line "situazione."
 
-	para "A Trainer must be"
-	line "able to know when"
-	para "to push for a vic-"
-	line "tory or pull back"
-	para "to spare your"
-	line "#mon from"
-	cont "injury."
+	para "Un Allenatore deve"
+	line "saper capire"
+	para "quando puntare"
+	line "alla vittoria o"
+	para "ritirarsi per"
+	line "risparmiare danni"
+	cont "ai suoi #mon."
 
-	para "When I was a"
-	line "challenger for the"
-	para "Rijon Champion"
-	line "title, I couldn't"
-	para "adapt to my oppo-"
-	line "nents' varied and"
-	cont "unique #mon."
+	para "Quando sfidavo io"
+	line "il Campione di"
+	para "Rijon, non sapevo"
+	line "adattarmi ai"
+	para "#mon vari e"
+	line "unici dei miei"
+	cont "avversari."
 
-	para "My inability to"
-	line "change up my"
-	para "strategy is"
-	line "ultimately what"
-	cont "cost me the title."
+	para "L'incapacità di"
+	line "cambiare strategia"
+	para "alla fine mi è"
+	line "costata il titolo."
 
-	para "Let's see if you"
-	line "have what it"
-	cont "takes!"
+	para "Vediamo se hai la"
+	line "stoffa!"
 
-	para "I won't make this"
-	line "easy!"
+	para "Non ti renderò le"
+	line "cose facili!"
 	sdone
 
 .battle_won_text
-	ctxt "I'm simply amazed."
+	ctxt "Sono sbalordito."
 
-	para "You battle just"
-	line "like that Trainer!"
+	para "Lotti proprio come"
+	line "quell'Allenatore!"
 
-	para "Well, I guess that"
-	line "means you have"
-	para "what it takes to"
-	line "be the Champion"
-	cont "of Rijon."
+	para "Beh, direi che hai"
+	line "la stoffa per"
+	para "essere il Campione"
+	line "di Rijon."
 	done
 
 .after_battle_text
-	ctxt "Before you enter"
-	line "that room, take a"
-	para "moment to reflect"
-	line "on your journey"
-	cont "and your growth."
+	ctxt "Prima di entrare,"
+	line "fermati a"
+	para "riflettere sul tuo"
+	line "viaggio e sulla"
+	cont "tua crescita."
 
-	para "You are no longer"
-	line "the person you"
-	para "were when you"
-	line "started your"
-	cont "adventure."
+	para "Non sei più la"
+	line "persona che eri"
+	para "all'inizio"
+	line "dell'avventura."
 
-	para "The trials of the"
-	line "Elite Four proved"
-	para "that you have all"
-	line "the qualities of"
-	cont "a Champion."
+	para "Le prove dei"
+	line "Superquattro"
+	para "dimostrano che hai"
+	line "tutte le qualità"
+	cont "di un Campione."
 
-	para "You are disci-"
-	line "plined, you are"
-	para "powerful, you are"
-	line "balanced, and you"
-	para "can adapt to any"
-	line "situation."
+	para "Hai disciplina,"
+	line "potenza ed"
+	para "equilibrio, e"
+	line "sai adattarti a"
+	cont "ogni situazione."
 	sdone
 
 RijonLeagueMura_MapEventHeader:

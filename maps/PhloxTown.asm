@@ -18,7 +18,7 @@ PhloxTown_MapScriptHeader:
 	return
 
 PhloxTownBingoSign:
-	ctxt "Bingo Hall"
+	ctxt "Sala Bingo"
 	done
 
 PhloxTownAcquaMinesSign:
@@ -26,55 +26,55 @@ PhloxTownAcquaMinesSign:
 	done
 
 PhloxTownLabSign:
-	ctxt "Algernon"
-	next "Laboratories"
+	ctxt "Laboratori"
+	next "Algernon"
 	done
 
 PhloxTownTownSign:
-	ctxt "The quiet"
-	next "mountain ridge"
+	ctxt "Il tranquillo"
+	next "crinale montano"
 	done
 
 PhloxTownNPC1:
-	ctxt "It's always cold up"
-	line "in these parts."
+	ctxt "Da queste parti fa"
+	line "sempre freddo."
 
-	para "Even during the"
-	line "middle of summer."
+	para "Anche in piena"
+	line "estate."
 	done
 
 PhloxTownNPC2:
-	ctxt "We were totally"
-	line "fine with living"
-	cont "in seclusion."
+	ctxt "Stavamo benissimo"
+	line "a vivere"
+	cont "isolati."
 
-	para "Why does everyone"
-	line "want to put every-"
-	cont "thing together?"
+	para "Perché tutti"
+	line "vogliono collegare"
+	cont "ogni cosa?"
 
-	para "Can't anything ever"
-	line "just stand alone"
-	cont "anymore?"
+	para "Niente può più"
+	line "starsene per conto"
+	cont "suo?"
 	done
 
 PhloxTownNPC3:
-	ctxt "That building was"
-	line "built on my best"
-	cont "fishing spot!"
+	ctxt "Quell'edificio sta"
+	line "sul mio posto di"
+	cont "pesca migliore!"
 
-	para "They had a permit,"
-	line "so I can't be too"
-	cont "upset, I guess<...>"
+	para "Avevano il permes-"
+	line "so, non posso"
+	cont "lamentarmi<...>"
 	done
 
 PhloxTownNPC4:
-	ctxt "There's a secluded"
-	line "underground cave"
-	cont "around here."
+	ctxt "Qui vicino c'è una"
+	line "grotta sotterranea"
+	cont "nascosta."
 
-	para "Sometimes, during"
-	line "the day, it's"
-	cont "totally flooded!"
+	para "A volte, di"
+	line "giorno, è tutta"
+	cont "allagata!"
 	done
 
 PhloxTownLabDoor:
@@ -94,32 +94,32 @@ PhloxTownLabDoor:
 	end
 
 .unlocked_door_text
-	ctxt "You unlocked the"
-	line "door with the Lab"
-	cont "Card!"
+	ctxt "Hai aperto la"
+	line "porta con la"
+	cont "Carta Lab!"
 	sdone
 
 .locked_text
-	ctxt "The door is"
-	line "locked."
+	ctxt "La porta è"
+	line "chiusa a chiave."
 	done
 
 .already_unlocked_text
-	ctxt "The door's already"
-	line "unlocked."
+	ctxt "La porta è già"
+	line "aperta."
 	done
 
 PhloxTownBoyfriend:
-	ctxt "My girlfriend was"
-	line "supposed to meet"
-	para "me here by the lab"
-	line "not long ago."
+	ctxt "La mia ragazza"
+	line "doveva incontrarmi"
+	para "qui al laboratorio"
+	line "poco fa."
 
-	para "She called to say"
-	line "she was here, but<...>"
+	para "Mi ha chiamato:"
+	line "era qui, ma<...>"
 
-	para "Maybe she wandered"
-	line "off somewhere."
+	para "Forse si è allon-"
+	line "tanata un po'."
 	done
 
 PhloxTown_MapEventHeader:: db 0, 0

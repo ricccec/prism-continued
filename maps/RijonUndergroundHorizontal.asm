@@ -7,43 +7,42 @@ RijonUndergroundHorizontal_MapScriptHeader:
 RijonUndergroundHorizontal_Trainer_1:
 	trainer EVENT_RIJON_UNDERGROUND_HORIZONTAL_TRAINER_1, COOLTRAINERF, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Why have a long"
-	line "tunnel with no"
-	para "lights? It just"
-	line "doesn't make"
-	cont "sense!"
+	ctxt "Perché fare un"
+	line "tunnel così lungo"
+	para "senza luci? Non ha"
+	line "proprio senso!"
 	done
 
 .before_battle_text
-	ctxt "How do you turn on"
-	line "the lights?"
+	ctxt "Come si accendono"
+	line "le luci?"
 	done
 
 .battle_won_text
-	ctxt "Don't make this any"
-	line "scarier than it"
-	cont "has to be!"
+	ctxt "Non renderla più"
+	line "spaventosa di"
+	cont "quanto già sia!"
 	done
 
 RijonUndergroundHorizontal_Trainer_2:
 	trainer EVENT_RIJON_UNDERGROUND_HORIZONTAL_TRAINER_2, COOLTRAINERM, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Ouch!"
+	ctxt "Ahi!"
 
-	para "My ears just"
-	line "popped!"
+	para "Mi si sono"
+	line "tappate le"
+	cont "orecchie!"
 	done
 
 .before_battle_text
-	ctxt "We're under the"
-	line "bay!"
+	ctxt "Siamo sotto la"
+	line "baia!"
 
-	para "Cool, huh?"
+	para "Forte, eh?"
 	done
 
 .battle_won_text
-	ctxt "That's too much"
-	line "pressure!"
+	ctxt "Troppa pressione!"
 	done
 
 RijonUndergroundHorizontal_MapEventHeader:

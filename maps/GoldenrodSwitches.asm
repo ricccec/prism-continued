@@ -77,12 +77,12 @@ GoldenrodSwitches_ShowSwitchLabel:
 	end
 
 .text
-	ctxt "It's labeled"
-	line "'Switch @"
+	ctxt "C'è scritto"
+	line "'Interruttore @"
 	deciram hScriptVar, 1, 1
 	ctxt "'."
 
-	para "Press it?"
+	para "Premerlo?"
 	done
 
 GoldenrodSwitches_MapEventHeader:: db 0, 0

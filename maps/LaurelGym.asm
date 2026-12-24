@@ -5,7 +5,8 @@ LaurelGym_MapScriptHeader:
 	db 0
 
 LaurelGymPrincessStatues:
-	ctxt "Princess Brooklyn!"
+	ctxt "La Principessa"
+	line "Brooklyn!"
 	done
 
 LaurelGymLeader:
@@ -36,149 +37,152 @@ LaurelGymLeader:
 	closetextend
 
 .totodile_missing_text
-	ctxt "HEY!"
+	ctxt "EHI!"
 
-	para "Who said you could"
-	line "barge in here?"
-
-	para "<...>"
-
-	para "WHAT?"
-
-	para "<``>Be nice?<''>"
-
-	para "My baby is MISS-"
-	line "ING, you creep!"
+	para "Chi ti ha detto"
+	line "che puoi entrare?"
 
 	para "<...>"
 
-	para "Why, by baby I"
-	line "mean my Totodile."
+	para "COSA?"
 
-	para "I refuse to battle"
-	line "anyone until my"
-	cont "baby is returned."
+	para "<``>Sii gentile?<''>"
 
-	para "Want my badge?"
+	para "Il mio piccolo è"
+	line "SPARITO, mostro!"
 
-	para "Then you better"
-	line "go look for my"
-	cont "sweet Totodile."
+	para "<...>"
 
-	para "NOW!"
+	para "Per piccolo"
+	line "intendo il mio"
+	cont "Totodile."
+
+	para "Niente lotte"
+	line "finché il mio"
+	para "piccolo non"
+	line "torna da me."
+
+	para "Vuoi la mia"
+	line "Medaglia?"
+
+	para "Allora vai a"
+	line "cercare il mio"
+	cont "dolce Totodile."
+
+	para "SUBITO!"
 	done
 
 .player_got_totodile_text
-	ctxt "MY TOTODILE IS"
-	line "GONE AGAIN!!!"
+	ctxt "IL MIO TOTODILE È"
+	line "SPARITO DI NUOVO!"
 
 	para "<...>"
 
-	para "What do you mean,"
-	line "<``>you won't help"
-	cont "me find it<''>?"
+	para "Come sarebbe,"
+	line "<``>non mi aiuterai"
+	cont "a cercarlo<''>?"
 
-	para "GET OUT!"
+	para "FUORI!"
 	done
 
 .after_badge_text
-	ctxt "If you excuse me,"
-	line "I need to put on"
-	para "dresses for my"
-	line "cute darling"
-	cont "little Totodile!"
+	ctxt "Ora scusami, devo"
+	line "mettere i vestiti"
+	para "al mio adorato"
+	line "piccolo Totodile!"
 	done
 
 .before_battle_text
-	ctxt "Thank you for"
-	line "finding my sweet"
-	cont "little Totodile!"
+	ctxt "Grazie per aver"
+	line "trovato il mio"
+	cont "dolce Totodile!"
 
-	para "Later, I'm going"
-	line "to put some makeup"
-	para "on it and make it"
-	line "look very pretty"
-	para "and hold it all"
-	line "day long!"
+	para "Dopo lo truccherò"
+	line "per farlo tutto"
+	para "bello e lo terrò"
+	line "in braccio tutto"
+	cont "il giorno!"
 
-	para "Oh, right, you"
-	line "want my badge?"
+	para "Ah, già, vuoi la"
+	line "mia Medaglia?"
 
-	para "Well, fine, let's"
-	line "do this."
+	para "E va bene,"
+	line "facciamolo."
 
-	para "I'm Brooklyn, and"
-	line "I train Fairy-"
-	cont "type #mon."
+	para "Sono Brooklyn e"
+	line "alleno #mon di"
+	cont "tipo Folletto."
 
-	para "They're just so"
-	line "adorable that I"
-	para "just can't resist"
-	line "this type!"
+	para "Sono così"
+	line "adorabili che non"
+	para "resisto a questo"
+	line "tipo!"
 	prompt
 
 .battle_won_text
-	ctxt "Alright, alright,"
-	line "so you beat me."
+	ctxt "Va bene, va bene,"
+	line "mi hai battuta."
 
-	para "Fine, take this"
-	line "gram of metal."
+	para "Tieni, prenditi"
+	line "questo pezzo di"
+	cont "metallo."
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> received"
-	line "Charm Badge!"
+	ctxt "<PLAYER> ottiene"
+	line "la Charm Badge!"
 	done
 
 .after_battle_text
-	ctxt "So, for some"
-	line "reason, the Charm"
-	para "Badge will let"
-	line "your #mon use"
-	para "Strength outside"
-	line "of battle."
+	ctxt "Chissà perché, la"
+	line "Charm Badge"
+	para "permette ai tuoi"
+	line "#mon di usare"
+	para "Forza fuori dalla"
+	line "lotta."
 
-	para "Also, since I'm"
-	line "such a little"
-	para "angel, I'll let you"
-	line "have this."
+	para "E siccome sono un"
+	line "angioletto, ti"
+	para "regalo anche"
+	line "questo."
 	sdone
 
 LaurelGym_Trainer_1:
 	trainer EVENT_LAUREL_GYM_TRAINER_1, CHEERLEADER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Your reputation"
-	line "here is done for!"
+	ctxt "La tua reputazione"
+	line "qui è finita!"
 	done
 
 .before_battle_text
-	ctxt "A battle with me!"
+	ctxt "Una lotta con me!"
 
-	para "Lucky you!"
+	para "Che fortuna!"
 	done
 
 .battle_won_text
-	ctxt "You burned this"
-	line "bridge forever."
+	ctxt "Hai chiuso con"
+	line "noi per sempre."
 	done
 
 LaurelGym_Trainer_2:
 	trainer EVENT_LAUREL_GYM_TRAINER_2, CHEERLEADER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "OK, like<...>"
+	ctxt "Ok, cioè<...>"
 
-	para "Totally, whatever."
+	para "Vabbè, come vuoi."
 	done
 
 .before_battle_text
-	ctxt "You're being rude"
-	line "by coming in here"
-	cont "unannounced."
+	ctxt "È da maleducati"
+	line "entrare qui senza"
+	cont "preavviso."
 	done
 
 .battle_won_text
-	ctxt "That's totally"
-	line "disrespectful."
+	ctxt "Che totale"
+	line "mancanza di"
+	cont "rispetto."
 	done
 
 LaurelGymGuide:
@@ -193,65 +197,62 @@ LaurelGymGuide:
 	jumptext .after_saving_totodile_text
 
 .after_saving_totodile_text
-	ctxt "Thank goodness you"
-	line "saved her"
+	ctxt "Meno male che hai"
+	line "salvato il suo"
 	cont "Totodile."
 
-	para "I was getting a"
-	line "headache from her"
-	para "whining, and this"
-	line "job doesn't pay"
-	cont "enough."
+	para "I suoi piagnistei"
+	line "mi davano il mal"
+	para "di testa, e qui"
+	line "mi pagano poco."
 	done
 
 .initial_intro_text
-	ctxt "Hey there!"
+	ctxt "Ehilà!"
 
-	para "Brooklyn is the"
-	line "Gym Leader here."
+	para "Brooklyn è la"
+	line "Capopalestra qui."
 
-	para "She can be loud"
-	line "and annoying when"
-	para "she doesn't get her"
-	line "way."
+	para "Sa essere rumorosa"
+	line "e fastidiosa se le"
+	para "cose non vanno"
+	line "come vuole lei."
 
 	para "<...>"
 
-	para "Oh, so you need"
-	line "Brooklyn's badge?"
-	cont "Well, shoot<...>"
+	para "Oh, ti serve la"
+	line "sua Medaglia?"
+	cont "Accidenti<...>"
 
-	para "She is having some"
-	line "personal troubles"
-	para "right now, and I"
-	line "don't know much."
+	para "Ha dei problemi"
+	line "personali, e io"
+	cont "ne so poco."
 
-	para "All I can remember"
-	line "is, some abduc-"
-	para "tions have been"
-	line "going on in this"
-	para "town in the last"
-	line "few months."
+	para "So solo che negli"
+	line "ultimi mesi in"
+	para "città ci sono"
+	line "stati dei"
+	cont "rapimenti."
 
-	para "One person cited"
-	line "that one of the"
-	para "kidnappers seemed"
-	line "to be a scientist."
+	para "Qualcuno dice che"
+	line "uno dei rapitori"
+	para "sembrava uno"
+	line "scienziato."
 
-	para "Another said they"
-	line "saw some shadowy"
-	para "figure carry their"
-	line "#mon away to"
-	para "the forest, to the"
-	line "south of town."
+	para "Un altro ha visto"
+	line "una figura oscura"
+	para "portare il suo"
+	line "#mon verso la"
+	para "foresta a sud"
+	line "della città."
 
-	para "You might want to"
-	line "look there<...>"
+	para "Ti conviene"
+	line "cercare lì<...>"
 	done
 
 .player_got_totodile_text
-	ctxt "Oh geeze, not"
-	line "again<...>"
+	ctxt "Oh no, non di"
+	line "nuovo<...>"
 	done
 
 LaurelGym_MapEventHeader:: db 0, 0

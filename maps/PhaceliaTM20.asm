@@ -16,23 +16,24 @@ PhaceliaTM20NPC:
 	closetextend
 
 .before_giving_TM_text
-	ctxt "Andre's tough,"
-	line "right?"
+	ctxt "Andre è tosto,"
+	line "vero?"
 
-	para "This move will"
-	line "help your #mon"
-	para "endure even his"
-	line "toughest moves."
+	para "Questa mossa"
+	line "aiuterà i tuoi"
+	para "#mon a reggere"
+	line "i suoi colpi più"
+	cont "duri."
 	sdone
 
 .already_gave_TM_text
-	ctxt "TM20 is Endure!"
+	ctxt "MT20 è Resistenza!"
 
-	para "When your #mon"
-	line "uses this move, it"
-	para "won't get knocked"
-	line "out by your foe's"
-	cont "next move."
+	para "Quando il tuo"
+	line "#mon la usa,"
+	para "non andrà KO con"
+	line "la prossima mossa"
+	cont "del nemico."
 	done
 
 PhaceliaTM20_MapEventHeader:

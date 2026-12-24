@@ -31,13 +31,13 @@ MtEmberSouth_Trainer_2:
 	done
 
 .before_battle_text
-	ctxt "Shhh, this is my"
-	line "secret sport!"
+	ctxt "Shhh, è il mio"
+	line "sport segreto!"
 	done
 
 .defeated_text
-	ctxt "You're scaring the"
-	line "fishes."
+	ctxt "Stai spaventando"
+	line "i pesci."
 	done
 
 MtEmberSouth_Trainer_3:
@@ -47,12 +47,12 @@ MtEmberSouth_Trainer_3:
 	done
 
 .before_battle_text
-	ctxt "Are you headed for"
-	line "One Island?"
+	ctxt "Stai andando a"
+	line "Primisola?"
 	done
 
 .defeated_text
-	ctxt "I'm baffled!"
+	ctxt "Sono sbalordito!"
 	done
 
 MtEmberSouth_Trainer_4:
@@ -70,11 +70,11 @@ MtEmberSouth_Trainer_4:
 	done
 
 MtEmberSouthNPC:
-	ctxt "How did I get"
-	line "here?"
+	ctxt "Come sono finito"
+	line "qui?"
 	para "<...>"
-	para "Mind your own"
-	line "business!"
+	para "Fatti gli affari"
+	line "tuoi!"
 	done
 
 MtEmberSouth_Trainer_5:
@@ -84,14 +84,14 @@ MtEmberSouth_Trainer_5:
 	done
 
 .before_battle_text
-	ctxt "That guy over"
-	line "there..."
-	para "I think he's a"
-	line "creep."
+	ctxt "Quello laggiù..."
+	para "Mi sembra un"
+	line "tipo losco."
 	done
 
 .defeated_text
-	ctxt "You're not a creep!"
+	ctxt "Tu invece mi"
+	line "piaci!"
 	done
 
 MtEmberSouthSuperRepel:
@@ -105,20 +105,20 @@ MtEmberSouthRevive:
 MtEmberSouth_Trainer_6:
 	trainer EVENT_MT_EMBER_SOUTH_TRAINER_6, MINER, 1, .before_battle_text, .defeated_text
 
-	ctxt "Years ago a giant"
-	line "landslide has"
-	cont "blocked the south"
-	cont "passage."
-	para "Nowadays people"
-	line "are forced to take"
-	cont "the longer path on"
-	cont "the west side."
+	ctxt "Anni fa un'enorme"
+	line "frana ha bloccato"
+	cont "il passaggio a"
+	cont "sud."
+	para "Oggi tocca fare"
+	line "il giro più lungo"
+	cont "dal lato ovest."
 	done
 
 .before_battle_text
-	ctxt "There used to be a"
-	line "faster path to the"
-	para "peak of Mt. Ember."
+	ctxt "Una volta c'era"
+	line "una via più corta"
+	para "per la cima del"
+	line "Monte Brace."
 	done
 
 .defeated_text
@@ -140,29 +140,29 @@ MtEmberSouth_Trainer_7:
 	done
 
 MtEmberSouthSign:
-	ctxt "<UP> #mon Center"
-	line "<RIGHT><DOWN> Kindle Road"
+	ctxt "<UP> Centro #mon"
+	line "<RIGHT><DOWN> Via Tizzone"
 	done
 
 MtEmberSouthNPC2:
-	ctxt "One Island is"
-	line "somewhere on the"
-	cont "horizon<...>"
-	para "Some days the air"
-	line "is so thin and"
-	cont "crisp"
-	para "that you could see"
-	line "it!"
+	ctxt "Primisola è là,"
+	line "da qualche parte"
+	cont "all'orizzonte<...>"
+	para "Certi giorni"
+	line "l'aria è così"
+	cont "limpida"
+	para "che si riesce a"
+	line "vederla!"
 	done
 
 MtEmberSouth_Trainer_8:
 	trainer EVENT_MT_EMBER_SOUTH_TRAINER_8, HIKER, 1, .before_battle_text, .defeated_text
 
-	ctxt "I heard they've"
-	line "built a #mon"
-	cont "Center."
-	para "My map says we're"
-	line "very close."
+	ctxt "Ho sentito che"
+	line "hanno costruito"
+	cont "un Centro #mon."
+	para "La mappa dice che"
+	line "siamo vicini."
 	done
 
 .before_battle_text
@@ -170,8 +170,8 @@ MtEmberSouth_Trainer_8:
 	done
 
 .defeated_text
-	ctxt "My #mon need"
-	line "some rest."
+	ctxt "I miei #mon"
+	line "devono riposare."
 	done
 
 MtEmberSouth_MapEventHeader:: db 0, 0

@@ -5,19 +5,19 @@ MersonMart_MapScriptHeader:
 	db 0
 
 MersonMartNPC1:
-	ctxt "I can never beat"
-	line "Karpman with the"
-	para "garbage they sell"
-	line "here!"
+	ctxt "Non batterò mai"
+	line "Karpman con le"
+	para "schifezze che"
+	line "vendono qui!"
 	done
 
 MersonMartNPC2:
-	ctxt "They sell Water"
-	line "Stones in a city"
-	para "that has a Water"
-	line "Gym."
+	ctxt "Qui vendono le"
+	line "Pietraidrica, in"
+	para "una città con una"
+	line "Palestra d'Acqua."
 
-	para "Convenient, huh?"
+	para "Comodo, no?"
 	done
 
 MersonMart_MapEventHeader:: db 0, 0

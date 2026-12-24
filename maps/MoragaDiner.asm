@@ -5,20 +5,20 @@ MoragaDiner_MapScriptHeader:
 	db 0
 
 MoragaDinerNPC1:
-	ctxt "Don't disturb me"
-	line "while I'm eating!"
+	ctxt "Non disturbarmi"
+	line "mentre mangio!"
 	done
 
 MoragaDinerNPC2:
-	ctxt "I've had better"
-	line "burgers up in"
-	cont "Kanto."
+	ctxt "A Kanto ho"
+	line "mangiato burger"
+	cont "migliori."
 	done
 
 MoragaDinerNPC3:
-	ctxt "My #mon love"
-	line "these burgers"
-	cont "too!"
+	ctxt "Anche ai miei"
+	line "#mon piacciono"
+	cont "questi burger!"
 	done
 
 MoragaDiner_MapEventHeader:: db 0, 0

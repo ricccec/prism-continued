@@ -54,75 +54,77 @@ HappinessRaterNPC:
 	closetextend
 
 .rating_text
-	ctxt "Hello, I am the"
-	line "happiness rater."
+	ctxt "Ciao, sono la"
+	line "Giudice Felicità."
 
-	para "I can score your"
-	line "#mon's happiness"
-	cont "in an instant!"
+	para "So valutare in un"
+	line "attimo la"
+	para "felicità dei"
+	line "tuoi #mon!"
 
-	para "Can I see your"
-	line "<STRBF3> for"
-	cont "just a moment."
-	cont "Please?"
+	para "Mi mostri il tuo"
+	line "<STRBF3> per un"
+	cont "momento, per"
+	cont "favore?"
 
 	para "Hmm<...>"
 
-	para "Your <STRBF3>"
-	line "scored @"
+	para "Il tuo <STRBF3>"
+	line "ottiene @"
 	deciram hScriptVar, 1, 0
 	text "/255."
 	prompt
 
 .S_tier_text
-	ctxt "Grade: S!"
+	ctxt "Voto: S!"
 
-	para "This #mon"
-	line "definitely loves"
-	cont "you!"
+	para "Questo #mon"
+	line "ti adora alla"
+	cont "follia!"
 	sdone
 
 .A_tier_text
-	ctxt "Grade: A"
+	ctxt "Voto: A"
 
-	para "Your #mon"
-	line "likes you a lot!"
+	para "Il tuo #mon"
+	line "ti vuole un gran"
+	cont "bene!"
 	done
 
 .B_tier_text
-	ctxt "Grade: B"
+	ctxt "Voto: B"
 
-	para "This #mon"
-	line "looks happy."
+	para "Questo #mon"
+	line "sembra felice."
 	done
 
 .C_tier_text
-	ctxt "Grade: C"
+	ctxt "Voto: C"
 
-	para "Your #mon"
-	line "doesn't care much"
-	para "about you either"
-	line "way."
+	para "Al tuo #mon"
+	line "di te non"
+	cont "importa granché."
 	done
 
 .D_tier_text
-	ctxt "Grade: D"
+	ctxt "Voto: D"
 
-	para "Seems your #mon"
-	line "isn't used to you"
-	cont "yet."
+	para "Pare che il tuo"
+	line "#mon non si sia"
+	cont "ancora abituato"
+	cont "a te."
 	done
 
 .give_return_text
-	ctxt "Go ahead and take"
-	line "this TM, you"
-	cont "deserve it!"
+	ctxt "Prendi pure"
+	line "questa MT, te la"
+	cont "meriti!"
 	sdone
 
 .give_frustration_text
-	ctxt "If you take this"
-	line "TM, will you get"
-	cont "out of here?"
+	ctxt "Se ti do questa"
+	line "MT, te ne vai da"
+	cont "qui?"
 	sdone
 
 HappinessRater_MapEventHeader:: db 0, 0

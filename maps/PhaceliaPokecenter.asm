@@ -5,31 +5,31 @@ PhaceliaPokecenter_MapScriptHeader:
 	db 0
 
 PhaceliaPokecenterNPC1:
-	ctxt "This #mon"
-	line "Center was just"
-	cont "built."
+	ctxt "Questo Centro"
+	line "#mon è appena"
+	cont "stato costruito."
 
-	para "It has that new"
-	line "building smell."
+	para "Ha ancora odore"
+	line "di nuovo."
 	done
 
 PhaceliaPokecenterNPC2:
-	ctxt "The caverns used"
-	line "to be a lot"
-	para "bigger, until they"
-	line "allocated some"
-	para "space for the new"
-	line "city."
+	ctxt "Le caverne erano"
+	line "molto più grandi,"
+	para "finché non hanno"
+	line "fatto spazio alla"
+	cont "nuova città."
 
-	para "Some think that's"
-	line "what's causing"
-	para "all the recent"
-	line "earthquakes."
+	para "Per alcuni è"
+	line "questo a causare"
+	para "i terremoti"
+	line "recenti."
 
-	para "I think there's a"
-	line "different reason;"
-	para "we're nowhere near"
-	line "a plate boundary."
+	para "Per me il motivo"
+	line "è un altro: qui"
+	para "non ci sono fa-"
+	line "glie, nemmeno"
+	cont "lontane."
 	done
 
 PhaceliaPokecenter_MapEventHeader:
