@@ -1,732 +1,750 @@
 BattleTowerText_CandelaBefore:
-	ctxt "So, you're the"
-	line "Trainer who beat"
+	ctxt "Dunque sei tu"
+	line "l'Allenatore che"
 
-	para "the odds and made"
-	line "it this far."
+	para "ha sfidato la"
+	line "sorte fino a qui."
 
-	para "My name is"
-	line "Candela. I am one"
+	para "Mi chiamo Candela:"
+	line "sono una dei tre"
 
-	para "of the three Tower"
-	line "Tycoons."
+	para "Assi della Torre."
 
-	para "<...> Yes, I feel your"
-	line "power."
+	para "<...> Sì, sento il"
+	line "tuo potere."
 
-	para "Won't you show it"
-	line "to me?"
+	para "Non vuoi"
+	line "mostrarmelo?"
 	sdone
 
 BattleTowerText_CandelaLoss:
-	ctxt "Hmph<...>"
+	ctxt "Mmph<...>"
 
-	para "I guess you're not"
-	line "as strong as they"
-	cont "said you were<...>"
+	para "Forse non sei"
+	line "forte come"
+	cont "dicevano<...>"
 	done
 
 BattleTowerText_CandelaWin:
 	ctxt "?!"
 
-	para "It seems I have"
-	line "underestimated"
-	cont "you."
+	para "Pare che ti abbia"
+	line "sottovalutato."
 
-	para "Well done,"
-	line "Trainer."
+	para "Ottimo lavoro!"
 	done
 
 BattleTowerText_BlancheBefore:
 	ctxt "<...> <...> <...>"
 	line "<...> <...> <...>"
 
-	para "<...> Greetings."
+	para "<...> Salve."
 
-	para "I am one of the"
-	line "Tower Tycoons,"
-	cont "Blanche."
+	para "Sono Blanche, una"
+	line "dei tre Assi"
+	cont "della Torre."
 
-	para "I've tapped into"
-	line "the hidden skill"
-	cont "of my #mon."
+	para "Ho attinto al"
+	line "potere nascosto"
+	cont "dei miei #mon."
 
-	para "What about you?"
+	para "E tu?"
 	sdone
 
 BattleTowerText_BlancheLoss:
-	ctxt "What a pity. I was"
-	line "hoping for a more"
-	cont "engaging fight<...>"
+	ctxt "Che peccato."
+	line "Speravo in una"
+	cont "lotta migliore<...>"
 	done
 
 BattleTowerText_BlancheWin:
-	ctxt "Well, that was"
-	line "quite unexpected."
+	ctxt "Beh, questo era"
+	line "inaspettato."
 
-	para "You fought well,"
-	line "Trainer."
+	para "Hai lottato bene."
 
-	para "May we meet again."
+	para "A presto."
 	done
 
 BattleTowerText_SparkBefore:
-	ctxt "Yo, what's hap-"
-	line "pening?"
+	ctxt "Yo, come butta?"
 
-	para "I'm Spark of the"
-	line "Tower Tycoon Trio!"
+	para "Sono Spark, del"
+	line "trio degli Assi"
+	cont "della Torre!"
 
-	para "Battles are so"
-	line "unpredictable."
+	para "Le lotte sono"
+	line "imprevedibili."
 
-	para "You can't plan out"
-	line "every move from"
-	cont "the onset."
+	para "Non puoi pianifi-"
+	line "care ogni mossa"
+	cont "dall'inizio."
 
-	para "Just go with your"
-	line "gut and you're"
-	cont "sure to win!"
+	para "Segui l'istinto"
+	line "e la vittoria è"
+	cont "assicurata!"
 
-	para "Come on!"
+	para "Forza!"
 	sdone
 
 BattleTowerText_SparkLoss:
-	ctxt "You see? If you"
-	line "overthink things,"
+	ctxt "Visto? Se pensi"
+	line "troppo,"
 
-	para "you lose sight of"
-	line "the battle!"
+	para "perdi di vista"
+	line "la lotta!"
 	done
 
 BattleTowerText_SparkWin:
-	ctxt "Yeah, that's the"
-	line "spirit!"
+	ctxt "Sì, questo è lo"
+	line "spirito giusto!"
 
-	para "Way to be quick on"
-	line "your feet!"
+	para "Che prontezza di"
+	line "riflessi!"
 	done
 
 BattleTowerText_Greeting_M1:
-	ctxt "Hello, glad to"
-	line "meet you!"
+	ctxt "Salve, piacere di"
+	line "conoscerti!"
 
-	para "I do hope we have"
-	line "a good battle."
+	para "Spero in una"
+	line "bella lotta."
 	sdone
 
 BattleTowerText_PlayerLost_M1:
-	ctxt "Thank you! A most"
-	line "enjoyable battle!"
+	ctxt "Grazie! Una lotta"
+	line "davvero piacevole!"
 	done
 
 BattleTowerText_PlayerWon_M1:
-	ctxt "Thank you. You are"
-	line "formidable."
+	ctxt "Grazie. Sei"
+	line "formidabile."
 	done
 
 BattleTowerText_Greeting_M2:
-	ctxt "Work, work, work…"
-	line "I'm always busy!"
+	ctxt "Lavoro, lavoro…"
+	line "Sempre impegnato!"
 	sdone
 
 BattleTowerText_PlayerLost_M2:
-	ctxt "But, I work hard"
-	line "in battle too!"
+	ctxt "Ma lavoro sodo"
+	line "anche in lotta!"
 	done
 
 BattleTowerText_PlayerWon_M2:
-	ctxt "I'm too busy to be"
-	line "battling!"
+	ctxt "Troppo impegnato"
+	line "per lottare!"
 	done
 
 BattleTowerText_Greeting_M3:
-	ctxt "Brace yourself for"
-	line "my all-out attack!"
+	ctxt "Preparati al mio"
+	line "attacco totale!"
 	sdone
 
 BattleTowerText_PlayerLost_M3:
-	ctxt "What a cakewalk!"
-	line "You're too easy!"
+	ctxt "Una passeggiata!"
+	line "Troppo facile!"
 	done
 
 BattleTowerText_PlayerWon_M3:
-	ctxt "I won't lose next"
-	line "time, all right?"
+	ctxt "La prossima volta"
+	line "non perdo, ok?"
 	done
 
 BattleTowerText_Greeting_M4:
-	ctxt "Heh, your #mon"
-	line "look pretty cool."
+	ctxt "Eh, i tuoi #mon"
+	line "sono notevoli."
 	sdone
 
 BattleTowerText_PlayerLost_M4:
-	ctxt "Hey, hey, no way!"
-	line "You won't win!"
+	ctxt "Ehi, ehi, no!"
+	line "Non vincerai!"
 	done
 
 BattleTowerText_PlayerWon_M4:
-	ctxt "You serious?"
-	line "This is brutal!"
+	ctxt "Dici sul serio?"
+	line "Che batosta!"
 	done
 
 BattleTowerText_Greeting_M5:
-	ctxt "#mon every day!"
-	line "I love battling!"
+	ctxt "#mon tutti i"
+	line "giorni! Adoro"
+	cont "lottare!"
 	sdone
 
 BattleTowerText_PlayerLost_M5:
-	ctxt "I'm on top of my"
-	line "game, but not you!"
+	ctxt "Io sono al top,"
+	line "tu non direi!"
 	done
 
 BattleTowerText_PlayerWon_M5:
-	ctxt "I don't care that"
-	line "I lost, really!"
+	ctxt "Non m'importa di"
+	line "aver perso, giuro!"
 	done
 
 BattleTowerText_Greeting_M6:
-	ctxt "Hi, there! Let's"
-	line "keep this clean!"
+	ctxt "Ciao! Giochiamo"
+	line "pulito!"
 	sdone
 
 BattleTowerText_PlayerLost_M6:
-	ctxt "Whoops, sorry for"
-	line "that wipeout!"
+	ctxt "Ops, scusa per la"
+	line "batosta!"
 	done
 
 BattleTowerText_PlayerWon_M6:
-	ctxt "Whoops! Come on,"
-	line "let me win one!"
+	ctxt "Ops! Dai, fammene"
+	line "vincere una!"
 	done
 
 BattleTowerText_Greeting_M7:
-	ctxt "Do you want to see"
-	line "my battle level?"
+	ctxt "Vuoi vedere il mio"
+	line "livello in lotta?"
 	sdone
 
 BattleTowerText_PlayerLost_M7:
-	ctxt "Hehehe, I know"
-	line "your level now!"
+	ctxt "Ehehe, ora conosco"
+	line "il tuo livello!"
 	done
 
 BattleTowerText_PlayerWon_M7:
-	ctxt "Ouch<...> I'm just"
-	line "way too weak<...>"
+	ctxt "Ahi<...> Sono troppo"
+	line "debole<...>"
 	done
 
 BattleTowerText_Greeting_M8:
-	ctxt "Hey, let's battle."
-	line "I'm your opponent."
+	ctxt "Ehi, lottiamo."
+	line "Sono il tuo"
+	cont "avversario."
 	sdone
 
 BattleTowerText_PlayerLost_M8:
-	ctxt "Wow, you're not"
-	line "serious about it!"
+	ctxt "Wow, non fai sul"
+	line "serio!"
 	done
 
 BattleTowerText_PlayerWon_M8:
-	ctxt "<...>Urgh<...> Nothing"
-	line "positive here<...>"
+	ctxt "<...>Urgh<...> Niente di"
+	line "positivo qui<...>"
 	done
 
 BattleTowerText_Greeting_M9:
-	ctxt "I'm your next"
-	line "opponent."
+	ctxt "Il tuo prossimo"
+	line "avversario? Io."
 
-	para "Get ready to be"
-	line "hammered."
+	para "Preparati a una"
+	line "batosta."
 	sdone
 
 BattleTowerText_PlayerLost_M9:
-	ctxt "Hahah! That was a"
-	line "real pushover!"
+	ctxt "Ahah! Una vera"
+	line "passeggiata!"
 	done
 
 BattleTowerText_PlayerWon_M9:
-	ctxt "No way! There has"
-	line "to be a mistake!"
+	ctxt "Impossibile! Ci"
+	line "dev'essere un"
+	cont "errore!"
 	done
 
 BattleTowerText_Greeting_M10:
 	ctxt "Hah!"
-	line "Let's get rolling!"
+	line "Diamoci dentro!"
 	sdone
 
 BattleTowerText_PlayerLost_M10:
-	ctxt "Wahahaha! Didn't"
-	line "break a sweat!"
+	ctxt "Uahahah! Nemmeno"
+	line "una goccia di"
+	cont "sudore!"
 	done
 
 BattleTowerText_PlayerWon_M10:
-	ctxt "Tough! I'm no"
-	line "match for you!"
+	ctxt "Tosto! Non sono"
+	line "al tuo livello!"
 	done
 
 BattleTowerText_Greeting_M11:
 	text "<......><......><......>"
-	line "<......><......>Battle?"
+	line "<......><......>Lotta?"
 	sdone
 
 BattleTowerText_PlayerLost_M11:
 	text "<......><......><......>"
-	line "<......><......>I won?"
+	line "<......><......>Ho vinto?"
 	done
 
 BattleTowerText_PlayerWon_M11:
 	text "<......><......><......>"
-	line "<......><......>I lost?"
+	line "<......><......>Ho perso?"
 	done
 
 BattleTowerText_Greeting_M12:
-	ctxt "You want to be a"
-	line "leader?"
+	ctxt "Vuoi diventare un"
+	line "capo?"
 
-	para "Let me battle you,"
-	line "then!"
+	para "Allora lotta"
+	line "con me!"
 	sdone
 
 BattleTowerText_PlayerLost_M12:
-	ctxt "You need another"
-	line "ten years of"
+	ctxt "Ti servono altri"
+	line "dieci anni di"
 
-	para "training to get"
-	line "better, I'd say."
+	para "allenamento per"
+	line "migliorare, direi."
 	done
 
 BattleTowerText_PlayerWon_M12:
-	ctxt "You're incredibly"
-	line "talented."
+	ctxt "Hai un talento"
+	line "incredibile."
 
-	para "No one can touch"
-	line "you now!"
+	para "Nessuno può"
+	line "fermarti ora!"
 	done
 
 BattleTowerText_Greeting_M13:
-	ctxt "Today, I'm going"
-	line "to whomp you."
+	ctxt "Oggi ti faccio"
+	line "a pezzi."
 	sdone
 
 BattleTowerText_PlayerLost_M13:
-	ctxt "I knew I'd win."
-	line "I'm so great!"
+	ctxt "Sapevo di vincere."
+	line "Sono un grande!"
 	done
 
 BattleTowerText_PlayerWon_M13:
-	ctxt "Uh? My plans are"
-	line "out of whack…"
+	ctxt "Eh? I miei piani"
+	line "sono saltati…"
 	done
 
 BattleTowerText_Greeting_M14:
-	ctxt "I bet you can't"
-	line "beat me!"
+	ctxt "Scommetto che non"
+	line "puoi battermi!"
 	sdone
 
 BattleTowerText_PlayerLost_M14:
-	ctxt "Those #mon"
-	line "aren't enough!"
+	ctxt "Quei #mon non"
+	line "bastano!"
 	done
 
 BattleTowerText_PlayerWon_M14:
-	ctxt "I want your"
-	line "#mon. Please?"
+	ctxt "Voglio i tuoi"
+	line "#mon. Posso?"
 	done
 
 BattleTowerText_Greeting_M15:
-	ctxt "I'll show you a"
-	line "real battle!"
+	ctxt "Ti mostro una"
+	line "vera lotta!"
 	sdone
 
 BattleTowerText_PlayerLost_M15:
-	ctxt "This battle<...>"
-	line "I'm bored!"
+	ctxt "Questa lotta<...>"
+	line "Che noia!"
 	done
 
 BattleTowerText_PlayerWon_M15:
-	ctxt "<...>I won't turn tail"
-	line "in battle!"
+	ctxt "<...>Io non fuggo"
+	line "da una lotta!"
 	done
 
 BattleTowerText_Greeting_M16:
-	ctxt "Let's go!"
-	line "No holds barred!"
+	ctxt "Via! Senza"
+	line "esclusione di"
+	cont "colpi!"
 	sdone
 
 BattleTowerText_PlayerLost_M16:
-	ctxt "Sorry! I wanted"
-	line "the win more!"
+	ctxt "Scusa! La volevo"
+	line "più di te!"
 	done
 
 BattleTowerText_PlayerWon_M16:
-	ctxt "Wahah! Congrats!"
-	line "I can't do better!"
+	ctxt "Uahah! Congratu-"
+	line "lazioni! Non so"
+	cont "fare di meglio!"
 	done
 
 BattleTowerText_Greeting_M17:
-	ctxt "My #mon skills"
-	line "are phenomenal!"
+	ctxt "Con i #mon sono"
+	line "fenomenale!"
 	sdone
 
 BattleTowerText_PlayerLost_M17:
-	ctxt "You've got a long"
-	line "way to go."
+	ctxt "Hai ancora molta"
+	line "strada da fare."
 
-	para "Well, keep trying!"
-	line "Best of luck!"
+	para "Continua così!"
+	line "In bocca al lupo!"
 	done
 
 BattleTowerText_PlayerWon_M17:
-	ctxt "Aww<...> Don't lose"
-	line "after beating me."
+	ctxt "Uff<...> Non perdere"
+	line "dopo avermi"
+	cont "battuto."
 	done
 
 BattleTowerText_Greeting_M18:
-	ctxt "Who are you?"
-	line "I don't know you<...>"
+	ctxt "Chi sei?"
+	line "Non ti conosco<...>"
 	sdone
 
 BattleTowerText_PlayerLost_M18:
-	ctxt "I must've imagined"
-	line "that."
+	ctxt "Me lo sarò"
+	line "immaginato."
 
-	para "There seems to be"
-	line "no one here…"
+	para "Qui non c'è"
+	line "nessuno…"
 	done
 
 BattleTowerText_PlayerWon_M18:
-	ctxt "Who am I?"
-	line "I don't know…"
+	ctxt "Chi sono io?"
+	line "Non lo so…"
 	done
 
 BattleTowerText_Greeting_M19:
-	ctxt "Um<...> Are you that<...>"
-	line "um<...>person?"
+	ctxt "Ehm<...> Sei tu"
+	line "quella<...> ehm<...>"
+	cont "persona?"
 	sdone
 
 BattleTowerText_PlayerLost_M19:
-	ctxt "It doesn't appear"
-	line "to be you<...>"
+	ctxt "Pare che tu non"
+	line "sia la persona<...>"
 	done
 
 BattleTowerText_PlayerWon_M19:
-	ctxt "Then you really"
-	line "are the legendary…"
+	ctxt "Allora sei davvero"
+	line "la leggenda…"
 	done
 
 BattleTowerText_Greeting_M20:
-	ctxt "I heard that"
-	line "you're hot!"
+	ctxt "Ho sentito che"
+	line "sei in gamba!"
 	sdone
 
 BattleTowerText_PlayerLost_M20:
-	ctxt "Not bad. I was"
-	line "just a bit better."
+	ctxt "Niente male. Io un"
+	line "po' meglio."
 	done
 
 BattleTowerText_PlayerWon_M20:
-	ctxt "Eh, you're not"
-	line "that special."
+	ctxt "Mah, non sei così"
+	line "speciale."
 	done
 
 BattleTowerText_Greeting_M21:
-	ctxt "I'm scared about"
-	line "what might happen."
+	ctxt "Ho paura di quel"
+	line "che può accadere."
 
-	para "My #mon are way"
-	line "too strong."
+	para "I miei #mon"
+	line "sono fortissimi."
 	sdone
 
 BattleTowerText_PlayerLost_M21:
-	ctxt "See? My #mon"
-	line "were too strong."
+	ctxt "Visto? I miei"
+	line "#mon erano"
+	cont "troppo forti."
 	done
 
 BattleTowerText_PlayerWon_M21:
-	ctxt "Graa! My #mon"
-	line "were total wimps!"
+	ctxt "Graa! I miei"
+	line "#mon erano"
+	cont "delle pappemolli!"
 	done
 
 BattleTowerText_Greeting_M22:
-	ctxt "Hey, there!"
-	line "I'll take you on!"
+	ctxt "Ehilà!"
+	line "Ti sfido io!"
 	sdone
 
 BattleTowerText_PlayerLost_M22:
-	ctxt "Don't you have a"
-	line "better strategy?"
+	ctxt "Non hai una"
+	line "strategia"
+	cont "migliore?"
 	done
 
 BattleTowerText_PlayerWon_M22:
-	ctxt "You've got some"
-	line "decent style!"
+	ctxt "Hai proprio un"
+	line "bello stile!"
 	done
 
 BattleTowerText_Greeting_M23:
-	ctxt "I wonder if I can"
-	line "battle properly<...>"
+	ctxt "Chissà se so"
+	line "lottare come si"
+	cont "deve<...>"
 	sdone
 
 BattleTowerText_PlayerLost_M23:
-	ctxt "Um<...> Sorry."
-	line "I think I won."
+	ctxt "Ehm<...> Scusa."
+	line "Credo di aver"
+	cont "vinto."
 	done
 
 BattleTowerText_PlayerWon_M23:
-	ctxt "I guess I'm not"
-	line "good enough yet<...>"
+	ctxt "Forse non sono"
+	line "ancora abbastanza"
+	cont "bravo<...>"
 	done
 
 BattleTowerText_Greeting_M24:
 	ctxt "Wrrooar!"
-	line "I won't lose!"
+	line "Non perderò!"
 	sdone
 
 BattleTowerText_PlayerLost_M24:
-	ctxt "Wrrooar! I knew"
-	line "I was a genius!"
+	ctxt "Wrrooar! Lo sapevo"
+	line "di essere un"
+	cont "genio!"
 	done
 
 BattleTowerText_PlayerWon_M24:
-	ctxt "Arrooh! I hate it"
-	line "when I lose!"
+	ctxt "Arrooh! Odio"
+	line "perdere!"
 	done
 
 BattleTowerText_Greeting_M25:
-	ctxt "Sorry, but I'm"
-	line "going to win."
+	ctxt "Mi spiace, ma"
+	line "vincerò io."
 	sdone
 
 BattleTowerText_PlayerLost_M25:
-	ctxt "Yeah! My #mon"
-	line "rule!"
+	ctxt "Sì! I miei #mon"
+	line "spaccano!"
 	done
 
 BattleTowerText_PlayerWon_M25:
-	ctxt "Oh, close! I lost"
-	line "by just a bit!"
+	ctxt "Oh, ci ero vicino!"
+	line "Perso per un"
+	cont "soffio!"
 	done
 
 BattleTowerText_Greeting_F1:
-	ctxt "OK, I'm not"
-	line "fooling around!"
+	ctxt "OK, non sto"
+	line "scherzando!"
 	sdone
 
 BattleTowerText_PlayerLost_F1:
-	ctxt "Yay! Too easy!"
-	line "Like, no way!"
+	ctxt "Sì! Troppo facile!"
+	line "Cioè, assurdo!"
 	done
 
 BattleTowerText_PlayerWon_F1:
 	ctxt "No!"
-	line "Like, no way!"
+	line "Cioè, assurdo!"
 	done
 
 BattleTowerText_Greeting_F2:
-	ctxt "Look! My #mon"
-	line "are really cute!"
+	ctxt "Guarda! I miei"
+	line "#mon sono"
+	cont "adorabili!"
 	sdone
 
 BattleTowerText_PlayerLost_F2:
-	ctxt "Aren't they really"
-	line "adorable?"
+	ctxt "Non sono proprio"
+	line "adorabili?"
 	done
 
 BattleTowerText_PlayerWon_F2:
-	ctxt "I'm sorry, it's"
-	line "all my fault!"
+	ctxt "Scusatemi, è"
+	line "tutta colpa mia!"
 	done
 
 BattleTowerText_Greeting_F3:
-	ctxt "Let's get our"
-	line "battle started!"
+	ctxt "Che la lotta"
+	line "abbia inizio!"
 	sdone
 
 BattleTowerText_PlayerLost_F3:
-	ctxt "Was I too strong"
-	line "for you?"
+	ctxt "Ero troppo forte"
+	line "per te?"
 	done
 
 BattleTowerText_PlayerWon_F3:
-	ctxt "Ooh, you're in a"
-	line "different class."
+	ctxt "Ooh, sei di"
+	line "un'altra"
+	cont "categoria."
 	done
 
 BattleTowerText_Greeting_F4:
-	ctxt "Are we going to"
-	line "battle? Let's!"
+	ctxt "Lottiamo?"
+	line "Ma sì, dai!"
 	sdone
 
 BattleTowerText_PlayerLost_F4:
-	ctxt "Oh, you're too"
-	line "weak. Shame."
+	ctxt "Oh, come sei"
+	line "fragile. Peccato."
 	done
 
 BattleTowerText_PlayerWon_F4:
-	ctxt "Wow! Are you quite"
-	line "satisfied now?"
+	ctxt "Wow! Adesso sì"
+	line "che va bene, eh?"
 	done
 
 BattleTowerText_Greeting_F5:
-	ctxt "Oh, you have some"
-	line "rare #mon."
+	ctxt "Oh, hai dei"
+	line "#mon rari."
 	sdone
 
 BattleTowerText_PlayerLost_F5:
-	ctxt "May I have one of"
-	line "your #mon?"
+	ctxt "Mi dai uno dei"
+	line "tuoi #mon?"
 	done
 
 BattleTowerText_PlayerWon_F5:
-	ctxt "<...>I want one of"
-	line "your #mon."
+	ctxt "<...>Voglio uno dei"
+	line "tuoi #mon."
 	done
 
 BattleTowerText_Greeting_F6:
-	ctxt "Want to hear about"
-	line "my cute #mon?"
+	ctxt "Ti parlo dei miei"
+	line "#mon carini?"
 	sdone
 
 BattleTowerText_PlayerLost_F6:
-	ctxt "What do you think"
-	line "about my cuties?"
+	ctxt "Che ne pensi dei"
+	line "miei tesorini?"
 	done
 
 BattleTowerText_PlayerWon_F6:
-	ctxt "Oh! My! You're a"
-	line "dreadful trainer!"
+	ctxt "Oh! Mamma! Che"
+	line "Allenatore"
+	cont "tremendo!"
 	done
 
 BattleTowerText_Greeting_F7:
-	ctxt "Battle? Sure!"
-	line "Right now!"
+	ctxt "Lotta? Certo!"
+	line "Subito!"
 	sdone
 
 BattleTowerText_PlayerLost_F7:
-	ctxt "Oh, I love it!"
-	line "Battling is wild!"
+	ctxt "Oh, che bello!"
+	line "Lottare è"
+	cont "uno spasso!"
 	done
 
 BattleTowerText_PlayerWon_F7:
-	ctxt "Oh, how rude! Wait"
-	line "till next time!"
+	ctxt "Che sgarbo!"
+	line "Alla prossima"
+	cont "vedrai!"
 	done
 
 BattleTowerText_Greeting_F8:
-	ctxt "Please let me win!"
-	line "Please?"
+	ctxt "Fammi vincere,"
+	line "ti prego!"
 	sdone
 
 BattleTowerText_PlayerLost_F8:
-	ctxt "Wow, thank you!"
-	line "You're so nice!"
+	ctxt "Wow, grazie!"
+	line "Che gentilezza!"
 	done
 
 BattleTowerText_PlayerWon_F8:
-	ctxt "You're mean!"
-	line "I hate meanies!"
+	ctxt "Che cattiveria!"
+	line "Odio i cattivi!"
 	done
 
 BattleTowerText_Greeting_F9:
-	ctxt "Well, can we"
-	line "begin yet?"
+	ctxt "Allora, possiamo"
+	line "cominciare?"
 	sdone
 
 BattleTowerText_PlayerLost_F9:
-	ctxt "Well, I beg your"
-	line "pardon<...>"
+	ctxt "Beh, chiedo"
+	line "scusa<...>"
 	done
 
 BattleTowerText_PlayerWon_F9:
-	ctxt "Sob<...> That's not"
-	line "fair!"
+	ctxt "Sob<...> Non è"
+	line "giusto!"
 	done
 
 BattleTowerText_Greeting_F10:
-	ctxt "I'm good!"
-	line "You can't win."
+	ctxt "Sono brava! Non"
+	line "puoi vincere."
 	sdone
 
 BattleTowerText_PlayerLost_F10:
-	ctxt "Giving up? You're"
-	line "pretty weak!"
+	ctxt "Ti arrendi? Sei"
+	line "proprio debole!"
 	done
 
 BattleTowerText_PlayerWon_F10:
-	ctxt "I won't accept"
-	line "this<...> No way!"
+	ctxt "Non lo accetto<...>"
+	line "Non ci sto!"
 	done
 
 BattleTowerText_Greeting_F11:
-	ctxt "Are you treating"
-	line "this seriously?"
+	ctxt "La stai prendendo"
+	line "sul serio?"
 	sdone
 
 BattleTowerText_PlayerLost_F11:
-	ctxt "Oh, sorry! Looks"
-	line "like I won!"
+	ctxt "Oh, scusa! Pare"
+	line "che abbia vinto!"
 	done
 
 BattleTowerText_PlayerWon_F11:
-	ctxt "Oh, how nasty!"
-	line "You were serious!"
+	ctxt "Oh, che perfidia!"
+	line "Facevi sul serio!"
 	done
 
 BattleTowerText_Greeting_F12:
-	ctxt "Ahahah! I'll take"
-	line "it easy on you!"
+	ctxt "Ahahah! Ci andrò"
+	line "piano con te!"
 	sdone
 
 BattleTowerText_PlayerLost_F12:
-	ctxt "Oops, sorry! But"
-	line "I'm happy too!"
+	ctxt "Ops, scusa! Però"
+	line "sono contenta!"
 	done
 
 BattleTowerText_PlayerWon_F12:
-	ctxt "Oh, oh, I lost!"
-	line "Thanks. Bye!"
+	ctxt "Oh, oh, ho perso!"
+	line "Grazie. Ciao!"
 	done
 
 BattleTowerText_Greeting_F13:
-	ctxt "Battle Tower is a"
-	line "tough place!"
+	ctxt "La Torre Lotta è"
+	line "un posto duro!"
 	sdone
 
 BattleTowerText_PlayerLost_F13:
-	ctxt "You might have a"
-	line "hard time."
+	ctxt "Potresti avere"
+	line "vita dura qui."
 	done
 
 BattleTowerText_PlayerWon_F13:
-	ctxt "Ooh, you might"
-	line "make a run here!"
+	ctxt "Ooh, qui potresti"
+	line "fare strada!"
 	done
 
 BattleTowerText_Greeting_F14:
-	ctxt "I want to see your"
-	line "style in action!"
+	ctxt "Voglio vedere il"
+	line "tuo stile in"
+	cont "azione!"
 	sdone
 
 BattleTowerText_PlayerLost_F14:
-	ctxt "Every battle is"
-	line "like a drama!"
+	ctxt "Ogni lotta è come"
+	line "un dramma!"
 	done
 
 BattleTowerText_PlayerWon_F14:
-	ctxt "Oh<...> Want to trade"
-	line "something?"
+	ctxt "Oh<...> Facciamo uno"
+	line "scambio?"
 	done
 
 BattleTowerText_Greeting_F15:
-	ctxt "OK, here goes!"
-	line "I have momentum!"
+	ctxt "OK, si parte!"
+	line "Sono carica!"
 	sdone
 
 BattleTowerText_PlayerLost_F15:
-	ctxt "See, I rolled"
-	line "right over you!"
+	ctxt "Visto? Ti sono"
+	line "passata sopra!"
 	done
 
 BattleTowerText_PlayerWon_F15:
-	ctxt "No! This did not"
-	line "happen!"
+	ctxt "No! Non è"
+	line "successo davvero!"
 	done

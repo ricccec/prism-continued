@@ -285,646 +285,646 @@ ItemDescriptions:
 	dw UnusedItemDesc
 
 MasterballDesc:
-	ctxt "The best ball. It"
-	next "never misses."
+	ctxt "La Ball migliore."
+	next "Non sbaglia mai."
 	done
 
 UltraballDesc:
-	ctxt "A ball with a high"
-	next "rate of success."
+	ctxt "Ball con un alto"
+	next "tasso di riuscita."
 	done
 
 BrightpowderDesc:
-	ctxt "Lowers the foe's"
-	next "accuracy. (Hold)"
+	ctxt "Cala la precisione"
+	next "del nemico. (Ten.)"
 	done
 
 GreatballDesc:
-	ctxt "A ball with a de-"
-	next "cent success rate."
+	ctxt "Ball dal discreto"
+	next "tasso di riuscita."
 	done
 
 PokeballDesc:
-	ctxt "An item for catch-"
-	next "ing #mon."
+	ctxt "Strumento per"
+	next "catturare #mon."
 	done
 
 AntidoteDesc:
-	ctxt "Cures poisoned"
-	next "#mon."
+	ctxt "Cura i #mon"
+	next "avvelenati."
 	done
 
 BurnHealDesc:
-	ctxt "Heals burned"
-	next "#mon."
+	ctxt "Cura i #mon"
+	next "scottati."
 	done
 
 IceHealDesc:
-	ctxt "Defrosts frozen"
-	next "#mon."
+	ctxt "Cura i #mon"
+	next "congelati."
 	done
 
 AwakeningDesc:
-	ctxt "Awakens sleeping"
-	next "#mon."
+	ctxt "Sveglia i #mon"
+	next "addormentati."
 	done
 
 ParlyzHealDesc:
-	ctxt "Heals paralyzed"
-	next "#mon."
+	ctxt "Cura i #mon"
+	next "paralizzati."
 	done
 
 FullRestoreDesc:
-	ctxt "Fully restores HP"
-	next "& status."
+	ctxt "Cura tutti i PS e"
+	next "ogni problema."
 	done
 
 MaxPotionDesc:
-	ctxt "Fully restores"
-	next "#mon HP."
+	ctxt "Ripristina tutti"
+	next "i PS del #mon."
 	done
 
 HyperPotionDesc:
-	ctxt "Restores #mon"
-	next "HP by 200."
+	ctxt "Restituisce 200 PS"
+	next "a un #mon."
 	done
 
 SuperPotionDesc:
-	ctxt "Restores #mon"
-	next "HP by 50."
+	ctxt "Restituisce 50 PS"
+	next "a un #mon."
 	done
 
 PotionDesc:
-	ctxt "Restores #mon"
-	next "HP by 20."
+	ctxt "Restituisce 20 PS"
+	next "a un #mon."
 	done
 
 EscapeRopeDesc:
-	ctxt "Use for escaping"
-	next "from caves, etc."
+	ctxt "Per fuggire dalle"
+	next "grotte, ecc."
 	done
 
 RepelDesc:
-	ctxt "Repels weak #-"
-	next "mon for 100 steps."
+	ctxt "Respinge i #mon"
+	next "deboli. 100 passi."
 	done
 
 MaxElixirDesc:
-	ctxt "Fully restores the"
-	next "PP of one #mon."
+	ctxt "Ripristina tutti i"
+	next "PP di un #mon."
 	done
 
 HPUpDesc:
-	ctxt "Raises the HP of"
-	next "one #mon."
+	ctxt "Aumenta i PS di"
+	next "un #mon."
 	done
 
 ProteinDesc:
-	ctxt "Raises Attack of"
-	next "one #mon."
+	ctxt "Aumenta l'Attacco"
+	next "di un #mon."
 	done
 
 IronDesc:
-	ctxt "Raises Defense of"
-	next "one #mon."
+	ctxt "Aumenta la Difesa"
+	next "di un #mon."
 	done
 
 CarbosDesc:
-	ctxt "Raises Speed of"
-	next "one #mon."
+	ctxt "Alza la Velocità"
+	next "di un #mon."
 	done
 
 LuckyPunchDesc:
-	ctxt "Ups critical hit"
-	next "ratio of Chansey."
+	ctxt "Aumenta i brutti"
+	next "colpi di Chansey."
 	done
 
 CalciumDesc:
-	ctxt "Ups Special stats"
-	next "of one #mon."
+	ctxt "Alza le Speciali"
+	next "di un #mon."
 	done
 
 RareCandyDesc:
-	ctxt "Raises level of a"
-	next "#mon by one."
+	ctxt "Alza di 1 livello"
+	next "un #mon."
 	done
 
 XAccuracyDesc:
-	ctxt "Raises accuracy."
-	next "(1 battle)"
+	ctxt "Alza la precisio-"
+	next "ne. (1 lotta)"
 	done
 
 MetalPowderDesc:
-	ctxt "Raises Defense of"
-	next "Ditto. (Hold)"
+	ctxt "Alza la Difesa di"
+	next "Ditto. (Tenuto)"
 	done
 
 NuggetDesc:
-	ctxt "Made of pure gold."
-	next "Sell high."
+	ctxt "Pepita d'oro puro."
+	next "Vale molto."
 	done
 
 PokeDollDesc:
-	ctxt "Use to escape from"
-	next "a wild #mon."
+	ctxt "Per fuggire da un"
+	next "#mon selvatico."
 	done
 
 FullHealDesc:
-	ctxt "Eliminates all"
-	next "status problems."
+	ctxt "Elimina tutti i"
+	next "problemi di stato."
 	done
 
 ReviveDesc:
-	ctxt "Restores a fainted"
-	next "#mon to 1/2 HP."
+	ctxt "Rianima un #mon"
+	next "con metà PS."
 	done
 
 MaxReviveDesc:
-	ctxt "Fully restores a"
-	next "fainted #mon."
+	ctxt "Rianima un #mon"
+	next "con tutti i PS."
 	done
 
 GuardSpecDesc:
-	ctxt "Prevents stat"
-	next "reduction. (1 btl)"
+	ctxt "Evita i cali di"
+	next "stat. (1 lotta)"
 	done
 
 SuperRepelDesc:
-	ctxt "Repels weak #-"
-	next "mon for 200 steps."
+	ctxt "Respinge i #mon"
+	next "deboli. 200 passi."
 	done
 
 MaxRepelDesc:
-	ctxt "Repels weak #-"
-	next "mon for 300 steps."
+	ctxt "Respinge i #mon"
+	next "deboli. 300 passi."
 	done
 
 DireHitDesc:
-	ctxt "Ups critical hit"
-	next "ratio. (1 battle)"
+	ctxt "Più brutti colpi."
+	next "(1 lotta)"
 	done
 
 FreshWaterDesc:
-	ctxt "Restores #mon"
-	next "HP by 50."
+	ctxt "Restituisce 50 PS"
+	next "a un #mon."
 	done
 
 SodaPopDesc:
-	ctxt "Restores #mon"
-	next "HP by 60."
+	ctxt "Restituisce 60 PS"
+	next "a un #mon."
 	done
 
 LemonadeDesc:
-	ctxt "Restores #mon"
-	next "HP by 80."
+	ctxt "Restituisce 80 PS"
+	next "a un #mon."
 	done
 
 XAttackDesc:
-	ctxt "Raises Attack."
-	next "(1 battle)"
+	ctxt "Alza l'Attacco."
+	next "(1 lotta)"
 	done
 
 XDefendDesc:
-	ctxt "Raises Defense."
-	next "(1 battle)"
+	ctxt "Alza la Difesa."
+	next "(1 lotta)"
 	done
 
 XSpeedDesc:
-	ctxt "Raises Speed."
-	next "(1 battle)"
+	ctxt "Alza la Velocità."
+	next "(1 lotta)"
 	done
 
 XSpAtkDesc:
-	ctxt "Raises Special"
-	next "Attack. (1 battle)"
+	ctxt "Alza l'Att. Spec."
+	next "(1 lotta)"
 	done
 
 XSpDefDesc:
-	ctxt "Raises Special"
-	next "Defense. (1 btl)"
+	ctxt "Alza la Dif. Spec."
+	next "(1 lotta)"
 	done
 
 CoinCaseDesc:
-	ctxt "Holds up to 9,999"
-	next "game coins."
+	ctxt "Contiene fino a"
+	next "9.999 monete."
 	done
 
 ExpShareDesc:
-	ctxt "Shares battle EXP."
-	next "Points. (Hold)"
+	ctxt "Condivide i Punti"
+	next "Esp. (Tenuto)"
 	done
 
 OldRodDesc:
-	ctxt "Use by water to"
-	next "fish for #mon."
+	ctxt "Per pescare"
+	next "#mon in acqua."
 	done
 
 GoodRodDesc:
-	ctxt "A good rod for"
-	next "catching #mon."
+	ctxt "Un buon amo per"
+	next "pescare #mon."
 	done
 
 SilverLeafDesc:
-	ctxt "A strange, silver-"
-	next "colored leaf."
+	ctxt "Una strana foglia"
+	next "color argento."
 	done
 
 SuperRodDesc:
-	ctxt "The best rod for"
-	next "catching #mon."
+	ctxt "L'amo migliore per"
+	next "pescare #mon."
 	done
 
 PPUpDesc:
-	ctxt "Raises max PP of"
-	next "a selected move."
+	ctxt "Aumenta i PP max"
+	next "di una mossa."
 	done
 
 EtherDesc:
-	ctxt "Restores PP of one"
-	next "move by 10."
+	ctxt "Restituisce 10 PP"
+	next "a una mossa."
 	done
 
 MaxEtherDesc:
-	ctxt "Fully restores PP"
-	next "of one move."
+	ctxt "Ripristina i PP"
+	next "di una mossa."
 	done
 
 ElixirDesc:
-	ctxt "Restores PP of all"
-	next "moves by 10."
+	ctxt "Restituisce 10 PP"
+	next "a tutte le mosse."
 	done
 
 MagnetPassDesc:
-	ctxt "A pass for the"
-	next "magnet train."
+	ctxt "Un pass per il"
+	next "Magnetotreno."
 	done
 
 MoomooMilkDesc:
-	ctxt "Restores #mon"
-	next "HP by 100."
+	ctxt "Restituisce 100 PS"
+	next "a un #mon."
 	done
 
 QuickClawDesc:
-	ctxt "Raises 1st strike"
-	next "ratio. (Hold)"
+	ctxt "Può far agire per"
+	next "primi. (Tenuto)"
 	done
 
 PechaBerryDesc:
-	ctxt "A self-cure for"
-	next "poison. (Hold)"
+	ctxt "Cura da sé il"
+	next "veleno. (Tenuto)"
 	done
 
 GoldLeafDesc:
-	ctxt "A strange, gold-"
-	next "colored leaf."
+	ctxt "Una strana foglia"
+	next "color oro."
 	done
 
 SoftSandDesc:
-	ctxt "Powers up ground-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Terra. (Tenuto)"
 	done
 
 SharpBeakDesc:
-	ctxt "Powers up flying-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Volante. (Tenuto)"
 	done
 
 CheriBerryDesc:
-	ctxt "A self-cure for"
-	next "paralysis. (Hold)"
+	ctxt "Cura da sé la"
+	next "paralisi. (Tenuto)"
 	done
 
 AspearBerryDesc:
-	ctxt "A self-cure for"
-	next "freezing. (Hold)"
+	ctxt "Cura da sé il con-"
+	next "gelamento. (Ten.)"
 	done
 
 RawstBerryDesc:
-	ctxt "A self-heal for a"
-	next "burn. (Hold)"
+	ctxt "Cura da sé la"
+	next "scottatura. (Ten.)"
 	done
 
 PoisonBarbDesc:
-	ctxt "Powers up poison-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Veleno. (Tenuto)"
 	done
 
 KingsRockDesc:
-	ctxt "May make the foe"
-	next "flinch. (Hold)"
+	ctxt "A volte il nemico"
+	next "tentenna. (Tenuto)"
 	done
 
 PersimBerryDesc:
-	ctxt "A self-cure for"
-	next "confusion. (Hold)"
+	ctxt "Cura da sé la con-"
+	next "fusione. (Tenuto)"
 	done
 
 ChestoBerryDesc:
-	ctxt "A self-awakening"
-	next "for sleep. (Hold)"
+	ctxt "Sveglia da sé dal"
+	next "sonno. (Tenuto)"
 	done
 
 RedApricornDesc:
-	ctxt "A red Apricorn."
+	ctxt "Ghicocca rossa."
 	done
 
 TinyMushroomDesc:
-	ctxt "An ordinary mush-"
-	next "room. Sell low."
+	ctxt "Un fungo comune."
+	next "Vale poco."
 	done
 
 BigMushroomDesc:
-	ctxt "A rare mushroom."
-	next "Sell high."
+	ctxt "Un fungo raro."
+	next "Vale molto."
 	done
 
 SilverPowderDesc:
-	ctxt "Powers up bug-type"
-	next "moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Coleottero. (Ten.)"
 	done
 
 BluApricornDesc:
-	ctxt "A blue Apricorn."
+	ctxt "Ghicocca blu."
 	done
 
 AmuletCoinDesc:
-	ctxt "Doubles monetary"
-	next "earnings. (Hold)"
+	ctxt "Raddoppia i premi"
+	next "in soldi. (Tenuto)"
 	done
 
 YlwApricornDesc:
-	ctxt "A yellow Apricorn."
+	ctxt "Ghicocca gialla."
 	done
 
 GrnApricornDesc:
-	ctxt "A green Apricorn."
+	ctxt "Ghicocca verde."
 	done
 
 CleanseTagDesc:
-	ctxt "Helps repel wild"
-	next "#mon. (Hold)"
+	ctxt "Respinge i #mon"
+	next "selvatici. (Ten.)"
 	done
 
 MysticWaterDesc:
-	ctxt "Powers up water-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Acqua. (Tenuto)"
 	done
 
 TwistedSpoonDesc:
-	ctxt "Powers up psychic-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Psico. (Tenuto)"
 	done
 
 WhtApricornDesc:
-	ctxt "A white Apricorn."
+	ctxt "Ghicocca bianca."
 	done
 
 BlackbeltDesc:
-	ctxt "Boosts fighting-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Lotta. (Tenuto)"
 	done
 
 BlkApricornDesc:
-	ctxt "A black Apricorn."
+	ctxt "Ghicocca nera."
 	done
 
 PnkApricornDesc:
-	ctxt "A pink Apricorn."
+	ctxt "Ghicocca rosa."
 	done
 
 BlackGlassesDesc:
-	ctxt "Powers up dark-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Buio. (Tenuto)"
 	done
 
 SlowpokeTailDesc:
-	ctxt "Very tasty. Sell"
-	next "high."
+	ctxt "Molto gustosa."
+	next "Vale molto."
 	done
 
 PinkBowDesc:
-	ctxt "Powers up fairy-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Folletto. (Tenuto)"
 	done
 
 StickDesc:
-	ctxt "An ordinary stick."
-	next "Sell low."
+	ctxt "Un comune bastone."
+	next "Vale poco."
 	done
 
 SmokeballDesc:
-	ctxt "Escape from wild"
-	next "#mon. (Hold)"
+	ctxt "Fuga certa dai"
+	next "#mon. (Tenuto)"
 	done
 
 NeverMeltIceDesc:
-	ctxt "Powers up ice-type"
-	next "moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Ghiaccio. (Tenuto)"
 	done
 
 MagnetDesc:
-	ctxt "Boosts electric-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Elettro. (Tenuto)"
 	done
 
 LumBerryDesc:
-	ctxt "Cures all status"
-	next "problems. (Hold)"
+	ctxt "Cura tutti i pro-"
+	next "blemi. (Tenuto)"
 	done
 
 PearlDesc:
-	ctxt "A beautiful pearl."
-	next "Sell low."
+	ctxt "Una bella perla."
+	next "Vale poco."
 	done
 
 BigPearlDesc:
-	ctxt "A big, beautiful"
-	next "pearl. Sell high."
+	ctxt "Una grande perla."
+	next "Vale molto."
 	done
 
 EverStoneDesc:
-	ctxt "Stops evolution."
-	next "(Hold)"
+	ctxt "Impedisce l'evolu-"
+	next "zione. (Tenuto)"
 	done
 
 SpellTagDesc:
-	ctxt "Powers up ghost-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Spettro. (Tenuto)"
 	done
 
 MiracleSeedDesc:
-	ctxt "Powers up grass-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Erba. (Tenuto)"
 	done
 
 FocusBandDesc:
-	ctxt "May prevent faint-"
-	next "ing. (Hold)"
+	ctxt "Può evitare il KO."
+	next "(Tenuto)"
 	done
 
 EnergyPowderDesc:
-	ctxt "Restores #mon"
-	next "HP by 50. Bitter."
+	ctxt "Restituisce 50 PS."
+	next "Amara."
 	done
 
 EnergyRootDesc:
-	ctxt "Restores #mon"
-	next "HP by 200. Bitter."
+	ctxt "Restituisce 200"
+	next "PS. Amara."
 	done
 
 HealPowderDesc:
-	ctxt "Cures all status"
-	next "problems. Bitter."
+	ctxt "Cura ogni problema"
+	next "di stato. Amara."
 	done
 
 RevivalHerbDesc:
-	ctxt "Revives fainted"
-	next "#mon. Bitter."
+	ctxt "Rianima i #mon"
+	next "esausti. Amara."
 	done
 
 HardStoneDesc:
-	ctxt "Powers up rock-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Roccia. (Tenuto)"
 	done
 
 LuckyEggDesc:
-	ctxt "Earns extra EXP."
-	next "points. (Hold)"
+	ctxt "Fa guadagnare più"
+	next "Punti Esp. (Ten.)"
 	done
 
 StardustDesc:
-	ctxt "Pretty, red sand."
-	next "Sell high."
+	ctxt "Sabbia rossa molto"
+	next "bella. Vale molto."
 	done
 
 StarPieceDesc:
-	ctxt "A hunk of red gem."
-	next "Sell very high."
+	ctxt "Gemma rossa. Vale"
+	next "moltissimo."
 	done
 
 CharcoalDesc:
-	ctxt "Powers up fire-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Fuoco. (Tenuto)"
 	done
 
 BerryJuiceDesc:
-	ctxt "Restores #mon"
-	next "HP by 20."
+	ctxt "Restituisce 20 PS"
+	next "a un #mon."
 	done
 
 ScopeLensDesc:
-	ctxt "Raises critical"
-	next "hit ratio. (Hold)"
+	ctxt "Più brutti colpi."
+	next "(Tenuto)"
 	done
 
 MetalCoatDesc:
-	ctxt "Powers up steel-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Acciaio. (Tenuto)"
 	done
 
 DragonFangDesc:
-	ctxt "Powers up dragon-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Drago. (Tenuto)"
 	done
 
 LeftoversDesc:
-	ctxt "Restores HP during"
-	next "battle. (Hold)"
+	ctxt "Recupera PS in"
+	next "lotta. (Tenuto)"
 	done
 
 LeppaBerryDesc:
-	ctxt "A self-restore"
-	next "for PP. (Hold)"
+	ctxt "Recupera da sé i"
+	next "PP. (Tenuto)"
 	done
 
 DragonScaleDesc:
-	ctxt "A rare dragon-type"
-	next "item."
+	ctxt "Un raro strumento"
+	next "di tipo Drago."
 	done
 
 BerserkGeneDesc:
-	ctxt "Boosts Attack but"
-	next "causes confusion."
+	ctxt "Alza l'Attacco ma"
+	next "confonde."
 	done
 
 SacredAshDesc:
-	ctxt "Fully revives all"
-	next "fainted #mon."
+	ctxt "Rianima del tutto"
+	next "i #mon esausti."
 	done
 
 ReaperClothDesc:
-	ctxt "A cloth radiating"
-	next "spiritual energy."
+	ctxt "Un panno intriso"
+	next "di aura spiritica."
 	done
 
 DiveballDesc:
-	ctxt "A ball for #mon"
-	next "living in water."
+	ctxt "Ball per #mon"
+	next "acquatici."
 	done
 
 FastballDesc:
-	ctxt "A ball for catch-"
-	next "ing fast #mon."
+	ctxt "Ball per catturare"
+	next "#mon veloci."
 	done
 
 LightballDesc:
-	ctxt "An odd, electrical"
-	next "orb. (Hold)"
+	ctxt "Strana sfera elet-"
+	next "trica. (Tenuto)"
 	done
 
 FriendballDesc:
-	ctxt "A ball that makes"
-	next "#mon friendly."
+	ctxt "Ball che rende i"
+	next "#mon amici."
 	done
 
 IronPickaxeDesc:
-	ctxt "A rechargeable pi-"
-	next "ckaxe for mining."
+	ctxt "Piccone ricarica-"
+	next "bile per scavare."
 	done
 
 MachoBraceDesc:
-	ctxt "Promotes growth,"
-	next "lowers Spd. (Hold)"
+	ctxt "Più crescita, meno"
+	next "Velocità. (Tenuto)"
 	done
 
 HyperShareDesc:
-	ctxt "All <PK><MN> get 1/3 EXP"
-	next "but no prize ¥."
+	ctxt "1/3 di Esp. a ogni"
+	next "<PK><MN>, ma niente ¥."
 	done
 
 EvioliteDesc:
-	ctxt "Boosts unevolved"
-	next "#mon's defenses."
+	ctxt "Alza le difese se"
+	next "non è evoluto."
 	done
 
 SilkScarfDesc:
-	ctxt "Powers up normal-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Normale. (Tenuto)"
 	done
 
 UpGradeDesc:
-	ctxt "A mysterious box"
-	next "made by Silph Co."
+	ctxt "Misteriosa scatola"
+	next "della Silph SpA."
 	done
 
 OranBerryDesc:
-	ctxt "A self-restore"
-	next "item. (10HP, Hold)"
+	ctxt "Recupera da sé"
+	next "10 PS. (Tenuto)"
 	done
 
 SitrusBerryDesc:
-	ctxt "Self-restore item."
-	next "(1/4 HP, Hold)"
+	ctxt "Recupera da sé"
+	next "1/4 PS. (Tenuto)"
 	done
 
 ParkballDesc:
-	ctxt "The Provincial"
-	next "Park ball."
+	ctxt "La Ball del Parco"
+	next "Provinciale."
 	done
 
 BrickPieceDesc:
-	ctxt "A rare chunk of"
-	next "tile."
+	ctxt "Un raro frammento"
+	next "di mattonella."
 	done
 
 UnusedItemDesc:
@@ -932,53 +932,53 @@ UnusedItemDesc:
 	done
 
 CoalDesc:
-	ctxt "A combustible"
-	next "black rock."
+	ctxt "Una roccia nera"
+	next "combustibile."
 	done
 
 BicycleDesc:
-	ctxt "A collapsible bike"
-	next "for fast movement."
+	ctxt "Bici pieghevole"
+	next "per andare veloce."
 	done
 
 OreDesc:
-	ctxt "May contain a"
-	next "valuable metal."
+	ctxt "Può contenere un"
+	next "metallo prezioso."
 	done
 
 BurgerDesc:
-	ctxt "Restores #mon"
-	next "HP by 80."
+	ctxt "Restituisce 80 PS"
+	next "a un #mon."
 	done
 
 FriesDesc:
-	ctxt "Restores #mon"
-	next "HP by 30."
+	ctxt "Restituisce 30 PS"
+	next "a un #mon."
 	done
 
 MuscleBandDesc:
-	ctxt "Boosts physical"
-	next "attacks. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "fisiche. (Tenuto)"
 	done
 
 ItemfinderDesc:
-	ctxt "Checks for unseen"
-	next "items nearby."
+	ctxt "Rileva strumenti"
+	next "nascosti intorno."
 	done
 
 HeartScaleDesc:
-	ctxt "A pretty, heart-"
-	next "shaped scale."
+	ctxt "Una bella squama a"
+	next "forma di cuore."
 	done
 
 RijonPassDesc:
-	ctxt "Grants access to"
-	next "the Rijon region."
+	ctxt "Dà accesso alla"
+	next "regione di Rijon."
 	done
 
 FossilCaseDesc:
-	ctxt "A handy case for"
-	next "#mon fossils."
+	ctxt "Comoda custodia"
+	next "per i fossili."
 	done
 
 GoldEggDesc:
@@ -987,143 +987,143 @@ CrystalEggDesc:
 RubyEggDesc:
 SapphireEggDesc:
 EmeraldEggDesc:
-	ctxt "A very shiny and"
-	next "mysterious egg."
+	ctxt "Un uovo misterioso"
+	next "e molto lucente."
 	done
 
 PrismKeyDesc:
-	ctxt "A rainbow-emitting"
-	next "transparent key."
+	ctxt "Chiave trasparente"
+	next "iridescente."
 	done
 
 RedOrbDesc:
-	ctxt "A red, glowing"
-	next "orb from Hoenn."
+	ctxt "Sfera rossa lucen-"
+	next "te, da Hoenn."
 	done
 
 BlueOrbDesc:
-	ctxt "A blue, glowing"
-	next "orb from Hoenn."
+	ctxt "Sfera blu lucente,"
+	next "da Hoenn."
 	done
 
 GreenOrbDesc:
-	ctxt "A green, glowing"
-	next "orb from Hoenn."
+	ctxt "Sfera verde lucen-"
+	next "te, da Hoenn."
 	done
 
 SilkDesc:
-	ctxt "Strong fiber made"
-	next "by Caterpie."
+	ctxt "Fibra resistente"
+	next "fatta da Caterpie."
 	done
 
 MansionKeyDesc:
-	ctxt "Unlocks the Haun-"
-	next "ted Mansion door."
+	ctxt "Apre la porta del"
+	next "Maniero Infestato."
 	done
 
 BedroomKeyDesc:
-	ctxt "Unlocks Haunted"
-	next "Mansion's bedroom."
+	ctxt "Apre la camera del"
+	next "Maniero Infestato."
 	done
 
 CuroShardDesc:
-	ctxt "Purifies #mon"
-	next "from mind control."
+	ctxt "Purifica la mente"
+	next "dei #mon."
 	done
 
 MegaphoneDesc:
-	ctxt "Powers up sound-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Suono. (Tenuto)"
 	done
 
 CigaretteDesc:
-	ctxt "Powers up gas-"
-	next "type moves. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "Gas. (Tenuto)"
 	done
 
 GiantRockDesc:
-	ctxt "Large enough to"
-	next "block moats."
+	ctxt "Così grande da"
+	next "chiudere un fosso."
 	done
 
 RedFluteDesc:
-	ctxt "Cures a #mon's"
-	next "infatuation."
+	ctxt "Cura i #mon"
+	next "dall'infatuazione."
 	done
 
 BlueFluteDesc:
-	ctxt "Awakens a sleeping"
-	next "#mon."
+	ctxt "Sveglia i #mon"
+	next "addormentati."
 	done
 
 YellowFluteDesc:
-	ctxt "Snaps a #mon"
-	next "out of confusion."
+	ctxt "Cura i #mon"
+	next "dalla confusione."
 	done
 
 BlackFluteDesc:
-	ctxt "Deters wild"
-	next "#mon."
+	ctxt "Respinge i #mon"
+	next "selvatici."
 	done
 
 WhiteFluteDesc:
-	ctxt "Lures wild"
-	next "#mon."
+	ctxt "Attira i #mon"
+	next "selvatici."
 	done
 
 GreenFluteDesc:
-	ctxt "Frees #mon from"
-	next "being HP drained."
+	ctxt "Libera i #mon"
+	next "dal furto di PS."
 	done
 
 OrangeFluteDesc:
-	ctxt "Ends all weather"
-	next "effects in battle."
+	ctxt "Ferma ogni effetto"
+	next "meteo in lotta."
 	done
 
 PurpleFluteDesc:
-	ctxt "Clears any active"
-	next "walls in battle."
+	ctxt "Annulla le barrie-"
+	next "re in lotta."
 	done
 
 ShopTicketDesc:
-	ctxt "Will grant access"
-	next "to a secret shop."
+	ctxt "Dà accesso a un"
+	next "negozio segreto."
 	done
 
 SootSackDesc:
-	ctxt "A sack used to"
-	next "hold volcanic ash."
+	ctxt "Un sacco per la"
+	next "cenere vulcanica."
 	done
 
 GoldTokenDesc:
-	ctxt "Can be exchanged"
-	next "for prizes."
+	ctxt "Si può scambiare"
+	next "con dei premi."
 	done
 
 OreCaseDesc:
-	ctxt "A case for holding"
-	next "smelted ores."
+	ctxt "Custodia per i"
+	next "metalli fusi."
 	done
 
 SmelterDesc:
-	ctxt "A portable smelter"
-	next "for Ores and Coal."
+	ctxt "Fonde Minerali e"
+	next "Carbone ovunque."
 	done
 
 PowerHerbDesc:
-	ctxt "Charges up 2-turn"
-	next "moves. (Hold)"
+	ctxt "Carica le mosse a"
+	next "2 turni. (Tenuto)"
 	done
 
 CageKeyDesc:
-	ctxt "Used to unlock"
-	next "jail cells."
+	ctxt "Apre le celle"
+	next "della prigione."
 	done
 
 BurntBerryDesc:
-	ctxt "An Oran Berry that"
-	next "has been burnt."
+	ctxt "Una Baccarancia"
+	next "bruciacchiata."
 	done
 
 MoonStoneDesc:
@@ -1136,38 +1136,38 @@ DawnStoneDesc:
 ShinyStoneDesc:
 DuskStoneDesc:
 TradeStoneDesc:
-	ctxt "Evolves certain"
-	next "kinds of #mon."
+	ctxt "Fa evolvere certe"
+	next "specie di #mon."
 	done
 
 ExpertBeltDesc:
-	ctxt "Boosts supereffec-"
-	next "tive moves. (Hold)"
+	ctxt "Alza le mosse su-"
+	next "perefficaci.(Ten.)"
 	done
 
 DynamiteDesc:
-	ctxt "A highly explosive"
-	next "red stick."
+	ctxt "Candelotto rosso"
+	next "molto esplosivo."
 	done
 
 GoldDustDesc:
-	ctxt "Golden dust."
-	next "Sell low."
+	ctxt "Polvere dorata."
+	next "Vale poco."
 	done
 
 MiningPickDesc:
-	ctxt "Used to mine"
-	next "for items."
+	ctxt "Si usa per estrar-"
+	next "re strumenti."
 	done
 
 TMCaseDesc:
-	ctxt "A case that holds"
-	next "TMs and HMs."
+	ctxt "Custodia che con-"
+	next "tiene MT e MN."
 	done
 
 SafeGogglesDesc:
-	ctxt "Immunity to hail,"
-	next "sand and powders."
+	ctxt "Immunità a grandi-"
+	next "ne, sabbia, spore."
 	done
 
 RedJewelDesc:
@@ -1175,272 +1175,273 @@ BrownJewelDesc:
 BlueJewelDesc:
 WhiteJewelDesc:
 PrismJewelDesc:
-	ctxt "An ancient jewel"
-	next "from Naljo Ruins."
+	ctxt "Antica gemma dalle"
+	next "Rovine di Naljo."
 	done
 
 BigNuggetDesc:
-	ctxt "A big nugget of"
-	next "pure gold."
+	ctxt "Una grossa pepita"
+	next "d'oro puro."
 	done
 
 HeatRockDesc:
-	ctxt "Sunny Day lasts"
-	next "eight turns."
+	ctxt "Giornodisole dura"
+	next "otto turni."
 	done
 
 DampRockDesc:
-	ctxt "Rain Dance lasts"
-	next "eight turns."
+	ctxt "Pioggiadanza dura"
+	next "otto turni."
 	done
 
 IcyRockDesc:
-	ctxt "Hail lasts"
-	next "eight turns."
+	ctxt "La grandine dura"
+	next "otto turni."
 	done
 
 SmoothRockDesc:
-	ctxt "Sandstorm lasts"
-	next "eight turns."
+	ctxt "Terrempesta dura"
+	next "otto turni."
 	done
 
 LightClayDesc:
-	ctxt "Barrier moves last"
-	next "eight turns."
+	ctxt "Le mosse barriera"
+	next "durano otto turni."
 	done
 
 ShellBellDesc:
-	ctxt "Restores HP after"
-	next "striking the foe."
+	ctxt "Recupera PS col-"
+	next "pendo il nemico."
 	done
 
 KegofBeerDesc:
-	ctxt "Alcohol that was"
-	next "brewed in Rijon."
+	ctxt "Alcolico prodotto"
+	next "a Rijon."
 	done
 
 GrassRingDesc:
-	ctxt "Boosts Sp. Def,"
-	next "reduces Defense."
+	ctxt "Alza Dif. Spec. ma"
+	next "riduce la Difesa."
 	done
 
 FireRingDesc:
-	ctxt "Boosts Defense,"
-	next "reduces Sp. Def."
+	ctxt "Alza la Difesa ma"
+	next "riduce Dif. Spec."
 	done
 
 WaterRingDesc:
-	ctxt "Boosts Attack,"
-	next "reduces Evasion."
+	ctxt "Alza l'Attacco ma"
+	next "riduce l'elusione."
 	done
 
 ThunderRingDesc:
-	ctxt "Boosts Sp. Atk,"
-	next "reduces Accuracy."
+	ctxt "Alza Att. Spec. ma"
+	next "riduce precisione."
 	done
 
 MoonRingDesc:
-	ctxt "Boosts Evasion,"
-	next "reduces Speed."
+	ctxt "Alza l'elusione ma"
+	next "cala la Velocità."
 	done
 
 ShinyRingDesc:
-	ctxt "Boosts Accuracy,"
-	next "reduces Evasion."
+	ctxt "Alza la precisione"
+	next "e cala l'elusione."
 	done
 
 DawnRingDesc:
-	ctxt "Boosts Speed,"
-	next "reduces Accuracy."
+	ctxt "Alza la Velocità,"
+	next "riduce precisione."
 	done
 
 DuskRingDesc:
-	ctxt "The effect of this"
-	next "ring is unknown."
+	ctxt "Il suo effetto è"
+	next "sconosciuto."
 	done
 
 ShinyBallDesc:
-	ctxt "The caught #mon"
-	next "becomes shiny."
+	ctxt "Rende cromatico il"
+	next "#mon catturato."
 	done
 
 PoisonGuardDesc:
-	ctxt "User can't get"
-	next "poisoned. (Hold)"
+	ctxt "Evita l'avvelena-"
+	next "mento. (Tenuto)"
 	done
 
 BurnGuardDesc:
-	ctxt "User can't get"
-	next "burned. (Hold)"
+	ctxt "Evita la scottatu-"
+	next "ra. (Tenuto)"
 	done
 
 FreezeGuardDesc:
-	ctxt "User can't get"
-	next "frozen. (Hold)"
+	ctxt "Evita il congela-"
+	next "mento. (Tenuto)"
 	done
 
 SleepGuardDesc:
-	ctxt "User can't fall"
-	next "asleep. (Hold)"
+	ctxt "Evita il sonno."
+	next "(Tenuto)"
 	done
 
 PrzGuardDesc:
-	ctxt "User can't get"
-	next "paralyzed. (Hold)"
+	ctxt "Evita la paralisi."
+	next "(Tenuto)"
 	done
 
 ConfuseGuardDesc:
-	ctxt "User can't get"
-	next "confused. (Hold)"
+	ctxt "Evita la confusio-"
+	next "ne. (Tenuto)"
 	done
 
 MagmarizerDesc:
-	ctxt "A box packed with"
-	next "magma energy."
+	ctxt "Scatola piena di"
+	next "energia magmatica."
 	done
 
 ElectirizerDesc:
-	ctxt "A box packed with"
-	next "electric energy."
+	ctxt "Scatola piena di"
+	next "energia elettrica."
 	done
 
 PrismScaleDesc:
-	ctxt "A shiny scale that"
-	next "emits rainbows."
+	ctxt "Squama lucente che"
+	next "emette arcobaleni."
 	done
 
 DubiousDiscDesc:
-	ctxt "Transparent device"
-	next "with dubious data."
+	ctxt "Congegno traspa-"
+	next "rente. Dati dubbi."
 	done
 
 RazorClawDesc:
-	ctxt "Raises critical"
-	next "hit ratio. (Hold)"
+	ctxt "Più brutti colpi."
+	next "(Tenuto)"
 	done
 
 RazorFangDesc:
-	ctxt "Can cause the foe"
-	next "to flinch. (Hold)"
+	ctxt "A volte il nemico"
+	next "tentenna. (Tenuto)"
 	done
 
 ProtectorDesc:
-	ctxt "A stiff and heavy"
-	next "protective item."
+	ctxt "Una protezione"
+	next "rigida e pesante."
 	done
 
 OrngApricornDesc:
-	ctxt "An orange"
-	next "Apricorn."
+	ctxt "Una Ghicocca"
+	next "arancione."
 	done
 
 CyanApricornDesc:
-	ctxt "A cyan Apricorn."
+	ctxt "Ghicocca ciano."
 	done
 
 GreyApricornDesc:
-	ctxt "A grey Apricorn."
+	ctxt "Ghicocca grigia."
 	done
 
 PrplApricornDesc:
-	ctxt "A purple Apricorn."
+	ctxt "Ghicocca viola."
 	done
 
 ShnyApricornDesc:
-	ctxt "A shiny Apricorn."
+	ctxt "Una Ghicocca"
+	next "cromatica."
 	done
 
 WiseGlassesDesc:
-	ctxt "Boosts Special"
-	next "attacks. (Hold)"
+	ctxt "Potenzia le mosse"
+	next "speciali. (Tenuto)"
 	done
 
 MysteryTcktDesc:
-	ctxt "Lets you fly to"
-	next "the Mystery Zone."
+	ctxt "Per volare alla"
+	next "Zona Misteriosa."
 	done
 
 OrphanCardDesc:
-	ctxt "Keeps track of"
-	next "Orphan Points."
+	ctxt "Tiene il conto dei"
+	next "Punti Orfano."
 	done
 
 QRScannerDesc:
-	ctxt "Can decipher QR"
-	next "codes."
+	ctxt "Decifra i codici"
+	next "QR."
 	done
 
 GasMaskDesc:
-	ctxt "Protects from"
-	next "deadly toxins."
+	ctxt "Protegge da tossi-"
+	next "ne letali."
 	done
 
 FakeIDDesc:
-	ctxt "A fake Naljo"
-	next "citizen ID."
+	ctxt "Falsa carta d'i-"
+	next "dentità di Naljo."
 	done
 
 FluffyCoatDesc:
-	ctxt "Protects you from"
-	next "low temperatures."
+	ctxt "Ti protegge dalle"
+	next "basse temperature."
 	done
 
 RoofCardDesc:
-	ctxt "Allows access to"
-	next "the prison roof."
+	ctxt "Dà accesso al tet-"
+	next "to della prigione."
 	done
 
 LabCardDesc:
-	ctxt "Unlocks the Phlox"
-	next "Lab's door."
+	ctxt "Apre la porta del"
+	next "laboratorio Phlox."
 	done
 
 FerryTicketDesc:
-	ctxt "A ferry ticket to"
-	next "Route 86."
+	ctxt "Traghetto per il"
+	next "Percorso 86."
 	done
 
 GrappleHookDesc:
-	ctxt "Useful for climbi-"
-	next "ng up high places."
+	ctxt "Utile per scalare"
+	next "luoghi elevati."
 	done
 
 QuickBallDesc:
-	ctxt "Easier to catch"
-	next "on the first turn."
+	ctxt "Cattura meglio al"
+	next "primo turno."
 	done
 
 DuskBallDesc:
-	ctxt "Easier to catch"
-	next "in caves or dark."
+	ctxt "Cattura meglio al"
+	next "buio o in grotta."
 	done
 
 RepeatBallDesc:
-	ctxt "Easier to catch"
-	next "if in the #dex."
+	ctxt "Cattura meglio se"
+	next "già nel #dex."
 	done
 
 TimerBallDesc:
-	ctxt "Easier to catch"
-	next "as time goes on."
+	ctxt "Cattura meglio col"
+	next "passare dei turni."
 	done
 
 CageCardDesc:
-	ctxt "Opens ups a Phlox"
-	next "Lab door."
+	ctxt "Apre una porta del"
+	next "laboratorio Phlox."
 	done
 
 EagulouBallDesc:
-	ctxt "The ball for the"
-	next "Eagulou Park."
+	ctxt "La Ball del Parco"
+	next "Eagulou."
 	done
 
 TimeMachineDesc:
-	ctxt "Lets you travel"
-	next "through time<...>?"
+	ctxt "Ti fa viaggiare"
+	next "nel tempo<...>?"
 	done
 
 TokenTrackerDesc:
-	ctxt "Keeps track of"
-	next "found Gold Tokens."
+	ctxt "Conta i Gettoni"
+	next "d'Oro trovati."
 	done

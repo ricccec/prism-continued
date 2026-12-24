@@ -1,111 +1,113 @@
 NurseMornText::
-	ctxt "Good morning!"
-	line "Welcome to our"
-	cont "#mon Center."
+	ctxt "Buongiorno!"
+	line "Benvenuto al"
+	cont "Centro #mon."
 	done
 
 NurseDayText::
-	ctxt "Hello!"
-	line "Welcome to our"
-	cont "#mon Center."
+	ctxt "Salve!"
+	line "Benvenuto al"
+	cont "Centro #mon."
 	done
 
 NurseNiteText::
-	ctxt "Good evening!"
-	line "You're out late."
+	ctxt "Buonasera!"
+	line "Sei in giro fino"
+	cont "a tardi."
 
-	para "Welcome to our"
-	line "#mon Center."
+	para "Benvenuto al"
+	line "Centro #mon."
 	done
 PokeComNurseMornText::
-	ctxt "Good morning!"
+	ctxt "Buongiorno!"
 
-	para "This is the #-"
-	line "mon Communication"
+	para "Questo è il Centro"
+	line "Comunicazione"
 
-	para "Center--or the"
-	line "#com Center."
+	para "#mon, o anche"
+	line "Centro #com."
 	done
 
 PokeComNurseDayText::
-	ctxt "Hello!"
+	ctxt "Salve!"
 
-	para "This is the #-"
-	line "mon Communication"
+	para "Questo è il Centro"
+	line "Comunicazione"
 
-	para "Center--or the"
-	line "#com Center."
+	para "#mon, o anche"
+	line "Centro #com."
 	done
 
 PokeComNurseNiteText::
-	ctxt "Good to see you"
-	line "working so late."
+	ctxt "Che bello vederti"
+	line "al lavoro fino a"
+	cont "tardi."
 
-	para "This is the #-"
-	line "mon Communication"
+	para "Questo è il Centro"
+	line "Comunicazione"
 
-	para "Center--or the"
-	line "#com Center."
+	para "#mon, o anche"
+	line "Centro #com."
 	done
 
 NurseAskHealText::
-	ctxt "We can heal your"
-	line "#mon to perfect"
-	cont "health."
+	ctxt "Possiamo rimettere"
+	line "in forma i tuoi"
+	cont "#mon."
 
-	para "Shall we heal your"
-	line "#mon?"
+	para "Vuoi che li"
+	line "curiamo?"
 	done
 
 NurseTakePokemonText::
-	ctxt "OK, may I see your"
-	line "#mon?"
+	ctxt "Bene, mi dai i"
+	line "tuoi #mon?"
 	done
 
 NurseReturnPokemonText::
-	ctxt "Thank you for"
-	line "waiting."
+	ctxt "Grazie per"
+	line "l'attesa."
 
-	para "Your #mon are"
-	line "fully healed."
+	para "I tuoi #mon"
+	line "sono guariti."
 	done
 
 NurseGoodbyeText::
-	ctxt "We hope to see you"
-	line "again."
+	ctxt "Speriamo di"
+	line "rivederti presto."
 	done
 
 NursePokerusText::
-	ctxt "Your #mon"
-	line "appear to be"
+	ctxt "I tuoi #mon"
+	line "sembrano infetti"
 
-	para "infected by tiny"
-	line "life forms."
+	para "da minuscole"
+	line "forme di vita."
 
-	para "Your #mon are"
-	line "healthy and seem"
-	cont "to be fine."
+	para "Sono comunque in"
+	line "salute e stanno"
+	cont "bene."
 
-	para "But we can't tell"
-	line "you anything more"
+	para "Ma un Centro"
+	line "#mon non può"
 
-	para "at a #mon"
-	line "Center."
+	para "dirti"
+	line "di più."
 	done
 
 DifficultBookshelfText::
-	ctxt "It's full of"
-	line "difficult books."
+	ctxt "È pieno di libri"
+	line "difficili."
 	done
 
 PictureBookshelfText::
-	ctxt "A whole collection"
-	line "of #mon picture"
-	cont "books!"
+	ctxt "Una collezione di"
+	line "libri illustrati"
+	cont "sui #mon!"
 	done
 
 MagazineBookshelfText::
-	ctxt "#mon magazines…"
+	ctxt "Riviste #mon…"
 	line "#mon Pal,"
 
 	para "#mon Handbook,"
@@ -113,141 +115,144 @@ MagazineBookshelfText::
 	done
 
 FastCurrentText::
-	ctxt "The current is too"
-	line "fast to surf on!"
+	ctxt "La corrente è"
+	line "troppo forte per"
+	cont "usare Surf!"
 	done
 
 MerchandiseShelfText::
-	ctxt "Lots of #mon"
-	line "merchandise!"
+	ctxt "Quanti gadget"
+	line "dei #mon!"
 	done
 
 TownMapText::
-	ctxt "It's the Town Map."
+	ctxt "È la Mappa."
 	done
 
 TrashCanText::
-	ctxt "There's nothing in"
-	line "here…"
+	ctxt "Non c'è niente"
+	line "qui dentro…"
 	done
 
 PokeCenterSignText::
-	ctxt "Heal Your #mon!"
-	line "#mon Center"
+	ctxt "Cura i tuoi"
+	line "#mon qui!"
+	cont "Centro #mon"
 	done
 
 MartSignText::
-	ctxt "For All Your"
-	line "#mon Needs"
+	ctxt "Tutto per i"
+	line "tuoi #mon"
 
-	para "#mon Mart"
+	para "#mon Market"
 	done
 
 MagnetTrainSignText::
-	ctxt "   Magnet Train"
-	line "We're Getting There"
+	ctxt "   Magnetotreno"
+	line "Vi porta lontano"
 	done
 
 STDReceivedItemText::
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> riceve"
 	line "<STRBF4>."
 	done
 
 GymStatue_CityGymText::
 	ctxt "<STRBF3>"
-	line "#mon Gym"
+	line "Palestra #mon"
 	done
 
 GymStatue_WinningTrainersText::
-	ctxt "LEADER: <STRBF4>"
-	para "WINNING TRAINERS:"
+	ctxt "Capo: <STRBF4>"
+	para "VINCITORI:"
 	line "<PLAYER>"
 	done
 
 CoinVendor_WelcomeText::
-	ctxt "Welcome to the"
-	line "Game Corner."
+	ctxt "Benvenuto alla"
+	line "Sala Giochi."
 	done
 
 CoinVendor_NoCoinCaseText::
-	ctxt "Do you need game"
-	line "coins?"
+	ctxt "Ti servono"
+	line "monete gioco?"
 
-	para "Oh, you don't have"
-	line "a Coin Case for"
-	cont "your coins."
+	para "Oh, non hai un"
+	line "Coin Case per le"
+	cont "tue monete."
 	done
 
 CoinVendor_IntroText::
-	ctxt "Do you need some"
-	line "game coins?"
+	ctxt "Ti servono"
+	line "monete gioco?"
 
-	para "It costs ¥1000 for"
-	line "50 coins. Do you"
-	cont "want some?"
+	para "50 monete costano"
+	line "¥1000. Le vuoi?"
 	done
 
 CoinVendor_Buy50CoinsText::
-	ctxt "Thank you!"
-	line "Here are 50 coins."
+	ctxt "Grazie! Ecco"
+	line "50 monete."
 	sdone
 
 CoinVendor_Buy500CoinsText::
-	ctxt "Thank you! Here"
-	line "are 500 coins."
+	ctxt "Grazie! Ecco"
+	line "500 monete."
 	sdone
 
 CoinVendor_NotEnoughMoneyText::
-	ctxt "You don't have"
-	line "enough money."
+	ctxt "Non hai abbastanza"
+	line "soldi."
 	done
 
 CoinVendor_CoinCaseFullText::
-	ctxt "Whoops! Your Coin"
-	line "Case is full."
+	ctxt "Ops! Il tuo Coin"
+	line "Case è pieno."
 	done
 
 CoinVendor_CancelText::
-	ctxt "No coins for you?"
-	line "Come again!"
+	ctxt "Niente monete?"
+	line "Torna a trovarci!"
 	done
 
 HappinessText3::
-	ctxt "Wow! You and your"
-	line "#mon are really"
-	cont "close!"
+	ctxt "Wow! Tu e i tuoi"
+	line "#mon siete"
+	cont "molto legati!"
 	done
 
 HappinessText2::
-	ctxt "#mon get more"
-	line "friendly if you"
+	ctxt "I #mon si"
+	line "affezionano se"
 
-	para "spend more time"
-	line "with them."
+	para "passi più tempo"
+	line "con loro."
 	done
 
 HappinessText1::
-	ctxt "You haven't tamed"
-	line "your #mon."
+	ctxt "Non hai ancora"
+	line "domato i tuoi"
+	cont "#mon."
 
-	para "If you aren't"
-	line "nice, it'll pout."
+	para "Se non sei genti-"
+	line "le, si offendono."
 	done
 
 TVText::
-	ctxt "It's a TV."
+	ctxt "È una TV."
 	done
 
 OopsWrongSideText::
-	ctxt "Oops, wrong side."
+	ctxt "Ops, lato"
+	line "sbagliato."
 	done
 
 MagneticTapeDriveText::
-	ctxt "Two big wheels are"
-	line "spinning back and"
-	para "forth, with a tape"
-	line "running through."
+	ctxt "Due grandi bobine"
+	line "girano avanti e"
+	para "indietro con un"
+	line "nastro in mezzo."
 
-	para "The device looks"
-	line "incredibly old."
+	para "Il dispositivo"
+	line "sembra antico."
 	done

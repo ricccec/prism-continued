@@ -1,176 +1,176 @@
 JudgeText_Intro::
-	ctxt "I'm the Stats"
-	line "Judge."
+	ctxt "Sono il Giudice"
+	line "delle statistiche."
 
-	para "I can reveal the"
-	line "hidden potential"
-	cont "of your #mon."
+	para "So rivelare il po-"
+	line "tenziale nascosto"
+	cont "dei tuoi #mon."
 
-	para "Want me to judge"
-	line "one of your #-"
-	cont "mon?"
+	para "Vuoi che ne"
+	line "giudichi uno?"
 	done
 
 JudgeText_Which::
-	ctxt "Which #mon"
-	line "should I judge?"
+	ctxt "Quale #mon"
+	line "devo giudicare?"
 	prompt
 
 JudgeText_InitJudge::
-	text "Let's see<......>"
+	text "Vediamo<......>"
 	line "<......> <......> <......>"
 	prompt
 
 JudgeText_Incidentally::
-	ctxt "Incidentally<...>"
+	ctxt "A proposito<...>"
 	prompt
 
 JudgeText_Conclude::
-	ctxt "That's how I judge"
-	line "it."
+	ctxt "Questo è il mio"
+	line "giudizio."
 	prompt
 
 JudgeText_Finish::
-	ctxt "Come again some-"
-	line "time."
+	ctxt "Torna a trovarmi!"
 	done
 
 JudgeText_Cancel::
-	ctxt "Oh, okay. Come"
-	line "again sometime."
+	ctxt "Ah, va bene."
+	line "Torna quando vuoi."
 	done
 
 JudgeText_Egg::
-	ctxt "I can't judge an"
-	line "Egg."
+	ctxt "Non posso giudi-"
+	line "care un Uovo."
 	done
 
 JudgeText_NotPokemon::
-	ctxt "<...> That<...>"
-	line "What even is that?"
+	ctxt "<...> Quello<...>"
+	line "Cosa sarebbe?"
 	done
 
 
 JudgeText_AbsoluteWorst::
-	ctxt "Oh my! Your #-"
-	line "mon has so little"
-	cont "potential!"
+	ctxt "Oh cielo! Il tuo"
+	line "#mon ha così"
+	cont "poco potenziale!"
 
-	para "I've never seen a"
-	line "#mon so weak!"
+	para "Mai visto un"
+	line "#mon così"
+	cont "debole!"
 	prompt
 
 JudgeText_Poor::
-	ctxt "Your #mon"
-	line "seems to be lac-"
-	cont "king in potential."
+	ctxt "Il tuo #mon"
+	line "sembra carente di"
+	cont "potenziale."
 	prompt
 
 JudgeText_Unremarkable::
-	ctxt "Your #mon's"
-	line "potential is"
-	cont "unremarkable."
+	ctxt "Il potenziale del"
+	line "tuo #mon è"
+	cont "nella media."
 	prompt
 
 JudgeText_Decent::
-	ctxt "Your #mon seems"
-	line "to be decent"
-	cont "overall."
+	ctxt "Il tuo #mon"
+	line "sembra discreto"
+	cont "nel complesso."
 	prompt
 
 JudgeText_Strong::
-	ctxt "Your #mon seems"
-	line "to be spectacular"
-	cont "overall."
+	ctxt "Il tuo #mon"
+	line "sembra eccezionale"
+	cont "nel complesso."
 	prompt
 
 JudgeText_Perfect::
-	ctxt "I don't even need"
-	line "to look closely"
+	ctxt "Non serve neanche"
+	line "guardare bene per"
 
-	para "to see your #-"
-	line "mon's perfection!"
+	para "vedere la perfe-"
+	line "zione del tuo"
+	cont "#mon!"
 	prompt
 
 JudgeMaxStats_FirstStatText::
-	ctxt "Its greatest po-"
-	line "tential lies in"
-	cont "its <STRBF1>."
+	ctxt "Il suo maggior"
+	line "potenziale è in"
+	cont "<STRBF1>."
 	prompt
 
 JudgeMaxStats_SecondStatText::
-	ctxt "Its <STRBF1> is"
-	line "equally good."
+	ctxt "Anche <STRBF1>"
+	line "va molto bene."
 	prompt
 
 JudgeMaxStats_ThirdStatText::
-	ctxt "Its <STRBF1> is"
-	line "also impressive."
+	ctxt "Anche <STRBF1>"
+	line "è notevole."
 	prompt
 
 JudgeMaxStats_FourthStatText::
-	ctxt "Its <STRBF1> is"
-	line "good as well."
+	ctxt "Pure <STRBF1>"
+	line "non è male."
 	prompt
 
 JudgeMaxStats_FifthStatText::
-	ctxt "Well, its <STRBF1>"
-	line "is worth mention-"
-	cont "ing also."
+	ctxt "Beh, anche"
+	line "<STRBF1> merita"
+	cont "una menzione."
 	prompt
 
 
 JudgeMaxDVText_Decent::
-	ctxt "It has rather"
-	line "decent stats, I'd"
-	cont "say."
+	ctxt "Ha statistiche"
+	line "piuttosto buone,"
+	cont "direi."
 	prompt
 
 JudgeMaxDVText_Good::
-	ctxt "It's definitely"
-	line "got some good"
-	cont "stats."
+	ctxt "Ha decisamente"
+	line "delle buone"
+	cont "statistiche."
 	prompt
 
 JudgeMaxDVText_Fantastic::
-	ctxt "This #mon has"
-	line "some pretty fan-"
-	cont "tastic stats."
+	ctxt "Questo #mon ha"
+	line "statistiche dav-"
+	cont "vero fantastiche."
 	prompt
 
 JudgeMaxDVText_Perfect::
-	ctxt "Stats like those<...>"
-	line "They simply can't"
-	cont "be beat!"
+	ctxt "Che statistiche<...>"
+	line "Semplicemente"
+	cont "imbattibili!"
 	prompt
 
 JudgeMinStats_FirstStatText::
-	ctxt "But its <STRBF1><...>"
-	line "It's pretty dis-"
-	cont "mal, you know?"
+	ctxt "Ma <STRBF1><...>"
+	line "Lascia molto a"
+	cont "desiderare, sai?"
 	prompt
 
 JudgeMinStats_SecondStatText::
-	ctxt "And its <STRBF1>"
-	line "is pretty disap-"
-	cont "pointing, too."
+	ctxt "E anche <STRBF1>"
+	line "è piuttosto"
+	cont "deludente."
 	prompt
 
 JudgeMinStats_ThirdStatText::
-	ctxt "I'm afraid its"
-	line "<STRBF1> is pretty"
-	cont "bad, too<...>"
+	ctxt "Temo che anche"
+	line "<STRBF1> non sia"
+	cont "granché<...>"
 	prompt
 
 JudgeMinStats_FourthStatText::
-	ctxt "I'm not too happy"
-	line "with its <STRBF1>"
-	cont "either."
+	ctxt "Nemmeno"
+	line "<STRBF1> mi"
+	cont "entusiasma."
 	prompt
 
 JudgeMinStats_FifthStatText::
-	ctxt "Well, its <STRBF1>"
-	line "is nothing to brag"
-	cont "about, that's for"
-	cont "sure."
+	ctxt "Beh, <STRBF1>"
+	line "non è certo da"
+	cont "vantarsi, questo"
+	cont "è sicuro."
 	prompt

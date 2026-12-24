@@ -1,187 +1,192 @@
 SECTION "Text 1", ROMX
 
 FarText_BetHowManyCoins::
-	ctxt "Bet how many"
-	line "coins?"
+	ctxt "Quante monete"
+	line "vuoi puntare?"
 	done
 
 FarText_MonStatRose::
-	ctxt "<STRBF1>'s"
-	line "<STRBF2> rose."
+	ctxt "<STRBF2> di"
+	line "<STRBF1> sale."
 	prompt
 
 PlayWithThreeCoinsText::
-	ctxt "Play with three"
-	line "coins?"
+	ctxt "Giochi con tre"
+	line "monete?"
 	done
 
 NotEnoughCoinsText::
-	ctxt "Not enough coins…"
+	ctxt "Non hai abbastanza"
+	line "monete…"
 	prompt
 
 ChooseACardText::
-	ctxt "Choose a card."
+	ctxt "Scegli una carta."
 	done
 
 PlaceYourBetText::
-	ctxt "Place your bet."
+	ctxt "Fai la puntata."
 	done
 
 PlayAgainText::
-	ctxt "Want to play"
-	line "again?"
+	ctxt "Vuoi giocare"
+	line "ancora?"
 	done
 
 CardsShuffledText::
-	ctxt "The cards have"
-	line "been shuffled."
+	ctxt "Le carte sono"
+	line "state mischiate."
 	prompt
 
 Text_KnowsMove::
-	ctxt "<STRBF1> knows"
+	ctxt "<STRBF1> conosce"
 	line "<STRBF2>."
 	prompt
 
 TradeBadMoveFriend::
-	ctxt "Your friend is"
-	line "trying to trade a"
-	para "#mon that has a"
-	line "move that doesn't"
-	cont "appear in Prism."
+	ctxt "Il tuo amico vuole"
+	line "scambiarti un"
+	para "#mon con una"
+	line "mossa che non"
+	cont "esiste in Prism."
 	prompt
 
 TradeBadMove::
-	ctxt "You can't trade"
-	line "your <STRBF1>"
-	cont "with <STRBF2>."
+	ctxt "Non puoi scambiare"
+	line "il tuo <STRBF1>"
+	cont "con <STRBF2>."
 	prompt
 
 YouUsedYourLastItemText::
-	ctxt "You used your last"
+	ctxt "Hai esaurito"
 	line "<STRBF2>."
 	prompt
 
 PutFossilInCaseText_::
-	ctxt "<PLAYER> put the"
-	line "Fossil in the"
+	ctxt "<PLAYER> ha messo"
+	line "il Fossile nel"
 	cont "Fossil Case."
 	done
 
 NoRoomForFossilText_::
-	ctxt "But the Fossil"
-	line "Case is full<...>"
+	ctxt "Ma il Fossil Case"
+	line "è pieno<...>"
 	done
 
 NoFossilCaseText_::
-	ctxt "But <PLAYER> doesn't"
-	line "have a Fossil"
-	cont "Case<...>"
+	ctxt "Ma <PLAYER> non ha"
+	line "il Fossil Case<...>"
 	done
 
 FruitBearingTreeText::
-	ctxt "It's a fruit-"
-	line "bearing tree."
+	ctxt "È un albero"
+	line "da frutto."
 	done
 
 HeyItsFruitText::
-	ctxt "Hey! It's"
+	ctxt "Ehi! C'è"
 	line "<STRBF3>!"
 	done
 
 ItsShinyApricornText::
-	ctxt "Hey! This is a"
-	line "shiny Apricorn!"
+	ctxt "Ehi! Una Ghicocca"
+	line "lucente!"
 	done
 
 ObtainedFruitText::
-	ctxt "Obtained"
+	ctxt "Hai ottenuto"
 	line "<STRBF3>!"
 	done
 
 FruitPackIsFullText::
-	ctxt "But the pack is"
-	line "full…"
+	ctxt "Ma la Borsa è"
+	line "piena…"
 	done
 
 NothingHereText::
-	ctxt "There's nothing"
-	line "here…"
+	ctxt "Non c'è niente"
+	line "qui…"
 	done
 
 Text_RecoveredSomeHP::
 	ctxt "<STRBF1>"
-	line "recovered @"
+	line "recupera @"
 	deciram wCurHPAnimDeltaHP, 2, 3
-	text "HP!"
+	text "PS!"
 	done
 
 Text_CuredOfPoison::
-	ctxt "<STRBF1>'s"
-	line "cured of poison."
+	ctxt "<STRBF1>"
+	line "guarisce dal"
+	cont "veleno."
 	done
 
 Text_RidOfParalysis::
-	ctxt "<STRBF1>'s"
-	line "rid of paralysis."
+	ctxt "<STRBF1>"
+	line "non è più"
+	cont "paralizzato."
 	done
 
 Text_BurnWasHealed::
-	ctxt "<STRBF1>'s"
-	line "burn was healed."
+	ctxt "La scottatura di"
+	line "<STRBF1>"
+	cont "è guarita."
 	done
 
 Text_Defrosted::
 	ctxt "<STRBF1>"
-	line "was defrosted."
+	line "si è scongelato."
 	done
 
 Text_WokeUp::
 	ctxt "<STRBF1>"
-	line "woke up."
+	line "si è svegliato."
 	done
 
 Text_HealthReturned::
-	ctxt "<STRBF1>'s"
-	line "health returned."
+	ctxt "<STRBF1>"
+	line "recupera la"
+	cont "salute."
 	done
 
 Text_Revitalized::
 	ctxt "<STRBF1>"
-	line "is revitalized."
+	line "si rianima."
 	done
 
 Text_GrewToLevel::
-	ctxt "<STRBF1> grew to"
-	line "level @"
+	ctxt "<STRBF1> sale"
+	line "al livello @"
 	deciram wCurPartyLevel, 1, 3
 	text "!"
 	done
 
 Text_CameToItsSenses::
-	ctxt "<STRBF1> came"
-	line "to its senses."
+	ctxt "<STRBF1> è"
+	line "tornato in sé."
 	done
 
 Text_BattleTowerSelect_IsThisOkay::
-	ctxt "Is this okay?"
+	ctxt "Va bene così?"
 	done
 
 Trade_WasSentToText::
 	text_from_ram wPlayerTrademonSpeciesName
-	ctxt " was"
-	line "sent to @"
+	ctxt " è stato"
+	line "mandato a"
+	cont "@"
 	text_from_ram wOTTrademonSenderName
 	text "."
 	done
 
 Trade_BidsFarewellText::
 	text_from_ram wOTTrademonSenderName
-	ctxt " bids"
-	line "farewell to"
+	ctxt " dice"
+	line "addio a"
 	done
 
 Trade_TakeGoodCareOfText::
-	ctxt "Take good care of"
+	ctxt "Prenditi cura di"
 	line "@"
 Trade_SpeciesText::
 	text_from_ram wOTTrademonSpeciesName
@@ -189,9 +194,9 @@ Trade_SpeciesText::
 	done
 
 Trade_ForPlayersMon::
-	text "For @"
+	text "@"
 	text_from_ram wPlayerTrademonSenderName
-	text "'s"
+	text " dà"
 	line "@"
 	text_from_ram wPlayerTrademonSpeciesName
 	text ","
@@ -199,7 +204,7 @@ Trade_ForPlayersMon::
 
 Trade_OtherSends::
 	text_from_ram wOTTrademonSenderName
-	ctxt " sends"
+	ctxt " manda"
 	line "@"
 	text_from_ram wOTTrademonSpeciesName
 	text "."
@@ -207,61 +212,61 @@ Trade_OtherSends::
 
 Trade_WillTradeText::
 	text_from_ram wOTTrademonSenderName
-	ctxt " will"
-	line "trade @"
+	ctxt " dà"
+	line "@"
 	text_from_ram wOTTrademonSpeciesName
 	done
 
 Trade_ForOthersMon::
-	text "for @"
+	text "a @"
 	text_from_ram wPlayerTrademonSenderName
-	text "'s"
+	text " per"
 	line "@"
 	text_from_ram wPlayerTrademonSpeciesName
 	text "."
 	done
 
 MapMysteryZoneText::
-	ctxt "That's strange<...>"
-	para "The map is only"
-	line "displaying static."
+	ctxt "Che strano<...>"
+	para "La mappa mostra"
+	line "solo disturbi."
 	prompt
 
 Text_Gained::
-	ctxt "<STRBF1> gained"
+	ctxt "<STRBF1> ottiene"
 	done
 
 Text_ABoostedStringBuffer2ExpPoints::
 	ctxt ""
-	line "a boosted"
+	line "con bonus:"
 	cont "@"
 	deciram wStringBuffer2, 2, 4
-	ctxt " Exp. Points!"
+	ctxt " Punti Esp.!"
 	prompt
 
 Text_StringBuffer2ExpPoints::
 	text ""
 	line "@"
 	deciram wStringBuffer2, 2, 4
-	ctxt " Exp. Points!"
+	ctxt " Punti Esp.!"
 	prompt
 
 Text_GoPkmn::
-	text "Go! "
+	text "Vai! "
 	done
 
 Text_DoItPkmn::
-	ctxt "Do it! "
+	ctxt "Forza! "
 	done
 
 Text_GoForItPkmn::
-	ctxt "Go for it,"
+	ctxt "Dacci dentro,"
 	line ""
 	done
 
 Text_YourFoesWeakGetmPkmn::
-	ctxt "Your foe's weak!"
-	line "Get'm, "
+	ctxt "Nemico debole!"
+	line "Sotto, "
 	done
 
 Text_BattleMonNick01::
@@ -273,375 +278,382 @@ Text_BattleMonNickComma::
 	done
 
 Text_ThatsEnoughComeBack::
-	ctxt " that's"
-	line "enough! Come back!"
+	ctxt " basta"
+	line "così! Torna qui!"
 	done
 
 Text_OKComeBack::
 	ctxt " OK!"
-	line "Come back!"
+	line "Torna qui!"
 	done
 
 Text_GoodComeBack::
-	ctxt " good!"
-	line "Come back!"
+	ctxt " bene!"
+	line "Torna qui!"
 	done
 
 Text_ComeBack::
-	ctxt " come"
-	line "back!"
+	ctxt " torna"
+	line "qui!"
 	done
 
 Text_BootedUpTM::
-	ctxt "Booted up a TM."
+	ctxt "Avviata una MT."
 	prompt
 
 Text_BootedUpHM::
-	ctxt "Booted up an HM."
+	ctxt "Avviata una MN."
 	prompt
 
 Text_AskTeachTM::
-	ctxt "It contained"
+	ctxt "Contiene"
 	line "<STRBF2>."
 
-	para "Teach <STRBF2>"
-	line "to a #mon?"
+	para "Insegni <STRBF2>"
+	line "a un #mon?"
 	done
 
 Text_NotCompatible::
-	ctxt "<STRBF2> is"
-	line "not compatible"
-	cont "with <STRBF1>."
+	ctxt "<STRBF2> non è"
+	line "compatibile con"
+	cont "<STRBF1>."
 
-	para "It can't learn"
+	para "Non può imparare"
 	line "<STRBF2>."
 	prompt
 
 _CantSurfSaxifrageText::
-	ctxt "The water's moving"
-	line "too fast to Surf!"
+	ctxt "L'acqua scorre"
+	line "troppo veloce per"
+	cont "usare Surf!"
 	done
 
 _BadgeRequiredText::
-	ctxt "Sorry! A new badge"
-	line "is required."
+	ctxt "Spiacente! Serve"
+	line "un'altra medaglia."
 	prompt
 
 _CantUseFlyHere::
-	ctxt "There's nowhere to"
-	line "fly to!"
+	ctxt "Non c'è nessun"
+	line "posto dove volare!"
 	prompt
 
 _CantFlySaxifrage::
-	ctxt "Saxifrage guards"
-	line "forbid flying!"
+	ctxt "Le guardie di"
+	line "Saxifrage vietano"
+	cont "di volare!"
 	prompt
 
 _CantFlyUndercover::
-	ctxt "Not now! You're"
-	line "on a mission!"
+	ctxt "Non ora! Sei in"
+	line "missione!"
 	prompt
 
 _CantFlyParkChallenge::
-	ctxt "You can't Fly while"
-	line "in the challenge!"
+	ctxt "Niente Volo"
+	line "durante la sfida!"
 	prompt
 
 FieldMoveFailedText::
-	ctxt "You can't use"
-	line "that here."
+	ctxt "Non puoi usarlo"
+	line "qui."
 	prompt
 
 UsedCutText::
-	ctxt "<STRBF2> used"
-	line "Cut!"
+	ctxt "<STRBF2> usa"
+	line "Taglio!"
 	prompt
 
 NothingToCutText::
-	ctxt "There's nothing to"
-	line "Cut here."
+	ctxt "Non c'è niente da"
+	line "tagliare qui."
 	prompt
 
 UseFlashText::
-	ctxt "A blinding Flash"
-	line "lights the area!"
+	ctxt "Flash illumina"
+	line "tutta la zona!"
 	prompt
 
 Toss_TooImportant::
-	ctxt "That's too impor-"
-	line "tant to toss out!"
+	ctxt "Troppo importante"
+	line "per buttarlo via!"
 	prompt
 
 SECTION "Text 2", ROMX
 
 ElevatorText::
-	ctxt "Which floor?"
+	ctxt "Quale piano?"
 	done
 
 Text_RepelWoreOff::
-	ctxt "Repel's effect"
-	line "wore off."
+	ctxt "L'effetto del"
+	line "Repellente è"
+	cont "svanito."
 	done
 
 UseAnotherRepelText::
 	ctxt ""
-	para "Use another?"
+	para "Ne usi un altro?"
 	done
 
 UseWhichRepelText::
-	ctxt "Use which Repel?"
+	ctxt "Quale Repellente"
+	line "vuoi usare?"
 	done
 
 Text_FoundHiddenItem::
-	ctxt "<PLAYER> found"
+	ctxt "<PLAYER> trova"
 	line "<STRBF3>!"
 	done
 
 Text_NoSpaceForHiddenItem::
-	ctxt "But <PLAYER> has"
-	line "no space left<...>"
+	ctxt "Ma <PLAYER> non ha"
+	line "più spazio<...>"
 	done
 
 NoCoinsText::
-	ctxt "You have no coins."
+	ctxt "Non hai monete."
 	prompt
 
 NoCoinCaseText::
-	ctxt "You don't have a"
+	ctxt "Non hai un"
 	line "Coin Case."
 	prompt
 
 NPC_ConnectCableText::
-	ctxt "OK, connect the"
-	line "Game Link Cable."
+	ctxt "OK, collega il"
+	line "Cavo Game Link."
 	prompt
 
 NPC_Traded::
-	ctxt "<PLAYER> traded"
-	line "<MINB> for"
+	ctxt "<PLAYER> scambia"
+	line "<MINB> con"
 	cont "<STRBF2>."
 	done
 
 NPC_TradeIntro1::
-	ctxt "I collect #mon."
-	line "Do you have"
+	ctxt "Colleziono"
+	line "#mon. Hai"
 	cont "<STRBF1>?"
 
-	para "Want to trade it"
-	line "for my <STRBF2>?"
+	para "Lo scambi con il"
+	line "mio <STRBF2>?"
 	done
 
 NPC_TradeCancel1::
-	ctxt "You don't want to"
-	line "trade? Aww…"
+	ctxt "Non vuoi fare"
+	line "scambi? Uff…"
 	done
 
 NPC_TradeWrong1::
-	ctxt "Huh? That's not"
+	ctxt "Eh? Questo non è"
 	line "<STRBF1>."
-	cont "What a letdown…"
+	cont "Che delusione…"
 	done
 
 NPC_TradeComplete1::
-	ctxt "Yay! I got myself"
+	ctxt "Evviva! Ho avuto"
 	line "<STRBF1>!"
-	cont "Thanks!"
+	cont "Grazie!"
 	done
 
 NPC_TradeAfter1::
-	ctxt "Hi, how's my old"
-	line "<STRBF2> doing?"
+	ctxt "Ciao, come sta il"
+	line "mio vecchio"
+	cont "<STRBF2>?"
 	done
 
 NPC_TradeIntro2::
-	ctxt "Hi, I'm looking"
-	line "for this #mon."
+	ctxt "Ciao, sto cercando"
+	line "questo #mon."
 
-	para "If you have"
-	line "<STRBF1>, would"
-	para "you trade it for"
-	line "my <STRBF2>?"
+	para "Se hai <STRBF1>,"
+	line "lo scambieresti"
+	para "con il mio"
+	line "<STRBF2>?"
 	done
 
 NPC_TradeCancel2::
-	ctxt "You don't have one?"
+	ctxt "Non ce l'hai?"
 
-	para "Gee, that's really"
-	line "disappointing<...>"
+	para "Accidenti, che"
+	line "delusione<...>"
 	done
 
 NPC_TradeWrong2::
-	ctxt "You don't have"
-	line "<STRBF1>? That's"
-	cont "too bad, then."
+	ctxt "Non hai"
+	line "<STRBF1>? Che"
+	cont "peccato, allora."
 	done
 
 NPC_TradeComplete2::
-	ctxt "Great! Thank you!"
+	ctxt "Ottimo! Grazie!"
 
-	para "I finally got"
+	para "Finalmente ho"
 	line "<STRBF1>."
 	done
 
 NPC_TradeAfter2::
-	ctxt "Trading is so odd<...>"
+	ctxt "Gli scambi sono"
+	line "strani<...>"
 
-	para "I still have a lot"
-	line "to learn about it."
+	para "Ho ancora molto"
+	line "da imparare."
 	done
 
 _UsedSurfText::
-	ctxt "<STRBF2> used"
+	ctxt "<STRBF2> usa"
 	line "Surf!"
 	done
 
 _CantSurfText::
-	ctxt "You can't use"
-	line "Surf here."
+	ctxt "Non puoi usare"
+	line "Surf qui."
 	prompt
 
 _AlreadySurfingText::
-	ctxt "You're already"
-	line "surfing."
+	ctxt "Stai già usando"
+	line "Surf."
 	prompt
 
 AskSurfText::
-	ctxt "The water is calm."
-	line "Want to Surf?"
+	ctxt "L'acqua è calma."
+	line "Vuoi usare Surf?"
 	done
 
 UsedDigText::
-	ctxt "<STRBF2> used"
-	line "Dig!"
+	ctxt "<STRBF2> usa"
+	line "Fossa!"
 	done
 
 UsedRopeText::
-	ctxt "<PLAYER> used an"
-	line "Escape Rope."
+	ctxt "<PLAYER> usa la"
+	line "Fune di Fuga."
 	done
 
 FailDigText::
-	ctxt "You can't use"
-	line "that here."
+	ctxt "Non puoi usarlo"
+	line "qui."
 	done
 
 FailTeleportText::
-	ctxt "You can't use"
-	line "that here."
+	ctxt "Non puoi usarlo"
+	line "qui."
 
 	para ""
 	done
 
 StrengthText::
-	ctxt "<STRBF1> can"
-	line "move boulders."
+	ctxt "<STRBF1> può"
+	line "spostare i massi."
 	done
 
 AskStrength::
-	ctxt "A #mon may be"
-	line "able to move this."
+	ctxt "Un #mon può"
+	line "forse spostarlo."
 
-	para "Want to use"
-	line "Strength?"
+	para "Vuoi usare"
+	line "Forza?"
 	done
 
 AlreadyUsedStrength::
-	ctxt "Boulders may now"
-	line "be moved!"
+	ctxt "Ora i massi si"
+	line "possono spostare!"
 	done
 
 DontMeetStrengthRequirements::
-	ctxt "A #mon may be"
-	line "able to move this."
+	ctxt "Un #mon può"
+	line "forse spostarlo."
 	done
 
 _HeadbuttText::
-	ctxt "<STRBF2> did a"
-	line "Headbutt!"
+	ctxt "<STRBF2> usa"
+	line "Bottintesta!"
 	prompt
 
 HeadbuttFailText::
-	ctxt "Nope. Nothing…"
+	ctxt "No. Niente…"
 	done
 
 AskHeadbutt::
-	ctxt "A #mon could be"
-	line "in this tree."
+	ctxt "Forse in questo"
+	line "albero c'è un"
+	cont "#mon."
 
-	para "Want to Headbutt"
-	line "it?"
+	para "Usi Bottintesta?"
 	done
 
 RockSmashText::
-	ctxt "<STRBF2> used"
-	line "Rock Smash!"
+	ctxt "<STRBF2> usa"
+	line "Spaccaroccia!"
 	prompt
 
 FarText_BreakableRock_NoHM::
-	ctxt "Maybe a #mon"
-	line "can break this."
+	ctxt "Forse un #mon"
+	line "può romperla."
 	done
 
 FarText_BreakableRock_HasHM::
-	ctxt "This rock looks"
-	line "breakable."
+	ctxt "Questa roccia"
+	line "sembra friabile."
 
-	para "Want to use"
-	line "Rock Smash?"
+	para "Vuoi usare"
+	line "Spaccaroccia?"
 	done
 
 Fishing_Bite_Text::
 	ctxt "Oh!"
-	line "A bite!"
+	line "Abbocca!"
 	prompt
 
 Fishing_Nope_Text::
-	ctxt "Not even a nibble!"
+	ctxt "Nemmeno un morso!"
 	prompt
 
 Bike_CantGetOff_Text::
-	ctxt "You can't dismount"
-	line "here!"
+	ctxt "Non puoi scendere"
+	line "qui!"
 	sdone
 
 Bike_GotOn_Text::
-	ctxt "<PLAYER> got on"
-	line "the <STRBF2>."
+	ctxt "<PLAYER> sale"
+	line "sulla <STRBF2>."
 	sdone
 
 Bike_GotOff_Text::
-	ctxt "<PLAYER> got off"
-	line "the <STRBF2>."
+	ctxt "<PLAYER> scende"
+	line "dalla <STRBF2>."
 	sdone
 
 AskCutText::
-	ctxt "Oh, this tree"
-	line "can be cut!"
+	ctxt "Quest'albero si"
+	line "può tagliare!"
 
-	para "Want to use Cut?"
+	para "Vuoi usare Taglio?"
 	done
 
 CantCutText::
-	ctxt "Oh, this tree"
-	line "can be cut!"
+	ctxt "Quest'albero si"
+	line "può tagliare!"
 	done
 
 WhiteoutText::
-	ctxt "<PLAYER> is out of"
-	line "useable #mon!"
+	ctxt "<PLAYER> non ha"
+	line "più #mon"
+	cont "utilizzabili!"
 	prompt
 
 PaidToWinnerText::
-	text "<PLAYER> paid"
+	text "<PLAYER> paga"
 	line "¥@"
 	deciram hMoneyTemp, 3, 7
-	ctxt " to the"
-	cont "winner…"
+	ctxt " al"
+	cont "vincitore…"
 	done
 
 PanickedAndDroppedText::
-	ctxt "<PLAYER> panicked"
-	line "and dropped"
+	ctxt "<PLAYER> nel panico"
+	line "perde"
 	cont "¥@"
 	deciram hMoneyTemp, 3, 7
 	text "…"
@@ -652,112 +664,113 @@ FinishWhiteOutText::
 	para "<......> <......> <......>"
 	line "<......> <......> <......>"
 
-	para "<PLAYER> whited"
-	line "out!"
+	para "<PLAYER> ha perso"
+	line "i sensi!"
 	sdone
 
 SweetScentText::
-	ctxt "<STRBF3> used"
-	line "Sweet Scent!"
+	ctxt "<STRBF3> usa"
+	line "Profumino!"
 	sdone
 
 SweetScentNothingHere::
-	ctxt "Looks like there's"
-	line "nothing here<...>"
+	ctxt "Sembra che qui non"
+	line "ci sia niente<...>"
 	done
 
 SacredAshText::
-	ctxt "<PLAYER>'s #mon"
-	line "were all healed!"
+	ctxt "I #mon di"
+	line "<PLAYER> sono"
+	cont "tutti guariti!"
 	done
 
 Text_AnEGGCantHoldAnItem::
-	ctxt "An Egg can't hold"
-	line "an item."
+	ctxt "Un Uovo non può"
+	line "tenere strumenti."
 	prompt
 
 Pack_NoItems::
-	ctxt "No items."
+	ctxt "Nessuno strumento."
 	done
 
 Pack_AskTossQty::
-	ctxt "Throw away how"
-	line "many?"
+	ctxt "Quanti ne vuoi"
+	line "buttare?"
 	done
 
 Pack_ConfirmToss::
-	ctxt "Throw away @"
+	ctxt "Butti via @"
 	deciram wItemQuantityChangeBuffer, 1, 2
 	text ""
-	line "<STRBF2>(s)?"
+	line "<STRBF2>?"
 	done
 
 Pack_Tossed::
-	ctxt "Threw away"
-	line "<STRBF2>(s)."
+	ctxt "Hai buttato via"
+	line "<STRBF2>."
 	prompt
 
 Text_YouDontHaveAPkmn::
-	ctxt "You don't have a"
+	ctxt "Non hai nessun"
 	line "#mon!"
 	prompt
 
 Pack_RegisteredItem::
-	ctxt "Registered the"
+	ctxt "Hai registrato"
 	line "<STRBF2>."
 	prompt
 
 Pack_CantRegister::
-	ctxt "You can't register"
-	line "that item."
+	ctxt "Questo strumento"
+	line "non si registra."
 	prompt
 
 Pack_MoveWhere::
-	ctxt "Where should this"
-	line "be moved to?"
+	ctxt "Dove vuoi"
+	line "spostarlo?"
 	done
 
 Text_YouCantUseItInABattle::
-	ctxt "You can't use it"
-	line "in a battle."
+	ctxt "Non puoi usarlo"
+	line "in lotta."
 	prompt
 
 Battle_UsersStatText::
-	text "<USER>'s"
+	text "<USER>:"
 	line "<STRBF2>"
 	done
 
 Battle_WayUpText::
 	ctxt ""
-	cont "rose sharply!"
+	cont "sale di molto!"
 	prompt
 
 Text_RoseDrastically::
 	ctxt ""
-	cont "rose drastically!"
+	cont "sale moltissimo!"
 	prompt
 
 Battle_RoseText::
-	ctxt " rose!"
+	ctxt " sale!"
 	prompt
 
 Battle_TargetsStatText::
-	text "<TARGET>'s"
+	text "<TARGET>:"
 	line "<STRBF2>"
 	done
 
 Battle_HarshlyFellText::
 	ctxt ""
-	cont "harshly fell!"
+	cont "scende di molto!"
 	prompt
 
 Text_SeverelyFell::
 	ctxt ""
-	cont "severely fell!"
+	cont "scende moltissimo!"
 	prompt
 
 Battle_FellText::
-	ctxt " fell!"
+	ctxt " scende!"
 	prompt
 
 Battle_UserText::
@@ -766,131 +779,131 @@ Battle_UserText::
 
 Battle_SolarbeamText::
 	ctxt ""
-	line "took in sunlight!"
+	line "assorbe la luce!"
 	prompt
 
 Battle_SkullBashText::
 	ctxt ""
-	line "lowered its head!"
+	line "abbassa la testa!"
 	prompt
 
 Battle_SkyAttackText::
 	ctxt ""
-	line "is glowing!"
+	line "sta brillando!"
 	prompt
 
 Battle_FlyText::
 	ctxt ""
-	line "flew up high!"
+	line "vola in alto!"
 	prompt
 
 Battle_DigText::
 	ctxt ""
-	line "dug a hole!"
+	line "scava una buca!"
 	prompt
 
 _ActorNameText::
 	ctxt "<USER>"
-	line "used "
+	line "usa "
 	done
 
 _UsedInsteadText::
-	ctxt "instead,"
+	ctxt "invece,"
 	cont "@"
 _MoveNameText::
 	text "<STRBF2>!"
 	done
 
 Text_WasSentToBillsPC::
-	ctxt "<STRBF1> was"
-	line "sent to Bill's PC."
+	ctxt "<STRBF1> va"
+	line "nel PC di Bill."
 	prompt
 
 BillsPC_GottaHaveMon::
-	ctxt "You gotta have"
-	line "#mon to call!"
+	ctxt "Serve un #mon"
+	line "per chiamare!"
 	prompt
 
 BillsPC_What::
-	text "What?"
+	text "Cosa?"
 	done
 
 GiveNicknameText::
-	ctxt "Give a nickname to"
-	line "the <STRBF1> you"
-	cont "received?"
+	ctxt "Dai un soprannome"
+	line "a <STRBF1>?"
 	done
 
 PC_TurnedOnText::
-	ctxt "<PLAYER> turned on"
-	line "the PC."
+	ctxt "<PLAYER> accende"
+	line "il PC."
 	prompt
 
 PC_WhatToDoText::
-	ctxt "What do you want"
-	line "to do?"
+	ctxt "Cosa vuoi fare?"
 	done
 
 _KrissPCHowManyWithdrawText::
-	ctxt "How many do you"
-	line "want to withdraw?"
+	ctxt "Quanti ne vuoi"
+	line "ritirare?"
 	done
 
 _KrissPCWithdrewItemsText::
-	ctxt "Withdrew @"
+	ctxt "Hai ritirato @"
 	deciram wItemQuantityChangeBuffer, 1, 2
 	text ""
-	line "<STRBF2>(s)."
+	line "<STRBF2>."
 	prompt
 
 _KrissPCNoRoomWithdrawText::
-	ctxt "There's no room"
-	line "for more items."
+	ctxt "Non c'è spazio per"
+	line "altri strumenti."
 	prompt
 
 PC_NoItemsText::
-	ctxt "No items here!"
+	ctxt "Niente strumenti!"
 	prompt
 
 _KrissPCHowManyDepositText::
-	ctxt "How many do you"
-	line "want to deposit?"
+	ctxt "Quanti ne vuoi"
+	line "depositare?"
 	done
 
 _KrissPCDepositItemsText::
-	ctxt "Deposited @"
+	ctxt "Hai depositato @"
 	deciram wItemQuantityChangeBuffer, 1, 2
 	text ""
-	line "<STRBF2>(s)."
+	line "<STRBF2>."
 	prompt
 
 _KrissPCNoRoomDepositText::
-	ctxt "There's no room to"
-	line "store items."
+	ctxt "Non c'è spazio per"
+	line "gli strumenti."
 	prompt
 
 PC_WhichPCText::
-	ctxt "Access whose PC?"
+	ctxt "Quale PC vuoi"
+	line "usare?"
 	done
 
 PC_BillsPCText::
-	ctxt "Bill's PC"
-	line "accessed."
+	ctxt "Attivato il PC"
+	line "di Bill."
 
-	para "#mon Storage"
-	line "System opened."
+	para "Sistema Deposito"
+	line "#mon aperto."
 	prompt
 
 PC_PlayerPCText::
-	ctxt "Accessed own PC."
+	ctxt "Attivato il"
+	line "proprio PC."
 
-	para "Item Storage"
-	line "System opened."
+	para "Deposito Strumenti"
+	line "aperto."
 	prompt
 
 _RateText::
-	ctxt "<STRBF3> #mon seen"
-	line "<STRBF4> #mon owned"
+	ctxt "<STRBF3> #mon visti"
+	line "<STRBF4> #mon presi"
 	done
 
 TotalTokensText::
@@ -898,118 +911,119 @@ TotalTokensText::
 	done
 
 FoundTokensText::
-	ctxt "found @"
+	ctxt "trovati @"
 	deciram wTotalTokensCount, 1, 3
 	text "/100"
 	done
 
 SlotMachine_StartText::
-	ctxt "Start!"
+	ctxt "Via!"
 	done
 
 SlotMachine_NoCoins::
-	ctxt "Not enough"
-	line "coins."
+	ctxt "Monete"
+	line "insufficienti."
 	prompt
 
 SlotMachine_OutOfCoins::
-	ctxt "Darn<...> Ran out of"
-	line "coins again<...>"
+	ctxt "Uffa<...> Di nuovo"
+	line "senza monete<...>"
 	done
 
 SlotMachine_PlayAgain::
-	ctxt "Play again?"
+	ctxt "Giochi ancora?"
 	done
 
 SlotMachine_LinedUp::
-	ctxt "lined up!"
-	line "Won <STRBF2> coins!"
+	ctxt "in fila!"
+	line "Vinci <STRBF2>"
+	cont "monete!"
 	done
 
 SlotMachine_Darn::
-	text "Darn!"
+	text "Uffa!"
 	done
 
 ReceivedFossilText_::
-	ctxt "<PLAYER> received"
-	line "a Fossil!"
+	ctxt "<PLAYER> riceve"
+	line "un Fossile!"
 	done
 
 Evolve_CongratulationsText::
-	ctxt "Congratulations!"
-	line "Your <STRBF2>"
+	ctxt "Congratulazioni!"
+	line "Il tuo <STRBF2>"
 	done
 
 Evolve_IntoText::
 	ctxt ""
-	para "evolved into"
+	para "si è evoluto in"
 	line "<STRBF1>!"
 	done
 
 Evolve_Stopped::
-	ctxt "Huh? <STRBF2>"
-	line "stopped evolving!"
+	ctxt "Eh? <STRBF2>"
+	line "ha smesso di"
+	cont "evolversi!"
 	prompt
 
 Evolve_Evolving::
-	ctxt "What? <STRBF2>"
-	line "is evolving!"
+	ctxt "Cosa? <STRBF2>"
+	line "si sta evolvendo!"
 	done
 
 ItemStorageFullText::
-	ctxt "Item storage space"
-	line "full."
+	ctxt "Deposito strumenti"
+	line "pieno."
 	prompt
 
 HoldItem_TookText::
-	ctxt "Took <STRBF1>"
-	line "from <MINB>."
+	ctxt "Preso <STRBF1>"
+	line "da <MINB>."
 	prompt
 
 HoldItem_AskSwitch::
-	ctxt "<MINB> is"
-	line "already holding"
+	ctxt "<MINB> ha già"
+	line "uno strumento:"
 
 	para "<STRBF1>."
-	line "Switch items?"
+	line "Li scambio?"
 	done
 
 HoldItem_CantBeHeldText::
-	ctxt "This item can't be"
-	line "held."
+	ctxt "Questo strumento"
+	line "non si può tenere."
 	prompt
 
 Text_NotEnoughHP::
-	ctxt "Not enough HP!"
+	ctxt "PS insufficienti!"
 	prompt
 
 Link_TooMuchTimeElapsedText::
-	ctxt "Too much time has"
-	line "elapsed. Please"
-	cont "try again."
+	ctxt "È passato troppo"
+	line "tempo. Riprova."
 	prompt
 
 Link_CantTradeLastMonText::
-	ctxt "If you trade that"
-	line "#mon, you won't"
-	cont "be able to battle."
+	ctxt "Se scambi quel"
+	line "#mon, non"
+	cont "potrai lottare."
 	prompt
 
 Link_AbnormalText::
-	ctxt "Your friend's"
-	line "<STRBF1> appears"
-	cont "to be abnormal!"
+	ctxt "Il <STRBF1> del"
+	line "tuo amico sembra"
+	cont "anomalo!"
 	prompt
 
 Link_AskTrade::
-	ctxt "Trade @"
+	ctxt "Scambi @"
 	text_from_ram wd004
 	ctxt ""
-	line "for <STRBF1>?"
+	line "con <STRBF1>?"
 	done
 
 _ObjectEventText::
-	ctxt "Object event"
+	ctxt "Evento oggetto"
 	done
 
 _AddSignpostText::
@@ -1017,71 +1031,72 @@ _AddSignpostText::
 	done
 
 HoldItem_SwapText::
-	ctxt "Took <MINB>'s"
-	line "<STRBF1> and"
+	ctxt "Preso <STRBF1>"
+	line "di <MINB>:"
 
-	para "made it hold"
+	para "ora tiene"
 	line "<STRBF2>."
 	prompt
 
 HoldItem_MadeHold::
-	ctxt "Made <MINB>"
-	line "hold <STRBF2>."
+	ctxt "Ora <MINB>"
+	line "tiene <STRBF2>."
 	prompt
 
 MonIsntHoldingAnythingText::
-	ctxt "<MINB> isn't"
-	line "holding anything."
+	ctxt "<MINB> non"
+	line "tiene niente."
 	prompt
 
 ConfirmThrowAwayItemText::
-	ctxt "Throw away"
+	ctxt "Butti via"
 	line "<STRBF2>?"
 	done
 
 ThrewAwaySingularItemText::
-	ctxt "Threw away"
+	ctxt "Buttato via"
 	line "<STRBF2>."
 	prompt
 
 Toss_AskHowMany::
-	ctxt "Toss out how many"
-	line "<STRBF2>(s)?"
+	ctxt "<STRBF2>:"
+	line "quanti ne butti?"
 	done
 
 Toss_Confirm::
-	ctxt "Throw away @"
+	ctxt "Butti via @"
 	deciram wItemQuantityChangeBuffer, 1, 2
 	text ""
-	line "<STRBF2>(s)?"
+	line "<STRBF2>?"
 	done
 
 Text_Discarded::
-	ctxt "Discarded"
-	line "<STRBF1>(s)."
+	ctxt "Hai buttato"
+	line "<STRBF1>."
 	prompt
 
 MemoryGame_Yeah::
-	ctxt " , yeah!"
+	ctxt " , sì!"
 	done
 
 MemoryGame_Darn::
-	ctxt "Darn…"
+	ctxt "Uffa!"
 	done
 
 PC_LinkClosedText::
 	ctxt "…"
-	line "Link closed…"
+	line "Collegamento"
+	cont "chiuso…"
 	done
 
 Text_EnemyWithdrew::
 	ctxt "<ENEMY>"
-	line "withdrew"
+	line "richiama"
 	cont "<EMON>!"
 	prompt
 
 Text_EnemyUsedOn::
 	ctxt "<ENEMY>"
-	line "used <MINB>"
-	cont "on <EMON>!"
+	line "usa <MINB>"
+	cont "su <EMON>!"
 	prompt
