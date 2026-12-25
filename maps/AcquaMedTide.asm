@@ -15,7 +15,7 @@ AcquaMinesLibabeel:
 	loadwildmon LIBABEEL, 50
 	startbattle
 	reloadmapafterbattle
-	setevent EVENT_LIBABEEL
+	setevent EVENT_LIBABEEL_HIDDEN
 	disappear 2
 	end
 
@@ -40,4 +40,4 @@ AcquaMedTide_MapEventHeader:: db 0, 0
 
 .ObjectEvents
 	db 1
-	person_event SPRITE_LIBABEEL, 11, 11, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, AcquaMinesLibabeel, EVENT_LIBABEEL
+	person_event SPRITE_LIBABEEL, 11, 11, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, PAL_OW_GREEN, PERSONTYPE_SCRIPT, 0, AcquaMinesLibabeel, EVENT_LIBABEEL_HIDDEN

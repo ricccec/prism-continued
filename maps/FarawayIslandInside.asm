@@ -15,7 +15,7 @@ FarawayIslandMew:
 	loadwildmon MEW, 50
 	startbattle
 	reloadmapafterbattle
-	setevent EVENT_MEW
+	setevent EVENT_MEW_HIDDEN
 	disappear 2
 	end
 
@@ -37,4 +37,4 @@ FarawayIslandInside_MapEventHeader:: db 0, 0
 
 	;people-events
 	db 1
-	person_event SPRITE_MEW, 10, 13, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, FarawayIslandMew, EVENT_MEW
+	person_event SPRITE_MEW, 10, 13, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, PAL_OW_PURPLE, PERSONTYPE_SCRIPT, 0, FarawayIslandMew, EVENT_MEW_HIDDEN

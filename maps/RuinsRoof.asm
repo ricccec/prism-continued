@@ -14,7 +14,7 @@ RuinsRoofRaiwato:
 	loadwildmon RAIWATO, 50
 	startbattle
 	reloadmapafterbattle
-	setevent EVENT_RAIWATO
+	setevent EVENT_RAIWATO_HIDDEN
 	disappear 2
 	end
 
@@ -36,4 +36,4 @@ RuinsRoof_MapEventHeader:: db 0, 0
 
 .ObjectEvents
 	db 1
-	person_event SPRITE_RAIWATO, 4, 7, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, RuinsRoofRaiwato, EVENT_RAIWATO
+	person_event SPRITE_RAIWATO, 4, 7, SPRITEMOVEDATA_POKEMON, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, RuinsRoofRaiwato, EVENT_RAIWATO_HIDDEN
