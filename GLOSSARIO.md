@@ -102,7 +102,7 @@ Nomi di specie SEMPRE invariati (nomi internazionali ufficiali in italiano).
 Da item_descriptions.asm:
 - «(Hold)» reso con «(Tenuto)»; dove non entrava nei 18 char, «(Ten.)». Da uniformare se si preferisce altro (es. «(In mano)»).
 - Luoghi/meccaniche fan tradotti descrittivamente: Provincial Park→Parco Provinciale, Haunted Mansion→Maniero Infestato, Mystery Zone→Zona Misteriosa, Orphan Points→Punti Orfano, Route 86→Percorso 86. Verificare coerenza quando si tradurranno maps/landmarks.
-- Nomi strumento citati nelle descrizioni, da allineare a item_names.asm: Gold Token→Gettoni d'Oro (TokenTracker), Ore→Minerali e Coal→Carbone (Smelter), Oran Berry→Baccarancia (Burnt Berry).
+- Nomi strumento citati nelle descrizioni, da allineare a item_names.asm: Gold Token→Gettoni Oro (TokenTracker), Ore→Minerali e Coal→Carbone (Smelter), Oran Berry→Baccarancia (Burnt Berry).
 - Pink Bow: tradotto «mosse Folletto» (fairy, nome Gen 6) — confermare.
 - Calcium: «Alza le Speciali» (Gen 2 ha Speciale unificato in Att./Dif. Spec.) — eventualmente riformulare.
 - Magnet Train→Magnetotreno, Silph Co.→Silph SpA (ufficiali).

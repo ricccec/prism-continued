@@ -46,8 +46,8 @@ Route80_Trainer_2:
 	trainer EVENT_ROUTE_80_TRAINER_2, SWIMMERM, 1, .before_battle_text, .battle_won_text
 
 	ctxt "Tutte queste"
-	line "vasche mi tonifi-"
-	cont "cano i muscoli."
+	line "vasche tonificano"
+	cont "i miei muscoli."
 
 	para "Con questo fisico"
 	line "conquisterò tutte"

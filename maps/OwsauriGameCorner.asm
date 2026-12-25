@@ -212,18 +212,17 @@ OwsauriGameCornerNPC2:
 	line "ti frutta 2500"
 	cont "monete."
 
-	para "Se pensi di avere"
-	line "una chance di"
-	para "scala reale,"
-	line "puntaci a ogni"
-	cont "costo."
+	para "Se pensi di fare"
+	line "scala reale,"
+	para "puntaci a ogni"
+	line "costo."
 	done
 
 OwsauriGameCornerNPC3:
 	ctxt "Se non hai ancora"
 	line "un Portamonete,"
 	para "prendine uno a"
-	line "Spurge City, in"
+	line "Spurge City, a"
 	cont "Naljo."
 
 	para "Lì li vende un"

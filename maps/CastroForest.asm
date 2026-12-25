@@ -57,8 +57,8 @@ CastroForest_Trainer_2:
 	cont "Naljo."
 
 	para "Mi sentivo al"
-	line "sicuro, finché ho"
-	para "saputo che"
+	line "sicuro, finché non"
+	para "ho saputo che"
 	line "Varaneous ha"
 	para "attaccato un"
 	line "altro discendente"

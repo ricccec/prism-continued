@@ -174,7 +174,7 @@ BattleTowerText_Greeting_M5:
 
 BattleTowerText_PlayerLost_M5:
 	ctxt "Io sono al top,"
-	line "tu non direi!"
+	line "tu un po' meno!"
 	done
 
 BattleTowerText_PlayerWon_M5:
@@ -224,8 +224,8 @@ BattleTowerText_PlayerLost_M8:
 	done
 
 BattleTowerText_PlayerWon_M8:
-	ctxt "<...>Urgh<...> Niente di"
-	line "positivo qui<...>"
+	ctxt "<...>Urgh<...> Niente"
+	line "di buono qui<...>"
 	done
 
 BattleTowerText_Greeting_M9:
@@ -354,7 +354,7 @@ BattleTowerText_Greeting_M16:
 	sdone
 
 BattleTowerText_PlayerLost_M16:
-	ctxt "Scusa! La volevo"
+	ctxt "Scusa! Ci tenevo"
 	line "più di te!"
 	done
 
@@ -492,7 +492,7 @@ BattleTowerText_Greeting_M24:
 	sdone
 
 BattleTowerText_PlayerLost_M24:
-	ctxt "Wrrooar! Lo sapevo"
+	ctxt "Wrrooar! Sapevo"
 	line "di essere un"
 	cont "genio!"
 	done

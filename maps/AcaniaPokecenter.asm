@@ -25,9 +25,8 @@ AcaniaPokecenterNPC2:
 	cont "dalla voglia di"
 	cont "tagliare il molo."
 
-	para "Così Andre si"
-	line "impressionerebbe,"
-	cont "no<...>?"
+	para "Così farei colpo"
+	line "su Andre, no<...>?"
 	done
 
 AcaniaPokecenterNPC3:

@@ -155,10 +155,10 @@ OlcanIsle_Trainer_5:
 
 	para "Saputo del"
 	line "traghetto fermo,"
-	para "sono venuta fin"
-	line "qui a nuoto per"
-	para "una bella nuotata"
-	line "senza turisti!"
+	para "sono venuta a"
+	line "nuoto: finalmente"
+	para "una nuotata senza"
+	line "turisti!"
 	done
 
 .before_battle_text

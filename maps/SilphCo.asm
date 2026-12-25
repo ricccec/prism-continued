@@ -88,8 +88,7 @@ SilphCoReceptionist:
 	ctxt "Permettimi di"
 	line "presentarmi<...>"
 
-	para "Mi chiamo sig."
-	line "Oak."
+	para "Sono il sig. Oak."
 
 	para "Ho già sentito"
 	line "parlare di te<...>"
@@ -119,8 +118,8 @@ SilphCoReceptionist:
 	cont "incarico."
 
 	para "Il nonno aveva"
-	line "conoscenze belle"
-	cont "solide!"
+	line "degli agganci"
+	cont "niente male!"
 
 	para "Vieni, ti mostro"
 	line "il mio ultimo"
@@ -166,9 +165,8 @@ SilphCoReceptionist:
 
 	para "Ecco, il"
 	line "responsabile del"
-
-	para "progetto è un mio"
-	line "buon amico."
+	cont "progetto è un mio"
+	cont "buon amico."
 
 	para "Vive a Primisola,"
 	line "a sud del Monte"

@@ -122,7 +122,7 @@ LearnMove:
 	ret
 
 .forgot_text
-	text "1, 2 and"
+	text "1, 2 e"
 .dots
 	text "<...>@"
 	start_asm
@@ -151,28 +151,29 @@ LearnMove:
 	ret
 
 .poof
-	ctxt " Poof!@"
-	para "<MINB> forgot"
-	line "<STRBF1>."
+	ctxt " Puff!@"
+	para "<MINB> ha"
+	line "dimenticato"
+	cont "<STRBF1>."
 
-	para "And<...>"
+	para "E<...>"
 	prompt
 
 .learned_text
-	ctxt "<MINB> learned"
+	ctxt "<MINB> impara"
 	line "<STRBF2>!@"
 	start_asm
 	ld de, SFX_DEX_FANFARE_50_79
 	jp Text_PlaySFXAndPrompt
 
 .stop_learning_text
-	ctxt "Stop learning"
+	ctxt "Rinunci a"
 	line "<STRBF2>?"
 	done
 
 .did_not_learn_text
 	ctxt "<MINB>"
-	line "did not learn"
+	line "non ha imparato"
 	cont "<STRBF2>."
 	prompt
 
@@ -263,25 +264,26 @@ ForgetMove:
 	db 1
 
 .trying_to_learn_text
-	ctxt "<MINB> is"
-	line "trying to learn"
+	ctxt "<MINB> vuole"
+	line "imparare"
 	cont "<STRBF2>."
 
-	para "But <MINB>"
-	line "can't learn more"
-	cont "than four moves."
+	para "Ma <MINB>"
+	line "non può conoscere"
+	cont "più di 4 mosse."
 
-	para "Delete an older"
-	line "move to make room"
-	cont "for <STRBF2>?"
+	para "Dimenticarne una"
+	line "per far posto"
+	cont "a <STRBF2>?"
 	done
 
 .forget_which_move_text
-	ctxt "Which move should"
-	line "be forgotten?"
+	ctxt "Quale mossa deve"
+	line "dimenticare?"
 	done
 
 .cannot_forget_HM_text
-	ctxt "HM moves can't be"
-	line "forgotten now."
+	ctxt "Le mosse MN ora"
+	line "non si possono"
+	cont "dimenticare."
 	prompt

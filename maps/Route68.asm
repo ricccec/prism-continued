@@ -9,7 +9,7 @@ Route68HiddenItem:
 	db GOLD_TOKEN
 
 Route68DirectionsSign:
-	ctxt "<LEFT> Moli di Acania"
+	ctxt "<LEFT> Molo Acania"
 	next "<RIGHT> Confine Rijon"
 	next "  (Hayward City)"
 	done
@@ -120,7 +120,7 @@ Route68_Trainer_5:
 	done
 
 .battle_won_text
-	ctxt "Beh, questa sì"
+	ctxt "Be', questa sì"
 	line "che mi ha sfinita."
 	done
 

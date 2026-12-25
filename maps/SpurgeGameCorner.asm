@@ -284,7 +284,7 @@ SpurgeGameCornerNPC1:
 	ctxt "24× al primo"
 	line "colpo!"
 
-	para "Grande me!"
+	para "Sono un mito!"
 	done
 
 SpurgeGameCornerNPC2:

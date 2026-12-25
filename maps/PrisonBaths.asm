@@ -74,7 +74,7 @@ PrisonBathsCigaretteGuy:
 	line "amico."
 
 	para "Ho trovato questa"
-	line "nelle celle giù."
+	line "giù nelle celle."
 
 	para "Qui dentro non mi"
 	line "serve a niente."

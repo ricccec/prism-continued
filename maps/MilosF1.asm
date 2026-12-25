@@ -175,7 +175,7 @@ MilosF1Officer:
 	sdone
 
 .after_getting_changed_text
-	ctxt "Stai<...>"
+	ctxt "Ti sta<...>"
 
 	para "Beh<...>"
 

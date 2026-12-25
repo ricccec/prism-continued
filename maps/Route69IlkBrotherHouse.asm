@@ -49,8 +49,8 @@ IlkBrothersInTrouble:
 
 	para "Un momento<...>"
 
-	para "Ma sei ancora un"
-	line "ragazzino."
+	para "Ma sei ancora"
+	line "troppo giovane."
 
 	para "<...>"
 

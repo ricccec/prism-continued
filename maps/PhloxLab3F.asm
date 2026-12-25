@@ -90,7 +90,7 @@ PhloxLabF3CEO:
 	step_end
 
 .introduction_text
-	ctxt "Vedo che sei qui."
+	ctxt "Dunque eccoti qui."
 
 	para "Un bambino non può"
 	line "capire i mille"

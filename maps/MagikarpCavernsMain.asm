@@ -41,7 +41,7 @@ MagikarpCavernsMainTrialNPC:
 	ret
 
 .introduction_text
-	ctxt "Benvenuto!"
+	ctxt "Salve!"
 
 	para "Hai trovato la"
 	line "strada in mezzo al"

@@ -115,7 +115,7 @@ Route69SouthGate_FirstTimeThrough:
 
 .after_map_text
 	ctxt "Il trambusto è"
-	line "nella casa qui"
+	line "nella casa poco"
 	cont "più avanti."
 
 	para "Scommetto che te"

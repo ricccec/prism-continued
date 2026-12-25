@@ -5,7 +5,7 @@ LaurelMart_MapScriptHeader:
 	db 0
 
 LaurelMartNPC:
-	ctxt "I Gettoni d'Oro"
+	ctxt "I Gettoni Oro"
 	line "si trovano quasi"
 	para "ovunque, ma uno"
 	line "solo per zona."

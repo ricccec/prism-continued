@@ -133,12 +133,12 @@ StringPrinterError:
 	ld hl, .text
 	ret
 .text
-	ctxt " Printer Error @"
+	ctxt " Errore stampa @"
 	deciram wTempNumber, 1, 1
 	ctxt ""
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual."
+	next "Vedi il manuale"
+	next "del GB Printer."
 	done
 
 PrintMonInfo:

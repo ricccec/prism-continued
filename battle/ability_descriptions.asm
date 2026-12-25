@@ -174,8 +174,8 @@ HyperCutterDescription:
 	next "essere ridotto.@"
 
 IntimidateDescription:
-	ctxt "Cala l'attacco del"
-	next "nemico entrando.@"
+	ctxt "Entrando abbassa"
+	next "l'attacco nemico.@"
 
 
 WhiteSmokeDescription:
@@ -474,7 +474,7 @@ TintedLensDescription:
 
 DrySkinDescription:
 	ctxt "La pioggia lo cura"
-	next "il sole lo brucia.@"
+	next "ma il sole brucia.@"
 
 TangledFeetDescription:
 	ctxt "Più veloce quando"

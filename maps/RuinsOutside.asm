@@ -111,7 +111,7 @@ RuinsOutsideArchaeologist:
 	para "Con questa, non mi"
 	line "serve più."
 
-	para "L'uomo ti ha dato"
+	para "Hai ricevuto"
 	line "un ID Falso!"
 	done
 

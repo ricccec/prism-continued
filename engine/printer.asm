@@ -893,7 +893,7 @@ ShowPrinterStatus:
 	ret
 
 .press_B_to_cancel
-	ctxt "Press B to Cancel"
+	ctxt "B per annullare"
 	done
 
 PrinterStatusStringPointers:
@@ -941,7 +941,7 @@ PrintPCBox_Page1:
 	jr Printer_PrintBoxListSegment
 
 .String_PokemonList
-	ctxt "#mon list"
+	ctxt "Lista #mon"
 	done
 
 PrintPCBox_Page2:

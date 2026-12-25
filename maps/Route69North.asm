@@ -6,8 +6,8 @@ Route69North_MapScriptHeader:
 
 Route69NorthDirectionsSign:
 	signpostheader 3
-	ctxt "Smettetela di ru-"
-	next "bare i cartelli."
+	ctxt "Smettetela di"
+	next "rubare i cartelli."
 	nl   ""
 	next "<UP> Heath Village"
 	next "<DOWN> Cresta Caper"

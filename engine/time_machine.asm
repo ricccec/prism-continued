@@ -38,13 +38,14 @@ TimeMachine:
 	ret
 
 .recharge_text
-	ctxt "The Time Machine"
-	line "needs to recharge!"
+	ctxt "La Macchina del"
+	line "Tempo è scarica!"
 	prompt
 
 .booted_up_text
-	ctxt "<PLAYER> booted up"
-	line "the Time Machine!"
+	ctxt "<PLAYER> avvia la"
+	line "Macchina del"
+	cont "Tempo!"
 	done
 
 .script
@@ -125,14 +126,15 @@ TimeMachine:
 	ret
 
 .used_text
-	ctxt "<PLAYER> activated"
-	line "the Time Machine!"
+	ctxt "<PLAYER> attiva la"
+	line "Macchina del"
+	cont "Tempo!"
 	sdone
 
 .arrived_text
-	ctxt "You've arrived at"
-	line "the chosen time!"
+	ctxt "Eccoti nel momento"
+	line "prescelto!"
 
-	para "It is <STRBF1> on"
-	line "<STRBF3>."
+	para "Sono le <STRBF1>"
+	line "di <STRBF3>."
 	done

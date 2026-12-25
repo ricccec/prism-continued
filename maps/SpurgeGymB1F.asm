@@ -112,8 +112,8 @@ SpurgeGymB1FCadence:
 	para "Ogni volta che un"
 	line "Capopalestra"
 	para "perde, un po' di"
-	line "rispetto se ne va"
-	cont "nello scarico."
+	line "rispetto va a"
+	cont "farsi benedire."
 
 	para "Stavolta mi"
 	line "rifaccio, con"

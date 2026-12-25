@@ -17,10 +17,9 @@ SeashoreMuraFearow:
 
 SeashoreMuraSister:
 	ctxt "Papà mi mette"
-	line "pressione extra"
-	para "per assicurarsi"
-	line "che io cresca"
-	cont "bene."
+	line "sotto pressione"
+	para "perché io cresca"
+	line "bene."
 	done
 
 SeashoreMuraDad:
@@ -28,7 +27,7 @@ SeashoreMuraDad:
 	line "Mura se la cavi."
 
 	para "Ormai fa parte"
-	line "della Lega di"
+	line "della Lega"
 	cont "Rijon."
 	done
 

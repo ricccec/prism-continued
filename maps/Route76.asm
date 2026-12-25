@@ -17,7 +17,7 @@ Route76DirectionsSign:
 Route76_Trainer_1:
 	trainer EVENT_ROUTE_76_TRAINER_1, TWINS, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Lily: -sob-"
+	ctxt "Lily: -sniff-"
 
 	para "Ti prego,"
 	line "trovalo<...>"

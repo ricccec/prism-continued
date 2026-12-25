@@ -72,13 +72,13 @@ Route71WestNPC4:
 	line "Gym,"
 	cont "Psychic."
 
-	para "Get it?"
+	para "Capito?"
 	done
 
 .night_text
 	ctxt "Crystal Silk"
 
-	para "Get it?"
+	para "Capito?"
 	done
 
 Route71West_Trainer_1:

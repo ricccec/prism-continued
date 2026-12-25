@@ -54,7 +54,7 @@ OxalisGym_Trainer_2:
 	line "gradi C?"
 	done
 .imperial_text
-	ctxt "1,300"
+	ctxt "1.300"
 	line "gradi F?"
 	done
 
@@ -97,8 +97,8 @@ OxalisGymGuide:
 
 	para "Se ti scotti"
 	line "troppo spesso,"
-	para "compra un Anti-"
-	line "scottat. al"
+	para "compra un"
+	line "Antiscottat. al"
 	cont "Market."
 	done
 
@@ -194,7 +194,7 @@ OxalisGymLeader:
 
 .already_battled_text
 	ctxt "Quindi sì, la"
-	line "Lega di Rijon"
+	line "Lega Rijon"
 	para "richiede otto"
 	line "Medaglie, perciò<...>"
 

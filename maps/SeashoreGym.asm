@@ -52,13 +52,13 @@ SeashoreGym_Trainer_2:
 	trainer EVENT_SEASHORE_GYM_TRAINER_2, PSYCHIC_T, 5, .before_battle_text, .battle_won_text
 
 	ctxt "Lo stress rende"
-	line "noi umani solo più"
-	cont "deboli."
+	line "noi umani ancora"
+	cont "più deboli."
 	done
 
 .before_battle_text
 	ctxt "Devi liberare la"
-	line "mente, amico!"
+	line "mente!"
 	done
 
 .battle_won_text
@@ -134,8 +134,8 @@ SeashoreGymLeader:
 	para "che affrontai"
 	line "molti anni fa<...>"
 
-	para "Sarà proprio un"
-	line "bel divertimento<...>"
+	para "Sarà un vero"
+	line "spasso<...>"
 	sdone
 
 .battle_won_text

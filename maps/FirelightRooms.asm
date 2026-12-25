@@ -53,7 +53,7 @@ FirelightRooms_Trainer_2:
 FirelightRooms_Trainer_3:
 	trainer EVENT_FIRELIGHT_ROOMS_TRAINER_3, COOLTRAINERM, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Ma se mi dicessi"
+	ctxt "Ma se mi chiamassi"
 	line "sfigato<...>"
 
 	para "La gente mi"

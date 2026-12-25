@@ -92,16 +92,15 @@ Route78_Trainer_3:
 
 .battle_won_text
 	ctxt "Ammira la loro"
-	line "bellezza interiore"
-	para "non le doti di"
-	line "combattimento."
+	line "bellezza, non le"
+	cont "doti di lotta."
 	done
 
 Route78_Trainer_4:
 	trainer EVENT_ROUTE_78_TRAINER_4, SWIMMERF, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Quando usi Surf"
-	line "sul tuo #mon,"
+	ctxt "Quando fai Surf"
+	line "col tuo #mon,"
 	para "pensa a come si"
 	line "sente davvero."
 

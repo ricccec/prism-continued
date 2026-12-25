@@ -44,8 +44,8 @@ GravelTownNPC2:
 
 	para "Anche se tutti ci"
 	line "camminano sopra,"
-	para "restano belli"
-	line "senza spiegazione."
+	para "chissà come"
+	line "restano belli."
 	done
 
 GravelTownNPC3:
@@ -62,13 +62,13 @@ GravelTownNPC3:
 	line "detto che lo sia."
 
 	para "Hai mai sentito"
-	line "di Phillip Ilk?"
+	line "parlare di"
+	cont "Phillip Ilk?"
 
 	para "È cresciuto qui e"
-	line "ha sposato una"
-	para "professoressa di"
-	line "una regione"
-	cont "lontana."
+	line "ha sposato un"
+	para "professore di una"
+	line "regione lontana."
 
 	para "E poi cucina una"
 	line "torta di"

@@ -26,8 +26,8 @@ OxalisCityGymSign:
 	ctxt "Palestra #mon"
 	next "Capo: Josiah"
 	next ""
-	next "Troppo caldo da"
-	next "maneggiare!"
+	next "Il Capo che"
+	next "scotta!"
 	done
 
 OxalisCityHappinessRaterSign:

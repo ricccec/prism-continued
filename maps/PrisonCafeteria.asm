@@ -20,8 +20,8 @@ PrisonCafeteriaNPC2:
 	ctxt "-coff-"
 
 	para "Il cibo mi è anda-"
-	line "to di traverso, è"
-	cont "il raffreddore."
+	line "to di traverso:"
+	cont "è il raffreddore."
 
 	para "Dicono che da"
 	line "qualche parte in"

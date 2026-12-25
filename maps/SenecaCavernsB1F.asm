@@ -57,8 +57,8 @@ SenecaCavernsB1F_Trainer_3:
 
 	para "Visto che mi hai"
 	line "battuto, forse"
-	para "l'umiliazione"
-	line "gliela farai tu!"
+	para "sarai tu a"
+	line "umiliare loro!"
 	done
 
 .before_battle_text

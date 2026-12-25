@@ -38,7 +38,7 @@ PrisonElectricDoorSign:
 	line "versata da"
 	cont "corrente."
 
-	para "Che sia quello a"
+	para "Che sia questa a"
 	line "tenerla"
 	cont "bloccata?"
 	done

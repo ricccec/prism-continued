@@ -70,13 +70,12 @@ RuinsF5Chest:
 	ctxt "Il forziere è"
 	line "chiuso."
 
-	para "Pare che sul"
-	line "davanti ci stiano"
-	cont "quattro oggetti."
+	para "Sul davanti ci"
+	line "sono quattro"
+	cont "piccoli fori."
 
 	para "Che sia questo il"
-	line "modo di aprire"
-	cont "questo coso?"
+	line "modo di aprirlo?"
 	done
 
 .placed_jewels_text

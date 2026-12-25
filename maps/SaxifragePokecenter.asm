@@ -21,8 +21,8 @@ SaxifragePokecenterNPC1:
 	done
 
 SaxifragePokecenterNPC2:
-	ctxt "Questa isola è"
-	line "molto trasandata."
+	ctxt "Quest'isola è"
+	line "davvero malmessa."
 
 	para "I #mon"
 	line "selvatici girano"
@@ -35,7 +35,7 @@ SaxifragePokecenterNPC3:
 	ctxt "Trovo che le"
 	line "condizioni dei"
 	para "detenuti siano"
-	line "molto crudeli."
+	line "disumane."
 
 	para "Umani e #mon"
 	line "possono passare"

@@ -108,9 +108,8 @@ ToreniaGymLeader:
 
 	para "<...>"
 
-	para "Ah, e il"
-	line "sacrificio è"
-	cont "stato tuo."
+	para "Ah, hai corso quel"
+	line "rischio per me."
 
 	para "Che gentilezza."
 
@@ -144,8 +143,8 @@ ToreniaGymLeader:
 	ctxt "MT51 è"
 	line "Neropulsar!"
 
-	para "È un potente"
-	line "attacco buio: può"
+	para "È una potente"
+	line "mossa Buio: può"
 	para "far tentennare il"
 	line "nemico!"
 	done

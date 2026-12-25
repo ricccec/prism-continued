@@ -124,7 +124,7 @@ SoutherlyBattleHouseNPC:
 
 .introduction_text
 	ctxt "Benvenuti alla"
-	line "Stamina Challenge!"
+	line "Sfida Resistenza!"
 
 	para "Affronterai 7"
 	line "duri Allenatori"
@@ -225,8 +225,8 @@ StaminaTrainer1EncounterText:
 
 StaminaTrainer1DefeatedText:
 	ctxt "Mangiacciaio è"
-	line "forte, ma tu sei"
-	cont "meglio!"
+	line "forte, ma tu di"
+	cont "più!"
 	done
 
 StaminaTrainer1AfterText:
@@ -293,8 +293,8 @@ StaminaTrainer5EncounterText:
 	done
 
 StaminaTrainer5DefeatedText:
-	ctxt "Oh. Beh, non mi"
-	line "hai colpito."
+	ctxt "Oh. Beh, niente"
+	line "di che."
 	done
 
 StaminaTrainer5AfterText:

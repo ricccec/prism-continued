@@ -14,7 +14,7 @@ EspoClearingHiddenItem2:
 
 EspoClearingSign:
 	ctxt "<RIGHT> Southerly City"
-	next "<LEFT> Espo Forest"
+	next "<LEFT> Bosco Espo"
 	done
 
 EspoClearingNPC1:

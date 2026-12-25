@@ -15,7 +15,7 @@ EagulouCity_GoldToken:
 	db GOLD_TOKEN
 
 EagulouCityParkDirectionsSign:
-	ctxt "<UP> Eagulou Park"
+	ctxt "<UP> Parco Eagulou"
 	done
 
 EagulouCityCitySign:

@@ -301,7 +301,7 @@ PhloxLabF2Trainer1:
 
 	ctxt "Smontare dei veri"
 	line "#mon pezzo per"
-	para "pezzo è un vero"
+	para "pezzo è uno"
 	line "spasso! Prova!"
 	done
 
@@ -484,8 +484,8 @@ PhloxLabJournal_7:
 	line "di DNA tra specie."
 
 	para "Hanno rubato i"
-	line "progetti di una"
-	para "macchina in più"
+	line "progetti di"
+	para "un'altra macchina"
 	line "utile a potenziare"
 	para "i nostri"
 	line "esperimenti."

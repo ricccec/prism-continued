@@ -275,7 +275,7 @@ OptionsMenu_PrintTextBoxFrameNumber:
 	ret
 
 .TypeString:
-	db "Type@"
+	db "Tipo@"
 
 OptionsMenu_PrintPageNumber:
 	call OptionsMenu_GetOptionStatusTilemapAddr

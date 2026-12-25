@@ -15,11 +15,11 @@ SpurgePokecenterNPC1:
 	para "le rocce nella"
 	line "grotta!"
 
-	para "Credo che quella"
-	line "esplosione abbia"
-	para "spostato diverse"
-	line "parti della"
-	cont "grotta<...>"
+	para "Secondo me"
+	line "quell'esplosione"
+	para "ha spostato"
+	line "diverse parti"
+	cont "della grotta<...>"
 	done
 
 SpurgePokecenterNPC2:

@@ -30,8 +30,9 @@ Route84_Trainer_1:
 	done
 
 .battle_won_text
-	ctxt "Uffa, non ci sai"
-	line "stare<...> Che noia."
+	ctxt "Uffa, non sai"
+	line "stare al gioco<...>"
+	cont "Che noia."
 	done
 
 Route84_Trainer_2:
@@ -67,7 +68,7 @@ Route84_Trainer_3:
 
 	para "L'hanno resa il"
 	line "posto perfetto"
-	cont "per pattinare!"
+	cont "per sciare!"
 	done
 
 .before_battle_text

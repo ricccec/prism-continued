@@ -325,23 +325,23 @@ Continue_BuildNumberCheck:
 
 .InvalidBuildNumberText
 	; use 'dtxt' instead of 'nl' (and 'nl' instead of 'next') after 20-character lines, because the line ends after 20 characters
-	ctxt "  VERSION MISMATCH"
+	ctxt " VERSIONE DIVERSA"
 
-	next "Your save file seems"
-	dtxt "to come from another"
-	dtxt "version of the game."
+	next "Il salvataggio pare"
+	dtxt "di un'altra versio-"
+	dtxt "ne del gioco."
 
-	nl   "  You may need to"
-	nl   "patch your save file"
-	dtxt "to continue playing."
+	nl   " Forse va aggior-"
+	nl   "nato con una patch"
+	dtxt "per poter giocare."
 
-	nl   " Please follow the"
-	nl   "  instructions at:"
+	nl   " Segui le istru-"
+	nl   "  zioni su:"
 	nl   "  rainbowdevs.com/"
 	nl   "    prism-setup"
 
-	next "Current build:  {04d:BUILD_NUMBER}"
-	dtxt "Your save file: ????"
+	next "Build attuale:  {04d:BUILD_NUMBER}"
+	dtxt "Salvataggio:    ????"
 	done
 
 SpawnAfterRed:
@@ -377,11 +377,11 @@ Continue_CheckRTC_RestartClock:
 	ret
 
 .overflow_text
-	ctxt "The clock's time"
-	line "may be wrong."
+	ctxt "L'orologio potreb-"
+	line "be essere errato."
 
-	para "Please reset the"
-	line "time."
+	para "Reimposta"
+	line "l'ora."
 	prompt
 
 FinishContinueFunction:
@@ -702,8 +702,8 @@ IntroductionSpeech:
 	para "diventarne il"
 	line "Campione #mon<...>"
 
-	para "<...>sconfiggendo an-"
-	line "che il corrotto"
+	para "<...>sconfiggendo"
+	line "anche il corrotto"
 	cont "Team Rocket."
 	prompt
 
@@ -712,8 +712,8 @@ IntroductionSpeech:
 
 	para "Anche lui, giovane"
 	line "Allenatore, parte"
-	para "da Borgo Foglia-"
-	line "nova, nello Johto,"
+	para "da Borgo"
+	line "Foglianova, Johto,"
 	para "e si fa strada"
 	line "fino in cima<...>"
 
@@ -725,9 +725,8 @@ IntroductionSpeech:
 .introduce_self
 	ctxt "<...>ma tu!"
 
-	para "Anche tu sei"
-	line "destinato alla"
-	cont "grandezza!"
+	para "Anche tu farai"
+	line "grandi cose!"
 
 	para "Perché non mi"
 	line "parli un po' di"

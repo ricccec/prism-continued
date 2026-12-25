@@ -27,11 +27,10 @@ HauntedMansionBlockingBasementGranny:
 	ctxt "Non puoi ancora"
 	line "scendere qui."
 
-	para "I #mon di"
-	line "sotto sono troppo"
-
-	para "forti per te, al"
-	line "momento."
+	para "I #mon qui"
+	line "sotto sono ancora"
+	para "troppo forti per"
+	line "te."
 
 	para "Ripassa più"
 	line "avanti."
@@ -158,7 +157,7 @@ HauntedMansionMansionDoor:
 .opened_text
 	ctxt "<PLAYER> apre la"
 	line "porta con la"
-	cont "Mansion Key."
+	cont "Chiave Villa."
 	sdone
 
 HauntedMansionBedroomDoor:

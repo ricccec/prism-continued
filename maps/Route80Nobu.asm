@@ -260,9 +260,9 @@ Route80Nobu_Nobu:
 	para "Non saprebbe"
 	line "gestirlo."
 
-	para "Ormai è ossessio-"
-	line "nato da fama e"
-	cont "fortuna;"
+	para "Ormai è"
+	line "ossessionato da"
+	cont "fama e fortuna;"
 	para "da lì non lo"
 	line "smuove nessuno."
 

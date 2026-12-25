@@ -54,7 +54,7 @@ SpurgeGymB2FButton:
 	jumptext .pushed_text
 
 .pushed_text
-	ctxt "Premuto il"
+	ctxt "Hai premuto il"
 	line "pulsante."
 
 	para "Chissà a cosa è"
@@ -144,7 +144,7 @@ SpurgeGymB2FLeader:
 	line "mia Medaglia e la"
 	para "possibilità di"
 	line "gareggiare nella"
-	cont "Lega di Rijon!"
+	cont "Lega Rijon!"
 	done
 
 .received_badge_text

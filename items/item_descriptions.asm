@@ -914,7 +914,7 @@ OranBerryDesc:
 
 SitrusBerryDesc:
 	ctxt "Recupera da sé"
-	next "1/4 PS. (Tenuto)"
+	next "1/4 dei PS. (Ten.)"
 	done
 
 ParkballDesc:
@@ -1112,8 +1112,8 @@ SmelterDesc:
 	done
 
 PowerHerbDesc:
-	ctxt "Carica le mosse a"
-	next "2 turni. (Tenuto)"
+	ctxt "Salta il turno di"
+	next "carica. (Tenuto)"
 	done
 
 CageKeyDesc:
@@ -1141,7 +1141,7 @@ TradeStoneDesc:
 	done
 
 ExpertBeltDesc:
-	ctxt "Alza le mosse su-"
+	ctxt "Potenzia mosse su-"
 	next "perefficaci.(Ten.)"
 	done
 
@@ -1377,8 +1377,8 @@ GasMaskDesc:
 	done
 
 FakeIDDesc:
-	ctxt "Falsa carta d'i-"
-	next "dentità di Naljo."
+	ctxt "Carta d'identità"
+	next "falsa, di Naljo."
 	done
 
 FluffyCoatDesc:
@@ -1443,5 +1443,5 @@ TimeMachineDesc:
 
 TokenTrackerDesc:
 	ctxt "Conta i Gettoni"
-	next "d'Oro trovati."
+	next "Oro trovati."
 	done

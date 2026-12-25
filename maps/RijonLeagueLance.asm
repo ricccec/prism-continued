@@ -239,8 +239,8 @@ RijonLeagueLance_Lance:
 	para "Sarò alla"
 	line "Centrale."
 
-	para "Questo pass ti"
-	line "farà prendere il"
+	para "Con questo pass"
+	line "potrai prendere il"
 	para "tunnel per"
 	line "Rijon."
 	sdone

@@ -49,14 +49,15 @@ IntroOutside_MapScriptHeader:
 	para "affrontare la"
 	line "perdita di papà."
 
-	para "Nessun figlio"
-	line "vorrebbe passarci<...>"
+	para "A nessuno"
+	line "augurerei di"
+	cont "passarci<...>"
 
 	para "<PLAYER>, tuo"
 	line "padre è sempre"
 	para "stato un grande"
 	line "uomo e, tra i"
-	para "suoi tanti fan,"
+	para "suoi ammiratori,"
 	line "nessuno lo ammira"
 	cont "più di te."
 

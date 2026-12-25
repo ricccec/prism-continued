@@ -151,8 +151,8 @@ IlksLabProfIlk:
 	para "<...>mi faresti un"
 	line "favore?"
 
-	para "Va' a controllare"
-	line "mio fratello."
+	para "Va' a vedere come"
+	line "sta mio fratello."
 
 	para "Non risponde al"
 	line "telefono e sono"

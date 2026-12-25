@@ -28,7 +28,7 @@ Route77Guard_AfterIlk:
 	jumptext .regular_text
 
 .regular_text
-	ctxt "Oh, di nuovo ciao!"
+	ctxt "Oh, di nuovo qui!"
 
 	para "Il Prof. Ilk mi ha"
 	line "raccontato tutto."
@@ -120,9 +120,9 @@ Route77Guard_BeforeIlk:
 	cont "rombo nero."
 
 	para "Parla col Prof."
-	line "Ilk e ti otterrò"
-	para "il permesso di"
-	line "passare."
+	line "Ilk e ti farò"
+	para "avere il permesso"
+	line "di passare."
 	done
 
 .no_badge_text

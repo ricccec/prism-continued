@@ -18,8 +18,8 @@ OwsauriHouseNPC2:
 	cont "trasferito tempo"
 	cont "fa."
 
-	para "Quello nuovo, in"
-	line "cambio, ti dice"
+	para "Quello nuovo,"
+	line "invece, ti dice"
 	para "una curiosità sui"
 	line "tuoi #mon."
 	done

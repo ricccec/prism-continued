@@ -45,9 +45,10 @@ GoldenrodMartB1F_Rival:
 	para "La gente mi vuole"
 	line "dietro le sbarre"
 	para "per sempre, ma"
-	line "sappiamo che ciò"
-	para "peggiorerebbe la"
-	line "mia testa."
+	line "sappiamo che la"
+	para "mia testa ne"
+	line "uscirebbe solo"
+	cont "peggio."
 
 	para "Quando mi"
 	line "rilasceranno,"
@@ -75,10 +76,10 @@ GoldenrodMartB1F_Rival:
 	done
 
 .defeated_text
-	ctxt "Non posso"
-	line "pentirmene; devo"
-	para "solo raccogliere"
-	line "i pezzi."
+	ctxt "Inutile pentirsi."
+	line "Ora devo solo"
+	para "raccogliere i"
+	line "pezzi."
 	done
 
 .give_TM_text
@@ -109,9 +110,8 @@ GoldenrodMartB1F_Rival:
 	sdone
 
 .after_battle_text
-	ctxt "Posso fare solo"
-	line "fino a un certo"
-	cont "punto<...>"
+	ctxt "Più di così non"
+	line "posso fare<...>"
 
 	para "In molti non mi"
 	line "perdoneranno mai,"

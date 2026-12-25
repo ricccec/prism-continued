@@ -1561,7 +1561,7 @@ BingoCheckOwnedTyranitar:
 	call FlagAction
 	jp BingoReturnZeroFlag
 .long_description_text
-	ctxt "Possiedi Tyranitar"
+	ctxt "Possiedi Tyranitar."
 	done
 .short_description_text
 	ctxt "Tyranitar preso"
@@ -1909,11 +1909,11 @@ BingoCheckSootSackAsh:
 	ld bc, 0
 	ret
 .long_description_text
-	ctxt "Porta la Sacca"
+	ctxt "Porta il Sacco"
 	nl   "Cenere a <STRBF4>."
 	done
 .short_description_text
-	ctxt "Cenere nella Sacca"
+	ctxt "Cenere nel Sacco"
 	done
 
 BingoCheckEeveelutionsOwned:
@@ -2022,7 +2022,7 @@ BingoCheckFossilsRevived:
 	ld bc, 0
 	ret
 .long_description_text_one
-	ctxt "Rianima un fossile"
+	ctxt "Rianima un fossile."
 	done
 .long_description_text_many
 	ctxt "Rianima almeno"
@@ -2280,11 +2280,11 @@ BingoCheckNaljoGuardiansOwned:
 	ret
 .long_description_text
 	ctxt "Possiedi <STRBF4> dei"
-	nl   "Guardiani di Naljo"
+	nl   "Guardiani di Naljo."
 	done
 .long_description_text_all
 	ctxt "Possiedi tutti i"
-	nl   "Guardiani di Naljo"
+	nl   "Guardiani di Naljo."
 	done
 .short_description_text
 	ctxt "Guardiani di Naljo"
@@ -2346,10 +2346,10 @@ BingoCheckGoldTokensFound:
 	ret
 .long_description_text
 	ctxt "Trova almeno"
-	nl   "<STRBF4> Gettoni d'Oro."
+	nl   "<STRBF4> Gettoni Oro."
 	done
 .short_description_text
-	ctxt "Gettoni d'Oro"
+	ctxt "Gettoni Oro"
 	done
 
 BingoCheckArcadeMaxScore:
@@ -2412,7 +2412,7 @@ BingoCheckCoins:
 	nl   "Portamonete."
 	done
 .short_description_text
-	ctxt "Monete in Portamonete"
+	ctxt "Monete Portamonete"
 	done
 
 BingoCheckFlew:
@@ -2610,7 +2610,7 @@ BingoCheckLegendaryBirdsOwned:
 	ret
 .long_description_text
 	ctxt "Possiedi tutti gli"
-	nl   "uccelli leggendari"
+	nl   "uccelli leggendari."
 	done
 .short_description_text
 	ctxt "Uccelli leggendari"

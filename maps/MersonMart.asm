@@ -12,7 +12,7 @@ MersonMartNPC1:
 	done
 
 MersonMartNPC2:
-	ctxt "Qui vendono le"
+	ctxt "Qui vendono la"
 	line "Pietraidrica, in"
 	para "una città con una"
 	line "Palestra d'Acqua."

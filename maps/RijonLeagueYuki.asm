@@ -59,7 +59,7 @@ RijonLeagueYuki_Yuki:
 	line "del tipo Ghiaccio"
 	para "di Naljo e la tua"
 	line "prima sfida nella"
-	cont "Lega di Rijon."
+	cont "Lega Rijon."
 
 	para "Dai il meglio"
 	line "di te!"
@@ -81,7 +81,7 @@ RijonLeagueYuki_Yuki:
 
 	para "Vai nella prossima"
 	line "sala: ti attende"
-	para "la prossima"
+	para "un'altra"
 	line "sfida."
 	sdone
 

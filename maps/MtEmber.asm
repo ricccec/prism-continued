@@ -137,7 +137,7 @@ MtEmber_Trainer_5:
 .battle_won_text
 	ctxt "Perché smettere"
 	line "ora, proprio sul"
-	cont "peggio?"
+	cont "più brutto?"
 	done
 
 MtEmber_Trainer_6:

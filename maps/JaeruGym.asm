@@ -10,8 +10,8 @@ JaeruGymTrash:
 	done
 
 JaeruGymStatue:
-	ctxt "Jaeru Town"
-	line "Palestra #mon"
+	ctxt "Palestra #mon"
+	line "di Jaeru City"
 
 	para "Capo: Sparky"
 	done
@@ -41,8 +41,8 @@ JaeruGymGuide:
 .after_defeating_gym_text
 	ctxt "Fiuu! Che incontro"
 	line "elettrizzante!"
-	para "Mi ha messo"
-	line "agitazione."
+	para "Sono ancora tutto"
+	line "scosso!"
 	done
 
 JaeruGym_Trainer_1:

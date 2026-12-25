@@ -123,8 +123,8 @@ SpurgeGym1FLeader:
 .less_than_six_mons_text
 	ctxt "Spiacente, questa"
 	line "Palestra richiede"
-	para "una squadra al"
-	line "completo di sei."
+	para "una squadra"
+	line "completa di sei."
 
 	para "Torna con una"
 	line "squadra piena e"
@@ -162,7 +162,8 @@ SpurgeGym1FLeader:
 	sdone
 
 .instructions_text
-	ctxt "Ecco il punto."
+	ctxt "Le cose stanno"
+	line "così."
 
 	para "Ho preso tutti i"
 	line "tuoi #mon."
@@ -200,7 +201,7 @@ SpurgeGym1FLeader:
 	line "capacità per"
 	para "attraversarle e"
 	line "raggiungere la"
-	cont "Lega di Rijon."
+	cont "Lega Rijon."
 
 	para "Tieni duro!"
 	done

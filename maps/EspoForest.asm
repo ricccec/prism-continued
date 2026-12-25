@@ -21,9 +21,9 @@ EspoForestShrine:
 	done
 
 EspoForestShrineNPC:
-	ctxt "Si dice che Espo"
-	line "Forest sia legata"
-	para "a un mondo"
+	ctxt "Si dice che il"
+	line "Bosco Espo sia"
+	para "legato a un mondo"
 	line "parallelo."
 
 	para "Questa aura eterea"
@@ -136,8 +136,8 @@ EspoForest_Trainer_Stamina:
 
 .before_battle_text
 	ctxt "Mi hanno cacciato"
-	line "dalla Stamina"
-	para "Challenge di"
+	line "dalla Sfida"
+	para "Resistenza di"
 	line "Southerly."
 
 	para "Dicono che"

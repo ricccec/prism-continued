@@ -25,7 +25,7 @@ OwsauriGym_Trainer_1:
 	trainer EVENT_OWSAURI_GYM_TRAINER_1, BOARDER, 6, .before_battle_text, .battle_won_text
 
 	ctxt "Anche con due"
-	line "strati di giacche"
+	line "giacche addosso"
 	para "ho ancora i"
 	line "brividi."
 
@@ -133,7 +133,7 @@ OwsauriGymLeader:
 	line "invernali!"
 
 	para "Mi sono trasferita"
-	line "qui dal Kanto"
+	line "qui da Kanto"
 	para "quando serviva un"
 	line "Capopalestra!"
 
@@ -142,8 +142,9 @@ OwsauriGymLeader:
 	sdone
 
 .battle_won_text
-	ctxt "Sono triste, ma"
-	line "felice insieme."
+	ctxt "Sono triste e"
+	line "felice allo"
+	cont "stesso tempo."
 
 	para "Grazie alla nostra"
 	line "lotta ora so come"

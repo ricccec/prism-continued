@@ -33,7 +33,7 @@ AcaniaDocksNPC1:
 	line "evoluto in Glaceon"
 	para "mentre lo allenavo"
 	line "duramente nel"
-	cont "Clathrite Tunnel."
+	cont "Tunnel Clathrite."
 
 	para "L'Eevee di mia"
 	line "moglie invece è"

@@ -63,8 +63,8 @@ MoragaGym_Trainer_3:
 	done
 
 .before_battle_text
-	ctxt "Sono un tipo cool"
-	line "che adora stare"
+	ctxt "Sono un tipo alla"
+	line "moda e adoro stare"
 	cont "con le ragazze!"
 	done
 

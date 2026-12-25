@@ -126,8 +126,8 @@ HeathGate_PatrollerRed:
 	line "i più grandi"
 	para "Allenatori al"
 	line "mondo, battuto da"
-	para "un semplice"
-	line "bimbo!"
+	para "una mezzatacca"
+	line "qualsiasi!"
 
 	para "Non importa: ho"
 	line "grandi piani per"

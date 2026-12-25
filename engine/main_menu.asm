@@ -136,7 +136,7 @@ ENDC
 	ld de, .debug_build_string
 	jp PlaceText
 .version_string
-	ctxt "version @"
+	ctxt "versione @"
 	db "0" + VERSION_MAJOR
 	db "."
 	db "0" + VERSION_MINOR / 10
@@ -247,7 +247,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	jp PlaceText
 
 .TimeNotSet
-	ctxt "Time not set"
+	ctxt "Ora non impostata"
 	done
 
 PlaceWeekday:

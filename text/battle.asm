@@ -572,8 +572,9 @@ RegainedHealthText::
 	prompt
 
 AttackMissedText::
-	ctxt "<USER>:"
-	line "attacco mancato!"
+	ctxt "L'attacco di"
+	line "<USER>"
+	cont "è mancato!"
 	prompt
 
 CrashedText::
@@ -664,7 +665,7 @@ AbilitySleepText::
 
 AlreadyAsleepText::
 	ctxt "<TARGET>"
-	line "già dorme!"
+	line "sta già dormendo!"
 	prompt
 
 WasPoisonedText::
@@ -881,11 +882,11 @@ NothingHappenedText::
 	prompt
 
 ButItFailedText::
-	ctxt "Ma fallisce!"
+	ctxt "Ma ha fallito!"
 	prompt
 
 ItFailedText::
-	ctxt "Fallito!"
+	ctxt "Ha fallito!"
 	prompt
 
 DidntAffect1Text::
@@ -907,7 +908,8 @@ DraggedOutText::
 ParalyzedText::
 	ctxt "<TARGET>"
 	line "è paralizzato!"
-	cont "Forse non attacca!"
+	cont "Forse non"
+	cont "attaccherà!"
 	prompt
 
 PrzAbilityText::
@@ -915,14 +917,14 @@ PrzAbilityText::
 	line "<STRBF1>"
 	para "paralizza"
 	line "<TARGET>!"
-	para "Forse non può"
-	line "attaccare!"
+	para "Forse non"
+	line "attaccherà!"
 	prompt
 
 FullyParalyzedText::
 	ctxt "<USER>"
-	line "è paralizzato:"
-	cont "non si muove!"
+	line "è paralizzato!"
+	cont "Non può muoversi!"
 	prompt
 
 AlreadyParalyzedText::
@@ -1126,9 +1128,8 @@ FinalChanceHealedText::
 	prompt
 
 LavaPoolText::
-	ctxt "Lava si raccoglie"
-	line "intorno a"
-	cont "<TARGET>!"
+	ctxt "La lava circonda"
+	line "<TARGET>!"
 	prompt
 
 BattleText_UserBurnedByLavaPool::
@@ -1173,7 +1174,7 @@ HealedWithShellBellText::
 	prompt
 
 NaturePowerText::
-	ctxt "Naturalforza si"
+	ctxt "Naturforza si"
 	line "trasforma in"
 	cont "<STRBF1>!"
 	prompt

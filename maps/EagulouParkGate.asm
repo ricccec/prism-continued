@@ -6,7 +6,7 @@ EagulouParkGate_MapScriptHeader:
 
 EagulouParkGateAttendant:
 	ctxt "Benvenuti"
-	line "all'Eagulou Park!"
+	line "al Parco Eagulou!"
 
 	para "Di recente le"
 	line "regole sono"
@@ -17,8 +17,8 @@ EagulouParkGateAttendant:
 	cont "per tutti,"
 	para "ma per catturare"
 	line "#mon servono"
-	para "le Park Ball: le"
-	line "trovi al market"
+	para "le Eagulou Ball:"
+	line "le trovi al market"
 	cont "locale."
 
 	para "Inoltre è vietato"

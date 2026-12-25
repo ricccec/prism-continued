@@ -75,7 +75,7 @@ Route71East_Trainer_3:
 	done
 
 .battle_won_text
-	ctxt "Beh, non è andata"
+	ctxt "Be', non è andata"
 	line "come speravo."
 	done
 

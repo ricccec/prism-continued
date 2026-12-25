@@ -42,11 +42,11 @@ SeashoreCityNPC2:
 	done
 
 SeashoreCityNPC3:
-	ctxt "Fissati obiettivi"
-	line "positivi, poi"
+	ctxt "Poniti degli"
+	line "obiettivi, poi"
 	para "raggiungili, anche"
-	line "se sarai l'unico"
-	cont "ad apprezzarlo."
+	line "se nessun altro"
+	cont "lo noterà."
 	done
 
 SeashoreCity_MapEventHeader:

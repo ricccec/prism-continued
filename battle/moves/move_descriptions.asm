@@ -393,7 +393,7 @@ CosmicPowerDescription:
 
 LaughingGasDescription:
 	ctxt "Attacca e riduce"
-	next "Attacco e Att.Sp."
+	next "Attacco e Att. Sp."
 	done
 
 HiJumpKickDescription:

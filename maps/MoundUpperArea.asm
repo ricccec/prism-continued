@@ -27,9 +27,11 @@ MoundUpperAreaNPC:
 	para "Ti piace la mia"
 	line "collana blu?"
 
-	para "Le ho trovate"
-	line "sott'acqua. Tieni,"
-	cont "prendine una."
+	para "Ne ho trovate"
+	line "tante sott'acqua."
+
+	para "Tieni, prendine"
+	line "una."
 	done
 
 .after_item_text

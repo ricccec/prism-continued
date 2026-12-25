@@ -249,7 +249,7 @@ SoutherlyGymLeader:
 	done
 
 .got_badge_text
-	ctxt "Ottenuta la"
+	ctxt "<PLAYER> ottiene la"
 	line "Medaglia Fiamma!"
 	done
 
@@ -262,8 +262,8 @@ SoutherlyGymLeader:
 	ctxt "La MT38 contiene"
 	line "Fuocobomba!"
 
-	para "È una mossa di"
-	line "fuoco rovente che"
+	para "È una mossa Fuoco"
+	line "rovente che"
 	para "può scottare il"
 	line "nemico."
 

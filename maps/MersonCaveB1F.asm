@@ -63,8 +63,8 @@ MersonCaveB1F_Trainer_3:
 	done
 
 .battle_won_text
-	ctxt "Beh, non è stato"
-	line "bello."
+	ctxt "Beh, che"
+	line "figuraccia!"
 	done
 
 MersonCaveB1F_MapEventHeader:: db 0, 0

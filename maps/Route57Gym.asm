@@ -57,7 +57,7 @@ Route57GymLeader:
 .battle_won_text
 	ctxt "Non è normale!"
 
-	para "Stai uccidendo le"
+	para "Stai rovinando le"
 	line "mie vibrazioni"
 	cont "normali!"
 

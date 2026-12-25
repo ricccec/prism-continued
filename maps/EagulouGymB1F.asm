@@ -23,8 +23,9 @@ EagulouGymB1FChangeBlockArrayEnd:
 EagulouGymB1FGuide:
 	ctxt "Questa è in"
 	line "pratica"
-	para "un'estensione di"
-	line "Saxifrage Island."
+	para "un'estensione"
+	line "dell'Isola"
+	cont "Saxifrage."
 
 	para "Era così piena che"
 	line "hanno dovuto"
@@ -278,8 +279,8 @@ EagulouGymB1FLeader:
 	done
 
 .after_badge_text
-	ctxt "<...>Penso che tu"
-	line "ne sia degno."
+	ctxt "<...>Penso che te"
+	line "la meriti."
 
 	para "L'ho ricevuta anni"
 	line "fa dal saggio"

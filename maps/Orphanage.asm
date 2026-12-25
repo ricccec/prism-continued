@@ -198,10 +198,9 @@ OrphanageDonationLady:
 
 	para "Con abbastanza"
 	line "punti, potrai"
-	para "scambiare i punti"
-	line "con un #mon in"
-	para "cerca di"
-	line "adozione."
+	para "scambiarli con un"
+	line "#mon in cerca"
+	cont "di adozione."
 
 	para "Se vuoi davvero"
 	line "fare una dona-"

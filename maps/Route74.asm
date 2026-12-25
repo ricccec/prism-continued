@@ -75,9 +75,9 @@ Route74_Trainer_3:
 	done
 
 .before_battle_text
-	ctxt "Quanto sono"
-	line "carini i tuoi"
-	cont "#mon? Mostrali!"
+	ctxt "Fammi vedere"
+	line "quanto sono carini"
+	cont "i tuoi #mon!"
 	done
 
 .battle_won_text
@@ -91,9 +91,8 @@ Route74_Trainer_4:
 	ctxt "Nessun #mon è"
 	line "uguale a un altro."
 
-	para "Ognuno ha i suoi"
-	line "tratti"
-	cont "individuali."
+	para "Ognuno ha le sue"
+	line "peculiarità."
 	done
 
 .before_battle_text

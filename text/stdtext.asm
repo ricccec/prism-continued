@@ -166,7 +166,7 @@ GymStatue_WinningTrainersText::
 	done
 
 CoinVendor_WelcomeText::
-	ctxt "Benvenuto alla"
+	ctxt "Benvenuti alla"
 	line "Sala Giochi."
 	done
 
@@ -203,8 +203,8 @@ CoinVendor_NotEnoughMoneyText::
 	done
 
 CoinVendor_CoinCaseFullText::
-	ctxt "Ops! Il tuo Coin"
-	line "Case è pieno."
+	ctxt "Ops! Hai il"
+	line "Portamonete pieno."
 	done
 
 CoinVendor_CancelText::

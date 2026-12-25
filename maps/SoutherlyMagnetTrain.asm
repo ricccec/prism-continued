@@ -78,7 +78,7 @@ SoutherlyMagnetTrainNPC:
 	line "Naljo, noi la"
 	para "natura la"
 	line "rispettiamo, non"
-	cont "la abbattiamo."
+	cont "l'abbattiamo."
 	done
 
 SoutherlyMagnetTrain_MapEventHeader:

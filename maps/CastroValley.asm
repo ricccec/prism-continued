@@ -17,12 +17,12 @@ CastroValley_GoldToken:
 CastroValleyTownSign:
 	ctxt "La piccola e"
 	next "nobile città"
-	next "di porto"
+	next "portuale"
 	done
 
 CastroValleyForestSign:
-	ctxt "Ingresso di"
-	next "Castro Forest"
+	ctxt "Ingresso del"
+	next "Bosco Castro"
 	done
 
 CastroValleyGymSign:
@@ -46,9 +46,9 @@ CastroValleyNPC1:
 	done
 
 CastroValleyNPC2:
-	ctxt "Nella Castro"
-	line "Forest ci sono"
-	cont "due saggi."
+	ctxt "Nel Bosco Castro"
+	line "ci sono due"
+	cont "saggi."
 
 	para "Chissà cosa"
 	line "combinano."

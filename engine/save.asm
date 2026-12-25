@@ -23,8 +23,8 @@ SaveMenu:
 	ret
 
 .want_to_save_text
-	ctxt "Would you like to"
-	line "save the game?"
+	ctxt "Vuoi salvare la"
+	line "partita?"
 	done
 
 BattleTower_SaveGame::
@@ -94,9 +94,9 @@ ChangeBoxSaveGame:
 	ret
 
 .will_save_text
-	ctxt "When you change a"
-	line "#mon Box, data"
-	cont "will be saved. OK?"
+	ctxt "Cambiando Box"
+	line "#mon, i dati"
+	cont "si salvano. OK?"
 	done
 
 Link_SaveGame:
@@ -166,9 +166,9 @@ StartMovePkmnWOMail_SaveGame:
 	ret
 
 .will_save_text
-	ctxt "Each time you move"
-	line "a #mon, data"
-	cont "will be saved. OK?"
+	ctxt "A ogni #mon"
+	line "spostato i dati"
+	cont "si salvano. OK?"
 	done
 
 PauseGameLogic:
@@ -219,9 +219,9 @@ AskOverwriteSaveFile:
 	ret
 
 .another_save_text
-	ctxt "There is another"
-	line "save file. Is it"
-	cont "OK to overwrite?"
+	ctxt "C'è un altro sal-"
+	line "vataggio. Lo vuoi"
+	cont "sovrascrivere?"
 	done
 
 SaveTheGame_yesorno:
@@ -270,8 +270,8 @@ PrintSavedGameText::
 	jp WaitSFX
 
 .saved_text
-	ctxt "<PLAYER> saved"
-	line "the game."
+	ctxt "<PLAYER> ha sal-"
+	line "vato la partita."
 	done
 
 SaveGameData::
@@ -674,15 +674,15 @@ TryLoadSaveFile:
 	ret
 
 .corrupted_text
-	ctxt "The save file is"
-	line "corrupted!"
+	ctxt "Il salvataggio è"
+	line "danneggiato!"
 	prompt
 
 .SaveFileCorrruptPreviousLoadedText
-	ctxt "The save file is"
-	line "corrupted. The"
-	para "previous save file"
-	line "will be loaded."
+	ctxt "Il salvataggio è"
+	line "danneggiato. Verrà"
+	para "caricato quello"
+	line "precedente."
 	prompt
 
 TryLoadSaveData:

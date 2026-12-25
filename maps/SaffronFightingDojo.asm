@@ -27,8 +27,8 @@ SaffronFightingDojo_Trainer_1:
 SaffronFightingDojo_Trainer_2:
 	trainer EVENT_SAFFRON_FIGHTING_DOJO_TRAINER_2, BLACKBELT_T, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Non temiamo nulla"
-	line "di duro, ma i"
+	ctxt "I colpi non ci"
+	line "fanno paura, ma i"
 	para "poteri psichici"
 	line "ci terrorizzano!"
 	done

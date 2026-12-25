@@ -25,8 +25,8 @@ SoutherlyPokecenterNPC2:
 	para "lo distrusse anni"
 	line "fa."
 
-	para "Da allora nessuno"
-	line "si mette d'accordo"
+	para "Da allora non si"
+	line "mettono d'accordo"
 	para "su chi paga la"
 	line "ricostruzione."
 	done

@@ -7,7 +7,7 @@ JaeruGoldTokenVendor_MapScriptHeader:
 JaeruGoldTokenVendorNPC:
 	ctxt "Mio padre fa il"
 	line "collezionista di"
-	cont "Gettoni d'Oro."
+	cont "Gettoni Oro."
 
 	para "Ne hanno fatti"
 	line "pochi, quindi i"

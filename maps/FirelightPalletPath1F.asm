@@ -520,8 +520,8 @@ FirelightPalletPath1F_PaletteBlue:
 
 .before_battle_text
 	ctxt "È il miglior"
-	line "lavoro che avrò"
-	cont "mai:"
+	line "lavoro che potessi"
+	cont "trovare:"
 
 	para "non lascerò che tu"
 	line "me lo porti"

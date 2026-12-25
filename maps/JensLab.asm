@@ -40,9 +40,10 @@ JensLabJen:
 	para "della Lega di"
 	line "Rijon?"
 
-	para "Conosco un ritiro"
-	line "di lotta segreto:"
-	cont "l'Arcade Lotta."
+	para "Conosco un posto"
+	line "segreto per chi"
+	para "ama le lotte:"
+	line "l'Arcade Lotta."
 
 	para "Se raccogli tutte"
 	line "le 8 Medaglie di"
@@ -282,7 +283,7 @@ JensLabGoldTokenCollector:
 	ctxt "Sono assistente"
 	line "del Prof. Tim e"
 	para "collezionista di"
-	line "Gettoni d'Oro."
+	line "Gettoni Oro."
 
 	para "Se me ne dai"
 	line "otto, ti lascio"

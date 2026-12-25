@@ -251,12 +251,12 @@ GetTMHMName::
 	jp PopOffBCDEHLAndReturn
 
 .TMText:
-	db "TM"
+	db "MT"
 .TMTextEnd:
 	db "@"
 
 .HMText:
-	db "HM"
+	db "MN"
 .HMTextEnd:
 GenericDummyString::
 	db "@"

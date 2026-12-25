@@ -190,7 +190,7 @@ HeathGymLeader:
 .after_badge_text
 	ctxt "Con la Medaglia"
 	line "Natura, la natura"
-	cont "ti apprezzerà"
+	cont "ti rispetterà"
 	cont "fino al livello"
 	cont "40."
 

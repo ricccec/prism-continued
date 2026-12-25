@@ -22,7 +22,7 @@ PowerPlantLance:
 	jumptextfaceplayer .text
 
 .text
-	ctxt "Figlio mio!"
+	ctxt "Tesoro mio!"
 
 	para "Avrò una missione"
 	line "per te in una"

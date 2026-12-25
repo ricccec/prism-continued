@@ -50,9 +50,10 @@ PhaceliaCityBlockingGuard:
 	para "Ah, capisco."
 
 	para "Beh, quando avrai"
-	line "aiutato a pren-"
-	para "dere un Patroller,"
-	line "ti farò passare."
+	line "aiutato a"
+	para "prendere un"
+	line "Patroller, ti"
+	cont "farò passare."
 	done
 
 PhaceliaCityNPC1:

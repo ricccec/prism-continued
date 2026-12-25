@@ -26,7 +26,8 @@ Route79_Trainer_1:
 
 .before_battle_text
 	ctxt "Visitare la"
-	line "prigione è unico."
+	line "prigione: che"
+	cont "esperienza!"
 
 	para "Che brivido vedere"
 	line "tutti quei #mon"

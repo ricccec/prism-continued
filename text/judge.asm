@@ -169,8 +169,8 @@ JudgeMinStats_FourthStatText::
 	prompt
 
 JudgeMinStats_FifthStatText::
-	ctxt "Beh, <STRBF1>"
-	line "non è certo da"
+	ctxt "Beh, di <STRBF1>"
+	line "non c'è da"
 	cont "vantarsi, questo"
 	cont "è sicuro."
 	prompt

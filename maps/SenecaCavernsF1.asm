@@ -64,7 +64,7 @@ SenecaCavernsF1_Trainer_4:
 	ctxt "C'è chi pensa che"
 	line "il lato est della"
 	para "grotta ospiti la"
-	line "Lega di Rijon."
+	line "Lega Rijon."
 
 	para "Molto divertente."
 	done

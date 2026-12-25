@@ -6,8 +6,8 @@ Route69South_MapScriptHeader:
 
 Route69South_DirectionsSign:
 	signpostheader 3
-	ctxt "Smettetela di ru-"
-	next "bare i cartelli."
+	ctxt "Smettetela di"
+	next "rubare i cartelli."
 	nl   ""
 	next "<UP> Heath Village"
 	next "<DOWN> Cresta Caper"
@@ -59,7 +59,7 @@ Route69South_Trainer_2:
 Route69South_Trainer_3:
 	trainer EVENT_ROUTE_69_TRAINER_3, HIKER, 15, .before_battle_text, .battle_won_text
 
-	ctxt "Le escursioni son"
+	ctxt "Le escursioni sono"
 	line "più belle coi"
 	cont "#mon!"
 	done

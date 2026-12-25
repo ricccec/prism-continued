@@ -452,7 +452,7 @@ NPC_TradeWrong1::
 	done
 
 NPC_TradeComplete1::
-	ctxt "Evviva! Ho avuto"
+	ctxt "Evviva! Ora ho"
 	line "<STRBF1>!"
 	cont "Grazie!"
 	done
@@ -893,8 +893,8 @@ PC_BillsPCText::
 	prompt
 
 PC_PlayerPCText::
-	ctxt "Attivato il"
-	line "proprio PC."
+	ctxt "Attivato il PC"
+	line "personale."
 
 	para "Deposito Strumenti"
 	line "aperto."

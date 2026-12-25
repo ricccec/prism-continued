@@ -21,8 +21,8 @@ LaurelForest_Spiritualist:
 
 .encounter_text
 	ctxt "Creatura mia!"
-	line "Che lo spirito di"
-	para "Laurel Forest"
+	line "Che lo spirito"
+	para "del Bosco Laurel"
 	line "sani i tuoi mali!"
 	sdone
 

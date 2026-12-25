@@ -35,7 +35,7 @@ MersonBirdHouseDude:
 
 .after_TM_text
 	ctxt "La MT62 è"
-	line "Att. Cielo!"
+	line "Aeroattacco!"
 
 	para "Serve un turno di"
 	line "carica, ma poi"

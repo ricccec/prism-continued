@@ -45,7 +45,7 @@ RijonLeagueInsideNPC2:
 	done
 
 RijonLeagueInsideGuard:
-	ctxt "La Lega di Rijon"
+	ctxt "La Lega Rijon"
 	line "è momentaneamente"
 	cont "chiusa."
 

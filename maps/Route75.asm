@@ -101,8 +101,8 @@ Route75_Trainer_5:
 	done
 
 .battle_won_text
-	ctxt "Hai una classe"
-	line "mondiale!"
+	ctxt "Che classe! Sei di"
+	line "livello mondiale!"
 	done
 
 Route75_MapEventHeader:

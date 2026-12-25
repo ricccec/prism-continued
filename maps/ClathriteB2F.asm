@@ -26,7 +26,7 @@ ClathriteB2F_Trainer_1:
 	para "tutto sommersa"
 	line "dall'acqua."
 
-	para "Com'è anche solo"
+	para "Ma com'è"
 	line "possibile?"
 	done
 

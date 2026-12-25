@@ -30,9 +30,9 @@ PhaceliaPoliceF2Officer:
 	line "l'aiuto."
 
 	para "Spero che presto"
-	line "riusciremo a rin-"
-	para "chiuderli tutti"
-	line "quanti."
+	line "riusciremo a"
+	para "rinchiuderli"
+	line "tutti quanti."
 	done
 
 PhaceliaPoliceF2_MapEventHeader:

@@ -21,7 +21,7 @@ Route81Bridge:
 	return_if_callback_else_end
 
 Route81DirectionsSign:
-	ctxt "<UP> Moli di Acania"
+	ctxt "<UP> Molo Acania"
 	next "<LEFT> Parco"
 	nl   "  Provinciale"
 	next "<RIGHT> Percorso 80"
@@ -88,8 +88,7 @@ Route81_Trainer_3:
 	line "Surf, potrai"
 	para "cavalcare il tuo"
 	line "#mon mentre"
-	para "nuota per il"
-	line "mare!"
+	para "nuota in mare!"
 	done
 
 .before_battle_text
@@ -137,9 +136,9 @@ Route81_Trainer_5:
 .before_battle_text
 	ctxt "Pare ci siano"
 	line "scienziati che"
-	para "vogliono poten-"
-	line "ziare le doti dei"
-	cont "#mon."
+	para "vogliono"
+	line "potenziare le"
+	cont "doti dei #mon."
 
 	para "Che forte."
 	done
@@ -174,10 +173,9 @@ Route81DoubleTeamTMDude:
 	ctxt "La MT32 è"
 	line "Doppioteam."
 
-	para "Non farti ingan-"
-	line "nare dal nome:"
-	para "aumenta solo"
-	line "l'elusione."
+	para "Il nome inganna:"
+	line "aumenta solo"
+	cont "l'elusione."
 	done
 
 Route81MegaphoneGirl:

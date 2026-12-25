@@ -425,7 +425,7 @@ Text_OhPleaseWait:
 
 Text_ChangeTheLook:
 	ctxt "Dobbiamo cambiare"
-	line "lo stile qui…"
+	line "lo stile qui<...>"
 	done
 
 Text_LikeTheLook:

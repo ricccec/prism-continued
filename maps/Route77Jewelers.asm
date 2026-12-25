@@ -112,12 +112,12 @@ Route77JewelersSootSackDude:
 	line "un Sacco Cenere."
 
 	para "Beh, ne ho uno di"
-	line "scorta: prendila"
+	line "scorta: prendilo"
 	cont "pure."
 	sdone
 
 .already_gave_soot_sack_text
-	ctxt "Riempila di cenere"
+	ctxt "Riempilo di cenere"
 	line "passeggiando per"
 	para "le Caverne"
 	line "Firelight o"

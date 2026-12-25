@@ -32,9 +32,9 @@ Route87_Trainer_1:
 	ctxt "Questo canale è"
 	line "lungo."
 
-	para "I tuoi #mon"
-	line "si preparino a un"
-	para "bell'allenamento"
+	para "Prepara i tuoi"
+	line "#mon a un bel"
+	para "allenamento"
 	line "intensivo!"
 	done
 

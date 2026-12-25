@@ -107,7 +107,7 @@ SaxifrageGym_Trainer_2:
 	done
 
 .battle_won_text
-	ctxt "Troppa poca"
+	ctxt "Troppo poca"
 	line "rabbia!"
 	done
 
@@ -184,16 +184,16 @@ SaxifrageGymGuide:
 	line "una rock band."
 
 	para "Dopo tanti"
-	line "fallimenti, hanno"
+	line "fallimenti, ha"
 	para "aperto una"
 	line "Palestra tutta"
-	para "loro, specializza-"
+	para "sua, specializza-"
 	line "ta in #mon di"
 	cont "tipo Suono."
 
 	para "Ma non ce ne sono"
 	line "abbastanza, così"
-	para "hanno aggiunto"
+	para "ha aggiunto"
 	line "anche qualche tipo"
 	cont "Elettro."
 	done
@@ -242,8 +242,8 @@ SaxifrageGymLeader:
 	para "musica cambia il"
 	line "modo di esibirsi!"
 
-	para "Guardati: tu manco"
-	line "saprai la"
+	para "Guardati: manco"
+	line "sapresti la"
 	para "differenza tra"
 	line "un'onda sinusoida-"
 	para "le e un'onda"
@@ -259,7 +259,7 @@ SaxifrageGymLeader:
 	para "finito e io abbia"
 	line "chiuso col rock."
 
-	para "Direi che la fiera"
+	para "Direi che la"
 	line "Medaglia Fragore è"
 	cont "tua!"
 	done

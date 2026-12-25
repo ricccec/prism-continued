@@ -37,7 +37,8 @@ SaxifrageIslandNPC1:
 SaxifrageIslandNPC2:
 	ctxt "Aspetto che il mio"
 	line "ragazzo finisca"
-	cont "di scontare."
+	cont "di scontare la"
+	cont "pena."
 
 	para "Lo aspetterò per"
 	line "sempre, vero?"
@@ -69,9 +70,9 @@ SaxifrageIslandNPC4:
 	cont "costume da bagno."
 
 	para "Il mio corpo non è"
-	line "mai tornato l'ope-"
-	para "ra d'arte tonica"
-	line "che era<...>"
+	line "mai tornato la"
+	para "statua greca che"
+	line "era<...>"
 
 	para "Che c'è, non mi"
 	line "credi?"
@@ -122,7 +123,7 @@ SaxifrageIslandArrest:
 	para "Ahah, oh, ti credi"
 	line "in gamba, eh?"
 
-	para "Un ID falso con me"
+	para "Un ID Falso con me"
 	line "non funziona."
 
 	para "Devi venire con"

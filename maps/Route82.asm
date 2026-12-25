@@ -10,7 +10,7 @@ Route82HiddenItem:
 
 Route82DirectionsSign:
 	ctxt "<LEFT> Torenia City"
-	next "<RIGHT> Moli di Acania"
+	next "<RIGHT> Molo Acania"
 	done
 
 Route82IslandSign:
@@ -20,7 +20,7 @@ Route82IslandSign:
 Route82_Trainer_1:
 	trainer EVENT_ROUTE_82_TRAINER_1, FISHER, 12, .before_battle_text, .battle_won_text
 
-	ctxt "-sigh- Non mi"
+	ctxt "Ahh<...> Non mi"
 	line "stupirebbe se i"
 	para "Relicanth stessero"
 	line "sparendo."
@@ -45,8 +45,8 @@ Route82_Trainer_2:
 
 	ctxt "Pescavo in groppa"
 	line "al mio #mon,"
-	para "finché lui non ne"
-	line "ha più potuto."
+	para "finché lui non"
+	line "ne ha potuto più."
 
 	para "Ora pesco dai"
 	line "moli, invece."

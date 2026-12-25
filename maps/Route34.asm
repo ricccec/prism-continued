@@ -107,7 +107,7 @@ Route34NPC1:
 	para "La coppia che"
 	line "possedeva il posto"
 	para "l'ha abbandonato"
-	line "col terremoto."
+	line "dopo il terremoto."
 
 	para "Io l'ho<...> acquisito"
 	line "e rivenduto a un"

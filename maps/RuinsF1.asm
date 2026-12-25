@@ -353,7 +353,7 @@ RuinsF1_PaletteYellow:
 
 .battle_won_text
 	ctxt "Non doveva"
-	line "risuccedere<...>"
+	line "succedere ancora<...>"
 	done
 
 RuinsF1_MapEventHeader:

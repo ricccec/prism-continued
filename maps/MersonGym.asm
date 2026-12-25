@@ -29,8 +29,8 @@ MersonGymTrainer:
 	trainer EVENT_MERSON_GYM_TRAINER_1, CAMPER, 2, .before_battle_text, .battle_won_text
 
 	ctxt "Pensavo di avere"
-	line "una chance contro"
-	cont "di te!"
+	line "una possibilità"
+	cont "contro di te!"
 
 	para "Forse sono troppo"
 	line "ottimista."

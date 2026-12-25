@@ -12,8 +12,8 @@ ToreniaGateGuard:
 	cont "Patroller sono"
 	cont "passati di qui."
 
-	para "Sono solo un"
-	line "essere umano!"
+	para "Sono umano"
+	line "anch'io!"
 	done
 
 ToreniaGate_MapEventHeader:

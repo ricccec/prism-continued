@@ -144,12 +144,12 @@ GoldenrodGameCornerNPC3:
 	ctxt "Ho trovato il mio"
 	line "gioco: Blackjack!"
 
-	para "Se cerchi un Coin"
-	line "Case, in una città"
-	para "lontana c'è chi li"
-	line "vende direttamente"
-	para "nella sua Sala"
-	line "Giochi."
+	para "Se cerchi un"
+	line "Portamonete, in"
+	para "una città lontana"
+	line "c'è chi li vende"
+	para "direttamente nella"
+	line "sua Sala Giochi."
 
 	para "Ma io non ti ho"
 	line "detto niente!"

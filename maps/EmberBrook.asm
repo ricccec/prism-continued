@@ -98,10 +98,9 @@ EmberBrook_Trainer_3:
 EmberBrook_Trainer_4:
 	trainer EVENT_EMBER_BROOK_TRAINER_4, TWINS, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Sal: Temo che"
-	line "questa"
-	para "conversazione non"
-	line "abbia più scopo."
+	ctxt "Sal: Temo che non"
+	line "ci sia più"
+	cont "niente da dire."
 
 	para "Addio."
 	done

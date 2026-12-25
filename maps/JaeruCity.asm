@@ -42,7 +42,7 @@ JaeruCityNPC2:
 JaeruCityNPC3:
 	ctxt "Andando a nord"
 	line "arriverai alla"
-	cont "Lega di Rijon."
+	cont "Lega Rijon."
 	done
 
 JaeruCity_MapEventHeader:: db 0, 0

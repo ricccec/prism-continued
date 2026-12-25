@@ -101,7 +101,7 @@ PrisonF1BlackPatroller:
 	line "Allenatore che,"
 	para "con una squadra di"
 	line "#mon qualunque,"
-	para "ha battuto i no-"
+	para "hai battuto i no-"
 	line "stri geneticamente"
 	cont "superiori."
 

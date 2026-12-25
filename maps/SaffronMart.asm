@@ -18,7 +18,7 @@ SaffronMartNPC1:
 	para "del Dojo di"
 	line "Lotta, ma Sabrina"
 	para "è ancora troppo"
-	line "per me!"
+	line "forte per me!"
 	done
 
 SaffronMartNPC2:

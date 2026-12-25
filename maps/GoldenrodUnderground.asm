@@ -66,7 +66,7 @@ GoldenrodUnderground_Trainer_3:
 	done
 
 .before_battle_text
-	ctxt "Sei stato alla"
+	ctxt "Hai già visto la"
 	line "nuova Sala"
 	cont "Giochi?"
 	done

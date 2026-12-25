@@ -52,7 +52,7 @@ DreamSequenceNPC3:
 
 .text
 	ctxt "Ora ti trovi in"
-	line "demenza."
+	line "Demenza."
 
 	para "Ossia, la"
 	line "dimensione dei"

@@ -227,7 +227,7 @@ BillsPCDepositMenuHeader:
 	db 4 ; items
 	db "Deposita@"
 	db "Dati@"
-	db "Rilascia@"
+	db "Libera@"
 	db "Annulla@"
 
 _WithdrawPKMN:
@@ -434,7 +434,7 @@ BillsPC_Withdraw:
 	db 4 ; items
 	db "Preleva@"
 	db "Dati@"
-	db "Rilascia@"
+	db "Libera@"
 	db "Annulla@"
 
 _MovePKMNWithoutMail:
@@ -1959,7 +1959,7 @@ PCString_WhatsUp:
 	done
 
 PCString_ReleasePKMN:
-	text "Rilasciare <PK><MN>?"
+	text "Liberare <PK><MN>?"
 	done
 
 PCString_MoveToWhere:
@@ -1979,7 +1979,7 @@ PCString_NoMoreUsablePKMN:
 	done
 
 PCString_ReleasedPKMN:
-	text "Hai rilasciato <PK><MN>."
+	text "Hai liberato <PK><MN>."
 	done
 
 PCString_Bye:
@@ -2010,7 +2010,7 @@ PCString_CantDepositThis:
 	done
 
 PCString_CantReleaseThis:
-	ctxt "Non rilasciabile!"
+	ctxt "Non liberabile!"
 	done
 
 PCString_CantMoveThisPKMN:

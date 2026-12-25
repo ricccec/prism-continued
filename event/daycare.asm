@@ -372,9 +372,9 @@ PrintDayCareText:
 	prompt
 
 .Deposited
-	ctxt "OK. Mi prenderò"
-	line "cura di"
-	cont "<STRBF1>."
+	ctxt "OK. Mi occuperò"
+	line "io del tuo"
+	cont "<STRBF1>!"
 	prompt
 
 .ComeBackForItLater

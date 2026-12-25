@@ -187,7 +187,7 @@ Route85PaletteBlack:
 
 	para "<...>"
 
-	para "Oh, cosa?"
+	para "Eh? Come?"
 
 	para "Hai trovato il"
 	line "nostro capo,"

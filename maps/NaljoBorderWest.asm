@@ -58,11 +58,12 @@ NaljoBorderWestBadgeCheck:
 
 .badge_check_description_text
 	ctxt "Posso lasciarti"
-	line "usare il teletra-"
-	para "sporto per la Lega"
-	line "di Rijon solo se"
-	para "hai almeno otto"
-	line "Medaglie."
+	line "usare il"
+	para "teletrasporto per"
+	line "la Lega Rijon"
+	para "solo se hai"
+	line "almeno otto"
+	cont "Medaglie."
 	sdone
 
 .got_all_badges_text
@@ -78,9 +79,8 @@ NaljoBorderWestBadgeCheck:
 	done
 
 .not_enough_badges_text
-	ctxt "Spiacente, pare"
-	line "che non ne abbia"
-	cont "abbastanza."
+	ctxt "Spiacente, non ne"
+	line "hai abbastanza."
 	done
 
 .come_back_text

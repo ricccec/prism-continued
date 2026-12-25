@@ -87,8 +87,8 @@ SoutherlyCityNPC1:
 SoutherlyCityNPC2:
 	ctxt "Ogni volta che"
 	line "pensi di aver"
-	para "capito la Stamina"
-	line "Challenge, ti"
+	para "capito la Sfida"
+	line "Resistenza, ti"
 	para "spiazzano con una"
 	line "novità!"
 

@@ -17,7 +17,7 @@ MersonPokecenterNPC2:
 	cont "#dex completo."
 
 	para "Mi ha dato quattro"
-	line "Gettoni d'Oro"
+	line "Gettoni Oro"
 	para "perché ho più di"
 	line "30 #mon!"
 	done

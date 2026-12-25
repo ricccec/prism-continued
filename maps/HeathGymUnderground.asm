@@ -22,7 +22,7 @@ HeathGymUndergroundInstructionsGuy:
 	cont "cenere."
 
 	para "Ma assicurati di"
-	line "avere la Sacca"
+	line "avere il Sacco"
 	para "Cenere prima di"
 	line "metterci il"
 	cont "Carbone!"

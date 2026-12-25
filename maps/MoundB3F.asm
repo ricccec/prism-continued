@@ -106,8 +106,8 @@ MoundB3F_PaletteBlue:
 MoundB3F_PalettePink:
 	trainer EVENT_MOUND_B3F_PALETTE_PINK, PATROLLER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "Non vediamo Red"
-	line "Patroller da"
+	ctxt "Non vediamo"
+	line "Patroller Red da"
 	para "stamattina: tocca"
 	line "fare la missione"
 	cont "da soli."

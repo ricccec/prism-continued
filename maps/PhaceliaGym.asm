@@ -75,7 +75,7 @@ PhaceliaGym_Trainer_3:
 
 	ctxt "Ti ho sfiancato"
 	line "abbastanza. Non"
-	para "avrai chance"
+	para "avrai scampo"
 	line "contro Andre!"
 	done
 
@@ -89,7 +89,7 @@ PhaceliaGym_Trainer_3:
 	done
 
 .battle_won_text
-	ctxt "Iniquo!"
+	ctxt "Non è giusto!"
 	done
 
 PhaceliaGymLeader:
@@ -192,9 +192,10 @@ PhaceliaGymLeader:
 
 .before_giving_TM_text
 	ctxt "Devo liberarmi"
-	line "delle vili scor-"
-	para "ciatoie create"
-	line "dalla tecnologia."
+	line "delle vili"
+	para "scorciatoie"
+	line "create dalla"
+	cont "tecnologia."
 
 	para "Prendi questa."
 	done

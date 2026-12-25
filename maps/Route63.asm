@@ -44,9 +44,9 @@ Route63_Trainer_2:
 	para "Caterpie"
 	line "selvatici."
 
-	para "Avevano tutti seta"
-	line "che la gente usava"
-	cont "per fare vestiti."
+	para "Producevano tutti"
+	line "seta, usata per"
+	cont "fare vestiti."
 
 	para "Ti è piaciuta la"
 	line "lezione di storia?"

@@ -47,8 +47,8 @@ PrisonRoof_Trainer_2:
 	done
 
 .battle_won_text
-	ctxt "Un attimo, non"
-	line "sei qui in cella?"
+	ctxt "Un attimo, tu non"
+	line "sei un detenuto?"
 	done
 
 .after_battle_text_1
