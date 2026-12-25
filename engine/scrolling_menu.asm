@@ -413,7 +413,7 @@ ScrollingMenu_UpdateDisplay:
 	jp PlaceString
 
 .CancelString:
-	db "Cancel@"
+	db "Annulla@"
 
 .call_function
 	ld d, h

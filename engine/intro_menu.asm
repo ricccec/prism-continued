@@ -26,16 +26,16 @@ PrintDayOfWeek:
 	jp PlaceString
 
 .Days
-	db "Sun@"
-	db "Mon@"
-	db "Tues@"
-	db "Wednes@"
-	db "Thurs@"
-	db "Fri@"
-	db "Satur@"
+	db "Domenica@"
+	db "Lunedì@"
+	db "Martedì@"
+	db "Mercoledì@"
+	db "Giovedì@"
+	db "Venerdì@"
+	db "Sabato@"
 
 .Day
-	db "day@"
+	db "@"
 
 NewGame_ClearTileMapEtc:
 	xor a
@@ -472,7 +472,7 @@ Continue_LoadMenuHeader:
 .MenuData2_Dex
 	db $00 ; flags
 	db 4 ; items
-	db "Giocatore@"
+	db "Gioc.@"
 	db "Medaglie@"
 	db "#dex@"
 	db "Tempo@"
@@ -487,7 +487,7 @@ Continue_LoadMenuHeader:
 .MenuData2_NoDex
 	db $00 ; flags
 	db 4 ; items
-	db "Gioc. <PLAYER>@"
+	db "Gioc.  <PLAYER>@"
 	db "Medaglie@"
 	db " @"
 	db "Tempo@"

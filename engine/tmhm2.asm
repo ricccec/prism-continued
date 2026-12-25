@@ -384,7 +384,7 @@ TMHMPocket_GetCurrentLineCoord:
 	ret
 
 TMHM_String_Cancel:
-	db "Cancel@"
+	db "Annulla@"
 
 TMHM_GetCurrentTMFromCursorPosition:
 	push de

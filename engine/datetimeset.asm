@@ -260,8 +260,8 @@ CalendarTimeSet_SelectingDay:
 	ret
 
 .String:
-	ctxt "A: Conferma"
-	next "B: Indietro"
+	ctxt "A:Conferma"
+	next "B:Indietro"
 	done
 
 SelectingDay_JoypadAction:
@@ -469,7 +469,7 @@ DrawMonth:
 	db $24, $90, $ee, $00
 
 .String:
-	ctxt "A: Conferma"
+	ctxt "A:Conferma"
 	done
 
 CopyMonthName:

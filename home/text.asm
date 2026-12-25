@@ -431,7 +431,7 @@ RocketCharText:: db "Rocket@"
 PlacePOKeText:: db "Poké@"
 SixDotsCharText:: db "……@"
 EnemyText:: db "Enemy @"
-WildText:: db "Wild @"
+WildText:: db "@"
 PlacePKMNText:: db "<PK><MN>@" ; PK MN
 PlacePOKEText:: db "<PO><KE>@" ; PO KE
 

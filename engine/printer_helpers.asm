@@ -290,11 +290,11 @@ PrintMonMovesAndStats:
 	jp PrintNum
 
 .stat_names
-	ctxt "Attack"
-	next "Defense"
-	next "Sp. Atk"
-	next "Sp. Def"
-	next "Speed"
+	ctxt "Attacco"
+	next "Difesa"
+	next "Att.Sp."
+	next "Dif.Sp."
+	next "Velocità"
 	done
 
 FindCurrentPartyMonName:

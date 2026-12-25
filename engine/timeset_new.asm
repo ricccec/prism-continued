@@ -24,7 +24,7 @@ SetClockGUI:
 
 .SetTimeText
 	text "◀/▶: Sposta ore"
-	line "  A: Conferma"
+	line "  A:Conferma"
 	done
 
 .IsThisTimeOkayText

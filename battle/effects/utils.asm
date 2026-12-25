@@ -119,14 +119,14 @@ GetStatName:
 	ret
 
 .names
-	db "Attack@"
-	db "Defense@"
-	db "Speed@"
-	db "Sp. Atk@"
-	db "Sp. Def@"
-	db "Accuracy@"
-	db "Evasion@"
-	db "stats@"
+	db "Attacco@"
+	db "Difesa@"
+	db "Velocità@"
+	db "Att. Sp.@"
+	db "Dif. Sp.@"
+	db "Precisione@"
+	db "Elusione@"
+	db "statistiche@"
 
 ResetMiss:
 	xor a

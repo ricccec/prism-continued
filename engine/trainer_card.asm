@@ -375,13 +375,13 @@ SKILLOFFSET EQU "9" - "<THIN9>" ; $30
 	db "max"
 
 .TrainerCardSkillStrings
-	db "< >Soldi<LNBRK>"
-	db "< >Tempo<LNBRK>"
-	db "< >Medaglie<LNBRK>"
+	db "< >Soldi< ><LNBRK>"
+	db "< >Ore <LNBRK>"
+	db "< >Medag.<LNBRK>"
 	db "< >Scavo<LNBRK>"
-	db "< >Gioielli<LNBRK>"
-	db "< >Fusione<LNBRK>"
-	db "< >Creazione<LNBRK>@"
+	db "< >Gioielli   <LNBRK>"
+	db "< >Fusione <LNBRK>"
+	db "< >Creaz.  <LNBRK>@"
 
 .ID_No
 	db $ce, $cf, $ff ; ID NO

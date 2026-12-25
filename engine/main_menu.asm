@@ -262,13 +262,13 @@ PlaceWeekday:
 	ret
 
 .Days
-	db "Sun"
-	db "Mon"
-	db "Tue"
-	db "Wed"
-	db "Thu"
-	db "Fri"
-	db "Sat"
+	db "Dom"
+	db "Lun"
+	db "Mar"
+	db "Mer"
+	db "Gio"
+	db "Ven"
+	db "Sab"
 
 MainMenu_PrintDate:
 	push bc
@@ -312,15 +312,15 @@ PlaceMonthName:
 	ret
 
 .MonthStrings
-	db "Jan"
+	db "Gen"
 	db "Feb"
 	db "Mar"
 	db "Apr"
-	db "May"
-	db "Jun"
-	db "Jul"
-	db "Aug"
-	db "Sep"
-	db "Oct"
+	db "Mag"
+	db "Giu"
+	db "Lug"
+	db "Ago"
+	db "Set"
+	db "Ott"
 	db "Nov"
-	db "Dec"
+	db "Dic"
