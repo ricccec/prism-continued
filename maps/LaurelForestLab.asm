@@ -7,45 +7,47 @@ LaurelForestLab_MapScriptHeader:
 LaurelForestLab_Trainer_1:
 	trainer EVENT_LAUREL_FOREST_LAB_TRAINER_1, SCIENTIST, 1, .before_battle_text, .battle_won_text
 
-	ctxt "What an annoying"
-	line "creature."
+	ctxt "Che creatura"
+	line "fastidiosa."
 	done
 
 .before_battle_text
-	ctxt "How did our guard"
-	line "let this lowly"
-	cont "#mon pass?"
+	ctxt "Come ha fatto la"
+	line "guardia a far"
+	para "passare questo"
+	line "misero #mon?"
 
-	para "Looks like I need"
-	line "to improve my mind"
-	para "control device to"
-	line "make it flawless!"
+	para "Devo migliorare"
+	line "il mio dispositivo"
+	para "di controllo"
+	line "mentale: va reso"
+	cont "perfetto!"
 	done
 
 .battle_won_text
-	ctxt "No more #mon?"
+	ctxt "Finiti i #mon?"
 
-	para "No way!"
+	para "Impossibile!"
 	done
 
 LaurelForestLab_Trainer_2:
 	trainer EVENT_LAUREL_FOREST_LAB_TRAINER_2, SCIENTIST, 2, .before_battle_text, .battle_won_text
 
-	ctxt "If only you could"
-	line "comprehend what"
-	cont "we're doing."
+	ctxt "Se solo potessi"
+	line "capire cosa"
+	cont "stiamo facendo."
 	done
 
 .before_battle_text
-	ctxt "Ah, another good"
-	line "test subject!"
+	ctxt "Ah, un'altra"
+	line "buona cavia!"
 	done
 
 .battle_won_text
-	ctxt "I was just trying"
-	line "to catch you to"
-	para "help enhance your"
-	line "natural abilities."
+	ctxt "Volevo solo"
+	line "catturarti per"
+	para "potenziare le tue"
+	line "doti naturali."
 	done
 
 LaurelForestLab_Totodile:
@@ -84,39 +86,40 @@ LaurelForestLab_Totodile:
 	step_end
 
 .brooklyn_gets_totodile_text
-	ctxt "Oh, I've missed"
-	line "you so much, my"
-	cont "little Totodile!"
+	ctxt "Oh, mi sei"
+	line "mancato tanto,"
+	cont "piccolo Totodile!"
 
-	para "Thank you so much!"
+	para "Grazie infinite!"
 
-	para "Oh, if you want to"
-	line "battle me, then"
-	para "meet me at my Gym"
-	line "back in Laurel"
+	para "Ah, se vuoi"
+	line "lottare con me,"
+	para "vieni alla mia"
+	line "Palestra a Laurel"
 	cont "City."
 	sdone
 
 .totodile_text
-	ctxt "Wow, you made it!"
+	ctxt "Wow, ce l'hai"
+	line "fatta!"
 
-	para "However, I'm not"
-	line "sure if I want to"
-	para "go back to my"
-	line "owner or not."
+	para "Però non so se"
+	line "voglio tornare"
+	para "dalla mia"
+	line "padrona o no."
 
-	para "She is just so"
-	line "annoying."
+	para "È così"
+	line "fastidiosa."
 
 	para "<...>"
 
-	para "Wait, you met a"
-	line "brainwashed"
-	cont "Charizard?"
+	para "Aspetta, hai"
+	line "visto un Charizard"
+	cont "manipolato?"
 
-	para "I won't take my"
-	line "chances. Let's get"
-	cont "out of here!"
+	para "Meglio non"
+	line "rischiare:"
+	cont "andiamocene!"
 	sdone
 
 LaurelForestLab_MapEventHeader:: db 0, 0

@@ -1,15 +1,14 @@
-	ctxt "Bat" ; species name
+	ctxt "Pipistrello" ; species name
 	done
 	dw 8, 75 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "During the day, it"
-	next "gathers with"
-	next "others and hangs"
+	ctxt "Di giorno si"
+	next "raduna coi suoi"
+	next "simili e pende dai"
 	done
 .page2
-	ctxt "from the ceilings"
-	next "of old buildings"
-	next "and caves."
+	ctxt "soffitti di vecchi"
+	next "edifici e caverne."
 	done

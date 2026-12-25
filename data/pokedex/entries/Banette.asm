@@ -1,15 +1,15 @@
-	ctxt "Marionette" ; species name
+	ctxt "Marionetta" ; species name
 	done
 	dw 11, 125 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "A doll that became"
-	next "a #mon over its"
-	next "grudge from being"
+	ctxt "Bambola divenuta"
+	next "#mon per il"
+	next "rancore di essere"
 	done
 .page2
-	ctxt "junked. It seeks"
-	next "the child that"
-	next "disowned it."
+	ctxt "stata gettata via."
+	next "Cerca il bimbo che"
+	next "l'abbandonò."
 	done

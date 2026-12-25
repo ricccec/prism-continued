@@ -92,7 +92,7 @@ endr
 	reti
 
 PlaceBallItemNameAndIcon_CancelString:
-	db "Cancel@"
+	db "Annulla@"
 
 PlaceMenuItemQuantity:
 	push de
@@ -126,7 +126,7 @@ PlaceBattlePointsTopRight:
 	jr PlaceItemQuantityTopLeft
 
 .BPString:
-	db "BP: @"
+	db "PL: @"
 
 PlaceArcadeTicketsTopRight:
 	call InitBattleTowerArcadeGoldTokenTopRightBox
@@ -149,7 +149,7 @@ PlaceArcadeTicketsTopRight:
 	jr PlaceItemQuantityTopLeft
 
 .TicketsString:
-	ctxt "Tickets"
+	ctxt "Bigl."
 	done
 
 PlaceGoldTokensTopRight:
@@ -171,7 +171,7 @@ PlaceGoldTokensTopRight:
 	jr PlaceItemQuantityTopLeft
 
 .TokensString:
-	ctxt "Tokens"
+	ctxt "Gettoni"
 	done
 
 InitBattleTowerArcadeGoldTokenTopRightBox:
@@ -209,7 +209,7 @@ PlaceItemQuantityTopLeft:
 	lb bc, 0, 5
 	jp PlaceVWFString
 
-.InBagStr db "Pack ×@"
+.InBagStr db "Borsa ×@"
 
 PlaceMoneyTopRight:
 	ld hl, MenuHeader_TopRightBox
@@ -296,6 +296,6 @@ Special_DisplayMoneyAndCoinBalance:
 	jp PrintNum
 
 MoneyString:
-	db "Money@"
+	db "Soldi@"
 CoinString:
-	db "Coin@"
+	db "Monete@"

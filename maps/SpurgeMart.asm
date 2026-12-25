@@ -10,81 +10,86 @@ SpurgeMartATM:
 	endtext
 
 SpurgeMartNPC1:
-	ctxt "Come look around,"
-	line "I have games o'"
-	cont "plenty here."
+	ctxt "Dai un'occhiata,"
+	line "qui ho giochi in"
+	cont "abbondanza."
 
-	para "If you see a game"
-	line "you like, just let"
-	cont "me know!"
+	para "Se ne vedi uno"
+	line "che ti piace,"
+	cont "dimmelo!"
 	done
 
 SpurgeMartNPC2:
-	ctxt "Soda Pop isn't very"
-	line "healthy, but it"
-	para "costs less than"
-	line "water."
+	ctxt "La Gassosa non è"
+	line "molto sana, ma"
+	para "costa meno"
+	line "dell'acqua."
 	done
 
 SpurgeMartNPC3:
-	ctxt "Some very shady"
-	line "guy all dressed in"
-	para "red came by to buy"
-	line "a meal."
+	ctxt "Un tipo losco"
+	line "tutto vestito di"
+	para "rosso è venuto a"
+	line "comprare da"
+	cont "mangiare."
 
-	para "And when I say"
-	line "red, I MEAN RED!"
+	para "E quando dico"
+	line "rosso, DICO ROSSO!"
 
-	para "Helmet, jumpsuit."
-	line "All of it red."
+	para "Casco, tuta."
+	line "Tutto rosso."
 
-	para "He refused to take"
-	line "the helmet off, so"
-	para "he ordered his"
-	line "food to go."
+	para "Non ha voluto"
+	line "togliersi il"
+	para "casco, così ha"
+	line "preso il cibo da"
+	cont "asporto."
 	done
 
 SpurgeMartNPC4:
-	ctxt "This food court"
-	line "never fails to"
-	para "fill my big belly"
-	line "up real good."
+	ctxt "L'area ristoro"
+	line "non manca mai di"
+	para "riempirmi ben"
+	line "bene il pancione."
 	done
 
 SpurgeMartNPC5:
-	ctxt "My Snorlax loves"
-	line "these burgers too."
+	ctxt "Anche il mio"
+	line "Snorlax adora"
+	cont "questi hamburger."
 
-	para "He can eat a lot"
-	line "more than me."
+	para "Lui può mangiarne"
+	line "molti più di me."
 	done
 
 SpurgeMartNPC6:
-	ctxt "I hear the milk"
-	line "they sell here is"
-	para "made in a small"
-	line "farm in Johto."
+	ctxt "Pare che il latte"
+	line "venduto qui venga"
+	para "da una piccola"
+	line "fattoria di"
+	cont "Johto."
 	done
 
 SpurgeMartNPC7:
-	ctxt "I'm trying to get a"
-	line "return on a game I"
-	cont "bought for my son."
+	ctxt "Sto cercando di"
+	line "farmi rimborsare"
+	para "un gioco comprato"
+	line "per mio figlio."
 
-	para "Who is <``>Frigo<''>,"
-	line "anyway? Seriously?"
+	para "Ma chi è <``>Frigo<''>,"
+	line "poi? Sul serio?"
 
-	para "And #mon Quartz"
-	line "had a lot of"
-	cont "profanity in it!"
+	para "E #mon Quartz"
+	line "era pieno di"
+	cont "parolacce!"
 
-	para "It was rated E for"
-	line "Everyone, too!"
+	para "Ed era pure per"
+	line "tutte le età!"
 	done
 
 SpurgeMartNPC8:
-	ctxt "I can't decide what"
-	line "to buy!"
+	ctxt "Non so decidere"
+	line "cosa comprare!"
 	done
 
 SpurgeMart_MapEventHeader:: db 0, 0

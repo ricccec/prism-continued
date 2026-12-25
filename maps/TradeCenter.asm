@@ -35,8 +35,8 @@ TradeCenterMachine:
 	end
 
 TradeCenterPlayerNPC:
-	ctxt "Your friend is"
-	line "ready."
+	ctxt "L'altro giocatore"
+	line "è pronto."
 	done
 
 TradeCenter_MapEventHeader:

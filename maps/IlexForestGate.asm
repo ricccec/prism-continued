@@ -5,17 +5,18 @@ IlexForestGate_MapScriptHeader:
 	db 0
 
 IlexForestGateNPC:
-	ctxt "Ilex Forest is"
-	line "big. Be careful!"
+	ctxt "Il Bosco di Lecci"
+	line "è grande. Occhio!"
 
-	para "You've seen worse?"
+	para "Hai visto di"
+	line "peggio?"
 
-	para "You've made me"
-	line "curious."
+	para "Mi hai proprio"
+	line "incuriosito."
 
-	para "Now I want to"
-	line "visit the Naljo"
-	cont "region."
+	para "Ora voglio"
+	line "visitare la"
+	cont "regione di Naljo."
 	done
 
 IlexForestGate_MapEventHeader:: db 0, 0

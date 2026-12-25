@@ -1,15 +1,15 @@
-	ctxt "Fish" ; species name
+	ctxt "Pesce" ; species name
 	done
 	dw 6, 74 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is a shabby and"
-	next "ugly #mon."
-	next "However, it is"
+	ctxt "È un #mon"
+	next "brutto e trasan-"
+	next "dato, ma è molto"
 	done
 .page2
-	ctxt "very hardy and can"
-	next "survive on little"
-	next "water."
+	ctxt "resistente e so-"
+	next "pravvive con poca"
+	next "acqua."
 	done

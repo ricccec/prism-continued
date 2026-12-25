@@ -5,49 +5,52 @@ EspoForest_MapScriptHeader:
 	db 0
 
 EspoForestShrine:
-	ctxt "The sides of the"
-	line "shrine are etched"
-	para "with the prayers"
-	line "and thanks of"
-	cont "people."
+	ctxt "I lati del"
+	line "santuario sono"
+	para "incisi con le"
+	line "preghiere e i"
+	para "ringraziamenti"
+	line "della gente."
 
-	para "One in particular"
-	line "catches your eye."
+	para "Uno in particolare"
+	line "attira il tuo"
+	cont "sguardo."
 
-	para "It reads:"
-	line "<``>THANK YOU<...><''>"
+	para "Dice:"
+	line "<``>GRAZIE<...><''>"
 	done
 
 EspoForestShrineNPC:
-	ctxt "Espo Forest is"
-	line "said to have a"
-	para "link to a parallel"
-	line "world."
+	ctxt "Si dice che il"
+	line "Bosco Espo sia"
+	para "legato a un mondo"
+	line "parallelo."
 
-	para "This ethereal aura"
-	line "attracts beings"
-	para "with psychic"
-	line "powers."
+	para "Questa aura eterea"
+	line "attira esseri con"
+	para "poteri"
+	line "psichici."
 	done
 
 EspoForest_Trainer_1:
 	trainer EVENT_ESPO_FOREST_TRAINER_1, PSYCHIC_T, 9, .before_battle_text, .battle_won_text
 
-	ctxt "I'm supposed to"
-	line "meet my date here"
-	para "later, and I don't"
-	line "want any nosy kids"
-	cont "around."
+	ctxt "Più tardi ho un"
+	line "appuntamento qui e"
+	para "non voglio"
+	line "ragazzini curiosi"
+	cont "tra i piedi."
 	done
 
 .before_battle_text
-	ctxt "Leave!"
-	line "Leave these woods!"
+	ctxt "Via!"
+	line "Via da questo"
+	cont "bosco!"
 	done
 
 .battle_won_text
-	ctxt "There is nothing"
-	line "for you here!"
+	ctxt "Qui non c'è"
+	line "niente per te!"
 	done
 
 EspoForest_Trainer_2:
@@ -55,98 +58,102 @@ EspoForest_Trainer_2:
 
 	ctxt "<...>"
 
-	para "<...>Oh, I'm picking up"
-	line "the radio again,"
-	cont "huh?"
+	para "<...>Oh, sto di"
+	line "nuovo captando la"
+	cont "radio, eh?"
 	done
 
 .before_battle_text
-	ctxt "Do you hear<...>"
-	line "the voices<...>?"
+	ctxt "Le senti<...>"
+	line "le voci<...>?"
 	done
 
 .battle_won_text
 	ctxt "HOT 93.9 THE MIX!"
-	line "SOUTHERLY CITY'S"
-	para "NUMBER ONE HIT"
-	line "MUSIC STATION!"
+	line "LA RADIO NUMERO"
+	para "UNO DI SOUTHERLY"
+	line "CITY!"
 	done
 
 EspoForest_Trainer_3:
 	trainer EVENT_ESPO_FOREST_TRAINER_3, PSYCHIC_T, 10, .before_battle_text, .battle_won_text
 
-	ctxt "My mind feels"
-	line "clearer here."
+	ctxt "Qui la mia mente è"
+	line "più lucida."
 
-	para "My telekinesis is"
-	line "stronger, and my"
-	para "#mon feel at"
-	line "peace."
+	para "La mia telecinesi"
+	line "è più forte e i"
+	para "miei #mon sono"
+	line "in pace."
 	done
 
 .before_battle_text
-	ctxt "Can you take on a"
-	line "Psychic with home"
-	cont "advantage?"
+	ctxt "Sai battere un"
+	line "sensitivo che"
+	para "gioca in casa"
+	line "sua?"
 	done
 
 .battle_won_text
-	ctxt "It's as if any"
-	line "#mon battle is"
-	cont "your home."
+	ctxt "Come se ogni lotta"
+	line "#mon fosse"
+	cont "casa tua."
 	done
 
 EspoForest_Trainer_4:
 	trainer EVENT_ESPO_FOREST_TRAINER_4, SAGE, 9, .before_battle_text, .battle_won_text
 
-	ctxt "Of course there"
-	line "are the Brass and"
-	para "Tin Towers, but"
-	line "Sprout Tower is"
-	para "where I was"
-	line "trained."
+	ctxt "Certo, ci sono la"
+	line "Torre d'Ottone e"
+	para "quella di Latta,"
+	line "ma io mi sono"
+	para "formato alla"
+	line "Torre Sprout."
 	done
 
 .before_battle_text
-	ctxt "Have you heard"
-	line "tell of the great"
-	cont "towers in Johto?"
+	ctxt "Hai mai sentito"
+	line "delle grandi"
+	cont "torri di Johto?"
 	done
 
 .battle_won_text
-	ctxt "My poor sprouts!"
+	ctxt "I miei poveri"
+	line "germogli!"
 	done
 
 EspoForest_Trainer_Stamina:
 	trainer EVENT_ESPO_FOREST_TRAINER_STAMINA, SUPER_NERD, 10, .before_battle_text, .battle_won_text
 
-	ctxt "That was a battle"
-	line "worth having!"
+	ctxt "Una lotta che"
+	line "valeva la pena!"
 
-	para "I hope I get to"
-	line "battle more great"
-	cont "trainers like you!"
+	para "Spero di sfidare"
+	line "altri Allenatori"
+	para "in gamba come"
+	line "te!"
 	done
 
 .before_battle_text
-	ctxt "I got kicked out"
-	line "of the Stamina"
-	para "Challenge in"
+	ctxt "Mi hanno cacciato"
+	line "dalla Sfida"
+	para "Resistenza di"
 	line "Southerly."
 
-	para "They said I was"
-	line "ending too many"
-	cont "player streaks!"
+	para "Dicono che"
+	line "stroncavo troppe"
+	para "serie di vittorie"
+	line "dei giocatori!"
 
-	para "Bah! If they want"
-	line "to give prizes to"
-	para "weaklings, then so"
-	line "be it!"
+	para "Bah! Se vogliono"
+	line "premiare i"
+	para "deboli, facciano"
+	line "pure!"
 	done
 
 .battle_won_text
-	ctxt "Now, that's some"
-	line "skill!"
+	ctxt "Questo sì che è"
+	line "talento!"
 	done
 
 EspoForest_MapEventHeader:: db 0, 0

@@ -15,93 +15,94 @@ Route75HiddenItem_2:
 Route75_Trainer_1:
 	trainer EVENT_ROUTE_75_TRAINER_1, SCHOOLBOY, 2, .before_battle_text, .battle_won_text
 
-	ctxt "School keeps me"
-	line "way too busy<...>"
+	ctxt "La scuola mi tiene"
+	line "troppo occupato<...>"
 	done
 
 .before_battle_text
-	ctxt "Let me try some-"
-	line "thing I learned"
-	cont "at school today."
+	ctxt "Ora provo una cosa"
+	line "imparata oggi a"
+	cont "scuola."
 	done
 
 .battle_won_text
-	ctxt "I didn't study"
-	line "enough, I guess."
+	ctxt "Avrò studiato"
+	line "poco, immagino."
 	done
 
 Route75_Trainer_2:
 	trainer EVENT_ROUTE_75_TRAINER_2, LASS, 1, .before_battle_text, .battle_won_text
 
-	ctxt "I need to get"
-	line "some Running"
-	cont "Shoes!"
+	ctxt "Mi servono delle"
+	line "Scarpe da"
+	cont "Corsa!"
 	done
 
 .before_battle_text
-	ctxt "You look good,"
-	line "but<...> not good"
-	cont "enough for me!"
+	ctxt "Niente male, ma<...>"
+	line "non abbastanza"
+	cont "per me!"
 	done
 
 .battle_won_text
-	ctxt "I see. So you can"
-	line "battle that way."
+	ctxt "Capisco. Quindi si"
+	line "può lottare così."
 	done
 
 Route75_Trainer_3:
 	trainer EVENT_ROUTE_75_TRAINER_3, BIRD_KEEPER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I hope to be as"
-	line "good as my idol"
-	cont "Falkner one day!"
+	ctxt "Un giorno sarò"
+	line "bravo come il mio"
+	cont "idolo Valerio!"
 	done
 
 .before_battle_text
-	ctxt "#mon strike"
-	line "with such grace!"
+	ctxt "Che grazia nei"
+	line "colpi dei #mon!"
 	done
 
 .battle_won_text
-	ctxt "But I like showing"
-	line "off<...>"
+	ctxt "Ma a me piace"
+	line "mettermi in"
+	cont "mostra<...>"
 	done
 
 Route75_Trainer_4:
 	trainer EVENT_ROUTE_75_TRAINER_4, BEAUTY, 2, .before_battle_text, .battle_won_text
 
-	ctxt "As long as I have"
-	line "my #mon, I'm"
-	cont "happy."
+	ctxt "Mi bastano i miei"
+	line "#mon per essere"
+	cont "felice."
 	done
 
 .before_battle_text
-	ctxt "I have cute"
-	line "#mon, look!"
+	ctxt "Ho dei #mon"
+	line "carini, guarda!"
 	done
 
 .battle_won_text
-	ctxt "Cuteness alone"
-	line "can't win?"
+	ctxt "La dolcezza da"
+	line "sola non vince?"
 	done
 
 Route75_Trainer_5:
 	trainer EVENT_ROUTE_75_TRAINER_5, SAILOR, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Which region is"
-	line "north again?"
+	ctxt "Qual era la"
+	line "regione a nord?"
 	done
 
 .before_battle_text
-	ctxt "Oh, snap!"
+	ctxt "Oh, cavolo!"
 
-	para "What happened"
-	line "to the bridge?"
+	para "Che è successo"
+	line "al ponte?"
 	done
 
 .battle_won_text
-	ctxt "Your skill is"
-	line "world class!"
+	ctxt "Che classe! Sei di"
+	line "livello mondiale!"
 	done
 
 Route75_MapEventHeader:

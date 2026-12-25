@@ -15,64 +15,66 @@ CastroValley_GoldToken:
 	db GOLD_TOKEN
 
 CastroValleyTownSign:
-	ctxt "The courtly"
-	next "little port town"
+	ctxt "La piccola e"
+	next "nobile città"
+	next "portuale"
 	done
 
 CastroValleyForestSign:
-	ctxt "Castro Forest"
-	next "Entrance"
+	ctxt "Ingresso del"
+	next "Bosco Castro"
 	done
 
 CastroValleyGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Koji"
+	ctxt "Palestra #mon"
+	next "Capopalestra Koji"
 	nl   ""
-	next "The tough and"
-	next "brute Trainer!"
+	next "L'Allenatore"
+	next "duro e brutale!"
 	done
 
 CastroValleyUnderConstructionSign:
-	ctxt "Under"
-	next "construction"
+	ctxt "Lavori"
+	next "in corso"
 	done
 
 CastroValleyNPC1:
-	ctxt "I caught a"
+	ctxt "Ho preso un"
 	line "Relicanth!"
 
-	para "What luck!"
+	para "Che fortuna!"
 	done
 
 CastroValleyNPC2:
-	ctxt "There's a couple of"
-	line "sages in the"
-	cont "Castro Forest."
+	ctxt "Nel Bosco Castro"
+	line "ci sono due"
+	cont "saggi."
 
-	para "I wonder what they"
-	line "are doing?"
+	para "Chissà cosa"
+	line "combinano."
 	done
 
 CastroValleyNPC3:
-	ctxt "Koji loves his"
-	line "martial arts!"
+	ctxt "Koji adora le"
+	line "arti marziali!"
 
-	para "He's amazing!"
+	para "È fantastico!"
 	done
 
 CastroValleyNPC4:
-	ctxt "I heard they're"
-	line "converting the"
-	para "mansion into an"
-	line "apartment complex."
+	ctxt "Pare che il"
+	line "maniero diventerà"
+	para "un complesso di"
+	line "appartamenti."
 
-	para "I hope the rent's"
-	line "cheap."
+	para "Spero che"
+	line "l'affitto sia"
+	cont "basso."
 	done
 
 CastroValleyNPC5:
-	ctxt "This isn't much"
-	line "of a valley."
+	ctxt "Come valle non è"
+	line "un granché."
 	done
 
 CastroValley_MapEventHeader:: db 0, 0

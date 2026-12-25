@@ -1,15 +1,15 @@
-	ctxt "Diving" ; species name
+	ctxt "Immersione" ; species name
 	done
 	dw 52, 2160 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It has an incred-"
-	next "ible ability to"
-	next "calm raging sto-"
+	ctxt "Ha l'incredibile"
+	next "capacità di placa-"
+	next "re le tempeste."
 	done
 .page2
-	ctxt "rms. It is said"
-	next "that Lugia appears"
-	next "when storms start."
+	ctxt "Si dice che Lugia"
+	next "appaia all'inizio"
+	next "delle tempeste."
 	done

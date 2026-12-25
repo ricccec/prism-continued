@@ -9,27 +9,27 @@ Route52HiddenItem:
 	db GOLD_TOKEN
 
 Route52DirectionsSign:
-	ctxt "Hayward Docks"
-	next "<UP> Dock Underpass"
+	ctxt "Moli di Hayward"
+	next "<UP> Sottopasso moli"
 	next "<RIGHT> Hayward City"
 	done
 
 Route52_Trainer:
 	trainer EVENT_ROUTE_52_TRAINER_1, FISHER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "I'm fishing to"
-	line "see what I can"
-	cont "get next."
+	ctxt "Pesco per vedere"
+	line "cosa riesco a"
+	cont "prendere."
 	done
 
 .before_battle_text
-	ctxt "Check out my epic"
-	line "catch!"
+	ctxt "Guarda che pesca"
+	line "epica!"
 	done
 
 .battle_won_text
-	ctxt "Guess I can do"
-	line "better."
+	ctxt "Posso fare di"
+	line "meglio, direi."
 	done
 
 Route52_MapEventHeader:: db 0, 0

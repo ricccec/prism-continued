@@ -159,64 +159,65 @@ ExtractItem:
 	end
 
 NoMiningPickText:
-	ctxt "You need a Mining"
-	line "Pick to mine."
+	ctxt "Serve un Piccone"
+	line "per scavare."
 	done
 
 IronPickaxeNotChargedNoMiningPickText:
-	ctxt "You need a Mining"
-	line "Pick to mine, and"
-	para "t@"
+	ctxt "Serve un Piccone"
+	line "per scavare, e"
+	para "i@"
 	text_jump IronPickaxeNotChargedText.continue
 
 IronPickaxeNotChargedText:
-	text "T@"
+	text "I@"
 .continue
-	ctxt "he Iron Pickaxe"
-	line "isn't charged yet."
-	para "Walk @"
+	ctxt "l PicconeFerro"
+	line "non è carico."
+	para "Fai ancora @"
 	deciram wScriptBuffer, 1, 3
-	ctxt " more"
-	line "step@"
+	ctxt ""
+	line "pass@"
 	start_asm
 	ld hl, .ending
 	ld a, [wScriptBuffer]
 	dec a
-	ret z
-	ld a, "s"
+	ld a, "o"
+	jr z, .letter
+	ld a, "i"
+.letter
 	ld [bc], a
 	inc bc
 	ret
 .ending
-	ctxt " for it to"
-	cont "recharge."
+	ctxt " e si"
+	cont "ricarica."
 	done
 
 NoItemExtracted::
-	ctxt "Unable to extract"
-	line "anything."
+	ctxt "Non riesci a"
+	line "estrarre niente."
 	sdone
 
 ReceivedFossilText:
-	ctxt "<PLAYER> received"
-	line "a Fossil!"
+	ctxt "<PLAYER> riceve"
+	line "un Fossile!"
 	done
 
 PutFossilInCaseText:
-	ctxt "<PLAYER> put the"
-	line "Fossil in the"
-	cont "Fossil Case."
+	ctxt "<PLAYER> mette il"
+	line "Fossile nel"
+	cont "PortaFossili."
 	done
 
 NoRoomForFossilText:
-	ctxt "But the Fossil"
-	line "Case is full<...>"
+	ctxt "Ma il PortaFossili"
+	line "è pieno<...>"
 	sdone
 
 NoFossilCaseText:
-	ctxt "But <PLAYER> doesn't"
-	line "have a Fossil"
-	cont "Case<...>"
+	ctxt "Ma <PLAYER> non ha"
+	line "un PortaFossili<...>"
 	sdone
 
 MiningPickItemTable:

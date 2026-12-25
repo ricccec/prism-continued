@@ -29,17 +29,19 @@ LaurelForestBeachSwitch:
 	endtext
 
 .switch_push_it_text
-	ctxt "Oooh, a switch!"
+	ctxt "Oooh, un"
+	line "interruttore!"
 
-	para "Push it?"
+	para "Premerlo?"
 	done
 
 .not_pushed_text
-	ctxt "Fine, be a wimp!"
+	ctxt "E va bene,"
+	line "coniglio!"
 	done
 
 .pushed_text
-	ctxt "Who wouldn't?"
+	ctxt "Chi resisterebbe?"
 	done
 
 .no_water_block_data: INCBIN "maps/blk/LaurelForestBeach_NoWater.ablk.lz"
@@ -50,18 +52,19 @@ LaurelForestBeachSurskit:
 	jumptext .text
 
 .text
-	ctxt "I come from far"
-	line "away<...>"
+	ctxt "Vengo da molto"
+	line "lontano<...>"
 
-	para "I was washed upon"
-	line "this shore, and"
-	para "the current is too"
-	line "fast to push me"
-	cont "back home."
+	para "La marea mi ha"
+	line "spinto su questa"
+	para "riva e la corrente"
+	line "è troppo forte"
+	para "per riportarmi a"
+	line "casa."
 
-	para "I wonder what"
-	line "causes the strange"
-	cont "tides here?"
+	para "Chissà cosa causa"
+	line "queste strane"
+	cont "maree?"
 	done
 
 LaurelForestBeachXatu:
@@ -70,39 +73,40 @@ LaurelForestBeachXatu:
 	jumptext .text
 
 .text
-	ctxt "There was a vein"
-	line "of mind rejuve-"
-	para "nating shards that"
-	line "were called <``>Curo"
-	cont "Shards<''>."
+	ctxt "C'era una vena di"
+	line "scaglie che"
+	para "rigenerano la"
+	line "mente, dette"
+	cont "<``>Scaglie Curo<''>."
 
-	para "They were used by"
-	line "our community to"
-	para "aid us in thinking"
-	line "straight during"
-	cont "stressful moments."
+	para "La nostra"
+	line "comunità le usava"
+	para "per mantenere la"
+	line "lucidità nei"
+	cont "momenti di stress."
 
-	para "To create this"
-	line "effect, all you"
-	cont "need is 3 shards."
+	para "Per ottenere"
+	line "l'effetto bastano"
+	cont "3 scaglie."
 
-	para "However, the vein"
-	line "has been blocked"
-	para "off recently due"
-	line "to the scientists."
+	para "Ma da poco gli"
+	line "scienziati hanno"
+	para "bloccato"
+	line "l'accesso alla"
+	cont "vena."
 
-	para "They're working on"
-	line "collecting every"
-	cont "last one!"
+	para "Vogliono"
+	line "raccoglierle fino"
+	cont "all'ultima!"
 
-	para "The community is"
-	line "still holding on"
-	cont "to a few, though."
+	para "Però la comunità"
+	line "ne conserva"
+	cont "ancora qualcuna."
 
-	para "If you need one,"
-	line "you should look"
-	para "around and talk"
-	line "to the residents."
+	para "Se te ne serve"
+	line "una, guarda in"
+	para "giro e parla con"
+	line "gli abitanti."
 	done
 
 LaurelForestBeachWartortle:
@@ -121,33 +125,35 @@ LaurelForestBeachWartortle:
 	jumptext .after_battle_text
 
 .before_battle_text
-	ctxt "-sigh-"
+	ctxt "-sospiro-"
 
-	para "Ever since someone"
-	line "put that strange"
-	para "machine there, my"
-	line "beach's been full"
-	cont "of trespassers!"
+	para "Da quando hanno"
+	line "messo lì quella"
+	para "strana macchina,"
+	line "la mia spiaggia è"
+	para "piena di"
+	line "intrusi!"
 
-	para "In fact, what are"
-	line "you doing here?"
+	para "E poi, tu che ci"
+	line "fai qui?"
 
-	para "Get off my beach"
-	line "now or you'll be"
-	cont "sorry!"
+	para "Via dalla mia"
+	line "spiaggia, o te ne"
+	cont "pentirai!"
 	sdone
 
 .after_battle_text
-	ctxt "Fine, I'll share."
+	ctxt "Va bene,"
+	line "condividerò."
 
-	para "Just make sure to"
-	line "stay out of my way"
-	cont "from now on."
+	para "Ma d'ora in poi"
+	line "stammi alla"
+	cont "larga."
 	done
 
 .already_beaten_text
-	ctxt "I told you, stay"
-	line "out of my way!"
+	ctxt "Te l'ho detto:"
+	line "stammi alla larga!"
 	done
 
 LaurelForestBeachFruitTree:
@@ -177,33 +183,37 @@ LaurelForestBeachFruitTree:
 	end
 
 .dead_tree_text
-	ctxt "This tree won't"
-	line "grow any more"
-	cont "Berries<...>"
+	ctxt "Questo albero non"
+	line "darà più"
+	cont "Bacche<...>"
 	done
 
 .last_berry_text
-	ctxt "This tree appears"
-	line "damaged<...>"
+	ctxt "L'albero sembra"
+	line "danneggiato<...>"
 
-	para "There's one Oran"
-	line "Berry left. Might"
-	cont "as well pick it!"
+	para "È rimasta una"
+	line "Baccarancia."
+
+	para "Tanto vale"
+	line "coglierla!"
 	prompt
 
 .picked_berry_text
-	ctxt "Picked the Berry!"
+	ctxt "Hai colto la"
+	line "Bacca!"
 	done
 
 .pikachu_comments_text
-	ctxt "This Berry looks"
-	line "delicious!"
+	ctxt "Questa Bacca"
+	line "sembra deliziosa!"
 
-	para "But I think we can"
-	line "do better."
+	para "Ma possiamo"
+	line "trovare di"
+	cont "meglio."
 
-	para "Let's look for"
-	line "more!"
+	para "Cerchiamone"
+	line "altre!"
 	sdone
 
 LaurelForestBeach_MapEventHeader:: db 0, 0

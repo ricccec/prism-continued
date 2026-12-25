@@ -7,41 +7,42 @@ SilkTunnelB1F_MapScriptHeader:
 SilkTunnelB1F_Trainer_1:
 	trainer EVENT_SILK_TUNNEL_B1F_TRAINER_1, HIKER, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Exploring is"
-	line "always exciting,"
-	cont "but tiring too."
+	ctxt "Esplorare è sempre"
+	line "emozionante, ma"
+	cont "anche faticoso."
 	done
 
 .before_battle_text
-	ctxt "It's not too often"
-	line "that we see your"
-	cont "kind in here."
+	ctxt "Non capita spesso"
+	line "di vedere tipi"
+	cont "come te quaggiù."
 	done
 
 .battle_won_text
-	ctxt "You share the same"
-	line "ambitions though,"
-	cont "I respect that."
+	ctxt "Però hai le nostre"
+	line "stesse ambizioni,"
+	cont "e questo lo"
+	cont "rispetto."
 	done
 
 SilkTunnelB1F_Trainer_2:
 	trainer EVENT_SILK_TUNNEL_B1F_TRAINER_2, HIKER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "Who knows what"
-	line "unseen caverns"
-	para "lie right below"
-	line "our feet?"
+	ctxt "Chissà quali"
+	line "caverne nascoste"
+	para "si celano sotto i"
+	line "nostri piedi?"
 	done
 
 .before_battle_text
-	ctxt "How far down are"
-	line "you going?"
+	ctxt "Fino a che"
+	line "profondità vai?"
 	done
 
 .battle_won_text
 	ctxt "Wow."
 
-	para "That's low."
+	para "Colpo basso."
 	done
 
 SilkTunnelB1F_MapEventHeader:

@@ -7,23 +7,23 @@ MtEmberEntrance_MapScriptHeader:
 MtEmberEntrance_Trainer_1:
 	trainer EVENT_MT_EMBER_ENTRANCE_TRAINER_1, MINER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Ever since the"
-	line "protected status"
-	para "was lifted from"
-	line "this place, many"
-	para "of us have come"
-	line "here to reap the"
-	cont "rewards!"
+	ctxt "Da quando questo"
+	line "posto non è più"
+	para "area protetta,"
+	line "in tanti vengono"
+	para "qui a far man"
+	line "bassa di tesori!"
 	done
 
 .before_battle_text
-	ctxt "Hey! Back off!"
-	line "This is my claim!"
+	ctxt "Ehi! Indietro!"
+	line "Questo filone è"
+	cont "mio!"
 	done
 
 .battle_won_text
-	ctxt "Fine, I guess I"
-	line "could share<...>"
+	ctxt "E va bene, posso"
+	line "anche dividere<...>"
 	done
 
 MtEmberEntrance_MapEventHeader:: db 0, 0

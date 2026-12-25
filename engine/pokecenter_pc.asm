@@ -43,10 +43,10 @@ PokemonCenterPC:
 	dw HallOfFamePC, .String_HallOfFame
 	dw TurnOffPC,    .String_TurnOff
 
-.String_PlayersPC:  db "<PLAYER>'s PC@"
-.String_BillsPC:    db "Bill's PC@"
-.String_HallOfFame: db "Hall of Fame@"
-.String_TurnOff:    db "Turn off@"
+.String_PlayersPC:  db "PC di <PLAYER>@"
+.String_BillsPC:    db "PC di Bill@"
+.String_HallOfFame: db "Sala d'Onore@"
+.String_TurnOff:    db "Spegni@"
 
 .WhichPC
 	; before pokedex
@@ -197,11 +197,11 @@ KrissPCMenuData:
 	dw KrisLogOffMenu,       .LogOff
 	dw KrisLogOffMenu,       .TurnOff
 
-.WithdrawItem db "Withdraw Item@"
-.DepositItem  db "Deposit Item@"
-.TossItem     db "Toss Item@"
-.TurnOff      db "Turn Off@"
-.LogOff       db "Log Off@"
+.WithdrawItem db "Preleva@"
+.DepositItem  db "Deposita@"
+.TossItem     db "Butta via@"
+.TurnOff      db "Spegni@"
+.LogOff       db "Esci@"
 
 	const_def
 	const WITHDRAW_ITEM

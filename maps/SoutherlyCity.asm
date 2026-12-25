@@ -11,30 +11,31 @@ SoutherlyCity_MapScriptHeader:
 	return
 
 SoutherlyCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Ernest"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	next "Ernest"
 	nl   ""
-	next "The guy with good"
-	next "firepower!"
+	next "L'uomo dalla"
+	next "potenza di fuoco!"
 	done
 
 SoutherlyCityBattleBuildingSign:
-	ctxt "Battle Building"
+	ctxt "Palazzo Lotta"
 	nl   ""
-	next "Put your abilit-"
-	next "ies to the test!"
+	next "Metti alla prova"
+	next "le tue abilità!"
 	done
 
 SoutherlyCityCitySign:
-	ctxt "Gateway to"
-	next "Paradise!"
+	ctxt "La porta del"
+	next "Paradiso!"
 	done
 
 SoutherlyCityAirportSign:
-	ctxt "Transport Hub"
+	ctxt "Snodo Trasporti"
 	nl   ""
-	next "Airport &"
-	next "Magnet Train"
+	next "Aeroporto &"
+	next "Magnetotreno"
 	done
 
 SoutherlyCityBridgeBlock:
@@ -51,59 +52,57 @@ SoutherlyCityBridgeGuard:
 	jumptextfaceplayer .text
 
 .text
-	ctxt "The bridge is"
-	line "under construction"
-	cont "right now."
+	ctxt "Il ponte è in"
+	line "costruzione al"
+	cont "momento."
 	done
 
 SoutherlyCityRunwayGuard:
-	ctxt "This is the runway"
-	line "for our airport."
+	ctxt "Questa è la pista"
+	line "dell'aeroporto."
 
-	para "I can't let you"
-	line "pass unless you"
-	para "check in with the"
-	line "people inside."
+	para "Non puoi passare"
+	line "senza fare il"
+	para "check-in con il"
+	line "personale dentro."
 	done
 
 SoutherlyCityTeleporter:
-	ctxt "The new Magnet"
-	next "Train extension"
-	next "is now open!"
+	ctxt "La nuova linea del"
+	next "Magnetotreno è"
+	next "ora aperta!"
 	nl   ""
-	next "<DOWN> Transport Hub"
+	next "<DOWN> Snodo Trasporti"
 	done
 
 SoutherlyCityNPC1:
-	ctxt "The airport has a"
-	line "new plane!"
+	ctxt "L'aeroporto ha un"
+	line "nuovo aereo!"
 
-	para "The interiors and"
-	line "exteriors are all"
-	cont "#mon themed!"
+	para "Interni ed"
+	line "esterni sono a"
+	cont "tema #mon!"
 	done
 
 SoutherlyCityNPC2:
-	ctxt "Every time you"
-	line "think you've"
-	para "figured out the"
-	line "stamina challenge,"
-	para "they throw you a"
-	line "curveball!"
+	ctxt "Ogni volta che"
+	line "pensi di aver"
+	para "capito la Sfida"
+	line "Resistenza, ti"
+	para "spiazzano con una"
+	line "novità!"
 
-	para "I've been training"
-	line "to beat it for"
-	cont "years!"
+	para "Mi alleno da anni"
+	line "per batterla!"
 	done
 
 SoutherlyCityNPC3:
-	ctxt "It's quite tough"
-	line "getting across to"
-	cont "Naljo."
+	ctxt "È dura arrivare"
+	line "fino a Naljo."
 
-	para "I'm hoping that"
-	line "they'll eventually"
-	cont "build a bridge."
+	para "Spero che prima o"
+	line "poi costruiscano"
+	cont "un ponte."
 	done
 
 SoutherlyCityTyphlosion:
@@ -114,16 +113,17 @@ SoutherlyCityTyphlosion:
 	endtext
 
 .text
-	ctxt "Typhlosion: Rwar!"
+	ctxt "Typhlosion: Groar!"
 	done
 
 SoutherlyCityTyphlosionTrainer:
-	ctxt "My Typhlosion is"
-	line "my best friend!"
+	ctxt "Typhlosion è il"
+	line "mio migliore"
+	cont "amico!"
 
-	para "I remember when he"
-	line "was a cute little"
-	cont "Cyndaquil!"
+	para "Ricordo quando"
+	line "era un piccolo e"
+	cont "tenero Cyndaquil!"
 	done
 
 SoutherlyCity_MapEventHeader:: db 0, 0

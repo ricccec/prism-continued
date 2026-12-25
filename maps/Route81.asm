@@ -21,10 +21,10 @@ Route81Bridge:
 	return_if_callback_else_end
 
 Route81DirectionsSign:
-	ctxt "<UP> Acania Docks"
-	next "<LEFT> Provincial"
-	nl   "  Park"
-	next "<RIGHT> Route 80"
+	ctxt "<UP> Molo Acania"
+	next "<LEFT> Parco"
+	nl   "  Provinciale"
+	next "<RIGHT> Percorso 80"
 	done
 
 Route81IslandSign:
@@ -34,34 +34,36 @@ Route81IslandSign:
 Route81_Trainer_1:
 	trainer EVENT_ROUTE_81_TRAINER_1, BIRD_KEEPER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Construction on"
-	line "the bridge isn't"
-	cont "done yet<...>"
+	ctxt "I lavori del ponte"
+	line "non sono ancora"
+	cont "finiti<...>"
 
-	para "Thankfully, my"
-	line "#mon can help"
-	cont "me get across."
+	para "Per fortuna i miei"
+	line "#mon mi fanno"
+	cont "attraversare."
 	done
 
 .before_battle_text
-	ctxt "My bird #mon"
-	line "can fly me across!"
+	ctxt "I miei #mon"
+	line "uccello mi portano"
+	cont "di là in volo!"
 	done
 
 .battle_won_text
-	ctxt "Guess they can't"
-	line "help me win a"
-	cont "battle, though."
+	ctxt "Ma non possono"
+	line "farmi vincere le"
+	cont "lotte, pare."
 	done
 
 Route81_Trainer_2:
 	trainer EVENT_ROUTE_81_TRAINER_2, BLACKBELT_T, 6, .before_battle_text, .battle_won_text
 
-	ctxt "I carved this path"
-	line "with my own hands."
+	ctxt "Ho scavato questo"
+	line "sentiero a mani"
+	cont "nude."
 
-	para "That must impress"
-	line "my idol, right?!"
+	para "Il mio idolo ne"
+	line "sarà colpito, no?!"
 	done
 
 .before_battle_text
@@ -70,80 +72,79 @@ Route81_Trainer_2:
 
 	para "<...>"
 
-	para "I'm training to one"
-	line "day become Andre's"
-	cont "disciple!"
+	para "Mi alleno per"
+	line "diventare allievo"
+	cont "di Andre!"
 	done
 
 .battle_won_text
-	text "WHAT?"
+	text "COSA?"
 	done
 
 Route81_Trainer_3:
 	trainer EVENT_ROUTE_81_TRAINER_3, PICNICKER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "If you can find"
-	line "HM03, for Surf,"
-	para "you can ride your"
-	line "#mon as it"
-	para "swims through the"
-	line "sea!"
+	ctxt "Se trovi la MN03,"
+	line "Surf, potrai"
+	para "cavalcare il tuo"
+	line "#mon mentre"
+	para "nuota in mare!"
 	done
 
 .before_battle_text
-	ctxt "Going north would"
-	line "lead you straight"
-	para "to Acania if the"
-	line "bridge wasn't out."
+	ctxt "A nord arriveresti"
+	line "dritto ad Acania,"
+	para "se il ponte non"
+	line "fosse rotto."
 	done
 
 .battle_won_text
-	ctxt "That was harsh!"
+	ctxt "Che batosta!"
 	done
 
 Route81_Trainer_4:
 	trainer EVENT_ROUTE_81_TRAINER_4, PICNICKER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "The construction"
-	line "of that #mon"
-	cont "Center really"
-	para "scared my poor"
+	ctxt "I lavori di quel"
+	line "Centro #mon"
+	cont "hanno spaventato"
+	para "i miei poveri"
 	line "#mon."
 	done
 
 .before_battle_text
-	ctxt "This used to be my"
-	line "favorite picnic"
-	para "spot, until they"
-	line "built that stupid"
-	cont "#mon Center<...>"
+	ctxt "Era il mio posto"
+	line "preferito per i"
+	para "picnic, finché non"
+	line "hanno fatto quello"
+	cont "stupido Centro<...>"
 	done
 
 .battle_won_text
-	ctxt "Well, they were"
-	line "intimidated."
+	ctxt "Beh, erano"
+	line "intimiditi."
 	done
 
 Route81_Trainer_5:
 	trainer EVENT_ROUTE_81_TRAINER_5, SUPER_NERD, 3, .before_battle_text, .battle_won_text
 
-	ctxt "I could sure use"
-	line "the help of those"
-	cont "smarter than me."
+	ctxt "Mi servirebbe"
+	line "l'aiuto di gente"
+	cont "più sveglia di me."
 	done
 
 .before_battle_text
-	ctxt "I heard there's"
-	line "scientists who"
-	para "want to enhance"
-	line "natural abilities"
-	cont "of #mon."
+	ctxt "Pare ci siano"
+	line "scienziati che"
+	para "vogliono"
+	line "potenziare le"
+	cont "doti dei #mon."
 
-	para "That's so cool."
+	para "Che forte."
 	done
 
 .battle_won_text
-	ctxt "Really?!"
+	ctxt "Davvero?!"
 	done
 
 Route81DoubleTeamTMDude:
@@ -159,23 +160,22 @@ Route81DoubleTeamTMDude:
 	closetextend
 
 .give_TM_text
-	ctxt "I thought my"
-	line "#mon would team"
-	para "up when using this"
-	line "move, but I was"
-	cont "very mistaken!"
+	ctxt "Credevo che con"
+	line "questa mossa i"
+	para "miei #mon"
+	line "facessero squadra:"
+	cont "mi sbagliavo!"
 
-	para "Here, take it!"
+	para "Tieni, prendila!"
 	sdone
 
 .after_TM_given_text
-	ctxt "TM32 is called"
-	line "Double Team."
+	ctxt "La MT32 è"
+	line "Doppioteam."
 
-	para "Don't let the name"
-	line "fool you; it only"
-	para "increases"
-	line "evasiveness."
+	para "Il nome inganna:"
+	line "aumenta solo"
+	cont "l'elusione."
 	done
 
 Route81MegaphoneGirl:
@@ -193,33 +193,32 @@ Route81MegaphoneGirl:
 	closetextend
 
 .give_megaphone_text
-	ctxt "HEY, YOU!"
+	ctxt "EHI, TU!"
 
-	para "YOU WOULDN'T"
-	line "HAPPEN TO BE"
-	para "INTERESTED IN"
-	line "GETTING THIS"
-	para "MEGAPHONE OFF MY"
-	line "HANDS, WOULD YOU?"
+	para "NON È CHE PER"
+	line "CASO TI VA DI"
+	para "LIBERARMI DI"
+	line "QUESTO MEGAFONO,"
+	cont "VERO?"
 	sdone
 
 .after_megaphone_given_text
-	ctxt "Sorry if I hurt"
-	line "your ears."
+	ctxt "Scusa se ti ho"
+	line "rotto i timpani."
 
-	para "I imagine a Sound-"
-	line "type #mon could"
-	para "use this Megaphone"
-	line "to hurt opponents"
-	cont "even harder."
+	para "Immagino che un"
+	line "#mon di tipo"
+	para "Suono col Megafono"
+	line "possa far ancora"
+	cont "più male."
 	done
 
 .no_room_text
-	ctxt "NO ROOM?"
+	ctxt "NIENTE SPAZIO?"
 
-	para "GUESS YOU DON'T"
-	line "MIND THE NOISE,"
-	cont "THEN."
+	para "ALLORA IL RUMORE"
+	line "NON TI DISPIACE,"
+	cont "DIREI."
 	done
 
 Route81BridgeBuilder:
@@ -256,95 +255,95 @@ Route81BridgeBuilder:
 	jumptext .after_building_bridge_text
 
 .introduction_text
-	ctxt "OK, so<...> Lance is"
-	line "your father, and"
-	para "you need to get up"
-	line "there to stop"
-	para "crazy #mon from"
-	line "possibly"
-	cont "destroying Naljo?"
+	ctxt "OK, quindi<...>"
+	line "Lance è tuo padre"
+	para "e devi salire di"
+	line "là per fermare"
+	para "#mon impazziti"
+	line "che rischiano di"
+	cont "distruggere Naljo?"
 
-	para "Uh, OK."
-	line "Sounds legit."
+	para "Uhm, OK."
+	line "Mi torna."
 
-	para "I'll need 20 Brick"
-	line "Pieces to prop up"
-	para "the dock from the"
-	line "bottom. Otherwise,"
-	cont "it could break."
+	para "Mi servono 20"
+	line "Mattoncini per"
+	para "puntellare il"
+	line "molo da sotto:"
+	cont "sennò si rompe."
 
-	para "There's a mart that"
-	line "sells them<...>"
+	para "C'è un Market che"
+	line "li vende<...>"
 
-	para "I'm not so sure of"
-	line "where, though<...>"
+	para "Però non so bene"
+	line "dove<...>"
 	done
 
 .before_nobu_text
-	ctxt "I'm supposed to"
-	line "finish building"
-	cont "this bridge<...>"
+	ctxt "Dovrei finire di"
+	line "costruire questo"
+	cont "ponte<...>"
 
-	para "I'm way too tired"
-	line "to work, though."
+	para "Ma sono troppo"
+	line "stanco per farlo."
 
-	para "You'd have to give"
-	line "me a good reason"
-	para "why this bridge"
-	line "needs to be built"
-	cont "now."
+	para "Dammi una buona"
+	line "ragione per cui"
+	para "questo ponte va"
+	line "costruito subito."
 	done
 
 .bridge_built_text
-	ctxt "I built your"
-	line "bridge; now please"
-	cont "stop bothering me."
+	ctxt "Il ponte è fatto;"
+	line "ora smettila di"
+	cont "disturbarmi."
 	done
 
 .got_bricks_text
-	ctxt "So, you have some"
-	line "bricks?"
+	ctxt "Quindi hai dei"
+	line "mattoni?"
 
-	para "Want to give them"
-	line "to me so I can"
-	cont "build the bridge?"
+	para "Me li dai, così"
+	line "costruisco il"
+	cont "ponte?"
 	done
 
 .enough_bricks_text
-	ctxt "Good, time to get"
-	line "to work!"
+	ctxt "Bene, al lavoro!"
 	prompt
 
 .after_building_bridge_text
-	ctxt "How invigorating!"
+	ctxt "Che tonificante!"
 
-	para "Well, that's my"
-	line "workout for the"
-	cont "week."
+	para "Ecco fatto"
+	line "l'allenamento"
+	cont "della settimana."
 
-	para "I'm done, bye."
+	para "Ho finito, ciao."
 	done
 
 .refused_text
-	ctxt "Then stop wasting"
-	line "my time."
+	ctxt "Allora non farmi"
+	line "perdere tempo."
 	done
 
 .not_enough_bricks_text
-	ctxt "I need TWENTY."
+	ctxt "Me ne servono"
+	line "VENTI."
 
-	para "Let me spell that"
-	line "out for you."
+	para "Te lo compito"
+	line "lettera per"
+	cont "lettera."
 
-	para "T<...>"
-
-	para "W<...>"
+	para "V<...>"
 
 	para "E<...>"
 
-	para "Don't facepalm"
-	line "while I'm talking"
-	cont "to you!"
+	para "N<...>"
+
+	para "Non metterti le"
+	line "mani in faccia"
+	cont "mentre ti parlo!"
 	done
 
 Route81_MapEventHeader:: db 0, 0

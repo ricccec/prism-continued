@@ -15,80 +15,85 @@ HeathGymGuide:
 	jumptextfaceplayer .after_badge_text
 
 .before_badge_text
-	ctxt "Yo, challenger!"
+	ctxt "Yo, sfidante!"
 
-	para "Rinji takes his"
-	line "Gym Leader duties"
-	cont "very seriously."
+	para "Rinji prende sul"
+	line "serio i suoi"
+	para "doveri di"
+	line "Capopalestra."
 
-	para "He is motivated"
-	line "by nature, and"
-	cont "the natural world"
-	cont "surrounding him."
+	para "Lo ispira la"
+	line "natura, e il"
+	cont "mondo naturale"
+	cont "che lo circonda."
 	done
 
 .after_badge_text
-	ctxt "Well done!"
+	ctxt "Ben fatto!"
 
-	para "Rinji is a master"
-	line "of focus, but you"
-	cont "bested him!"
+	para "Rinji è un"
+	line "maestro di"
+	para "concentrazione,"
+	line "ma l'hai battuto!"
 	done
 
 HeathGym_Trainer_1:
 	trainer EVENT_HEATH_GYM_TRAINER_1, BEAUTY, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Everything always"
-	line "goes perfectly"
-	cont "for me in life<...>"
+	ctxt "Nella vita mi va"
+	line "sempre tutto alla"
+	cont "perfezione<...>"
 
-	para "Except this time."
+	para "Tranne stavolta."
 	done
 
 .before_battle_text
-	ctxt "Hehe!"
+	ctxt "Ihih!"
 
-	para "You can't beat my"
-	line "Grass #mon!"
+	para "Non puoi battere"
+	line "i miei #mon"
+	cont "di tipo Erba!"
 	done
 
 .battle_won_text
-	ctxt "I'm not used to"
-	line "failure!"
+	ctxt "Non sono abituata"
+	line "a perdere!"
 	done
 
 HeathGym_Trainer_2:
 	trainer EVENT_HEATH_GYM_TRAINER_2, YOUNGSTER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "This stays between"
-	line "you and me<...>"
+	ctxt "Che resti tra me"
+	line "e te<...>"
 
-	para "I'm only here for"
-	line "the cute girls!"
+	para "Sono qui solo per"
+	line "le ragazze"
+	cont "carine!"
 	done
 
 .before_battle_text
-	ctxt "Grass-type #mon"
-	line "are so underrated."
+	ctxt "I #mon di tipo"
+	line "Erba sono così"
+	cont "sottovalutati."
 
-	para "Look!"
+	para "Guarda!"
 	done
 
 .battle_won_text
-	ctxt "You proved how"
-	line "tough you were<...>"
+	ctxt "Hai dimostrato"
+	line "quanto vali<...>"
 	done
 
 HeathGym_Trainer_3:
 	trainer EVENT_HEATH_GYM_TRAINER_3, SCHOOLBOY, 1, .before_battle_text, .battle_won_text
 
-	ctxt "I could learn a"
-	line "thing or two!"
+	ctxt "Avrei qualcosa da"
+	line "imparare!"
 	done
 
 .before_battle_text
-	ctxt "This school is"
-	line "my favorite kind!"
+	ctxt "Questa scuola è"
+	line "la mia preferita!"
 	done
 
 .battle_won_text
@@ -98,28 +103,30 @@ HeathGym_Trainer_3:
 HeathGym_Trainer_4:
 	trainer EVENT_HEATH_GYM_TRAINER_4, TWINS, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Emy: You are real"
-	line "good! Take care."
+	ctxt "Emy: Sei proprio"
+	line "forte! Stammi"
+	cont "bene."
 	done
 
 .before_battle_text
-	ctxt "Emy: Hi!"
+	ctxt "Emy: Ciao!"
 
-	para "Want to meet our"
-	line "#mon?"
+	para "Vuoi conoscere i"
+	line "nostri #mon?"
 	done
 
 .battle_won_text
-	ctxt "Emy & Mary:"
-	line "2 against 1<...>"
+	ctxt "Emy e Mary:"
+	line "2 contro 1<...>"
 
-	para "Fair?"
+	para "È giusto?"
 	done
 
 HeathGym_Trainer_4_OutOfRangeTwin:
-	ctxt "Mary: Perhaps we"
-	line "should ask Rinji"
-	cont "to help us more."
+	ctxt "Mary: Forse"
+	line "dovremmo chiedere"
+	para "a Rinji di"
+	line "aiutarci di più."
 	done
 
 HeathGymLeader:
@@ -145,67 +152,73 @@ HeathGymLeader:
 	jumptext .got_TM_text
 
 .introduction_text
-	ctxt "I'm Rinji."
+	ctxt "Sono Rinji."
 
-	para "I am one with the"
-	line "nature, and nature"
-	cont "is one with me."
+	para "Io sono tutt'uno"
+	line "con la natura, e"
+	para "la natura è"
+	line "tutt'uno con me."
 
-	para "How about you?"
+	para "E tu?"
 
-	para "Do you feel the"
-	line "nature around you?"
+	para "Senti la natura"
+	line "intorno a te?"
 
-	para "You must learn"
-	line "to live with it,"
-	cont "not just in it."
+	para "Devi imparare a"
+	line "vivere con lei,"
+	cont "non solo in lei."
 	sdone
 
 .battle_won_text
 	ctxt "Hmm<...>"
 
-	para "I hope you learned"
-	line "to appreciate the"
-	cont "world as it is."
+	para "Spero che tu"
+	line "abbia imparato ad"
+	para "apprezzare il"
+	line "mondo com'è."
 
-	para "Take this badge"
-	line "with you."
+	para "Porta con te"
+	line "questa Medaglia."
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> got"
-	line "Nature Badge."
+	ctxt "<PLAYER> ottiene"
+	line "la Medaglia"
+	cont "Natura."
 	done
 
 .after_badge_text
-	ctxt "Nature Badge will"
-	line "make the nature"
-	cont "appreciate you up"
-	cont "to level 40."
+	ctxt "Con la Medaglia"
+	line "Natura, la natura"
+	cont "ti rispetterà"
+	cont "fino al livello"
+	cont "40."
 
-	para "Also, take this."
+	para "Prendi anche"
+	line "questo."
 	done
 
 .got_TM_text
-	ctxt "TM57 contains"
-	line "Razor Leaf!"
+	ctxt "La MT57 contiene"
+	line "Foglielama!"
 
-	para "The power of"
-	line "nature will aid"
-	cont "you with this."
+	para "Il potere della"
+	line "natura ti"
+	para "assisterà con"
+	line "questa."
 
-	para "It also has a"
-	line "better chance of"
-	cont "critical hits!"
+	para "Ha anche più"
+	line "probabilità di"
+	cont "brutti colpi!"
 	done
 
 .already_defeated_text
-	ctxt "This region was"
-	line "once all nature,"
-	cont "but it's almost"
-	cont "all gone now."
+	ctxt "Un tempo questa"
+	line "regione era tutta"
+	cont "natura, ma ormai"
+	cont "è quasi sparita."
 
-	para "Unacceptable!"
+	para "Inaccettabile!"
 	done
 
 HeathGym_MapEventHeader:: db 0, 0

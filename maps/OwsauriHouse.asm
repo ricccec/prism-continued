@@ -5,23 +5,23 @@ OwsauriHouse_MapScriptHeader:
 	db 0
 
 OwsauriHouseNPC1:
-	ctxt "Who says that"
-	line "nobody reads"
-	cont "anymore?"
+	ctxt "Chi dice che non"
+	line "legge più"
+	cont "nessuno?"
 
-	para "Not me!"
+	para "Non io!"
 	done
 
 OwsauriHouseNPC2:
-	ctxt "The day care man"
-	line "moved out a"
-	cont "while back."
+	ctxt "Il tizio della"
+	line "Pensione si è"
+	cont "trasferito tempo"
+	cont "fa."
 
-	para "The guy that"
-	line "moved in can"
-	para "tell you a fact"
-	line "about your"
-	cont "#mon instead."
+	para "Quello nuovo,"
+	line "invece, ti dice"
+	para "una curiosità sui"
+	line "tuoi #mon."
 	done
 
 OwsauriHouse_MapEventHeader:

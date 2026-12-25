@@ -1,15 +1,15 @@
-	ctxt "Deceiver" ; species name
+	ctxt "Inganno" ; species name
 	done
 	dw 6, 115 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It chomps with its"
-	next "gaping mouth. Its"
-	next "huge jaws are"
+	ctxt "Morde con la bocca"
+	next "spalancata. Le sue"
+	next "enormi fauci sono"
 	done
 .page2
-	ctxt "actually steel"
-	next "horns that have"
-	next "been transformed."
+	ctxt "in realtà corna"
+	next "d'acciaio"
+	next "trasformate."
 	done

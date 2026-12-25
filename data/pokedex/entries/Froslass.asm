@@ -1,11 +1,11 @@
-	ctxt "Snow Land" ; species name
+	ctxt "Suolnevoso" ; species name
 	done
 	dw 13, 266 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It freezes prey by"
-	next "blowing its @"
+	ctxt "Congela le prede"
+	next "col suo fiato a @"
 	start_asm
 	ld a, [wOptions2]
 	and 1 << 2
@@ -15,14 +15,14 @@
 	ret
 .metric_entry
 	ctxt "-60"
-	next "degree C breath."
+	next "gradi C."
 	done
 .imperial_entry
 	ctxt "-58"
-	next "degree F breath."
+	next "gradi F."
 	done
 .page2
-	ctxt "It is said to then"
-	next "secretly display"
-	next "its prey."
+	ctxt "Si dice che poi"
+	next "esponga le prede"
+	next "in segreto."
 	done

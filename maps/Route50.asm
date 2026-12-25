@@ -9,63 +9,62 @@ Route50HiddenItem:
 	db GOLD_TOKEN
 
 Route50DirectionsSign:
-	ctxt "Origal Maze"
-	next "<LEFT>  Route 50"
-	next "<RIGHT><UP> Route 49"
+	ctxt "Labirinto Origal"
+	next "<LEFT>  Percorso 50"
+	next "<RIGHT><UP> Percorso 49"
 	done
 
 Route50_Trainer_1:
 	trainer EVENT_ROUTE_50_TRAINER_1, BUG_CATCHER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "I'm just going to"
-	line "sit here and wait"
-	para "for another"
-	line "Trainer to come."
+	ctxt "Me ne sto qui"
+	line "seduto ad"
+	para "aspettare un altro"
+	line "Allenatore."
 	done
 
 .before_battle_text
-	ctxt "Neat little place"
-	line "to hide, huh?"
+	ctxt "Bel posticino per"
+	line "nascondersi, eh?"
 	done
 
 .battle_won_text
-	ctxt "Less hiding and"
-	line "more training."
+	ctxt "Meno nascondini e"
+	line "più allenamento."
 	done
 
 Route50_Trainer_2:
 	trainer EVENT_ROUTE_50_TRAINER_2, BURGLAR, 1, .before_battle_text, .battle_won_text
 
-	ctxt "You can get to"
-	line "Azalea Town if you"
-	cont "keep going north!"
+	ctxt "Continuando verso"
+	line "nord si arriva ad"
+	cont "Azalina!"
 	done
 
 .before_battle_text
-	ctxt "I came from Johto!"
+	ctxt "Io vengo da Johto!"
 	done
 
 .battle_won_text
-	ctxt "Where are you"
-	line "from?"
+	ctxt "Tu di dove sei?"
 
-	para "Never heard of it."
+	para "Mai sentita."
 	done
 
 Route50_Trainer_3:
 	trainer EVENT_ROUTE_50_TRAINER_3, SUPER_NERD, 5, .before_battle_text, .battle_won_text
 
-	ctxt "I don't need your"
-	line "help right now."
+	ctxt "Ora non mi serve"
+	line "il tuo aiuto."
 	done
 
 .before_battle_text
-	ctxt "Wait!"
+	ctxt "Aspetta!"
 	done
 
 .battle_won_text
-	ctxt "Thanks for your"
-	line "time."
+	ctxt "Grazie per il"
+	line "tempo dedicato."
 	done
 
 Route50_MapEventHeader:

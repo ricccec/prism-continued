@@ -16,20 +16,19 @@ MoragaMoveRelearnerScript:
 	endtext
 
 .intro_text
-	ctxt "Hello! I'm the"
-	line "Move Relearner!"
+	ctxt "Salve! Sono il"
+	line "Ricordamosse!"
 
-	para "I can help your"
-	line "#mon remember"
-	para "moves that they"
-	line "have forgotten."
+	para "Posso aiutare i"
+	line "tuoi #mon a"
+	para "ricordare le mosse"
+	line "dimenticate."
 
-	para "I can do this for"
-	line "you, in exchange"
-	cont "for a Heart Scale."
+	para "In cambio chiedo"
+	line "una Squama Cuore."
 
-	para "I collect them,"
-	line "you see."
+	para "Le colleziono,"
+	line "sai?"
 	prompt
 
 MoragaMoveRelearner_MapEventHeader:: db 0, 0

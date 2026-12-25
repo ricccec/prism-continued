@@ -10,8 +10,8 @@ BattleCenterSignpost:
 	end
 
 BattleCenterNPC:
-	ctxt "Your friend is"
-	line "ready."
+	ctxt "Il tuo amico è"
+	line "pronto."
 	done
 
 BattleCenter_MapEventHeader:: db 0, 0

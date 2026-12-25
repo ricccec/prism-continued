@@ -10,12 +10,12 @@ PhaceliaCity_MapScriptHeader:
 	return
 
 PhaceliaCityTownSign:
-	ctxt "Not quite a"
-	next "town yet"
+	ctxt "Non ancora una"
+	next "vera città"
 	done
 
 PhaceliaCityMoveDeleterSign:
-	ctxt "Move deleter"
+	ctxt "Scordamosse"
 	done
 
 PhaceliaCityMachoke:
@@ -30,51 +30,53 @@ PhaceliaCityMachoke:
 	done
 
 PhaceliaCityBlockingGuard:
-	ctxt "Security's been"
-	line "tightened up for"
-	cont "the moment."
+	ctxt "La sicurezza al"
+	line "momento è stata"
+	cont "rafforzata."
 
 	para "<...>"
 
-	para "Wait, you're a"
+	para "Aspetta, sei dei"
 	line "Palette Patroller?"
 
-	para "We're keeping our"
-	line "eyes on your kind."
+	para "Teniamo d'occhio"
+	line "quelli come voi."
 
 	para "<...>"
 
-	para "Oh, wait, you're"
-	line "going undercover?"
+	para "Oh, aspetta, vai"
+	line "sotto copertura?"
 
-	para "Oh, I see."
+	para "Ah, capisco."
 
-	para "Well, once you"
-	line "help catch one of"
-	para "the Patrollers,"
-	line "I'll let you in."
+	para "Beh, quando avrai"
+	line "aiutato a"
+	para "prendere un"
+	line "Patroller, ti"
+	cont "farò passare."
 	done
 
 PhaceliaCityNPC1:
-	ctxt "According to the"
-	line "union rules, I'm"
-	para "entitled to a"
-	line "15-minute break."
+	ctxt "Secondo le regole"
+	line "del sindacato, ho"
+	para "diritto a una"
+	line "pausa di 15"
+	cont "minuti."
 	done
 
 PhaceliaCityNPC2:
-	ctxt "I aspire to be"
-	line "part of Andre's"
-	cont "crew someday!"
+	ctxt "Un giorno vorrei"
+	line "entrare nella"
+	cont "squadra di Andre!"
 
-	para "He was raised by a"
-	line "family of Machamp,"
-	para "and has no idea of"
-	line "who his real"
-	cont "parents are."
+	para "È cresciuto con"
+	line "una famiglia di"
+	para "Machamp, e non sa"
+	line "chi siano i suoi"
+	cont "veri genitori."
 
-	para "He's like half man,"
-	line "half Machamp!"
+	para "È mezzo uomo e"
+	line "mezzo Machamp!"
 	done
 
 PhaceliaCity_MapEventHeader:: db 0, 0

@@ -14,135 +14,137 @@ DreamNewBarkNPC:
 	jumptext .gengar_text
 
 .main_text
-	ctxt "Greetings."
+	ctxt "Salve."
 
-	para "What?"
+	para "Cosa?"
 
-	para "No, I'm not a"
+	para "No, non sono un"
 	line "Palette Patroller."
 
-	para "In fact, I don't"
-	line "even exist!"
+	para "Anzi, non esisto"
+	line "nemmeno!"
 
-	para "You are merely"
-	line "lucid dreaming."
+	para "Stai solo facendo"
+	line "un sogno lucido."
 
-	para "You subconsciously"
-	line "created me a mere"
-	cont "few minutes ago."
-
-	para "<...>"
-
-	para "What role do I"
-	line "have in your"
-	cont "dream<...>?"
-
-	para "Well<...> do you"
-	line "understand the"
-	para "main problems"
-	line "facing the region"
-	cont "known as Naljo?"
-
-	para "You, with your"
-	line "#mon, have the"
-	para "power to restore"
-	line "this nation to its"
-	para "now somewhat"
-	line "former glory."
+	para "Il tuo inconscio"
+	line "mi ha creato pochi"
+	cont "minuti fa."
 
 	para "<...>"
 
-	para "How I know that?"
+	para "Che ruolo ho nel"
+	line "tuo sogno<...>?"
 
-	para "You made me, so<...>"
+	para "Beh<...> conosci i"
+	line "problemi che"
+	para "affliggono la"
+	line "regione nota come"
+	cont "Naljo?"
 
-	para "Don't you know that"
-	line "somewhere in you?"
-
-	para "The region which"
-	line "you came from<...>"
-
-	para "It is without any"
-	line "problems, right?"
-
-	para "Naljo was that way"
-	line "too in the past -"
-	cont "free of problems."
-
-	para "<...>"
-
-	para "What happened?"
-
-	para "Corruption."
-
-	para "Greed."
-
-	para "Depression."
+	para "Tu, con i tuoi"
+	line "#mon, hai il"
+	para "potere di ridare"
+	line "a questa nazione"
+	para "parte della sua"
+	line "gloria passata."
 
 	para "<...>"
 
-	para "Be more specific?"
+	para "Come lo so?"
 
-	para "But that's all you"
-	line "know. You told me"
-	cont "this."
+	para "Mi hai creato tu,"
+	line "quindi<...>"
 
-	para "Your region could"
-	line "be next, together"
-	para "with all the other"
-	line "regions that lie"
-	cont "in proximity<...>"
+	para "Non lo sai, da"
+	line "qualche parte"
+	cont "dentro di te?"
+
+	para "La regione da cui"
+	line "vieni<...>"
+
+	para "È senza problemi,"
+	line "giusto?"
+
+	para "Anche Naljo un"
+	line "tempo era così:"
+	cont "senza problemi."
 
 	para "<...>"
 
-	para "What do you mean"
-	line "<``>greed ruined"
-	cont "the Naljo region?<''>"
+	para "Cos'è successo?"
+
+	para "Corruzione."
+
+	para "Avidità."
+
+	para "Depressione."
+
+	para "<...>"
+
+	para "Più nel dettaglio?"
+
+	para "Ma è tutto ciò che"
+	line "sai. Me l'hai"
+	cont "detto tu."
+
+	para "La tua regione"
+	line "potrebbe essere la"
+	para "prossima, insieme"
+	line "a tutte quelle"
+	cont "vicine<...>"
+
+	para "<...>"
+
+	para "In che senso"
+	line "<``>l'avidità ha"
+	cont "rovinato Naljo?<''>"
 
 	para "<...>"
 
 	para "Gengar: Mmmm!"
-	line "Very tasty!"
+	line "Che bontà!"
 
-	para "Lots of delicious"
-	line "conflict in this"
-	para "area. I'm going to"
-	line "enjoy this meal!"
+	para "Quanto delizioso"
+	line "conflitto da"
+	para "queste parti. Mi"
+	line "godrò il pasto!"
 
 	para "<...>"
 
-	para "Looks like I'm"
-	line "dinner for Gengar."
+	para "Pare che sarò la"
+	line "cena di Gengar."
 
-	para "Don't forget what"
-	line "I've told you."
+	para "Non dimenticare"
+	line "ciò che ti ho"
+	cont "detto."
 
-	para "You can turn out"
-	line "to be a hero<...>"
+	para "Puoi rivelarti un"
+	line "eroe<...>"
 
-	para "You will find out"
-	line "everything, and"
-	para "grow to understand"
-	line "it, soon enough."
+	para "Scoprirai tutto e"
+	line "presto arriverai a"
+	cont "capirlo."
 
-	para "Trust me<...>"
+	para "Fidati di me<...>"
 
-	para "As in<...>"
+	para "Cioè<...>"
 
-	para "Trust yourself<...>"
+	para "Fidati di te<...>"
 	sdone
 
 .gengar_text
-	ctxt "-BELCH-"
+	ctxt "-RUTTO-"
 
-	para "That was yummy!"
+	para "Che squisitezza!"
 
-	para "I need to watch my"
-	line "belly's weight."
+	para "Devo tenere la"
+	line "pancia sotto"
+	cont "controllo."
 
-	para "No more dreams for"
-	line "me for at least a"
-	cont "week!"
+	para "Niente più sogni"
+	line "per almeno una"
+	cont "settimana!"
 	done
 
 DreamNewBark_MapEventHeader:: db 0, 0

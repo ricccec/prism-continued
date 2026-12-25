@@ -1,15 +1,16 @@
-	ctxt "Sea Lily" ; species name
+	ctxt "Fiordimare" ; species name
 	done
 	dw 10, 238 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It lived on the"
-	next "seafloor 100"
-	next "million years ago"
+	ctxt "Viveva sul fonda-"
+	next "le marino 100 mi-"
+	next "lioni di anni fa."
 	done
 .page2
-	ctxt "and was reanimated"
-	next "scientifically."
+	ctxt "È stato riportato"
+	next "in vita dalla"
+	next "scienza."
 	done
 

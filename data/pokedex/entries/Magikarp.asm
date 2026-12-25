@@ -1,15 +1,15 @@
-	ctxt "Fish" ; species name
+	ctxt "Pesce" ; species name
 	done
 	dw 9, 100 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "This weak and"
-	next "pathetic #mon"
-	next "gets easily pushed"
+	ctxt "Questo #mon è"
+	next "debole e patetico:"
+	next "le forti correnti"
 	done
 .page2
-	ctxt "along rivers when"
-	next "there are strong"
-	next "currents."
+	ctxt "dei fiumi lo"
+	next "trascinano via"
+	next "facilmente."
 	done

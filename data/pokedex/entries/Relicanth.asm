@@ -1,15 +1,14 @@
-	ctxt "Longevity" ; species name
+	ctxt "Longevità" ; species name
 	done
 	dw 10, 234 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Discovered by"
-	next "chance during deep"
-	next "sea explorations,"
+	ctxt "Scoperto per caso"
+	next "esplorando gli"
+	next "abissi marini,"
 	done
 .page2
-	ctxt "it has not changed"
-	next "since ancient"
-	next "times."
+	ctxt "non è cambiato"
+	next "dai tempi antichi."
 	done

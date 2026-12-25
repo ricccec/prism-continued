@@ -1,15 +1,15 @@
-	ctxt "Volcano" ; species name
+	ctxt "Vulcano" ; species name
 	done
 	dw 9, 190 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Before battle, it"
-	next "turns its back on"
-	next "its opponent to"
+	ctxt "Prima della lotta"
+	next "volta le spalle"
+	next "all'avversario per"
 	done
 .page2
-	ctxt "demonstrate how"
-	next "ferociously its"
-	next "fire blazes."
+	ctxt "mostrare quanto"
+	next "ferocemente arde"
+	next "il suo fuoco."
 	done

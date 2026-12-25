@@ -4,11 +4,11 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "It has the ability"
-	next "to sense the Auras"
-	next "of all things."
+	ctxt "Ha la capacità di"
+	next "percepire l'Aura"
+	next "di ogni cosa."
 	done
 .page2
-	ctxt "It understands"
-	next "human speech."
+	ctxt "Comprende il lin-"
+	next "guaggio umano."
 	done

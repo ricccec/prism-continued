@@ -31,11 +31,11 @@ BattleSevenSpacesText:
 	done
 
 BattleMoveDisabledText:
-	ctxt "Disabled!"
+	ctxt "Bloccata!"
 	done
 
 BattleMoveTypeText:
-	text "TYPE/"
+	text "TIPO/"
 	done
 
 LinkBattleRecordZeroScoresText:
@@ -48,25 +48,25 @@ LinkBattleRecordDashesText:
 	done
 
 LinkBattleRecordTitleText:
-	text "<PLAYER>'s RECORD"
+	text "RECORD DI <PLAYER>"
 	done
 
 LinkBattleRecordHeadersText:
-	text "RESULT WIN LOSE DRAW"
+	text "ESITO   V.  S.  P."
 	done
 
 LinkBattleRecordTotalsText:
-	text "TOTAL  WIN LOSE DRAW"
+	text "TOTALE  V.  S.  P."
 	done
 
 LinkBattleResultWinText:
-	text "YOU WIN"
+	text "VITTORIA"
 	done
 
 LinkBattleResultLoseText:
-	text "YOU LOSE"
+	text "SCONFITTA"
 	done
 
 LinkBattleResultDrawText:
-	text "  DRAW"
+	text "PAREGGIO"
 	done

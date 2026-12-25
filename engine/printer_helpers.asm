@@ -133,12 +133,12 @@ StringPrinterError:
 	ld hl, .text
 	ret
 .text
-	ctxt " Printer Error @"
+	ctxt " Errore stampa @"
 	deciram wTempNumber, 1, 1
 	ctxt ""
 	next ""
-	next "Check the Game Boy"
-	next "Printer Manual."
+	next "Vedi il manuale"
+	next "del GB Printer."
 	done
 
 PrintMonInfo:
@@ -290,11 +290,11 @@ PrintMonMovesAndStats:
 	jp PrintNum
 
 .stat_names
-	ctxt "Attack"
-	next "Defense"
-	next "Sp. Atk"
-	next "Sp. Def"
-	next "Speed"
+	ctxt "Attacco"
+	next "Difesa"
+	next "Att.Sp."
+	next "Dif.Sp."
+	next "Velocità"
 	done
 
 FindCurrentPartyMonName:

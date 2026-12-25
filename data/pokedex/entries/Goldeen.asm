@@ -1,15 +1,15 @@
-	ctxt "Goldfish" ; species name
+	ctxt "Pescerosso" ; species name
 	done
 	dw 6, 150 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "During spawning"
-	next "season, they swim"
-	next "gracefully in the"
+	ctxt "Nella stagione"
+	next "degli amori nuota"
+	next "con grazia"
 	done
 .page2
-	ctxt "water, searching"
-	next "for their perfect"
-	next "mate."
+	ctxt "nell'acqua in"
+	next "cerca del partner"
+	next "perfetto."
 	done

@@ -5,15 +5,15 @@ GoldenrodBill_MapScriptHeader:
 	db 0
 
 GoldenrodBillBrother:
-	ctxt "My brother Bill"
-	line "made the PC"
-	para "#mon storage"
-	line "system."
+	ctxt "Mio fratello Bill"
+	line "ha creato il"
+	para "sistema di deposi-"
+	line "to #mon su PC."
 	done
 
 GoldenrodBillFather:
-	ctxt "I'm so proud of"
-	line "my son."
+	ctxt "Sono così fiera di"
+	line "mio figlio."
 	done
 
 GoldenrodBill_MapEventHeader:: db 0, 0

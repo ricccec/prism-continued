@@ -123,61 +123,61 @@ SoutherlyBattleHouseNPC:
 	step_end
 
 .introduction_text
-	ctxt "Welcome to the"
-	line "Stamina Challenge!"
+	ctxt "Benvenuti alla"
+	line "Sfida Resistenza!"
 
-	para "You will face 7"
-	line "tough Trainers in"
-	cont "a row."
+	para "Affronterai 7"
+	line "duri Allenatori"
+	cont "di fila."
 
-	para "If you make it all"
-	line "the way to the"
-	para "end, you'll get a"
-	line "special prize!"
+	para "Se arrivi fino in"
+	line "fondo, avrai un"
+	para "premio molto"
+	line "speciale!"
 
-	para "Want to give it a"
-	line "shot?"
+	para "Vuoi fare un"
+	line "tentativo?"
 	done
 
 .accepted_text
-	ctxt "Good, come on in!"
+	ctxt "Bene, entra pure!"
 	sdone
 
 .declined_text
-	ctxt "That's fine, come"
-	line "again!"
+	ctxt "Va bene, torna a"
+	line "trovarci!"
 	done
 
 .challenge_won_text
-	ctxt "You won!"
+	ctxt "Hai vinto!"
 
-	para "Here is your"
-	line "prize!"
+	para "Ecco il tuo"
+	line "premio!"
 	prompt
 
 .challenge_lost_text
-	ctxt "That's a shame."
+	ctxt "Che peccato."
 
-	para "Try again some"
-	line "other time!"
+	para "Riprova un'altra"
+	line "volta!"
 	done
 
 .come_back_later_text
-	ctxt "Since you don't"
-	line "have space for"
-	para "your prize, I'll"
-	line "hold onto it for a"
-	cont "while."
+	ctxt "Visto che non hai"
+	line "spazio per il"
+	para "premio, te lo"
+	line "tengo da parte"
+	cont "per un po'."
 
-	para "Come back later to"
-	line "pick it up."
+	para "Torna più tardi a"
+	line "ritirarlo."
 	done
 
 .holding_prize_text
-	ctxt "You're back for"
-	line "your prize?"
+	ctxt "Sei qui per il"
+	line "tuo premio?"
 
-	para "Here it is!"
+	para "Eccolo!"
 	done
 
 LoadBattleHouseTrainerData:
@@ -217,92 +217,95 @@ SoutherlyBattleHouse_TrainerDataEnd:
 	battlehousetrainer COOLTRAINER_M, RED,   COOLTRAINERM, 12, StaminaTrainer7EncounterText, StaminaTrainer7DefeatedText, StaminaTrainer7AfterText
 
 StaminaTrainer1EncounterText:
-	ctxt "I'm trying to let"
-	line "my #mon use a"
-	para "new move that I"
-	line "discovered!"
+	ctxt "Sto facendo usare"
+	line "ai miei #mon"
+	para "una nuova mossa"
+	line "che ho scoperto!"
 	done
 
 StaminaTrainer1DefeatedText:
-	ctxt "Steel Eater is"
-	line "awesome, but you're"
-	cont "better!"
+	ctxt "Mangiacciaio è"
+	line "forte, ma tu di"
+	cont "più!"
 	done
 
 StaminaTrainer1AfterText:
-	ctxt "Some day I'll find"
-	line "even more moves!"
+	ctxt "Un giorno scoprirò"
+	line "altre mosse!"
 	done
 
 StaminaTrainer2EncounterText:
-	ctxt "I've been waiting"
-	line "for this!"
+	ctxt "Stavo aspettando"
+	line "proprio questo!"
 	done
 
 StaminaTrainer2DefeatedText:
-	ctxt "It was worth the"
-	line "wait!"
+	ctxt "Ne è valsa la"
+	line "pena!"
 	done
 
 StaminaTrainer2AfterText:
-	ctxt "Thank you for not"
-	line "giving up!"
+	ctxt "Grazie per non"
+	line "esserti arreso!"
 	done
 
 StaminaTrainer3EncounterText:
-	ctxt "Hmmm? Do I know"
-	line "you?"
+	ctxt "Hmmm? Ci"
+	line "conosciamo?"
 	done
 
 StaminaTrainer3DefeatedText:
-	ctxt "Who are you?"
+	ctxt "Ma tu chi sei?"
 	done
 
 StaminaTrainer3AfterText:
-	ctxt "Really?"
+	ctxt "Davvero?"
 
-	para "You're Lance's kid?"
+	para "Tuo padre è"
+	line "Lance?"
 	done
 
 StaminaTrainer4EncounterText:
-	ctxt "The star of my"
-	line "team is Weavile!"
+	ctxt "La stella della"
+	line "mia squadra è"
+	cont "Weavile!"
 	done
 
 StaminaTrainer4DefeatedText:
-	ctxt "It didn't save me!"
+	ctxt "Non mi ha salvato!"
 	done
 
 StaminaTrainer4AfterText:
-	ctxt "We'll show you boss"
-	line "next time!"
+	ctxt "La prossima volta"
+	line "ti sistemiamo!"
 	done
 
 StaminaTrainer5EncounterText:
-	ctxt "Oh, hello."
+	ctxt "Oh, ciao."
 
-	para "Let me battle you"
-	line "real quick."
+	para "Facciamo una"
+	line "lotta veloce."
 
-	para "It's not like you"
-	line "have something"
-	para "important to do or"
-	line "anything."
+	para "Mica avrai"
+	line "qualcosa di"
+	para "importante da"
+	line "fare, no?"
 	done
 
 StaminaTrainer5DefeatedText:
-	ctxt "Oh. Well, I'm not"
-	line "impressed."
+	ctxt "Oh. Beh, niente"
+	line "di che."
 	done
 
 StaminaTrainer5AfterText:
-	ctxt "You certainly must"
-	line "have a lot of free"
-	para "time to come by"
-	line "here."
+	ctxt "Devi avere un"
+	line "sacco di tempo"
+	para "libero per venire"
+	line "fin qui."
 
-	para "Go save the world"
-	line "or something."
+	para "Vai a salvare il"
+	line "mondo, o che so"
+	cont "io."
 	done
 
 StaminaTrainer6EncounterText:
@@ -311,36 +314,37 @@ StaminaTrainer6EncounterText:
 	para "<...> <...> <...>"
 	line "<...> <...> <...>"
 
-	para "If I say any more,"
-	line "I risk copyright"
-	cont "infringement!"
+	para "Se dico altro,"
+	line "rischio di violare"
+	cont "il copyright!"
 	done
 
 StaminaTrainer6DefeatedText:
-	ctxt "Agh! Disco and"
-	line "fire don't mix!"
+	ctxt "Agh! Disco e fuoco"
+	line "non vanno"
+	cont "d'accordo!"
 	done
 
 StaminaTrainer6AfterText:
-	ctxt "Remember kids,"
-	line "breathe fire"
-	cont "responsibly!"
+	ctxt "Ricordate, bimbi:"
+	line "sputate fuoco con"
+	cont "responsabilità!"
 	done
 
 StaminaTrainer7EncounterText:
-	ctxt "I'm bored."
+	ctxt "Mi annoio."
 
-	para "Let's have a"
-	line "battle!"
+	para "Facciamo una"
+	line "lotta!"
 	done
 
 StaminaTrainer7DefeatedText:
-	ctxt "<...>and now I'm bored"
-	line "again."
+	ctxt "<...>e ora mi annoio"
+	line "di nuovo."
 	done
 
 StaminaTrainer7AfterText:
-	ctxt "<...>so bored."
+	ctxt "<...>che noia."
 	done
 
 SoutherlyBattleHouse_MapEventHeader:

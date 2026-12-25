@@ -164,7 +164,7 @@ YesNoMenuHeader::
 .MenuData2
 	db $c0 ; flags
 	db 2
-	db "Yes@"
+	db "Sì@"
 	db "No@"
 
 OffsetMenuHeader::

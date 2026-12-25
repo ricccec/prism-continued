@@ -100,7 +100,7 @@ AnimateHallOfFame:
 	ret
 
 .String_NewHallOfFamer
-	ctxt "New Hall of Famer!"
+	ctxt "In Sala d'Onore!"
 	done
 
 GetHallOfFameParty:
@@ -366,11 +366,11 @@ _HallOfFamePC:
 	ret
 
 .HOFMaster
-	ctxt "    HOF Master!"
+	ctxt "  Asso della Sala!"
 	done
 
 .TimeFamer
-	ctxt "    -Time Famer"
+	ctxt "    × Sala d'Onore"
 	done
 
 LoadHOFTeam:
@@ -575,7 +575,7 @@ HOF_AnimatePlayerPic:
 	jr Rate
 
 .PlayTime
-	ctxt "Play time"
+	ctxt "Tempo"
 	done
 
 Rate:

@@ -5,7 +5,7 @@ HaywardMartF1_MapScriptHeader:
 	db 0
 
 HaywardMartF1Receptionist:
-	ctxt "Welcome to the"
+	ctxt "Benvenuti al"
 	line "Southland Mall."
 	done
 

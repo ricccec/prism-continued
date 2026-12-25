@@ -15,60 +15,67 @@ CastroForest_EmeraldEgg:
 CastroForest_Trainer_1:
 	trainer EVENT_CASTRO_FOREST_TRAINER_1, SAGE, 4, .before_battle_text, .defeated_text
 
-	ctxt "Many of us have"
-	line "fled Naljo to"
-	cont "ensure our safety."
+	ctxt "Molti di noi sono"
+	line "fuggiti da Naljo"
+	para "per stare al"
+	line "sicuro."
 	done
 
 .before_battle_text
-	ctxt "A fool woke up the"
-	line "mighty Varaneous!"
+	ctxt "Uno sciocco ha"
+	line "svegliato il"
+	para "possente"
+	line "Varaneous!"
 
-	para "Wait, you saw the"
-	line "revival?"
+	para "Aspetta, tu hai"
+	line "visto il suo"
+	cont "risveglio?"
 	done
 
 .defeated_text
-	ctxt "At least we're"
-	line "safe here."
+	ctxt "Almeno qui siamo"
+	line "al sicuro."
 	done
 
 CastroForest_Trainer_2:
 	trainer EVENT_CASTRO_FOREST_TRAINER_2, SAGE, 5, .before_battle_text, .defeated_text
 
-	ctxt "I was raised to"
-	line "believe that the"
-	para "guardians were"
-	line "reasonable."
+	ctxt "Sono cresciuto"
+	line "credendo che i"
+	para "guardiani fossero"
+	line "ragionevoli."
 
-	para "If they are truly"
-	line "savages, then I"
-	para "never want to"
-	line "return to Naljo."
+	para "Se sono davvero"
+	line "dei selvaggi, non"
+	para "voglio più"
+	line "tornare a Naljo."
 	done
 
 .before_battle_text
-	ctxt "I'm a Naljo"
-	line "descendent."
+	ctxt "Sono un"
+	line "discendente di"
+	cont "Naljo."
 
-	para "I felt safe until"
-	line "I learned that"
-	para "Varaneous attacked"
-	line "another Naljo"
-	cont "descendent."
+	para "Mi sentivo al"
+	line "sicuro, finché non"
+	para "ho saputo che"
+	line "Varaneous ha"
+	para "attaccato un"
+	line "altro discendente"
+	cont "di Naljo."
 	done
 
 .defeated_text
-	ctxt "How droll."
+	ctxt "Che spasso."
 	done
 
 CastroForestRoadBlockNPC:
-	ctxt "This is currently"
-	line "a sacred area."
+	ctxt "Al momento questa"
+	line "è un'area sacra."
 
-	para "You are not"
-	line "permitted to"
-	cont "enter for now."
+	para "Per ora non ti è"
+	line "permesso"
+	cont "entrare."
 	done
 
 CastroForest_MapEventHeader:: db 0, 0

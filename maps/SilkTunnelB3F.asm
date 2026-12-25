@@ -7,63 +7,64 @@ SilkTunnelB3F_MapScriptHeader:
 SilkTunnelB3F_Trainer_1:
 	trainer EVENT_SILK_TUNNEL_B3F_TRAINER_1, HIKER, 10, .before_battle_text, .battle_won_text
 
-	ctxt "Geodes and"
-	line "Geodude, eh?"
+	ctxt "Geodi e Geodude,"
+	line "eh?"
 	done
 
 .before_battle_text
-	ctxt "Hey there!"
+	ctxt "Ehilà!"
 
-	para "I like collecting"
-	line "rocks, including"
-	cont "these ones!"
+	para "Mi piace"
+	line "collezionare"
+	cont "rocce, anche"
+	cont "queste!"
 	done
 
 .battle_won_text
-	ctxt "Darn it all."
+	ctxt "Maledizione."
 	done
 
 SilkTunnelB3F_Trainer_2:
 	trainer EVENT_SILK_TUNNEL_B3F_TRAINER_2, HIKER, 11, .before_battle_text, .battle_won_text
 
-	ctxt "How much did those"
-	line "shoes cost?"
+	ctxt "Quanto costano"
+	line "quelle scarpe?"
 
-	para "The economy in"
-	line "your region must"
-	cont "be out of control."
+	para "L'economia da voi"
+	line "dev'essere fuori"
+	cont "controllo."
 	done
 
 .before_battle_text
-	ctxt "Those are some"
-	line "cool shoes."
+	ctxt "Che belle scarpe."
 
-	para "All terrain,"
-	line "right?"
+	para "Da fuoristrada,"
+	line "vero?"
 	done
 
 .battle_won_text
-	text "Ack!"
+	text "Argh!"
 	done
 
 SilkTunnelB3F_Trainer_3:
 	trainer EVENT_SILK_TUNNEL_B3F_TRAINER_3, PICNICKER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "If you ignore the"
-	line "Zubat and such,"
-	para "this tunnel is a"
-	line "great place to"
-	cont "unwind."
+	ctxt "Se ignori gli"
+	line "Zubat e compagnia,"
+	para "questo tunnel è"
+	line "perfetto per"
+	cont "rilassarsi."
 	done
 
 .before_battle_text
-	ctxt "Call me weird, but"
-	line "I find this place"
-	cont "relaxing."
+	ctxt "Dammi pure della"
+	line "strana, ma trovo"
+	para "questo posto"
+	line "rilassante."
 	done
 
 .battle_won_text
-	ctxt "Most of the time!"
+	ctxt "Quasi sempre!"
 	done
 
 SilkTunnelB3F_MapEventHeader:

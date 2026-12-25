@@ -1,15 +1,15 @@
-	ctxt "Freeze" ; species name
+	ctxt "Gelo" ; species name
 	done
 	dw 17, 554 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Legendary bird"
-	next "#mon. As it"
-	next "flies through the"
+	ctxt "#mon uccello"
+	next "leggendario. Vo-"
+	next "lando in cielo"
 	done
 .page2
-	ctxt "sky, it cools the"
-	next "air, causing snow"
-	next "to fall."
+	ctxt "raffredda l'aria,"
+	next "facendo cadere"
+	next "la neve."
 	done

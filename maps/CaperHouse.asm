@@ -5,20 +5,22 @@ CaperHouse_MapScriptHeader:
 	db 0
 
 CaperHouseNPC:
-	ctxt "Oh, a new face."
+	ctxt "Oh, una faccia"
+	line "nuova."
 
-	para "What brings you"
-	line "to Caper Ridge?"
+	para "Cosa ti porta a"
+	line "Caper Ridge?"
 
 	para "<...>"
 
-	para "What!?"
+	para "Come!?"
 
-	para "You fell down the"
-	line "hole in the mines?"
+	para "Giù dal buco"
+	line "della miniera?"
 
-	para "I need to put a"
-	line "ladder there<...>"
+	para "Devo proprio"
+	line "metterci una"
+	cont "scala<...>"
 	done
 
 CaperHouse_MapEventHeader:: db 0, 0

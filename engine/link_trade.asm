@@ -107,7 +107,7 @@ InitTradeSpeciesList:
 	jp PlaceText
 
 .cancel_text
-	text "Cancel"
+	text "Annulla"
 	done
 
 LinkComms_LoadPleaseWaitTextboxBorderGFX:

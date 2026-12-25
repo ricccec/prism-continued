@@ -5,15 +5,15 @@ MoragaGateUnderground_MapScriptHeader:
 	db 0
 
 MoragaGateNPC:
-	ctxt "I'm sorry."
+	ctxt "Mi dispiace."
 
-	para "The Underground"
-	line "path was recently"
-	cont "vandalized."
+	para "Il sotterraneo è"
+	line "stato vandalizzato"
+	cont "di recente."
 
-	para "Once it's all"
-	line "cleaned up, I'll"
-	cont "let you through."
+	para "Quando sarà tutto"
+	line "ripulito, ti"
+	cont "lascerò passare."
 	done
 
 MoragaGateUnderground_MapEventHeader:: db 0, 0

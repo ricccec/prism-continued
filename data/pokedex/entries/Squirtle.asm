@@ -1,15 +1,14 @@
-	ctxt "Tinyturtle" ; species name
+	ctxt "Tartaghina" ; species name
 	done
 	dw 5, 90 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "When it feels"
-	next "threatened, it"
-	next "draws its legs"
+	ctxt "Se si sente"
+	next "minacciato, ritira"
+	next "le zampe nel"
 	done
 .page2
-	ctxt "inside its shell"
-	next "and sprays water"
-	next "from its mouth."
+	ctxt "guscio e spruzza"
+	next "acqua dalla bocca."
 	done

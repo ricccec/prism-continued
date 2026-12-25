@@ -5,12 +5,12 @@ Route58Gate_MapScriptHeader:
 	db 0
 
 Route58GateGuard:
-	ctxt "We're not letting"
-	line "you through."
+	ctxt "Non ti facciamo"
+	line "passare."
 
-	para "This place is"
-	line "quarantined for"
-	cont "now."
+	para "Questo posto è in"
+	line "quarantena, per"
+	cont "ora."
 	done
 
 Route58Gate_MapEventHeader:

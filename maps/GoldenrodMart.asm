@@ -5,25 +5,27 @@ GoldenrodMart_MapScriptHeader:
 	db 0
 
 GoldenrodMartNPC1:
-	ctxt "This place has a"
-	line "decent selection"
-	para "for a single-floor"
-	line "mart."
+	ctxt "C'è una scelta"
+	line "discreta, per un"
+	para "market a un solo"
+	line "piano."
 	done
 
 GoldenrodMartNPC2:
-	ctxt "A huge department"
-	line "store used to"
-	cont "stand here."
+	ctxt "Qui una volta"
+	line "c'era un enorme"
+	para "centro"
+	line "commerciale."
 
-	para "The quake"
-	line "destroyed the"
-	cont "building."
+	para "Il terremoto ha"
+	line "distrutto"
+	cont "l'edificio."
 
-	para "Goldenrod will"
-	line "have a basic mart"
-	para "until more floors"
-	line "are built."
+	para "Fiordoropoli avrà"
+	line "un market di base"
+	para "finché non costru-"
+	line "iranno altri"
+	cont "piani."
 	done
 
 GoldenrodMart_MapEventHeader:: db 0, 0

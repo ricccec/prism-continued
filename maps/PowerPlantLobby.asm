@@ -22,17 +22,17 @@ PowerPlantLance:
 	jumptextfaceplayer .text
 
 .text
-	ctxt "My child!"
+	ctxt "Tesoro mio!"
 
-	para "I will have a"
-	line "mission for you in"
-	para "a later version of"
+	para "Avrò una missione"
+	line "per te in una"
+	para "futura versione di"
 	line "#mon Prism."
 
-	para "Keep an eye on the"
-	line "Discord group and"
-	para "Twitter for newer"
-	line "versions!"
+	para "Tieni d'occhio il"
+	line "gruppo Discord e"
+	para "Twitter per le"
+	line "nuove versioni!"
 	done
 
 PowerPlantWalkLance:
@@ -45,29 +45,29 @@ PowerPlantWalkLance:
 	step_end
 
 PowerPlantLobbyNPC1:
-	ctxt "We're almost done"
-	line "renovating this"
-	cont "place."
+	ctxt "Abbiamo quasi"
+	line "finito di rinnova-"
+	cont "re questo posto."
 
-	para "We need a way to"
-	line "get rid of all the"
-	cont "#mon later."
+	para "Poi servirà un"
+	line "modo per cacciare"
+	cont "tutti i #mon."
 	done
 
 PowerPlantLobbyNPC2:
-	ctxt "Glad this equip-"
-	line "ment is still"
-	cont "functional."
+	ctxt "Meno male che gli"
+	line "impianti funziona-"
+	cont "no ancora."
 
-	para "Practically runs"
-	line "itself."
+	para "Vanno avanti quasi"
+	line "da soli."
 	done
 
 PowerPlantLobbyNPC3:
-	ctxt "I will help your"
-	line "father in a later"
-	para "version of #mon"
-	line "Prism!"
+	ctxt "Aiuterò tuo padre"
+	line "in una futura"
+	para "versione di"
+	line "#mon Prism!"
 	done
 
 PowerPlantLobby_MapEventHeader:

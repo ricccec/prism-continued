@@ -9,9 +9,9 @@ Route58HiddenItem:
 	db GOLD_TOKEN
 
 Route58DirectionsSign:
-	ctxt "Tan Boat Creek"
+	ctxt "Rio Tan Boat"
 	next "<UP> Botan City"
-	next "<DOWN> Castro Valley"
+	next "<DOWN> Valle Castro"
 	done
 
 Route58_MapEventHeader:

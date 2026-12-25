@@ -1,15 +1,14 @@
-	ctxt "Swallow" ; species name
+	ctxt "Rondine" ; species name
 	done
 	dw 7, 198 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It dives at a"
-	next "steep angle as"
-	next "soon as it spots"
+	ctxt "Appena avvista una"
+	next "preda si tuffa in"
+	next "picchiata e la"
 	done
 .page2
-	ctxt "its prey. It"
-	next "catches its prey"
-	next "with sharp claws."
+	ctxt "cattura con i suoi"
+	next "artigli affilati."
 	done

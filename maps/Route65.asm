@@ -9,58 +9,59 @@ Route65HiddenItem:
 	db GOLD_TOKEN
 
 Route65Sign:
-	ctxt "Talrus Foothill"
-	next "Path to Rijon"
-	next "League"
+	ctxt "Pendici Talrus"
+	next "Via per la Lega"
+	next "di Rijon"
 	done
 
 Route65_Trainer_1:
 	trainer EVENT_ROUTE_65_TRAINER_1, JUGGLER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Try teaching your"
-	line "#mon Metronome"
-	para "to bring a little"
-	line "surprise into your"
-	cont "life!"
+	ctxt "Prova a insegnare"
+	line "Metronomo ai tuoi"
+	para "#mon per un po'"
+	line "di sorpresa nella"
+	cont "tua vita!"
 	done
 
 .before_battle_text
-	ctxt "What's going to"
-	line "happen?"
+	ctxt "Cosa succederà?"
 
-	para "No one knows!"
+	para "Nessuno lo sa!"
 	done
 
 .battle_won_text
-	ctxt "Ahaha! How silly!"
+	ctxt "Ahah! Che"
+	line "sciocchezza!"
 	done
 
 Route65_Trainer_2:
 	trainer EVENT_ROUTE_65_TRAINER_2, POKEMANIAC, 3, .before_battle_text, .battle_won_text
 
-	ctxt "This really is a"
-	line "great spot if you"
-	para "like to see lots"
-	line "of powerful"
-	cont "#mon come by."
+	ctxt "Questo è davvero"
+	line "un gran posto se"
+	para "ti piace veder"
+	line "passare tanti"
+	para "#mon"
+	line "potenti."
 	done
 
 .before_battle_text
 	ctxt "Fufufu<...>"
-	line "The home stretch."
+	line "Il rettilineo"
+	cont "finale."
 
-	para "When approaching"
-	line "trainers are at"
-	para "their most"
-	line "vulnerable!"
+	para "Qui gli Allenatori"
+	line "in arrivo sono al"
+	para "massimo della"
+	line "vulnerabilità!"
 	done
 
 .battle_won_text
-	ctxt "I suppose it was"
-	line "I<...>"
+	ctxt "Suppongo che il"
+	line "vulnerabile<...>"
 
-	para "<...>who was"
-	line "vulnerable<...>"
+	para "<...>fossi io<...>"
 	done
 
 Route65_Rival:
@@ -70,64 +71,68 @@ Route65_Rival:
 	jumptext .after_battle_text
 
 .before_battle_text
-	ctxt "Don't go any"
-	line "further."
+	ctxt "Non andare"
+	line "oltre."
 
-	para "I travelled this"
-	line "world with diff-"
-	para "erent eyes since I"
-	line "escaped prison."
+	para "Da quando sono"
+	line "evaso di prigione"
+	para "giro questo mondo"
+	line "con occhi diversi."
 
-	para "Life as a fugitive"
-	line "is difficult and"
-	cont "empty."
+	para "La vita da"
+	line "fuggitivo è dura"
+	cont "e vuota."
 
-	para "When I lay awake"
-	line "at night with my"
-	para "#mon at my"
-	line "side, I realize"
-	para "that I am actually"
-	line "thankful for their"
-	cont "presence."
+	para "Quando di notte"
+	line "sto sveglio coi"
+	para "miei #mon"
+	line "accanto, capisco"
+	para "di essere grato"
+	line "della loro"
+	cont "presenza."
 
-	para "My bonds with them"
-	line "have grown while I"
-	para "have grown"
-	line "stronger."
+	para "Il legame con loro"
+	line "è cresciuto"
+	para "insieme alla mia"
+	line "forza."
 
-	para "It's time for me to"
-	line "test my strength"
-	cont "in battle!"
+	para "È ora di mettere"
+	line "alla prova la mia"
+	para "forza in una"
+	line "lotta!"
 	done
 
 .battle_won_text
-	ctxt "I still have more"
-	line "to learn."
+	ctxt "Ho ancora molto da"
+	line "imparare."
 	done
 
 .after_battle_text
-	ctxt "I know I've done"
-	line "much harm to"
-	para "others as well as"
-	line "my own #mon,"
-	para "but thanks to the"
-	line "example you set,"
-	para "I'm ready to start"
-	line "over and be the"
-	cont "better Trainer."
+	ctxt "So di aver fatto"
+	line "del male agli"
+	para "altri e ai miei"
+	line "stessi #mon,"
+	para "ma grazie al tuo"
+	line "esempio sono"
+	para "pronto a"
+	line "ricominciare e a"
+	para "diventare migliore"
+	line "come Allenatore."
 
-	para "The way your"
-	line "#mon battle"
-	para "reflects your"
-	line "inner strength and"
-	cont "resolve."
+	para "Il modo in cui"
+	line "lottano i tuoi"
+	para "#mon riflette"
+	line "la tua forza"
+	para "interiore e la tua"
+	line "determinazione."
 
-	para "A Trainer like you"
-	line "is destined to be"
-	cont "champion."
+	para "Un Allenatore come"
+	line "te è destinato a"
+	para "diventare"
+	line "Campione."
 
-	para "So long until next"
-	line "time, Trainer."
+	para "Alla prossima,"
+	line "Allenatore."
 	done
 
 Route65_MapEventHeader:

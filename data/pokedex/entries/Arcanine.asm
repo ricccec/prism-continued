@@ -1,15 +1,14 @@
-	ctxt "Legendary" ; species name
+	ctxt "Leggenda" ; species name
 	done
 	dw 19, 1550 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "An ancient picture"
-	next "scroll shows that"
-	next "people were"
+	ctxt "Un'antica perga-"
+	next "mena mostra gente"
+	next "ammaliata dalla"
 	done
 .page2
-	ctxt "attracted to its"
-	next "movement as it ran"
-	next "through prairies."
+	ctxt "sua corsa attra-"
+	next "verso le praterie."
 	done

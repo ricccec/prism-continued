@@ -46,17 +46,17 @@ ClathriteKyogreSignpost1:
 	end
 
 .no_orb_text
-	ctxt "It looks like"
-	line "a sphere can be"
-	cont "placed here<...>"
+	ctxt "Sembra che qui si"
+	line "possa inserire"
+	cont "una sfera<...>"
 	done
 
 .ask_place_orb_text
-	ctxt "It looks like your"
-	line "Blue Orb will fit"
-	cont "here."
+	ctxt "Sembra che la tua"
+	line "Sfera Blu entri"
+	cont "qui."
 
-	para "Will you place it?"
+	para "Vuoi inserirla?"
 	done
 
 .step_and_thunder

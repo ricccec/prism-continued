@@ -5,9 +5,9 @@ MtBoulderB2F_MapScriptHeader:
 	db 0
 
 MtBoulderB2FUnreadableSign:
-	ctxt "The sign is too"
-	line "damaged; it is no"
-	cont "longer readable."
+	ctxt "Il cartello è"
+	line "troppo rovinato:"
+	cont "è illeggibile."
 	done
 
 MtBoulderB2F_MapEventHeader:: db 0, 0

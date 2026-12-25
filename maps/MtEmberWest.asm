@@ -98,72 +98,71 @@ MtEmberWest_Script_Juggler:
 	end
 
 .IntroText:
-	ctxt "As a Battle Girl,"
-	line "I train intensely"
-	cont "every day."
+	ctxt "Da Lottatrice, mi"
+	line "alleno duramente"
+	cont "ogni giorno."
 
-	para "There's something"
-	line "intense about you."
+	para "C'è qualcosa di"
+	line "intenso in te."
 
-	para "Can you beat all"
-	line "the trainers in"
-	cont "this Lighthouse?"
+	para "Sai battere tutti"
+	line "gli Allenatori di"
+	cont "questo faro?"
 
-	para "If you can, then"
-	line "I will battle you."
+	para "Se ci riesci,"
+	line "lotterò con te."
 	done
 
 .QuestionText:
-	ctxt "So you've bested"
-	line "this entire tower?"
+	ctxt "Quindi hai battuto"
+	line "l'intera torre?"
 
-	para "Then you have one"
-	line "opponent left--"
-	cont "Chuck's own stu-"
-	cont "dent--me!"
+	para "Allora ti resta"
+	line "una sfidante: io,"
+	cont "allieva di Furio!"
 
-	para "Ready to spar?"
+	para "Si comincia?"
 	done
 
 .RefusedText:
-	ctxt "Back to training"
-	line "on my own…"
+	ctxt "Torno ad allenarmi"
+	line "da sola<...>"
 	done
 
 .BeforeBattleText:
-	ctxt "From behind my"
-	line "Protect Pads, I"
-	cont "attack! Ki-yaah!"
+	ctxt "Da dietro i miei"
+	line "Paracolpi,"
+	cont "attacco! Ki-yaah!"
 	done
 
 .BeatenText:
-	ctxt "You broke through"
-	line "my defense!"
+	ctxt "Hai sfondato la"
+	line "mia difesa!"
 	done
 
 .GivePrizeText:
-	ctxt "Your team is"
-	line "formidable!"
+	ctxt "La tua squadra è"
+	line "formidabile!"
 
-	para "But you can become"
-	line "even stronger."
+	para "Ma puoi diventare"
+	line "ancora più forte."
 
-	para "These Protect Pads"
-	line "will let you make"
+	para "Questi Paracolpi"
+	line "ti faranno"
 
-	para "contact with your"
-	line "opponent without"
-	cont "being harmed."
+	para "colpire il nemico"
+	line "senza subire"
+	cont "danni al contatto."
 	done
 
 .AfterText2:
-	ctxt "One of the Elite"
-	line "Four, Bruno, is a"
-	cont "fighter like me."
+	ctxt "Bruno dei Super-"
+	line "quattro è un lot-"
+	cont "tatore come me."
 
-	para "To become as"
-	line "strong as him--"
-	cont "that's my aim."
+	para "Diventare forte"
+	line "come lui: ecco il"
+	cont "mio obiettivo."
 	done
 
 ; ***** Trainers *****
@@ -176,16 +175,15 @@ MtEmberWest_Trainer_1:
 	done
 
 .before_battle_text
-	ctxt "I climbed all the"
-	line "way up here just"
-	cont "to catch a rare"
-	cont "#mon!"
+	ctxt "Mi sono fatto"
+	line "tutta la salita"
+	cont "per prendere un"
+	cont "#mon raro!"
 	done
 
 .battle_won_text
-	ctxt "I should have"
-	line "stayed  at the"
-	cont "beach<...>"
+	ctxt "Dovevo restare"
+	line "in spiaggia<...>"
 	done
 
 MtEmberWest_Trainer_2:
@@ -293,57 +291,57 @@ MtEmberWest_Trainer_7:
 ; ***** NPCs *****
 
 MtEmberWest_NPC_1:
-	ctxt "Have you seen that"
-	line "tree blocking the"
-	cont "path?"
+	ctxt "Hai visto quell'"
+	line "albero che blocca"
+	cont "la strada?"
 
-	para "Apparently these"
-	line "days you could"
-	cont "cut it"
+	para "Pare che oggi si"
+	line "possa tagliare"
 
-	para "even if none of"
-	line "your #mon"
-	cont "knows the move."
+	para "anche se nessun"
+	line "tuo #mon sa"
+	cont "la mossa."
 
-	para "What a time to be"
-	line "alive!"
+	para "Che epoca"
+	line "meravigliosa!"
 	done
 
 MtEmberWest_NPC_2:
-	ctxt "Do you see the"
-	line "lighthouse there?"
+	ctxt "Vedi quel faro"
+	line "laggiù?"
 
-	para "The Guardians dis-"
-	line "allowed building"
-	cont "it, way back then."
+	para "I Guardiani ne"
+	line "vietarono la co-"
+	cont "struzione, tempo"
+	cont "fa."
 
-	para "Who knows where"
-	line "they are now, or"
-	para "if they're even"
-	line "still alive<...>"
+	para "Chissà dove sono"
+	line "adesso, o se"
+	para "sono ancora"
+	line "vivi<...>"
 	done
 
 MtEmberWest_NPC_3:
-	ctxt "I've lost an item"
-	line "on the beach"
-	cont "earlier."
+	ctxt "Prima ho perso"
+	line "uno strumento in"
+	cont "spiaggia."
 
-	para "But while I was"
-	line "looking for it"
+	para "Ma mentre lo"
+	line "cercavo"
 
-	para "I found something"
-	line "else!"
+	para "ho trovato"
+	line "qualcos'altro!"
 	done
 
 ; ***** BG events *****
 
 MtEmberWestDirectionsSign:
-	ctxt "<DOWN><RIGHT> Kindle Road"
-	next "<DOWN><DOWN> One Island"
+	text "<DOWN><RIGHT> Via Tizzone"
+	next "<DOWN><DOWN> Primisola"
 	done
-	
+
 MtEmberWestBeachSign:
-	ctxt "Beware the"
-	line "landslides!"
+	ctxt "Attenzione alle"
+	line "frane!"
 	done
 

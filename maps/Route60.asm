@@ -9,10 +9,10 @@ Route60HiddenItem:
 	db GOLD_TOKEN
 
 Route60DirectionsSign:
-	ctxt "Powerline Road"
-	next "<UP> Power Plant"
+	ctxt "Via dei Tralicci"
+	next "<UP> Centrale"
 	next "<UP><RIGHT>Moraga Town"
-	next "<DOWN> Route 61"
+	next "<DOWN> Percorso 61"
 	done
 
 Route60_MapEventHeader:

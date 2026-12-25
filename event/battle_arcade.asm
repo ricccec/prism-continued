@@ -17,8 +17,8 @@ MainArcadeScript::
 	special RestoreParty
 	end
 .generating
-	ctxt "Generating team"
-	line "for round @"
+	ctxt "Genero la squadra"
+	line "del round @"
 	deciram wBattleArcadeCurrentRound, 2, 3
 	text "<...>"
 	done
@@ -237,12 +237,12 @@ ArcadeRunOver:
 	jp NextArcadeScreen
 
 .static_text
-	ctxt "   Final result"
+	ctxt "  Risultato finale"
 	nl   ""
-	nl   "Score"
-	nl   "Rounds won"
+	nl   "Punti"
+	nl   "Round vinti"
 	nl   ""
-	nl   "Tickets won"
+	nl   "Bigl. vinti"
 	done
 
 TakeArcadeTickets::
@@ -517,30 +517,30 @@ ScoreArcadeBattle:
 	ret
 
 .static_round_score_text
-	ctxt " Round     score:"
+	ctxt " Round     punti:"
 	nl   ""
-	nl   "Battle won     700"
-	nl   "Difficulty"
+	nl   "Lotta vinta    700"
+	nl   "Difficoltà"
 	nl   ""
-	nl   "Battle time:"
+	nl   "Tempo lotta:"
 	nl   "  [        ]"
 	nl   ""
-	nl   "HP percentages:"
+	nl   "Percentuali PS:"
 	done
 .round_total
-	db "ROUND "
+	db "TOTALE ROUND@"
 .total
-	db "TOTAL@"
+	db "TOTALE@"
 .static_running_score_text
-	ctxt "Round score"
-	nl   "Multiplier"
-	nl   "Subtotal"
+	ctxt "Punti round"
+	nl   "Moltiplicat."
+	nl   "Subtotale"
 	done
 .congratulations
-	ctxt " Congratulations!"
-	nl   " You reached the"
-	nl   "last round of the"
-	nl   "  Battle Arcade!"
+	ctxt " Congratulazioni!"
+	nl   " Hai raggiunto"
+	nl   "l'ultimo round"
+	nl   "dell'Arcade Lotta!"
 	done
 
 CalculateArcadeTimeScore:
@@ -662,13 +662,13 @@ LoadArcadeTrainerData:
 .won_text
 	ctxt "Round @"
 	deciram wBattleArcadeCurrentRound, 2, 3
-	ctxt " won!"
+	ctxt " vinto!"
 	done
 
 .lost_text
 	ctxt "Round @"
 	deciram wBattleArcadeCurrentRound, 2, 3
-	ctxt " lost."
+	ctxt " perso."
 	done
 
 GenerateArcadeParty:

@@ -34,13 +34,13 @@ PrisonElectricDoorSign:
 	end
 
 .text
-	ctxt "Electricity is"
-	line "being fed into"
-	cont "the door."
+	ctxt "La porta è attra-"
+	line "versata da"
+	cont "corrente."
 
-	para "Perhaps that's"
-	line "what's keeping"
-	cont "it locked?"
+	para "Che sia questa a"
+	line "tenerla"
+	cont "bloccata?"
 	done
 
 PrisonElectricChairFlaaffy:

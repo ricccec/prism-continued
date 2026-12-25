@@ -40,21 +40,21 @@ PrisonB1FPasswordDoor:
 	end
 
 .door_needs_password_text
-	ctxt "The door is"
-	line "locked."
+	ctxt "La porta è"
+	line "chiusa a chiave."
 
-	para "It looks like it"
-	line "needs a password"
-	cont "to unlock."
+	para "Sembra che serva"
+	line "una password per"
+	cont "aprirla."
 	done
 
 .door_password_text
-	ctxt "<PLAYER> entered"
-	line "the password."
+	ctxt "<PLAYER> inserisce"
+	line "la password."
 
 	para "<``>Wigglyjelly!<''>"
 
-	para "The door opened!"
+	para "La porta si apre!"
 	sdone
 
 PrisonB1FRival:
@@ -72,100 +72,95 @@ PrisonB1FRival:
 	jumptext .got_HM_text
 
 .before_battle_text
-	ctxt "So, you're looking"
-	line "for a way out of"
-	cont "here as well?"
+	ctxt "Allora, anche tu"
+	line "cerchi un modo per"
+	cont "uscire di qui?"
 
-	para "This prison is ma-"
-	line "naged by some lazy"
-	para "businessman, and"
-	line "guarded by fat,"
-	cont "useless imbeciles."
+	para "Questa prigione è"
+	line "gestita da un"
+	para "pigro affarista e"
+	line "sorvegliata da"
+	cont "inetti obesi."
 
-	para "I was arrested for"
-	line "my battling and"
-	para "hard training"
-	line "methods, but<...>"
-	para "unfortunately for"
-	line "this world full of"
-	para "weaklings, I'm too"
-	line "powerful to be"
-	para "locked within"
-	line "these walls of"
-	cont "crumbling cement."
+	para "Mi hanno arrestato"
+	line "per i miei metodi"
+	para "di lotta e di"
+	line "allenamento duro,"
+	para "ma<...> sfortunata-"
+	line "mente per questo"
+	para "mondo di deboli,"
+	line "sono troppo forte"
+	para "per restare chiuso"
+	line "tra questi muri di"
+	cont "cemento marcio."
 
-	para "I battle #mon"
-	line "the way these"
-	para "creatures have"
-	line "been bred to be."
+	para "Io faccio lottare"
+	line "i #mon per come"
+	para "sono stati"
+	line "allevati."
 
-	para "You think these"
-	line "tiny cretins have"
-	para "developed their"
-	line "ability to breathe"
-	para "fire, throw"
-	line "boulders and slice"
-	para "their enemies to"
-	line "battle just for"
-	cont "sport?"
+	para "Credi che questi"
+	line "piccoli cretini"
+	para "abbiano imparato a"
+	line "sputare fuoco,"
+	para "lanciare massi e"
+	line "affettare i nemici"
+	para "solo per fare"
+	line "sport?"
 
-	para "Of course not!"
+	para "Certo che no!"
 
-	para "I battle these"
-	line "creatures the way"
-	para "they're meant to"
-	line "battle: ruthless."
+	para "Li faccio lottare"
+	line "come devono"
+	para "lottare: senza"
+	line "pietà."
 
-	para "In battle, the"
-	line "only true way to"
-	para "achieve absolute"
-	line "power is exploit-"
-	para "ing the weakness"
-	line "of the enemy while"
-	para "maintaining com-"
-	line "plete control of"
-	cont "the entire field."
+	para "In lotta, l'unica"
+	line "vera via al potere"
+	para "assoluto è sfrut-"
+	line "tare le debolezze"
+	para "del nemico tenendo"
+	line "il controllo com-"
+	para "pleto dell'intero"
+	line "campo."
 
-	para "Come, my humble"
-	line "Trainer, and let's"
-	cont "do battle! Haha."
+	para "Vieni, mio umile"
+	line "Allenatore, e lot-"
+	cont "tiamo! Ahah."
 	done
 
 .battle_won_text
-	ctxt "Impossible!"
+	ctxt "Impossibile!"
 	done
 
 .after_winning_text
-	ctxt "You know, I feel"
-	line "sorry for you."
+	ctxt "Sai, mi fai quasi"
+	line "pena."
 
-	para "You're never going"
-	line "to experience a"
-	para "#mon battle"
-	line "like I do being"
-	cont "stuck in here."
+	para "Qui dentro non"
+	line "proverai mai una"
+	para "lotta #mon come"
+	line "le vivo io."
 
-	para "Take this HM."
+	para "Prendi questa MN."
 	sdone
 
 .got_HM_text
-	ctxt "That's what I'm"
-	line "using to escape."
+	ctxt "È ciò che uso io"
+	line "per evadere."
 
-	para "I'm not telling"
-	line "you how to use it"
-	para "to escape; you"
-	line "gotta figure that"
-	cont "out yourself."
+	para "Non ti dico come"
+	line "usarla per fuggi-"
+	para "re: devi arrivarci"
+	line "da te."
 	done
 
 .after_giving_HM_text
-	ctxt "The next time we"
-	line "meet, I promise."
+	ctxt "La prossima volta,"
+	line "te lo prometto."
 
-	para "That battle will"
-	line "end the way I"
-	cont "desire."
+	para "Quella lotta fini-"
+	line "rà come voglio io."
 	done
 
 PrisonB1FMetagross:

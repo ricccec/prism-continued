@@ -5,11 +5,11 @@ MoragaMart_MapScriptHeader:
 	db 0
 
 MoragaMartNPC:
-	ctxt "They sell Leaf"
-	line "Stones here."
+	ctxt "Qui vendono le"
+	line "Pietrafoglia."
 
-	para "They're super cheap"
-	line "too!"
+	para "E costano anche"
+	line "pochissimo!"
 	done
 
 MoragaMart_MapEventHeader:: db 0, 0

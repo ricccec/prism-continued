@@ -1,15 +1,15 @@
-	ctxt "Scorpion" ; species name
+	ctxt "Scorpidente" ; species name
 	done
 	dw 20, 425 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It dances silently"
-	next "through the sky."
-	next "When it approaches"
+	ctxt "Danza silenzioso"
+	next "nel cielo. Quando"
+	next "si avvicina alla"
 	done
 .page2
-	ctxt "prey, it can land"
-	next "a critical hit in"
-	next "an instant."
+	ctxt "preda, sferra un"
+	next "brutto colpo in"
+	next "un istante."
 	done

@@ -102,75 +102,76 @@ SmeltingScript::
 WhichToSmelt:
 	db $40 ; flags
 	db 04, 00 ; start coords
-	db 11, 9 ; end coords
+	db 11, 10 ; end coords (allargato di 1 tile per «Minerale»)
 	dw .MenuDataSmelt
 	db 1 ; default option
 
 .MenuDataSmelt:
 	db $80 ; flags
 	db 3 ; items
-	db "Ore@"
-	db "Coal@"
-	db "Cancel@"
+	db "Minerale@"
+	db "Carbone@"
+	db "Annulla@"
 
 ChooseSmeltText::
-	ctxt "Which would you"
-	line "like to smelt?"
+	ctxt "Cosa vuoi"
+	line "fondere?"
 	done
 
 FailedSmeltText::
-	ctxt "You failed at"
-	line "smelting this ore."
+	ctxt "La fusione del"
+	line "minerale fallisce."
 	sdone
 
 NotEnoughSpaceInOreCaseText::
-	ctxt "You smelted a"
-	line "<STRBF1> Ore."
+	ctxt "Hai fuso un"
+	line "Minerale di"
+	cont "<STRBF1>."
 
-	para "The Ore Case can't"
-	line "hold any more of"
-	cont "this Ore<...>"
+	para "Il PortaMineral"
+	line "non può contenerne"
+	cont "altri<...>"
 	sdone
 
 GotOreText::
-	ctxt "You smelted a"
-	line "<STRBF1> Ore!"
+	ctxt "Hai fuso un"
+	line "Minerale di"
+	cont "<STRBF1>!"
 
-	para "The <STRBF1>"
-	line "Ore was put in the"
-	cont "Ore Case."
+	para "Il Minerale va"
+	line "nel PortaMineral."
 	sdone
 
 GotCoinsWorthText::
-	ctxt "Got coins worth"
-	line "¥@"
+	ctxt "Ottieni monete"
+	line "per ¥@"
 	deciram wTempNumber, 2, 0
 	text "!"
 	sdone
 
 NoOreText::
-	ctxt "You need Ore or"
-	line "Coal to smelt."
+	ctxt "Per fondere serve"
+	line "Minerale o"
+	cont "Carbone."
 	done
 
 SmeltingNeedOreCaseForOresText::
-	ctxt "You can't hold onto"
-	line "smelted ores"
-	para "without an Ore"
-	line "Case."
+	ctxt "Senza PortaMineral"
+	line "non puoi tenere"
+	cont "i minerali fusi."
 	done
 
 CollectedAshText::
-	ctxt "You were able to"
-	line "collect @"
+	ctxt "Hai raccolto"
+	line "@"
 	deciram hMoneyTemp, 2, 0
-	ctxt " ash!"
+	ctxt " di cenere!"
 	sdone
 
 NoSootSackText:
-	ctxt "You can't hold onto"
-	line "ash without a Soot"
-	cont "Sack."
+	ctxt "Senza Sacco Cenere"
+	line "non puoi tenere"
+	cont "la cenere."
 	done
 
 GetOreName::
@@ -184,15 +185,15 @@ GetOreName::
 	ret
 
 OreNames:
-	db "Zinc@" ;10
-	db "Copper@" ;25
-	db "Lead@" ;50
-	db "Iron@" ;200
-	db "Bronze@" ;500
-	db "Silver@" ;1000
-	db "Ruthenium@" ;3500
-	db "Gold@" ;5000
-	db "Cobalt@" ;7500
+	db "Zinco@" ;10
+	db "Rame@" ;25
+	db "Piombo@" ;50
+	db "Ferro@" ;200
+	db "Bronzo@" ;500
+	db "Argento@" ;1000
+	db "Rutenio@" ;3500
+	db "Oro@" ;5000
+	db "Cobalto@" ;7500
 	db "Prism@" ;10000
 
 OrePercentChances: ;Reveal a new ore every X
@@ -328,7 +329,7 @@ OreCase_MenuHeader:
 	jp PlaceString
 
 .OreString:
-	db "Ore@"
+	db "@" ; nel menu PortaMineral basta il nome del metallo
 
 .PrintOreQuantity
 	ld h, d
@@ -385,17 +386,17 @@ OreCase_MenuHeader:
 	jp PlaceText
 
 .WorthString:
-	ctxt "Worth: ¥@"
+	text "Prezzo: ¥@"
 	deciram wTempNumber, 2, 5
 	db "@"
 
 .NetWorthString:
-	ctxt "Net Worth: ¥@"
+	ctxt "Valore: ¥@"
 	deciram wTempNumber, 3, 6
 	db "@"
 
 .TotalString:
-	ctxt "Total: ¥@"
+	ctxt "Totale: ¥@"
 	deciram wTotalOrePrices, 3, 7
 	db "@"
 

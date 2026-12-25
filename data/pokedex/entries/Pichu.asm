@@ -1,15 +1,15 @@
-	ctxt "Tiny Mouse" ; species name
+	ctxt "Topino" ; species name
 	done
 	dw 3, 20 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is unskilled at"
-	next "storing electric"
-	next "power. Any kind of"
+	ctxt "Non sa accumulare"
+	next "bene l'energia"
+	next "elettrica: ogni"
 	done
 .page2
-	ctxt "shock causes it to"
-	next "discharge energy"
-	next "spontaneously."
+	ctxt "shock gli fa"
+	next "scaricare energia"
+	next "spontaneamente."
 	done

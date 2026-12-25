@@ -18,24 +18,25 @@ MoundUpperAreaNPC:
 	closetextend
 
 .before_item_text
-	ctxt "You need a #mon"
-	line "to get across the"
-	cont "water?"
+	ctxt "Serve un #mon"
+	line "per attraversare"
+	cont "l'acqua?"
 
-	para "Can't you swim"
-	line "yourself?"
+	para "Non sai nuotare?"
 
-	para "You like my blue"
-	line "necklace?"
+	para "Ti piace la mia"
+	line "collana blu?"
 
-	para "I found them under"
-	line "water. Here, take"
-	cont "one."
+	para "Ne ho trovate"
+	line "tante sott'acqua."
+
+	para "Tieni, prendine"
+	line "una."
 	done
 
 .after_item_text
-	ctxt "You need to learn"
-	line "how to swim!"
+	ctxt "Devi imparare a"
+	line "nuotare!"
 	done
 
 MoundUpperArea_MapEventHeader:: db 0, 0

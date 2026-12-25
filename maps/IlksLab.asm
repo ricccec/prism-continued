@@ -5,54 +5,56 @@ IlksLab_MapScriptHeader:
 	db 0
 
 IlksLabBookshelfFortran:
-	ctxt "<PLAYER> opened a"
-	line "book on the very"
-	cont "top shelf<...>"
+	ctxt "<PLAYER> apre un"
+	line "libro sul ripiano"
+	cont "più alto<...>"
 
-	para "<``>Best Fortran"
-	line "Practices<''>"
+	para "<``>Buone pratiche"
+	line "Fortran<''>"
 	done
 
 IlksLabBookshelfKalos:
-	ctxt "<PLAYER> opened a"
-	line "random book<...>"
+	ctxt "<PLAYER> apre un"
+	line "libro a caso<...>"
 
-	para "<``>Why not study"
-	line "abroad in Kalos?<''>"
+	para "<``>Perché non"
+	line "studiare a"
+	cont "Kalos?<''>"
 	done
 
 IlksLabBookshelfFairyTales:
-	ctxt "<PLAYER> found an"
-	line "old book, covered"
-	cont "thick in dust<...>"
+	ctxt "<PLAYER> trova un"
+	line "vecchio libro"
+	cont "pieno di"
+	cont "polvere<...>"
 
-	para "<``>Naljo Fairy"
-	line "Tales - featuring"
+	para "<``>Fiabe di Naljo"
+	line "- con"
 	cont "Varaneous<''>"
 	done
 
 IlksLabBookshelfSpeakNormally:
-	ctxt "<PLAYER> opened a"
-	line "book that looked"
-	cont "well used<...>"
+	ctxt "<PLAYER> apre un"
+	line "libro molto"
+	cont "consumato<...>"
 
-	para "<``>How to speak"
-	line "normally and not"
-	cont "annoy others<''>"
+	para "<``>Come parlare in"
+	line "modo normale senza"
+	cont "infastidire<''>"
 	done
 
 IlksLabComputer:
 	jumptext .text
 
 .text
-	ctxt "A search engine is"
-	line "shown."
+	ctxt "C'è aperto un"
+	line "motore di ricerca."
 
-	para "It looks like the"
-	line "professor was"
-	para "searching for his"
-	line "own name over and"
-	cont "over again."
+	para "Pare che il"
+	line "professore"
+	para "cercasse il"
+	line "proprio nome in"
+	cont "continuazione."
 	done
 
 IlksLabProfIlk:
@@ -98,226 +100,245 @@ IlksLabProfIlk:
 .initial_self_speech
 	ctxt "<...>"
 
-	para "<...>Hm, yes<...>"
+	para "<...>Hm, sì<...>"
 
-	para "<...>Yes, that"
-	line "makes sense<...>"
+	para "<...>Sì, ha"
+	line "senso<...>"
 
-	para "I should have a"
-	line "book about Naljo"
-	cont "lore somewhere<...>"
+	para "Dovrei avere un"
+	line "libro sulle"
+	para "leggende di Naljo"
+	line "da qualche"
+	cont "parte<...>"
 	sdone
 
 .first_encounter_text
 	ctxt "<...>!"
 
-	para "What, what is it?"
+	para "Cosa, che c'è?"
 
-	para "Who are you?"
+	para "Tu chi sei?"
 
-	para "Who am I?"
+	para "Chi sono io?"
 
-	para "Why, I am"
+	para "Ma come, sono il"
 	line "Professor Ilk!"
 
-	para "I'm the region's"
-	line "leading #mon"
-	cont "researcher!"
+	para "Il massimo"
+	line "studioso di"
+	cont "#mon della"
+	cont "regione!"
 
 	para "<...>"
 
-	para "Oh, that's my"
-	line "Larvitar!"
+	para "Oh, quello è il"
+	line "mio Larvitar!"
 
-	para "I couldn't find it"
-	line "anywhere."
+	para "Non lo trovavo"
+	line "da nessuna parte."
 
-	para "Strange; Larvitar"
-	line "seems to be very"
-	cont "fond of you."
+	para "Strano: Larvitar"
+	line "sembra essersi"
+	para "affezionato a"
+	line "te."
 
 	para "<...>"
 
-	para "<...>I'd hate to"
-	line "ask, but<...>"
+	para "<...>Mi scoccia"
+	line "chiedertelo,"
+	cont "ma<...>"
 
-	para "<...>could you do me"
-	line "a favor?"
+	para "<...>mi faresti un"
+	line "favore?"
 
-	para "Please check on my"
-	line "brother."
+	para "Va' a vedere come"
+	line "sta mio fratello."
 
-	para "He isn't answering"
-	line "his phone, so I'm"
-	cont "worried."
+	para "Non risponde al"
+	line "telefono e sono"
+	cont "preoccupato."
 
-	para "He lives north of"
-	line "here, on Route 69."
+	para "Vive a nord di"
+	line "qui, sul Percorso"
+	cont "69."
 
-	para "Take my Larvitar"
-	line "with you just to"
-	cont "be safe."
+	para "Porta con te il"
+	line "mio Larvitar, non"
+	cont "si sa mai."
 	done
 
 .waiting_for_brother_text
-	ctxt "Please make sure"
-	line "my brother is"
-	cont "safe."
+	ctxt "Controlla che mio"
+	line "fratello stia"
+	cont "bene, ti prego."
 
-	para "He is on Route 69,"
-	line "north of here."
+	para "È sul Percorso"
+	line "69, a nord di"
+	cont "qui."
 	done
 
 .after_saving_brother_text
 	ctxt "<PLAYER>!"
 
-	para "Thank you for"
-	line "saving my brother!"
+	para "Grazie per aver"
+	line "salvato mio"
+	cont "fratello!"
 
-	para "He called me and"
-	line "couldn't stop"
-	para "talking about how"
-	line "you used my"
-	para "Larvitar to defeat"
-	line "that crazy kid!"
+	para "Mi ha chiamato e"
+	line "non la smetteva"
+	para "di raccontare di"
+	line "come hai battuto"
+	para "quel pazzo col"
+	line "mio Larvitar!"
 
-	para "You know what?"
+	para "Sai una cosa?"
 
-	para "Keep my Larvitar."
+	para "Tieniti il mio"
+	line "Larvitar."
 
-	para "In fact, you"
-	line "should take this"
-	cont "handy invention."
+	para "Anzi, prendi"
+	line "anche questa"
+	para "comoda"
+	line "invenzione."
 	prompt
 
 .got_pokedex_text
-	ctxt "<PLAYER> got"
-	line "a #dex!"
+	ctxt "<PLAYER> ottiene"
+	line "il #dex!"
 	done
 
 .pokedex_explanation_text
-	ctxt "This is a #dex."
+	ctxt "Ecco un #dex."
 
-	para "It records all the"
-	line "#mon you've seen"
-	cont "and caught!"
+	para "Registra tutti i"
+	line "#mon che vedi"
+	cont "e catturi!"
 
-	para "Build a team and"
-	line "see if you can"
-	para "continue your"
-	line "father's legacy!"
+	para "Forma una squadra"
+	line "e vedi se puoi"
+	para "proseguire il"
+	line "lascito di tuo"
+	cont "padre!"
 	done
 
 .became_champion_text
 	ctxt "<PLAYER>!"
 
-	para "We heard the good"
-	line "news!"
+	para "Abbiamo saputo la"
+	line "bella notizia!"
 
-	para "You're the new"
-	line "champion of the"
-	cont "Rijon League!"
+	para "Sei al vertice"
+	line "della Lega di"
+	cont "Rijon!"
 
-	para "I'm not surprised"
-	line "at all."
+	para "Non mi stupisce"
+	line "affatto."
 
-	para "Like I said,"
-	line "#mon training"
-	para "talent resides in"
-	line "your bloodline!"
+	para "Come dicevo, il"
+	line "talento per i"
+	para "#mon scorre nel"
+	line "tuo sangue!"
 
-	para "If you're looking"
-	line "for more battles,"
-	para "you should try"
-	line "visiting Rijon."
+	para "Se cerchi altre"
+	line "lotte, prova a"
+	para "visitare la"
+	line "regione di Rijon."
 
-	para "There's a tunnel"
-	line "north of here that"
-	cont "leads to Rijon."
+	para "C'è un tunnel a"
+	line "nord di qui che"
+	cont "porta a Rijon."
 
-	para "Best of luck, my"
-	line "friend!"
+	para "In bocca al lupo,"
+	line "ci conto!"
 	done
 
 .earthquake_explanation_text
 	ctxt "Oh, <PLAYER>!"
 
-	para "It's been a while"
-	line "since we first"
-	cont "met, hasn't it?"
+	para "È passato un po'"
+	line "dal nostro primo"
+	cont "incontro, vero?"
 
-	para "There's something I"
-	line "do need to talk to"
-	cont "you about."
+	para "C'è una cosa di"
+	line "cui ti devo"
+	cont "parlare."
 
-	para "There's been a"
-	line "recent surge of"
-	cont "bad earthquakes."
+	para "Di recente c'è"
+	line "stata un'ondata"
+	para "di brutti"
+	line "terremoti."
 
-	para "According to the"
-	line "Hayward Lab of"
-	para "Paleoseismology,"
-	line "these earthquakes"
-	cont "aren't authentic."
+	para "Secondo il"
+	line "laboratorio di"
+	para "paleosismologia"
+	line "di Hayward, non"
+	para "sono terremoti"
+	line "autentici."
 
-	para "The first strange"
-	line "earthquake hit the"
-	para "Johto location of"
-	line "Goldenrod City;"
-	para "wasn't it around"
-	line "five years ago?"
+	para "Il primo terremoto"
+	line "strano colpì"
+	para "Fiordoropoli, in"
+	line "Johto: non fu"
+	para "circa cinque anni"
+	line "fa?"
 
-	para "This is the same"
-	line "kind of quake that"
-	para "trapped you in"
-	line "Naljo<...>"
+	para "È lo stesso tipo"
+	line "di scossa che ti"
+	para "ha intrappolato"
+	line "in Naljo<...>"
 
-	para "My only lead is an"
-	line "underground city,"
-	para "full of miners and"
-	line "geologists."
+	para "La mia unica"
+	line "pista è una città"
+	para "sotterranea piena"
+	line "di minatori e"
+	cont "geologi."
 
-	para "It might be linked"
-	line "to the earthquakes"
-	cont "terrorising Naljo."
+	para "Potrebbe essere"
+	line "legata ai sismi"
+	para "che terrorizzano"
+	line "Naljo."
 
-	para "You can find the"
-	line "underground city"
-	para "somewhere south of"
-	line "Torenia City."
+	para "La città"
+	line "sotterranea è da"
+	para "qualche parte a"
+	line "sud di Torenia"
+	cont "City."
 
-	para "I need you to go"
-	line "down there, and"
-	para "investigate these"
-	line "artificial quakes."
+	para "Devi scendere"
+	line "laggiù e"
+	para "indagare su"
+	line "queste scosse"
+	cont "artificiali."
 
 	para "<...>"
 
-	para "Oh, you went to"
-	line "Torenia City very"
-	cont "recently?"
+	para "Oh, sei passato"
+	line "da Torenia City"
+	cont "da poco?"
 
 	para "<...>"
 
-	para "I see."
+	para "Capisco."
 
-	para "I'll let the guard"
-	line "know the plan and"
-	cont "he'll clear you."
+	para "Avviserò la"
+	line "guardia del piano"
+	para "e ti lascerà"
+	line "passare."
 	done
 
 .already_explained_earthquakes_text
-	ctxt "Please look into"
-	line "the disturbances"
-	para "going on in the"
-	line "underground city."
+	ctxt "Indaga sui"
+	line "disordini in"
+	para "corso nella città"
+	line "sotterranea."
 	done
 
 IlksLab_HowsMyLarvitarText:
-	ctxt "How is my old"
-	line "Larvitar doing?"
+	ctxt "Come se la passa"
+	line "il mio vecchio"
+	cont "Larvitar?"
 
-	para "I hope it's well!"
+	para "Spero stia bene!"
 	done
 
 IlksLabPhillip:
@@ -336,94 +357,97 @@ IlksLabPhillip:
 	jumptextfaceplayer .after_receiving_dex_text
 
 .not_met_ilk_yet_text
-	ctxt "Oh, hello there."
+	ctxt "Oh, salve."
 
-	para "Can I help you?"
+	para "Posso aiutarti?"
 
 	para "<...>"
 
-	para "I assume you are"
-	line "here to see the"
-	cont "professor."
+	para "Immagino tu sia"
+	line "qui per il"
+	cont "professore."
 
-	para "He's in the other"
-	line "room right now."
+	para "Al momento è"
+	line "nell'altra"
+	cont "stanza."
 	done
 
 .waiting_for_brother_in_law_text
-	ctxt "He wants you to go"
-	line "where?"
+	ctxt "Ti ha chiesto di"
+	line "andare dove?"
 
-	para "Don't take this the"
-	line "wrong way, but I"
-	para "don't think sending"
-	line "a kid you've only"
-	para "just met to go"
-	line "visit a relative"
-	cont "is that smart."
+	para "Non prenderla"
+	line "male, ma mandare"
+	para "da un parente"
+	line "qualcuno appena"
+	para "conosciuto non mi"
+	line "pare molto"
+	cont "furbo."
 
-	para "My brother-in-law"
-	line "never answers his"
-	para "phone. Why is it"
-	line "suddenly such a"
-	cont "big deal now?"
+	para "Mio cognato non"
+	line "risponde mai al"
+	para "telefono. Perché"
+	line "ora è diventato"
+	para "un problema così"
+	line "grosso?"
 	done
 
 .after_saving_brother_in_law_text
-	ctxt "What?"
+	ctxt "Cosa?"
 
-	para "That's terrible!"
+	para "È terribile!"
 
-	para "I knew he shouldn't"
-	line "have moved out of"
-	para "town to the back"
-	line "and beyond."
+	para "Lo sapevo che non"
+	line "doveva trasferirsi"
+	para "in capo al"
+	line "mondo."
 
-	para "You should let the"
-	line "professor know."
+	para "Dovresti avvisare"
+	line "il professore."
 	done
 
 .after_receiving_dex_text
-	ctxt "I know my husband"
-	line "can be difficult"
-	para "to talk to at"
-	line "times."
+	ctxt "So che a volte è"
+	line "difficile parlare"
+	para "con mio"
+	line "marito."
 
-	para "But he is really"
-	line "kind and caring"
-	cont "deep down."
+	para "Ma in fondo è"
+	line "davvero gentile e"
+	cont "premuroso."
 
-	para "He believes in"
-	line "people."
+	para "Lui crede nelle"
+	line "persone."
 
-	para "He's put his faith"
-	line "in you."
+	para "Ha riposto la sua"
+	line "fiducia in te."
 
-	para "Please, do him"
-	line "proud."
+	para "Ti prego, rendilo"
+	line "fiero."
 	done
 
 .after_beating_league_text
-	ctxt "We heard that you"
-	line "won at the Rijon"
-	cont "League!"
+	ctxt "Sappiamo che hai"
+	line "vinto la Lega di"
+	cont "Rijon!"
 
-	para "<PLAYER>, my"
-	line "congratulations."
+	para "<PLAYER>,"
+	line "congratulazioni."
 
-	para "Hector<...> I mean, my"
-	line "husband was so"
-	para "giddy when he"
-	line "heard the news."
+	para "Hector<...> cioè, mio"
+	line "marito era al"
+	para "settimo cielo"
+	line "alla notizia."
 
-	para "You really did him"
-	line "proud."
+	para "L'hai reso"
+	line "davvero fiero."
 
-	para "You've no idea how"
-	line "nice it was to see"
-	cont "him so happy."
+	para "Non hai idea di"
+	line "quanto fosse"
+	para "bello vederlo"
+	line "così felice."
 
-	para "Thank you so much!"
+	para "Grazie di cuore!"
 	done
 
 IlksLab_MapEventHeader:: db 0, 0

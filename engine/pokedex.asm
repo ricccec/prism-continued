@@ -834,11 +834,11 @@ Pokedex_DrawMainScreenBG:
 	jp Pokedex_PlaceFrontpicTopLeftCorner
 
 .string_seen
-	text "Seen"
+	text "Visti"
 	done
 
 .string_own
-	text "Own"
+	text "Presi"
 	done
 
 String_START_SEARCH:
@@ -887,18 +887,18 @@ Pokedex_DrawDexEntryScreenBG:
 	jp Pokedex_PlaceFrontpicTopLeftCorner
 
 .height_metric
-	ctxt "HT    ???m"
+	ctxt "ALT   ???m"
 	done
 .weight_metric
-	ctxt "WT    ???kg"
+	ctxt "PESO  ???kg"
 	done
 .height_imperial
-	db "HT   ?", $5e, "??", $5f, $ff ; HT  ?'??"
+	db "ALT  ?", $5e, "??", $5f, $ff ; ALT ?'??"
 .weight_imperial
-	ctxt "WT    ???lb"
+	ctxt "PESO  ???lb"
 	done
 .MenuItems
-	ctxt " Page Area Cry Prnt"
+	ctxt " Pag. Area Ver Stam"
 	done
 
 Pokedex_DrawSearchScreenBG:
@@ -923,15 +923,15 @@ Pokedex_DrawSearchScreenBG:
 	jp PlaceText
 
 .Title
-	db $3b, " Search ", $3c, $ff
+	db $3b, " Ricerca ", $3c, $ff
 .Types
-	ctxt "Type1"
-	next "Type2"
+	ctxt "Tipo1"
+	next "Tipo2"
 	done
 
 .Menu
-	ctxt "Begin Search"
-	next "Cancel"
+	ctxt "Avvia ricerca"
+	next "Annulla"
 	done
 
 Pokedex_DrawSearchResultsScreenBG:
@@ -964,9 +964,9 @@ Pokedex_DrawSearchResultsScreenBG:
 	jp Pokedex_PlaceFrontpicTopLeftCorner
 
 .BottomWindowText
-	ctxt "Search Results"
-	next "  Type"
-	next "    found!"
+	ctxt "Risultati ricerca"
+	next "  Tipo"
+	next "    trovati!"
 	done
 
 Pokedex_PlaceSearchResultsTypeStrings:
@@ -1371,26 +1371,26 @@ Pokedex_PlaceTypeString:
 
 .TypeStrings
 	db "  ----  "
-	db " Normal "
-	db "  Fire  "
-	db " Water  "
-	db " Grass  "
-	db "Electric"
-	db "  Ice   "
-	db "Fighting"
-	db " Poison "
-	db " Ground "
-	db " Flying "
-	db "Psychic "
-	db "  Bug   "
-	db "  Rock  "
-	db " Ghost  "
-	db " Dragon "
-	db "  Dark  "
-	db " Steel  "
-	db " Fairy  "
+	db "Normale "
+	db "  Fuoco "
+	db " Acqua  "
+	db "  Erba  "
+	db "Elettro "
+	db "Ghiaccio"
+	db " Lotta  "
+	db " Veleno "
+	db " Terra  "
+	db "Volante "
+	db " Psico  "
+	db "Coleot. "
+	db " Roccia "
+	db "Spettro "
+	db " Drago  "
+	db "  Buio  "
+	db "Acciaio "
+	db "Folletto"
 	db "  Gas   "
-	db " Sound  "
+	db " Suono  "
 .TypeStringsEnd
 
 Pokedex_SearchForMons:
@@ -1501,8 +1501,8 @@ Pokedex_DisplayTypeNotFoundMessage:
 	jp DelayFrames
 
 .TypeNotFound
-	ctxt "The specified type"
-	next "was not found."
+	ctxt "Nessun risultato"
+	next "per questo tipo."
 	done
 
 Pokedex_UpdateCursorOAM:
@@ -2026,10 +2026,10 @@ DrawPokedexSearchResultsWindow:
 	jp PlaceText
 
 .esults_D
-; (Search R)
-	ctxt "esults<NEXT>"
-; (### foun)
-	next "d!"
+; (Risultati)
+	ctxt "i ricerca<NEXT>"
+; (### trov)
+	next "ati!"
 	done
 
 DrawDexEntryScreenRightEdge:

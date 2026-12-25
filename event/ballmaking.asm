@@ -69,31 +69,31 @@ BallMakingMain:
 	jump .ballMakingLoop
 
 BallFailText:
-	ctxt "Darn! The apricorn"
-	line "broke!"
+	ctxt "Oh no! La Ghicocca"
+	line "si è rotta!"
 
-	para "Failed to make"
-	line "a ball."
+	para "La Ball non è"
+	line "stata creata."
 	prompt
 
 NotEnoughApricornsText:
-	ctxt "You need a"
-	line "<STRBF3> to"
-	cont "make this"
-	cont "#ball."
+	ctxt "Ti serve una"
+	line "<STRBF3> per"
+	cont "creare questa"
+	cont "# Ball."
 	prompt
 
 LowBallLevelText:
-	ctxt "You must be level"
+	ctxt "Serve il livello"
 	line "@"
 	deciram hScriptVar, 1, 0
-	ctxt " to make this"
-	cont "#ball."
+	ctxt " per creare"
+	cont "questa # Ball."
 	prompt
 
 ChoosePokeballText:
-	ctxt "Choose the ball"
-	line "you want to make."
+	ctxt "Scegli la Ball"
+	line "che vuoi creare."
 	sdone
 
 PokeballMenu:

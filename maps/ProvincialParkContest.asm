@@ -55,13 +55,13 @@ ProvincialParkContest_FirelightCavernsEntranceNPC:
 	end
 
 .firelight_caverns_not_allowed_text
-	ctxt "Firelight Caverns"
-	line "are off-limits"
-	para "during the"
-	line "challenge."
+	ctxt "Le Caverne"
+	line "Firelight sono"
+	para "vietate durante"
+	line "la sfida."
 
-	para "Insisting won't"
-	line "make me move."
+	para "Insistere non mi"
+	line "farà spostare."
 	sdone
 
 ProvincialParkContest_GateNPC:
@@ -96,9 +96,9 @@ ProvincialParkContest_QuitParkMinigame:
 	end
 
 .are_you_leaving_text
-	ctxt "Are you leaving?"
-	line "The challenge is"
-	cont "over if you leave."
+	ctxt "Te ne vai?"
+	line "Se esci, la sfida"
+	cont "finisce qui."
 	done
 
 ProvincialParkContest_MapEventHeader:

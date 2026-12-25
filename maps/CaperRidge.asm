@@ -11,43 +11,43 @@ CaperRidge_MapScriptHeader:
 	return
 
 CaperRidgeCitySign:
-	ctxt "The town that's"
-	next "always under a"
-	next "white blanket"
+	ctxt "La città sempre"
+	next "sotto una coltre"
+	next "bianca"
 	done
 
 CaperRidgeLabSign:
-	ctxt "Prof. Ilk's Lab"
+	ctxt "Lab. del Prof. Ilk"
 	done
 
 CaperRidgeNPC1:
-	ctxt "Prof. Ilk lives"
-	line "in this town!"
+	ctxt "Il Prof. Ilk vive"
+	line "in questa città!"
 
-	para "That man is a"
-	line "#mon genius!"
+	para "Quell'uomo è un"
+	line "genio dei #mon!"
 
-	para "Not only is he a"
-	line "revered #mon"
-	cont "professor<...>"
+	para "Non è solo uno"
+	line "stimato Professore"
+	cont "#mon<...>"
 
-	para "<...>he's also a"
-	line "famed historian."
+	para "<...>è anche un noto"
+	line "storico."
 	done
 
 CaperRidgeNPC2:
-	ctxt "I don't recognize"
-	line "you at all<...>"
+	ctxt "Non mi sembra di"
+	line "conoscerti<...>"
 
-	para "So, where did you"
-	line "come from?"
+	para "Dimmi, da dove"
+	line "vieni?"
 
 	para "<...>"
 
 	para "Mmhmm<...>"
 
-	para "Huh. I've never"
-	line "heard of it."
+	para "Boh. Mai sentito"
+	line "nominare."
 	done
 
 CaperRidgeRoute70Block:
@@ -72,23 +72,23 @@ CaperRidgeRoute70Block:
 	step_end
 
 .text
-	ctxt "I'm shoveling snow"
-	line "right now."
+	ctxt "Sto spalando la"
+	line "neve."
 
-	para "When I'm done, it"
-	line "should be safe to"
-	cont "go past."
+	para "Quando ho finito,"
+	line "si potrà passare"
+	cont "senza pericoli."
 	sdone
 
 CaperRidgeRoute71WestBlock:
-	ctxt "Watch out!"
+	ctxt "Attenzione!"
 
-	para "This is really"
-	line "thin ice!"
+	para "Questo ghiaccio è"
+	line "sottilissimo!"
 
-	para "I'm trying not to"
-	line "move to stop it"
-	cont "from cracking!"
+	para "Cerco di stare"
+	line "immobile per non"
+	cont "farlo spaccare!"
 	done
 
 CaperRidge_MapEventHeader:: db 0, 0

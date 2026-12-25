@@ -155,21 +155,22 @@ DisplayCardsMain:
 	jr .loop
 
 CardGameNotEnoughCoinsText:
-	ctxt "You don't have"
-	line "enough coins."
+	ctxt "Non hai abbastanza"
+	line "monete."
 	done
 
 DrewCardText:
-	ctxt "You drew a <STRBF1>."
+	ctxt "Peschi <STRBF1>."
 	done
 
 DrewDealerCardText:
-	ctxt "Dealer drew a <STRBF1>."
+	ctxt "Il banco pesca"
+	line "<STRBF1>."
 	done
 
 DrewDealerCardFaceDownText:
-	ctxt "Dealer drew a"
-	line "card."
+	ctxt "Il banco pesca una"
+	line "carta coperta."
 	done
 
 DisplayCardHand:
@@ -177,11 +178,12 @@ DisplayCardHand:
 	done
 
 CardGamePlayAgain:
-	ctxt "Play again?"
+	ctxt "Giochi ancora?"
 	done
 
 BadHandText:
-	ctxt "No luck this time."
+	ctxt "Niente fortuna,"
+	line "stavolta."
 	done
 
 CardNums:

@@ -5,14 +5,15 @@ Apartments1C_MapScriptHeader:
 	db 0
 
 Apartments1CNPC:
-	ctxt "What, I forgot to"
-	line "lock my door?"
+	ctxt "Come, ho scordato"
+	line "di chiudere a"
+	cont "chiave?"
 
-	para "I'm sorry, but"
-	line "I have to ask"
-	cont "you to leave."
+	para "Mi spiace, ma"
+	line "devo chiederti"
+	cont "di uscire."
 
-	para "Now?"
+	para "Subito?"
 	done
 
 Apartments1C_MapEventHeader:: db 0, 0

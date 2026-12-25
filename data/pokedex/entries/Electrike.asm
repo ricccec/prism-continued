@@ -1,15 +1,15 @@
-	ctxt "Lightning" ; species name
+	ctxt "Lampo" ; species name
 	done
 	dw 6, 152 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Using electricity"
-	next "stored in its fur,"
-	next "it stimulates its"
+	ctxt "Con l'elettricità"
+	next "accumulata nel"
+	next "pelo stimola i"
 	done
 .page2
-	ctxt "muscles to"
-	next "heighten its"
-	next "reaction speed."
+	ctxt "muscoli per acce-"
+	next "lerare i suoi"
+	next "riflessi."
 	done

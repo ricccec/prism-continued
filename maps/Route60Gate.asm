@@ -5,10 +5,10 @@ Route60Gate_MapScriptHeader:
 	db 0
 
 Route60GateGuard:
-	ctxt "Check out the"
-	line "Power Plant south"
-	para "of here if you"
-	line "haven't yet."
+	ctxt "Dai un'occhiata"
+	line "alla Centrale qui"
+	para "a sud, se non"
+	line "l'hai già fatto."
 	done
 
 Route60Gate_MapEventHeader:

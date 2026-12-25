@@ -1,15 +1,14 @@
-	ctxt "Hard Shell" ; species name
+	ctxt "Guscioduro" ; species name
 	done
 	dw 12, 1520 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It will not stay"
-	next "still, even while"
-	next "it's a pupa. It"
+	ctxt "Non sta mai fermo,"
+	next "nemmeno da pupa."
+	next "Sotto il solido"
 	done
 .page2
-	ctxt "already has arms"
-	next "and legs under its"
-	next "solid shell."
+	ctxt "guscio ha già"
+	next "braccia e gambe."
 	done

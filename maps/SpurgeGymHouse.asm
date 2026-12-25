@@ -38,31 +38,34 @@ SpurgeGymHouseTeleportationNPC:
 	end
 
 .introduction_text
-	ctxt "Fufufu<...> Are you"
-	line "stuck, child?"
+	ctxt "Fufufu<...> Niente"
+	line "via d'uscita, eh?"
 
-	para "My Abra can let"
-	line "you out, for a"
-	cont "small fee<...>"
+	para "Il mio Abra può"
+	line "farti uscire, per"
+	cont "una piccola"
+	cont "somma<...>"
 
-	para "How's about<...> ¥400?"
+	para "Che ne dici di<...>"
+	line "¥400?"
 	done
 
 .declined_text
-	ctxt "Fufufu<...> fine by"
-	line "me."
+	ctxt "Fufufu<...> come"
+	line "preferisci."
 	done
 
 .paid_text
-	ctxt "Fufufu<...> very well."
+	ctxt "Fufufu<...> molto"
+	line "bene."
 	done
 
 .not_enough_money_text
-	ctxt "Eh?! You don't have"
-	line "enough money?"
+	ctxt "Eh?! Non hai"
+	line "abbastanza soldi?"
 
-	para "Give me whatever"
-	line "you have, then."
+	para "Allora dammi"
+	line "quello che hai."
 	done
 
 SpurgeGymHouse_MapEventHeader:

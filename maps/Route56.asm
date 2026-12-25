@@ -5,10 +5,10 @@ Route56_MapScriptHeader:
 	db 0
 
 Route56DirectionsSign:
-	ctxt "Southedge Bay"
-	next "<UP> City Underpass"
+	ctxt "Baia Southedge"
+	next "<UP> Sottopassaggio"
 	next "<LEFT> Eagulou City"
-	next "<RIGHT> Route 55"
+	next "<RIGHT> Percorso 55"
 	done
 
 Route56HiddenItem_1:
@@ -22,64 +22,65 @@ Route56HiddenItem_2:
 Route56_Trainer_1:
 	trainer EVENT_ROUTE_56_TRAINER_1, SWIMMERM, 7, .before_battle_text, .battle_won_text
 
-	ctxt "I'll shave my hair"
-	line "next time; it's"
-	para "supposed to make"
-	line "me swim faster,"
-	cont "right?"
+	ctxt "La prossima volta"
+	line "mi raso a zero:"
+	para "dovrebbe farmi"
+	line "nuotare più"
+	cont "veloce, no?"
 	done
 
 .before_battle_text
-	ctxt "Guess how many"
-	line "laps I did!"
+	ctxt "Indovina quante"
+	line "vasche ho fatto!"
 	done
 
 .battle_won_text
-	ctxt "I swam back and"
-	line "forth hundreds of"
-	cont "times."
+	ctxt "Ho nuotato avanti"
+	line "e indietro"
+	para "centinaia di"
+	line "volte."
 
-	para "Seriously!"
+	para "Sul serio!"
 	done
 
 Route56_Trainer_2:
 	trainer EVENT_ROUTE_56_TRAINER_2, SWIMMERF, 6, .before_battle_text, .battle_won_text
 
-	ctxt "Come practice with"
-	line "me sometime."
+	ctxt "Vieni ad allenarti"
+	line "con me, qualche"
+	cont "volta."
 	done
 
 .before_battle_text
-	ctxt "Look at my"
-	line "backstroke!"
+	ctxt "Guarda il mio"
+	line "dorso!"
 	done
 
 .battle_won_text
-	ctxt "Swimming while"
-	line "battling is"
-	cont "exciting!"
+	ctxt "Nuotare lottando è"
+	line "emozionante!"
 	done
 
 Route56_Trainer_3:
 	trainer EVENT_ROUTE_56_TRAINER_3, SWIMMERM, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Swimming will keep"
-	line "you fit."
+	ctxt "Nuotare ti tiene"
+	line "in forma."
 
-	para "When you surf,"
-	line "your #mon get"
-	para "the exercise, not"
-	line "you!"
+	para "Con Surf si"
+	line "allenano i tuoi"
+	para "#mon, mica"
+	line "tu!"
 	done
 
 .before_battle_text
-	ctxt "Stroke!"
+	ctxt "Bracciata!"
 	done
 
 .battle_won_text
-	ctxt "That battle almost"
-	line "gave me the other"
-	cont "kind of stroke!"
+	ctxt "Questa lotta mi"
+	line "stava facendo"
+	cont "venire un colpo!"
 	done
 
 Route56_MapEventHeader:

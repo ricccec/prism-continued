@@ -58,28 +58,27 @@ SaxifrageGym_Trainer_1:
 	closetextend
 
 .before_battle_text
-	ctxt "This is the end"
-	line "for you!"
+	ctxt "Per te è la fine!"
 	done
 
 .battle_won_text
-	ctxt "What?!"
+	ctxt "Cosa?!"
 	done
 
 .turn_lights_on_text
-	ctxt "I didn't stop you<...>"
+	ctxt "Io non ti ho"
+	line "fermato<...>"
 
-	para "But I'm sure our"
-	line "leader will!"
+	para "Ma la nostra capa"
+	line "lo farà di sicuro!"
 	sdone
 
 .after_battle_text
-	ctxt "So, uh<...>"
+	ctxt "Allora, ehm<...>"
 
-	para "Do you have a"
-	line "band?"
+	para "Hai una band?"
 
-	para "Can I join?"
+	para "Posso entrarci?"
 	done
 
 SaxifrageGym_Trainer_2:
@@ -99,34 +98,37 @@ SaxifrageGym_Trainer_2:
 	closetextend
 
 .before_battle_text
-	ctxt "I miss our daily"
-	line "jams from back in"
-	cont "the old days."
+	ctxt "Mi mancano le jam"
+	line "di tutti i giorni"
+	cont "dei vecchi tempi."
 
-	para "I'll take my aggre-"
-	line "ssion out on you!"
+	para "Sfogherò la mia"
+	line "rabbia su di te!"
 	done
 
 .battle_won_text
-	ctxt "Not angry enough!"
+	ctxt "Troppo poca"
+	line "rabbia!"
 	done
 
 .turn_lights_on_text
-	ctxt "I suppose you can"
-	line "fight the next guy"
-	cont "coming up."
+	ctxt "Direi che puoi"
+	line "lottare col"
+	cont "prossimo."
 	sdone
 
 .after_battle_text
-	ctxt "Cadence was once"
-	line "arrested for dis-"
-	cont "turbing the peace."
+	ctxt "Cadence una volta"
+	line "fu arrestata per"
+	para "disturbo della"
+	line "quiete pubblica."
 
-	para "She was then given"
-	line "this Gym because"
-	para "she was the inmate"
-	line "who treated her"
-	cont "#mon the best."
+	para "Poi le hanno dato"
+	line "questa Palestra:"
+	para "era la detenuta"
+	line "che trattava"
+	para "meglio i suoi"
+	line "#mon."
 	done
 
 SaxifrageGym_Trainer_3:
@@ -146,25 +148,25 @@ SaxifrageGym_Trainer_3:
 	closetextend
 
 .before_battle_text
-	ctxt "Let's turn the"
-	line "volume up!"
+	ctxt "Alziamo il"
+	line "volume!"
 	done
 
 .battle_won_text
-	ctxt "Zapped out!"
+	ctxt "Fulminato!"
 	done
 
 .turn_lights_on_text
-	ctxt "Let me reveal the"
-	line "next Trainer for"
-	cont "you."
+	ctxt "Ti svelo il"
+	line "prossimo"
+	cont "Allenatore."
 	sdone
 
 .after_battle_text
-	ctxt "Good luck, buddy!"
+	ctxt "In bocca al lupo!"
 
-	para "You're gonna need"
-	line "it, hahaha!"
+	para "Ti servirà,"
+	line "ahahah!"
 	done
 
 SaxifrageGymGuide:
@@ -174,33 +176,34 @@ SaxifrageGymGuide:
 	jumptextfaceplayer .guide_text
 
 .guide_text
-	ctxt "Hi again!"
+	ctxt "Ancora ciao!"
 
-	para "This is Cadence."
+	para "Lei è Cadence."
 
-	para "She started a rock"
-	line "band way back."
+	para "Tempo fa mise su"
+	line "una rock band."
 
-	para "After their many"
-	line "failures, they"
-	para "decided to start"
-	line "up their own Gym,"
-	para "specializing in"
-	line "Sound #mon."
+	para "Dopo tanti"
+	line "fallimenti, ha"
+	para "aperto una"
+	line "Palestra tutta"
+	para "sua, specializza-"
+	line "ta in #mon di"
+	cont "tipo Suono."
 
-	para "But there aren't"
-	line "enough of those,"
-	para "so they threw some"
-	line "electric ones into"
-	cont "the mix too."
+	para "Ma non ce ne sono"
+	line "abbastanza, così"
+	para "ha aggiunto"
+	line "anche qualche tipo"
+	cont "Elettro."
 	done
 
 .won_badge_text
-	ctxt "That battle was"
-	line "rambunctious!"
+	ctxt "Che lotta"
+	line "fragorosa!"
 
-	para "I had to put in"
-	line "NRR 33 earplugs!"
+	para "Ho dovuto mettere"
+	line "i tappi NRR 33!"
 	done
 
 SaxifrageGymLeader:
@@ -225,71 +228,73 @@ SaxifrageGymLeader:
 	jumptext .after_TM_text
 
 .introduction_text
-	ctxt "What's up?!"
+	ctxt "Come butta?!"
 
-	para "I'm Cadence."
+	para "Sono Cadence."
 
-	para "I use the power of"
-	line "sound to enhance"
-	para "the capabilities"
-	line "of my #mon!"
+	para "Uso il potere del"
+	line "suono per esaltare"
+	para "le capacità dei"
+	line "miei #mon!"
 
-	para "The power of sound"
-	line "and music can"
-	para "change how one"
-	line "performs!"
+	para "Il potere del"
+	line "suono e della"
+	para "musica cambia il"
+	line "modo di esibirsi!"
 
-	para "Look at you, you"
-	line "probably don't even"
-	para "know the"
-	line "difference between"
-	para "a sine wave and a"
-	line "square wave!"
+	para "Guardati: manco"
+	line "sapresti la"
+	para "differenza tra"
+	line "un'onda sinusoida-"
+	para "le e un'onda"
+	line "quadra!"
 
-	para "No matter. I'm"
-	line "taking you down!"
+	para "Non importa. Ti"
+	line "faccio a pezzi!"
 	sdone
 
 .battle_won_text
-	ctxt "Well, it appears"
-	line "that my gig is up"
-	cont "and I'm rocked out."
+	ctxt "Beh, pare che il"
+	line "concerto sia"
+	para "finito e io abbia"
+	line "chiuso col rock."
 
-	para "Seems you've earned"
-	line "yourself the proud"
-	cont "Raucous Badge!"
+	para "Direi che la"
+	line "Medaglia Fragore è"
+	cont "tua!"
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "Raucous Badge."
+	ctxt "<PLAYER> riceve la"
+	line "Medaglia Fragore."
 	done
 
 .give_TM_text
-	ctxt "Here's a TM that"
-	line "gives you the"
-	cont "power of sound!"
+	ctxt "Ecco una MT che ti"
+	line "dà il potere del"
+	cont "suono!"
 	sdone
 
 .after_TM_text
-	ctxt "TM79 is Hyper"
-	line "Voice!"
+	ctxt "La MT79 è"
+	line "Granvoce!"
 
-	para "It's a strong sound"
-	line "attack that'll make"
-	para "your opponent's"
-	line "ears pound!"
+	para "Un potente attacco"
+	line "sonoro che farà"
+	para "rimbombare le"
+	line "orecchie del"
+	cont "nemico!"
 	done
 
 .already_beaten_text
-	ctxt "I'm going to start"
-	line "writing some new"
-	cont "songs!"
+	ctxt "Mi metto a"
+	line "scrivere canzoni"
+	cont "nuove!"
 
-	para "My #mon can"
-	line "help me make the"
-	para "perfect rock out"
-	line "song!"
+	para "I miei #mon"
+	line "possono aiutarmi a"
+	para "comporre il pezzo"
+	line "rock perfetto!"
 	done
 
 SaxifrageGym_MapEventHeader:

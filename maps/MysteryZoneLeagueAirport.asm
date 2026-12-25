@@ -20,18 +20,17 @@ MysteryZoneAirportNPC:
 	end
 
 .want_to_go_back_text
-	ctxt "Hello."
+	ctxt "Salve."
 
-	para "Would you like to"
-	line "fly to Southerly"
-	cont "City?"
+	para "Vuoi volare a"
+	line "Southerly City?"
 	done
 
 .accepted_text
-	ctxt "Great!"
+	ctxt "Ottimo!"
 
-	para "We'll depart"
-	line "shortly."
+	para "Si parte tra"
+	line "poco."
 	sdone
 
 MysteryZoneLeagueAirport_MapEventHeader:: db 0, 0

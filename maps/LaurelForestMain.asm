@@ -7,66 +7,68 @@ LaurelForestMain_MapScriptHeader:
 LaurelForestMain_Trainer_1:
 	trainer EVENT_LAUREL_FOREST_MAIN_TRAINER_1, BUG_CATCHER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "My mommy doesn't"
-	line "let me take my bug"
-	cont "#mon home."
+	ctxt "La mamma non mi"
+	line "fa portare a casa"
+	cont "i #mon insetto."
 
-	para "Instead, I have a"
-	line "secret hiding"
-	para "place for them in"
-	line "the forest."
+	para "Così ho un"
+	line "nascondiglio"
+	para "segreto per loro"
+	line "nella foresta."
 	done
 
 .before_battle_text
-	ctxt "Wow, so many bugs"
-	line "to catch here!"
+	ctxt "Wow, qui ci sono"
+	line "tanti insetti da"
+	cont "prendere!"
 	done
 
 .battle_won_text
-	ctxt "It's a good place"
-	line "to train, too!"
+	ctxt "Ed è anche un buon"
+	line "posto per"
+	cont "allenarsi!"
 	done
 
 LaurelForestMain_Trainer_2:
 	trainer EVENT_LAUREL_FOREST_MAIN_TRAINER_2, BUG_CATCHER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Hm<...> I wonder if"
-	line "certain species"
-	cont "left the forest."
+	ctxt "Mmm<...> Chissà se"
+	line "certe specie han"
+	cont "lasciato il bosco."
 
-	para "I'd like to get my"
-	line "hands on some rare"
-	cont "bug #mon."
+	para "Vorrei mettere le"
+	line "mani su rari"
+	cont "#mon insetto."
 	done
 
 .before_battle_text
-	ctxt "This forest used"
-	line "to extend even"
-	para "further downwards,"
-	line "until they started"
-	para "all the building"
-	line "work on that city!"
+	ctxt "Questa foresta si"
+	line "estendeva ancora"
+	para "più a sud, finché"
+	line "non sono iniziati"
+	para "i lavori per"
+	line "quella città!"
 	done
 
 .battle_won_text
-	ctxt "The construction"
-	line "probably scared"
-	para "most of the local"
-	line "bugs away<...>"
+	ctxt "I cantieri avran"
+	line "fatto scappare"
+	para "quasi tutti gli"
+	line "insetti del posto<...>"
 	done
 
 LaurelForestMainMagikarpWorshipper:
-	ctxt "Only those who"
-	line "understand the"
-	para "true potential of"
-	line "the ancient fish"
-	cont "may pass."
+	ctxt "Solo chi"
+	line "comprende il vero"
+	para "potenziale del"
+	line "pesce antico può"
+	cont "passare."
 
-	para "You're just like"
-	line "the rest: you do"
-	cont "not understand."
+	para "Sei come tutti"
+	line "gli altri: non"
+	cont "capisci."
 
-	para "BEGONE!"
+	para "VATTENE!"
 	done
 
 LaurelForestMainClefairy:
@@ -104,13 +106,13 @@ LaurelForestMainClefairy:
 	jpba HealPartyMon
 
 .text
-	ctxt "The Clefairy won't"
-	line "let you pass<...>"
+	ctxt "Il Clefairy non"
+	line "ti fa passare<...>"
 
-	para "Send @"
+	para "Mandare @"
 	text_from_ram wPartyMonNicknames
 	ctxt ""
-	line "instead?"
+	line "al posto tuo?"
 	done
 
 LaurelForestMain_MapEventHeader:: db 0, 0

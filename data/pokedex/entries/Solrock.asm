@@ -4,11 +4,11 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "When it rotates"
-	next "itself, it gives"
-	next "off light similar"
+	ctxt "Quando ruota su se"
+	next "stesso emette una"
+	next "luce simile al"
 	done
 .page2
-	ctxt "to the sun, thus"
-	next "blinding its foes."
+	ctxt "sole, accecando i"
+	next "suoi nemici."
 	done

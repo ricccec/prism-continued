@@ -31,56 +31,58 @@ RijonLeagueYuki_Yuki:
 	step_end
 
 .before_battle_text
-	ctxt "Welcome, Trainer!"
+	ctxt "Ti do il"
+	line "benvenuto,"
+	cont "Allenatore!"
 
-	para "What you've"
-	line "experienced on"
-	para "your journey is"
-	line "unique."
+	para "Ciò che hai"
+	line "vissuto nel tuo"
+	para "viaggio è"
+	line "unico."
 
-	para "Anyone could"
-	line "conquer the Gyms"
-	para "and traverse"
-	line "Seneca Caverns,"
-	para "but no one would"
-	line "have done it as"
-	cont "you have."
+	para "Chiunque può"
+	line "vincere nelle"
+	para "Palestre e"
+	line "attraversare le"
+	para "Caverne Seneca,"
+	line "ma nessuno come"
+	cont "hai fatto tu."
 
-	para "You're as unique"
-	line "as a crystalized"
-	para "snowflake flutter-"
-	line "ing and tumbling"
-	para "through the cold"
-	line "mountain air on a"
-	cont "winter's morning."
+	para "Sei come un fiocco"
+	line "di neve che"
+	para "volteggia"
+	line "nell'aria gelida"
+	para "di montagna in un"
+	line "mattino d'inverno."
 
-	para "I am Yuki, the"
-	line "Master Ice Trainer"
-	para "of Naljo and your"
-	line "first opponent in"
-	cont "the Rijon League."
+	para "Sono Yuki, asso"
+	line "del tipo Ghiaccio"
+	para "di Naljo e la tua"
+	line "prima sfida nella"
+	cont "Lega Rijon."
 
-	para "Put your best foot"
-	line "forward!"
+	para "Dai il meglio"
+	line "di te!"
 	sdone
 
 .battle_won_text
-	ctxt "What a way to"
-	line "break the ice!"
+	ctxt "Che modo di"
+	line "rompere il"
+	cont "ghiaccio!"
 	done
 
 .after_battle_text
-	ctxt "By outlasting and"
-	line "overcoming my icy"
-	para "onslaught, you've"
-	line "proven that you"
-	para "and your #mon"
-	line "can withstand"
-	cont "anything!"
+	ctxt "Resistendo al mio"
+	line "assalto glaciale,"
+	para "hai dimostrato che"
+	line "tu e i tuoi"
+	para "#mon potete"
+	line "reggere a tutto!"
 
-	para "Go onto the next"
-	line "room, your next"
-	cont "challenge awaits."
+	para "Vai nella prossima"
+	line "sala: ti attende"
+	para "un'altra"
+	line "sfida."
 	sdone
 
 RijonLeagueYuki_MapEventHeader:

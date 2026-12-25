@@ -5,28 +5,29 @@ ToreniaPokecenter_MapScriptHeader:
 	db 0
 
 ToreniaPokecenterNPC1:
-	ctxt "Why would the"
-	line "newest city get"
-	cont "the Magnet Train?"
+	ctxt "Perché proprio la"
+	line "città più nuova ha"
+	cont "il Magnetotreno?"
 	done
 
 ToreniaPokecenterNPC2:
-	ctxt "I never have luck"
-	line "with board games."
+	ctxt "Non ho mai fortuna"
+	line "coi giochi da"
+	cont "tavolo."
 
-	para "Like the one in"
-	line "the Pachisi hall."
+	para "Come quello della"
+	line "sala Pachisi."
 
-	para "I always <``>die<''>."
+	para "<``>Muoio<''> sempre."
 	done
 
 ToreniaPokecenterNPC3:
-	ctxt "This city's still"
-	line "newly constructed."
+	ctxt "Questa città è"
+	line "nuova di zecca."
 
-	para "That's why it has"
-	line "so many narrow"
-	cont "paths."
+	para "Per questo ha"
+	line "tante stradine"
+	cont "strette."
 	done
 
 ToreniaPokecenter_MapEventHeader:: db 0, 0

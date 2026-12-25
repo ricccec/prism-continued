@@ -109,7 +109,7 @@ GetName_NoneName:
 	jp CopyName2
 
 NoneString:
-	db "NONE@"
+	db "---@"
 
 NamesPointers::
 	dba PokemonNames
@@ -251,12 +251,12 @@ GetTMHMName::
 	jp PopOffBCDEHLAndReturn
 
 .TMText:
-	db "TM"
+	db "MT"
 .TMTextEnd:
 	db "@"
 
 .HMText:
-	db "HM"
+	db "MN"
 .HMTextEnd:
 GenericDummyString::
 	db "@"

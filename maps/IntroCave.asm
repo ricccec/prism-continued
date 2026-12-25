@@ -42,22 +42,22 @@ IntroCaveNPC:
 	step_end
 
 .initial_text
-	ctxt "Hey, kid, are you"
-	line "lost?"
+	ctxt "Ehi, non trovi"
+	line "la strada?"
 
-	para "Your campsite is"
-	line "up north?"
+	para "Il tuo campeggio"
+	line "è a nord?"
 
-	para "The path was"
-	line "blocked by a"
-	cont "landslide?"
+	para "Il sentiero è"
+	line "bloccato da una"
+	cont "frana?"
 
-	para "Well, you're in"
-	line "luck!"
+	para "Beh, che"
+	line "fortuna!"
 
-	para "This cart will"
-	line "take you right"
-	cont "back there."
+	para "Questo carrello"
+	line "ti riporterà"
+	cont "proprio là."
 	sdone
 
 IntroCave_MapEventHeader:: db 0, 0

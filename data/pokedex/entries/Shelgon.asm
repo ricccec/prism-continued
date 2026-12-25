@@ -1,14 +1,15 @@
-	ctxt "Endurance" ; species name
+	ctxt "Resistenza" ; species name
 	done
 	dw 11, 1105 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It surrounds its"
-	next "body in an iron-"
-	next "hard shell to"
+	ctxt "Avvolge il corpo"
+	next "in un guscio duro"
+	next "come il ferro per"
 	done
 .page2
-	ctxt "accumulate enough"
-	next "power to evolve."
+	ctxt "accumulare la"
+	next "forza che serve a"
+	next "evolversi."
 	done

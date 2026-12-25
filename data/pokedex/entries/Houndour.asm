@@ -1,15 +1,15 @@
-	ctxt "Dark" ; species name
+	ctxt "Buio" ; species name
 	done
 	dw 6, 108 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Around dawn, its"
-	next "ominous howl"
-	next "echoes through the"
+	ctxt "All'alba il suo"
+	next "ululato sinistro"
+	next "echeggia nella"
 	done
 .page2
-	ctxt "area to announce"
-	next "that this is its"
-	next "territory."
+	ctxt "zona per procla-"
+	next "mare il proprio"
+	next "territorio."
 	done

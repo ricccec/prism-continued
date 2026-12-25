@@ -60,13 +60,13 @@ PhloxLabF2Door1:
 	end
 
 .door_text
-	ctxt "Door 1"
+	ctxt "Porta 1"
 
-	para "Subject:"
+	para "Soggetto:"
 	line "Hitmonchan"
 
-	para "Origin:"
-	line "Veilstone City"
+	para "Origine:"
+	line "Memoride"
 	done
 
 PhloxLabF2Door2:
@@ -85,13 +85,13 @@ PhloxLabF2Door2:
 	end
 
 .door_text
-	ctxt "Door 2"
+	ctxt "Porta 2"
 
-	para "Subject:"
+	para "Soggetto:"
 	line "Glaceon"
 
-	para "Origin:"
-	line "Unknown (taken in"
+	para "Origine:"
+	line "Ignota (preso a"
 	cont "Phlox Town)"
 	done
 
@@ -112,13 +112,13 @@ PhloxLabF2Door3:
 	end
 
 .door_text
-	ctxt "Door 3"
+	ctxt "Porta 3"
 
-	para "Subject:"
+	para "Soggetto:"
 	line "Blastoise"
 
-	para "Origin:"
-	line "Olivine City"
+	para "Origine:"
+	line "Olivinopoli"
 	done
 
 PhloxLabF2Door4:
@@ -138,13 +138,13 @@ PhloxLabF2Door4:
 	end
 
 .door_text
-	ctxt "Door 4"
+	ctxt "Porta 4"
 
-	para "Subject:"
+	para "Soggetto:"
 	line "Magmortar"
 
-	para "Origin:"
-	line "Lavaridge Town"
+	para "Origine:"
+	line "Cuordilava"
 	done
 
 PhloxLabF2Door5:
@@ -164,14 +164,14 @@ PhloxLabF2Door5:
 	end
 
 .door_text
-	ctxt "Door 5"
+	ctxt "Porta 5"
 
-	para "Subject:"
+	para "Soggetto:"
 	line "Ampharos"
 
-	para "Origin:"
-	line "Unknown (taken in"
-	cont "Unova)"
+	para "Origine:"
+	line "Ignota (preso a"
+	cont "Unima)"
 	done
 
 PhloxLabF2Door6:
@@ -191,12 +191,12 @@ PhloxLabF2Door6:
 	end
 
 .door_text
-	ctxt "Door 6"
+	ctxt "Porta 6"
 
-	para "Subject:"
+	para "Soggetto:"
 	line "Milotic"
 
-	para "Origin:"
+	para "Origine:"
 	line "Phenac City"
 	done
 
@@ -207,8 +207,8 @@ PhloxOpenDoorDialogue:
 	end
 
 .open_door_text
-	ctxt "The Cage Card"
-	line "opened the door!"
+	ctxt "La CartaCella ha"
+	line "aperto la porta!"
 	sdone
 
 PokemonExitRight:
@@ -277,376 +277,373 @@ PhloxLabF2ElectricPanel:
 	jumptext .text
 
 .text
-	ctxt "It's an electrical"
-	line "panel."
+	ctxt "È un pannello"
+	line "elettrico."
 
-	para "Looks complicated."
+	para "Sembra complicato."
 
-	para "Maybe it's used to"
-	line "unlock this door?"
+	para "Che serva ad"
+	line "aprire la porta?"
 	done
 
 .textfried
-	ctxt "It's an electrical"
-	line "panel."
+	ctxt "È un pannello"
+	line "elettrico."
 
-	para "Looks busted."
+	para "Sembra bruciato."
 
-	para "A thin trail of"
-	line "smoke curls out<...>"
+	para "Ne esce un filo"
+	line "di fumo<...>"
 	done
 
 PhloxLabF2Trainer1:
 	trainer EVENT_PHLOX_LAB_F2_TRAINER_1, SCIENTIST, 8, .before_battle_text, .battle_won_text
 
-	ctxt "Being able to"
-	line "reverse engineer"
-	para "actual #mon is"
-	line "fun! Try it!"
+	ctxt "Smontare dei veri"
+	line "#mon pezzo per"
+	para "pezzo è uno"
+	line "spasso! Prova!"
 	done
 
 .before_battle_text
-	ctxt "This isn't my"
-	line "world, but I'm"
-	cont "fine<...>"
+	ctxt "Questo non è il"
+	line "mio mondo, ma va"
+	cont "bene così<...>"
 
-	para "I am the reverse"
-	line "engineer of the"
-	cont "world! As we know."
+	para "Sono l'ingegnere"
+	line "inverso del mondo!"
+	cont "Come si sa."
 	done
 
 .battle_won_text
-	ctxt "Now I need to"
-	line "reverse engineer"
-	cont "your abilities!"
+	ctxt "Ora mi tocca"
+	line "smontare le tue"
+	cont "capacità!"
 	done
 
 PhloxLabF2Trainer2:
 	trainer EVENT_PHLOX_LAB_F2_TRAINER_2, SCIENTIST, 9, .before_battle_text, .battle_won_text
 
-	ctxt "Takes a lifetime"
-	line "to create a good"
-	cont "reputation."
+	ctxt "Serve una vita per"
+	line "farsi una buona"
+	cont "reputazione."
 
-	para "It takes a moment"
-	line "to destroy it."
+	para "E un attimo per"
+	line "distruggerla."
 	done
 
 .before_battle_text
-	ctxt "If you succeed,"
-	line "my career will be"
-	cont "ruined forever!"
+	ctxt "Se vinci tu, la"
+	line "mia carriera è"
+	cont "finita per sempre!"
 	done
 
 .battle_won_text
-	ctxt "All my hopes, all"
-	line "my dreams, they"
-	para "amount to nothing"
-	line "in the end."
+	ctxt "Tutte le speranze,"
+	line "tutti i sogni<...>"
+	para "alla fine non"
+	line "valgono niente."
 	done
 
 PhloxLabF2PaletteGreen:
 	trainer EVENT_PHLOX_LAB_F2_GREEN_PALETTE, PATROLLER, 18, .before_battle_text, .battle_won_text
 
-	ctxt "Go on."
+	ctxt "Vai pure."
 
-	para "Think about who"
-	line "you're hurting."
+	para "Pensa a chi stai"
+	line "facendo del male."
 	done
 
 .before_battle_text
-	ctxt "Enough of you!"
+	ctxt "Ora basta!"
 
-	para "Tell me."
+	para "Dimmi."
 
-	para "What is your goal"
-	line "in life, huh?"
+	para "Qual è il tuo"
+	line "scopo nella vita?"
 
-	para "My goal in life is"
-	line "to be financially"
-	cont "stable, for once."
+	para "Il mio è la"
+	line "stabilità, per una"
+	cont "volta nella vita."
 
-	para "And here's you,"
-	line "trying to take all"
-	cont "of that away."
+	para "E tu stai cercando"
+	line "di portarmi via"
+	cont "tutto questo."
 
-	para "Do you think I"
-	line "care that it's"
-	cont "unethical, huh?"
+	para "Credi m'importi"
+	line "se non è etico,"
+	cont "eh?"
 
-	para "People around the"
-	line "world do unethical"
-	cont "things to survive."
+	para "In tutto il mondo"
+	line "si fanno cose poco"
+	cont "etiche per vivere."
 
-	para "Once those greedy"
-	line "people think they"
-	para "need our product"
-	line "to compete in"
-	cont "#mon battles<...>"
+	para "Quando gli avidi"
+	line "vorranno il nostro"
+	para "prodotto per"
+	line "vincere le lotte"
+	cont "#mon<...>"
 
-	para "I will have all"
-	line "the money I need"
-	para "to get everything"
-	line "I ever wanted."
+	para "avrò tutti i soldi"
+	line "che servono per"
+	para "ottenere ciò che"
+	line "ho sempre voluto."
 
-	para "You are not going"
-	line "to go any further."
+	para "Tu non andrai"
+	line "oltre."
 	done
 
 .battle_won_text
-	ctxt "Persistent child!"
+	ctxt "Che ostinazione!"
 
-	para "You always want to"
-	line "do the right"
-	cont "thing, don't you?"
+	para "Vuoi sempre fare"
+	line "la cosa giusta,"
+	cont "vero?"
 
-	para "But guess what?"
+	para "Ma sai una cosa?"
 
-	para "The rest of the"
-	line "world won't care"
-	cont "about your needs."
+	para "Al resto del mondo"
+	line "dei tuoi bisogni"
+	cont "non importa."
 
-	para "Giving gets you"
-	line "nowhere in life."
+	para "Dare non ti porta"
+	line "da nessuna parte."
 
-	para "Taking is the only"
-	line "way to survive in"
-	cont "this world today."
+	para "Prendere è l'unico"
+	line "modo di stare al"
+	cont "mondo, oggi."
 	done
 
 PhloxLabJournal_4:
 	jumptext .text
 
 .text
-	ctxt "Aug 22, 1987"
-	line "As I had feared,"
-	para "#mon cloning,"
-	line "genetic testing"
-	para "and experiments"
-	line "have been banned."
+	ctxt "22 ago 1987"
+	line "Come temevo, la"
+	para "clonazione e gli"
+	line "esperimenti sui"
+	para "#mon sono stati"
+	line "vietati."
 
-	para "We will have no"
-	line "choice but to shut"
-	cont "down."
+	para "Non ci resterà che"
+	line "chiudere tutto."
 	done
 
 PhloxLabJournal_5:
 	jumptext .text
 
 .text
-	ctxt "Nov 5, 1988"
-	line "A new client has"
-	para "approached us, who"
-	line "is interested in"
-	para "working outside"
-	line "the law."
+	ctxt "5 nov 1988"
+	line "Ci ha contattato"
+	para "un nuovo cliente,"
+	line "interessato a"
+	para "operare fuori"
+	line "dalla legge."
 
-	para "They will fund a"
-	line "new lab for us."
+	para "Finanzierà un"
+	line "nuovo laboratorio."
 
-	para "Will move all"
-	line "equipment there as"
-	para "soon as the new"
-	line "construction is"
-	cont "completed."
+	para "Sposteremo tutte"
+	line "le attrezzature lì"
+	para "appena l'edificio"
+	line "nuovo sarà"
+	cont "completato."
 	done
 
 PhloxLabJournal_6:
 	jumptext .text
 
 .text
-	ctxt "Jan 2, 1990"
-	line "New building is"
-	cont "complete."
+	ctxt "2 gen 1990"
+	line "Il nuovo edificio"
+	cont "è pronto."
 
-	para "Movement of most"
-	line "equipment from"
-	para "Laurel Forest to"
-	line "Phlox Town is"
-	cont "ongoing."
+	para "Il trasloco delle"
+	line "attrezzature da"
+	para "Laurel Forest a"
+	line "Phlox Town è in"
+	cont "corso."
 
-	para "Our benefactor is"
-	line "keen to restart"
-	cont "work immediately."
+	para "Il benefattore"
+	line "vuole riprendere"
+	cont "subito i lavori."
 	done
 
 PhloxLabJournal_7:
 	jumptext .text
 
 .text
-	ctxt "Oct 12, 1991"
-	line "New staff have"
-	para "joined from Devon"
-	line "Corp."
+	ctxt "12 ott 1991"
+	line "Nuovo personale"
+	para "arrivato dalla"
+	line "Devon SpA."
 
-	para "They were expelled"
-	line "for their interest"
-	para "in interspecies"
-	line "DNA splicing."
+	para "Erano stati"
+	line "espulsi perché"
+	para "studiavano ibridi"
+	line "di DNA tra specie."
 
-	para "They have stolen"
-	line "plans for an"
-	para "additional machine"
-	line "we can use to"
-	para "enhance our own"
-	line "experiments."
+	para "Hanno rubato i"
+	line "progetti di"
+	para "un'altra macchina"
+	line "utile a potenziare"
+	para "i nostri"
+	line "esperimenti."
 	done
 
 PhloxLabJournal_8:
 	jumptext .text
 
 .text
-	ctxt "Apr 8, 1992"
-	line "Our benefactor has"
-	para "sent several test"
-	line "subjects, as"
-	cont "requested."
+	ctxt "8 apr 1992"
+	line "Il benefattore ha"
+	para "mandato diversi"
+	line "soggetti, come"
+	cont "richiesto."
 
-	para "We will also take"
-	line "their #mon for"
-	cont "additional tests."
+	para "Prenderemo anche"
+	line "i loro #mon per"
+	cont "altri test."
 	done
 
 PhloxLabJournal_9:
 	jumptext .text
 
 .text
-	ctxt "Jul 22, 1994"
-	line "First deployment"
-	para "of enhanced"
-	line "#mon to Kanto."
+	ctxt "22 lug 1994"
+	line "Primo invio di"
+	para "#mon potenziati"
+	line "a Kanto."
 
-	para "Our benefactor is"
-	line "very pleased, but"
-	para "has noted that the"
-	line "Devon-derived"
-	para "experiments are"
-	line "weaker and less"
-	cont "willing to fight."
+	para "Il benefattore è"
+	line "molto contento, ma"
+	para "nota che gli"
+	line "esperimenti di"
+	para "origine Devon sono"
+	line "più deboli e meno"
+	cont "inclini a lottare."
 
-	para "Further research"
-	line "required."
+	para "Servono altre"
+	line "ricerche."
 	done
 
 PhloxLabJournal_10:
 	jumptext .text
 
 .text
-	ctxt "May 19, 1995"
-	line "Rumors from Kanto:"
-	para "Unknown scientist"
-	line "may have achieved"
-	cont "results we desire."
+	ctxt "19 mag 1995"
+	line "Voci da Kanto:"
+	para "uno scienziato"
+	line "ignoto avrebbe"
+	cont "ciò che cerchiamo."
 
-	para "No. 09 sent to"
-	line "investigate."
+	para "Inviato il n. 09"
+	line "a indagare."
 
-	para "Will also pick up"
-	line "a fresh batch of"
-	para "test subjects from"
-	line "our benefactor in"
-	cont "Saffron."
+	para "Ritirerà anche"
+	line "nuovi soggetti dal"
+	para "benefattore a"
+	line "Zafferanopoli."
 	done
 
 PhloxLabJournal_11:
 	jumptext .text
 
 .text
-	ctxt "Feb 7, 1996"
-	line "All communication"
-	para "coming from our"
-	line "benefactor ceased"
-	para "abruptly today."
-	line "Reason unknown."
+	ctxt "7 feb 1996"
+	line "Oggi ogni contatto"
+	para "col benefattore si"
+	line "è interrotto di"
+	para "colpo. Motivo"
+	line "ignoto."
 
-	para "Funding is secure"
-	line "for now."
+	para "I fondi per ora"
+	line "sono al sicuro."
 
-	para "But, without a"
-	line "further source, I"
-	para "fear we may have"
-	line "to shut down once"
-	cont "again<...>"
+	para "Ma senza un'altra"
+	line "fonte, temo che"
+	para "dovremo chiudere"
+	line "ancora una"
+	cont "volta<...>"
 	done
 
 PhloxLabJournal_12:
 	jumptext .text
 
 .text
-	ctxt "May 28, 1997"
-	line "Funding is low,"
-	para "gathering subjects"
-	line "is troublesome,"
-	para "progress is"
-	line "stalling."
+	ctxt "28 mag 1997"
+	line "I fondi scarseg-"
+	para "giano, trovare"
+	line "soggetti è dura,"
+	para "i progressi sono"
+	line "fermi."
 
-	para "We are selling"
-	line "several subjects"
-	para "to a new group in"
-	line "Hoenn to make ends"
-	cont "meet."
+	para "Vendiamo alcuni"
+	line "soggetti a un"
+	para "nuovo gruppo di"
+	line "Hoenn per tirare"
+	cont "avanti."
 
-	para "My dream is, once"
-	line "again, slipping"
-	cont "away."
+	para "Il mio sogno, di"
+	line "nuovo, mi sta"
+	cont "sfuggendo."
 	done
 
 PhloxLabComputer_1:
 	jumptext .text
 
 .text
-	ctxt "There is something"
-	line "running on here."
+	ctxt "C'è qualcosa in"
+	line "esecuzione."
 
-	para "Enhanced evolution"
-	line "through radio wave"
-	cont "induction method."
+	para "Evoluzione"
+	line "potenziata via"
+	cont "onde radio."
 
-	para "An experiment to"
-	line "determine success"
-	para "ratio in location-"
-	line "based evolution."
+	para "Un esperimento sul"
+	line "tasso di successo"
+	para "dell'evoluzione"
+	line "legata al luogo."
 
 	para "<...>"
 
-	para "It's too complex"
-	line "to understand."
+	para "È troppo complesso"
+	line "da capire."
 	done
 
 PhloxLabComputer_2:
 	jumptext .text
 
 .text
-	ctxt "There is something"
-	line "running on here."
+	ctxt "C'è qualcosa in"
+	line "esecuzione."
 
-	para "Enhanced evolution"
-	line "through geological"
-	cont "induction method."
+	para "Evoluzione"
+	line "potenziata per via"
+	cont "geologica."
 
-	para "An experiment to"
-	line "replicate and"
-	para "enhance the effect"
-	line "of an ancient"
-	cont "Kalosian stone."
+	para "Un esperimento per"
+	line "ricreare l'effetto"
+	para "di un'antica"
+	line "pietra di Kalos."
 
 	para "<...>"
 
-	para "It's too complex"
-	line "to understand."
+	para "È troppo complesso"
+	line "da capire."
 	done
 
 PhloxLabSecretNote:
-	ctxt "There's a crumpled"
-	line "note in here."
+	ctxt "Qui c'è un foglio"
+	line "accartocciato."
 
 	para "<...>"
 
-	para "Mom, I may never"
-	line "see you again."
+	para "Mamma, forse non"
+	line "ti rivedrò più."
 
-	para "I love you so"
-	line "much."
+	para "Ti voglio tanto"
+	line "bene."
 	done
 
 PhloxLab2F_MapEventHeader:: db 0, 0

@@ -1,15 +1,15 @@
-	ctxt "Royal" ; species name
+	ctxt "Reale" ; species name
 	done
 	dw 20, 795 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Every time it ya-"
-	next "wns, Shellder"
-	next "injects more poi-"
+	ctxt "Ogni suo sbadiglio"
+	next "fa iniettare a"
+	next "Shellder altro"
 	done
 .page2
-	ctxt "son into it. The"
-	next "poison makes it"
-	next "more intelligent."
+	ctxt "veleno, che lo"
+	next "rende sempre più"
+	next "intelligente."
 	done

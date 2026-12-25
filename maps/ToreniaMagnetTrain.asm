@@ -14,24 +14,25 @@ ToreniaMagnetTrainNPC:
 	jumptextfaceplayer .botan_unquarantined
 
 .stuck
-	ctxt "I'm stuck in Naljo."
+	ctxt "Sono bloccato a"
+	line "Naljo."
 
-	para "Botan City is"
-	line "quarantined and I"
-	para "don't have a pass"
-	line "to get to Johto or"
+	para "Botan City è in"
+	line "quarantena e non"
+	para "ho un pass per"
+	line "andare a Johto o"
 	cont "Kanto."
 	done
 
 .botan_unquarantined
-	ctxt "Botan City isn't"
-	line "quarantined"
-	cont "anymore."
+	ctxt "Botan City non è"
+	line "più in"
+	cont "quarantena."
 
-	para "I should head"
-	line "back, but<...> I think"
-	para "I'm getting used to"
-	line "this place."
+	para "Dovrei tornare,"
+	line "ma<...> credo di"
+	para "essermi abituato"
+	line "a questo posto."
 	done
 
 ToreniaMagnetTrainBranchLineEmployee:
@@ -51,22 +52,23 @@ ToreniaMagnetTrainBranchLineEmployee:
 	end
 
 .branch_line_not_open
-	ctxt "We are expanding"
-	line "our network to the"
-	cont "north."
+	ctxt "Stiamo espandendo"
+	line "la nostra rete"
+	cont "verso nord."
 
-	para "It's not ready yet."
+	para "Non è ancora"
+	line "pronta."
 
-	para "Please come back"
-	line "at a later time."
+	para "Torna più avanti,"
+	line "per favore."
 	done
 
 .want_to_travel
-	ctxt "Greetings!"
+	ctxt "Salve!"
 
-	para "Would you like to"
-	line "travel on our new"
-	para "expansion line to"
+	para "Vuoi viaggiare"
+	line "sulla nostra"
+	para "nuova linea per"
 	line "Tunod?"
 	sdone
 

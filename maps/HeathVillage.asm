@@ -11,63 +11,66 @@ HeathVillage_MapScriptHeader:
 	return
 
 HeathVillageForestSign:
-	ctxt "Rinji's Forest"
+	ctxt "Bosco di Rinji"
 	done
 
 HeathVillageRestHouseSign:
-	ctxt "Rest house"
+	ctxt "Punto di ristoro"
 	done
 
 HeathVillageVillageSign:
-	ctxt "Holds rich"
-	next "traditions"
+	ctxt "Custode di ricche"
+	next "tradizioni"
 	done
 
 HeathVillageNPC1:
-	ctxt "I can climb any"
-	line "mountain in Naljo!"
+	ctxt "So scalare ogni"
+	line "monte di Naljo!"
 
-	para "Maybe someday I"
-	line "will be able to"
-	para "climb other famed"
-	line "mountains."
+	para "Forse un giorno"
+	line "scalerò altre"
+	para "montagne"
+	line "famose."
 	done
 
 HeathVillageNPC2:
-	ctxt "Inside is a small"
-	line "shrine dedicated"
-	para "to the Guardians"
-	line "of Naljo."
+	ctxt "Qui dentro c'è un"
+	line "piccolo santuario"
+	para "dedicato ai"
+	line "Guardiani di"
+	cont "Naljo."
 
-	para "Residents visit"
-	line "daily in hopes"
-	para "that they will"
-	line "awaken and watch"
-	cont "over us once more."
+	para "Gli abitanti lo"
+	line "visitano ogni"
+	para "giorno sperando"
+	line "che si risveglino"
+	para "e veglino di"
+	line "nuovo su di noi."
 	done
 
 HeathVillageNPC3:
-	ctxt "I'm going to be a"
-	line "Grass-type user,"
-	cont "just like Rinji."
+	ctxt "Userò i #mon di"
+	line "tipo Erba, come"
+	cont "Rinji."
 
-	para "Rinji loves"
-	line "everything about"
-	para "nature, and he's"
-	line "livid about the"
-	para "changes that are"
-	line "happening to our"
-	cont "dear region."
+	para "Rinji ama tutto"
+	line "della natura, ed"
+	para "è furioso per i"
+	line "cambiamenti che"
+	para "subisce la nostra"
+	line "cara regione."
 	done
 
 HeathVillageNPC4:
-	ctxt "I enjoy the vill-"
-	line "age traditions."
+	ctxt "Adoro le"
+	line "tradizioni del"
+	cont "villaggio."
 
-	para "It's a nice change"
-	line "of pace from the"
-	para "modernization that"
-	line "plagues society."
+	para "Sono un bel"
+	line "diversivo dalla"
+	para "modernità che"
+	line "affligge la"
+	cont "società."
 	done
 
 HeathVillageBicycleNPC:
@@ -107,45 +110,51 @@ HeathVillageBicycleNPC:
 	ret
 
 .introduction_text
-	ctxt "People these days"
-	line "don't appreciate"
-	cont "their legs enough."
+	ctxt "Oggi la gente non"
+	line "apprezza"
+	cont "abbastanza le"
+	cont "proprie gambe."
 	prompt
 
 .not_enough_steps_text
-	ctxt "Hmm<...> your shoes"
-	line "aren't worn in"
-	cont "enough."
+	ctxt "Hmm<...> le tue"
+	line "scarpe non sono"
+	cont "abbastanza"
+	cont "consumate."
 
-	para "Come back once"
-	line "you've shown an"
+	para "Torna quando"
+	line "avrai mostrato di"
 
-	para "appreciation for"
-	line "the power of"
-	cont "walking."
+	para "apprezzare il"
+	line "potere del"
+	cont "camminare."
 	done
 
 .give_bicycle_text
-	ctxt "I can tell by your"
-	line "shoes that you've"
-	cont "taken many steps."
+	ctxt "Dalle tue scarpe"
+	line "vedo che hai"
+	para "fatto molti"
+	line "passi."
 
-	para "It's nice knowing"
-	line "people that still"
-	cont "use their feet."
+	para "È bello conoscere"
+	line "gente che usa"
+	para "ancora i propri"
+	line "piedi."
 
-	para "As a token of"
-	line "gratitude, you can"
-	cont "have this Bicycle!"
+	para "In segno di"
+	line "gratitudine,"
+	para "prendi questa"
+	line "Bicicletta!"
 	sdone
 
 .already_gave_bicycle_text
-	ctxt "Having fun with"
-	line "your bicycle?"
+	ctxt "Ti diverti con la"
+	line "tua Bicicletta?"
 
-	para "It's astounding how"
-	line "many things your"
-	cont "legs can do!"
+	para "È incredibile"
+	line "quante cose sanno"
+	para "fare le tue"
+	line "gambe!"
 	done
 
 HeathVillage_MapEventHeader:: db 0, 0

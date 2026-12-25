@@ -1,15 +1,14 @@
-	ctxt "Aquarabbit" ; species name
+	ctxt "Acquniglio" ; species name
 	done
 	dw 8, 285 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The bubble-like"
-	next "pattern on its"
-	next "stomach helps it"
+	ctxt "Il motivo a bolle"
+	next "sul suo ventre lo"
+	next "aiuta a mimetiz-"
 	done
 .page2
-	ctxt "camouflage itself"
-	next "when it's in the"
-	next "water."
+	ctxt "zarsi quando si"
+	next "trova in acqua."
 	done

@@ -23,15 +23,15 @@ Route69SouthGateGuard:
 	jumptextfaceplayer .before_beating_rival_text
 
 .before_beating_rival_text
-	ctxt "Be careful."
+	ctxt "Fai attenzione."
 
-	para "At times, Naljo"
-	line "is unpredictable."
+	para "A volte Naljo è"
+	line "imprevedibile."
 	done
 
 .after_beating_rival_text
-	ctxt "Keep on fighting"
-	line "<'>til the end!"
+	ctxt "Continua a lottare"
+	line "fino alla fine!"
 	done
 
 Route69SouthGate_FirstTimeThrough:
@@ -64,61 +64,62 @@ Route69SouthGate_FirstTimeThrough:
 	step_end
 
 .opening_text
-	ctxt "Whoa there!"
+	ctxt "Ehi, un momento!"
 
-	para "I can't let you"
-	line "through, sorry."
+	para "Non posso farti"
+	line "passare, scusa."
 
-	para "There's a hold up"
-	line "at the house up"
-	para "ahead by some"
-	line "young punk."
+	para "C'è un'irruzione"
+	line "nella casa qui"
+	para "avanti, opera di"
+	line "un teppistello."
 
-	para "I've already"
-	line "called someone"
-	para "else to send"
-	line "backup."
+	para "Ho già chiamato"
+	line "qualcuno per"
+	para "mandare i"
+	line "rinforzi."
 
 	para "<...>"
 
-	para "<...>wait. Prof. Ilk"
-	line "sent you to help?"
+	para "<...>aspetta. Ti"
+	line "manda il Prof. Ilk"
+	cont "per aiutare?"
 
-	para "Well, I hope he"
-	line "knows what he's"
-	cont "doing<...>"
+	para "Be', spero sappia"
+	line "quel che fa<...>"
 
-	para "<...>look, I have to"
-	line "stand here 24/7"
-	para "ever since crime"
-	line "went up."
+	para "<...>senti, da quando"
+	line "il crimine è"
+	para "aumentato sto qui"
+	line "24 ore su 24."
 
-	para "It can be a real"
-	line "drag<...>"
+	para "È una bella"
+	line "lagna<...>"
 
-	para "Oh, sorry about"
-	line "complaining there."
+	para "Oh, scusa lo"
+	line "sfogo."
 
-	para "Anyway, I see you"
-	line "don't have a Map."
+	para "Comunque, vedo che"
+	line "non hai una"
+	cont "Cartina."
 
-	para "<...>so just take one,"
-	line "I don't feel like"
-	para "filing a missing"
-	line "persons report"
-	cont "today<...>"
+	para "<...>prendine una:"
+	line "non ho voglia di"
+	para "compilare denunce"
+	line "di scomparsa"
+	cont "oggi<...>"
 
-	para "<PLAYER> was handed"
-	line "a Town Map!"
+	para "<PLAYER> riceve"
+	line "una Cartina!"
 	done
 
 .after_map_text
-	ctxt "The house just up"
-	line "ahead is where the"
-	cont "commotion is."
+	ctxt "Il trambusto è"
+	line "nella casa poco"
+	cont "più avanti."
 
-	para "I bet you will be"
-	line "able to handle it!"
+	para "Scommetto che te"
+	line "la caverai!"
 	sdone
 
 Route69SouthGate_MapEventHeader:

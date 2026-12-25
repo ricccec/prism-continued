@@ -156,122 +156,123 @@ PhloxLabSwitchArrayEntrySizeEnd:
 PhloxLabF1_YellowPalette:
 	trainer EVENT_PHLOX_LAB_F1_YELLOW_PALETTE, PATROLLER, 17, .before_battle_text, .battle_won_text
 
-	ctxt "Forget this place!"
+	ctxt "Al diavolo questo"
+	line "posto!"
 
-	para "Maybe I'll go out"
-	line "to Kalos."
+	para "Magari me ne vado"
+	line "a Kalos."
 
-	para "I'm sure someone"
-	line "out there will"
-	para "appreciate my"
-	line "style and FLARE!"
+	para "Di sicuro qualcuno"
+	line "là apprezzerà il"
+	para "mio stile e il mio"
+	line "FLARE!"
 	done
 
 .before_battle_text
-	ctxt "Palette Red was an"
-	line "awful leader that"
-	para "never appreciated"
-	line "my fashion style."
+	ctxt "Palette Red era un"
+	line "pessimo capo che"
+	para "non ha mai capito"
+	line "il mio stile."
 
-	para "That's why he was"
-	line "easily upstaged by"
-	cont "a kid like you."
+	para "Per questo perfino"
+	line "tu l'hai battuto"
+	cont "con facilità."
 	done
 
 .battle_won_text
-	ctxt "No! The terrible"
-	line "lighting ruined my"
-	cont "shot at this!"
+	ctxt "No! Questa luce"
+	line "terribile mi ha"
+	cont "rovinato tutto!"
 	done
 
 PhloxLabF1_Trainer_1:
 	trainer EVENT_PHLOX_LAB_F1_TRAINER_1, SCIENTIST, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Judging by the way"
-	line "you fight, you"
-	para "must be a true"
-	line "#mon prodigy."
+	ctxt "A giudicare da"
+	line "come lotti, devi"
+	para "essere un vero"
+	line "prodigio #mon."
 	done
 
 .before_battle_text
-	ctxt "6 years of medical"
-	line "& #mon anatomy"
-	para "study will give me"
-	line "the upper hand in"
-	cont "this battle!"
+	ctxt "6 anni di studi di"
+	line "medicina e"
+	para "anatomia #mon:"
+	line "avrò io la meglio"
+	cont "in questa lotta!"
 	done
 
 .battle_won_text
-	ctxt "<...>6 years wasted<...>"
+	ctxt "<...>6 anni sprecati<...>"
 	done
 
 PhloxLabF1_Trainer_2:
 	trainer EVENT_PHLOX_LAB_F1_TRAINER_2, SCIENTIST, 5, .before_battle_text, .battle_won_text
 
-	ctxt "I should consider"
-	line "a career change."
+	ctxt "Dovrei pensare a"
+	line "cambiare lavoro."
 	done
 
 .before_battle_text
-	text "<...>Yes?"
+	text "<...>Sì?"
 	done
 
 .battle_won_text
-	ctxt "They don't pay me"
-	line "enough to care if"
-	cont "I lost to you."
+	ctxt "Non mi pagano"
+	line "abbastanza per"
+	cont "prendermela."
 	done
 
 PhloxLabF1_Trainer_3:
 	trainer EVENT_PHLOX_LAB_F1_TRAINER_3, SCIENTIST, 6, .before_battle_text, .battle_won_text
 
-	ctxt "If you were more"
-	line "considerate, you"
-	para "wouldn't jeopardize"
-	line "our employment."
+	ctxt "Con un po' più di"
+	line "riguardo, non"
+	para "rischieresti di"
+	line "farci licenziare."
 	done
 
 .before_battle_text
-	ctxt "Not you again!"
-	line "I just signed up"
-	para "for the company"
-	line "healthcare plan."
+	ctxt "Ancora tu! Mi sono"
+	line "appena iscritto"
+	para "all'assicurazione"
+	line "sanitaria interna."
 
-	para "There's no way I'm"
-	line "letting you take"
-	cont "down this company."
+	para "Non ti lascerò"
+	line "far crollare"
+	cont "questa azienda."
 	done
 
 .battle_won_text
-	ctxt "Oh well, I guess I"
-	line "need to file for"
-	cont "unemployment now."
+	ctxt "Vabbè, mi tocca"
+	line "fare domanda di"
+	cont "disoccupazione."
 	done
 
 PhloxLabF1_Trainer_4:
 	trainer EVENT_PHLOX_LAB_F1_TRAINER_4, SCIENTIST, 7, .before_battle_text, .battle_won_text
 
-	ctxt "I'm going to make"
-	line "this company many"
-	cont "millions, someday."
+	ctxt "Un giorno farò"
+	line "guadagnare milioni"
+	cont "a questa azienda."
 
-	para "Then they'll have"
-	line "to bump up my"
-	cont "measly salary."
+	para "Allora dovranno"
+	line "aumentarmi questo"
+	cont "misero stipendio."
 	done
 
 .before_battle_text
-	ctxt "There is so much"
-	line "research still"
-	cont "left to be done!"
+	ctxt "C'è ancora tanta"
+	line "ricerca da"
+	cont "portare avanti!"
 
-	para "I will stop you!"
+	para "Ti fermerò!"
 	done
 
 .battle_won_text
-	ctxt "I must preserve my"
-	line "findings for later"
-	cont "publishing."
+	ctxt "Devo salvare i"
+	line "miei risultati per"
+	cont "pubblicarli poi."
 	done
 
 PhloxLabSwitchText:
@@ -286,74 +287,74 @@ PhloxLabSwitchText:
 	ret
 
 .text
-	ctxt "Pressed the <STRBF2>"
-	line "Switch!"
+	ctxt "Interruttore"
+	line "<STRBF2> premuto!"
 	done
 
 .colors
-	db "Red@"
-	db "Blue@"
-	db "Green@"
-	db "Yellow@"
-	db "Brown@"
+	db "Rosso@"
+	db "Blu@"
+	db "Verde@"
+	db "Giallo@"
+	db "Marrone@"
 
 PhloxLabJournal_1:
 	jumptext .text
 
 .text
-	ctxt "It seems to be a"
-	line "journal entry."
+	ctxt "Sembra la pagina"
+	line "di un diario."
 
 	para "<...>"
 
-	para "Feb 6, 1986"
-	line "Cinnabar reports"
-	para "enhancements to"
-	line "the newborn will"
-	cont "begin immediately."
+	para "6 feb 1986"
+	line "Cremisopoli:"
+	para "i potenziamenti"
+	line "sul neonato"
+	cont "iniziano subito."
 
-	para "Will await data."
+	para "In attesa di dati."
 	done
 
 PhloxLabJournal_2:
 	jumptext .text
 
 .text
-	ctxt "Sep 2, 1986"
-	line "All communications"
-	para "from Cinnabar Lab"
-	line "have gone silent"
-	cont "for over 24 hours."
+	ctxt "2 set 1986"
+	line "Nessuna notizia"
+	para "dal laboratorio di"
+	line "Cremisopoli da"
+	cont "oltre 24 ore."
 
-	para "I fear something"
-	line "terrible has"
-	cont "happened."
+	para "Temo sia successo"
+	line "qualcosa di"
+	cont "terribile."
 	done
 
 PhloxLabJournal_3:
 	jumptext .text
 
 .text
-	ctxt "Sep 15, 1986"
-	line "No. 03 reports"
-	cont "from Cinnabar."
+	ctxt "15 set 1986"
+	line "Rapporto del n. 03"
+	cont "da Cremisopoli."
 
-	para "Lab destroyed,"
-	line "cause unknown."
+	para "Lab distrutto,"
+	line "causa ignota."
 
-	para "Authorities are"
-	line "investigating."
+	para "Le autorità"
+	line "indagano."
 
-	para "Fuji has vanished"
-	line "with the primary"
-	para "subject - probable"
-	line "treachery."
+	para "Fuji è sparito col"
+	line "soggetto primario:"
+	para "probabile"
+	line "tradimento."
 
-	para "No. 03 instructed"
-	line "to extract as much"
-	para "equipment as they"
-	line "can and to evade"
-	cont "detection."
+	para "Ordinato al n. 03"
+	line "di recuperare più"
+	para "attrezzature"
+	line "possibile e di non"
+	cont "farsi scoprire."
 	done
 
 

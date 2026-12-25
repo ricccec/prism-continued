@@ -5,30 +5,30 @@ AzaleaCharcoal_MapScriptHeader:
 	db 0
 
 AzaleaCharcoalNPC1:
-	ctxt "Our family"
-	line "produces charcoal"
-	cont "for the mart."
+	ctxt "La mia famiglia"
+	line "fa la carbonella"
+	cont "per il Market."
 
-	para "Our Farfetch'd"
-	line "cuts down trees"
-	para "in Ilex Forest to"
-	line "help."
+	para "Il nostro"
+	line "Farfetch'd aiuta"
+	para "tagliando alberi"
+	line "nel Bosco di"
+	cont "Lecci."
 
-	para "It's just tough on"
-	line "us every time it"
-	cont "starts to run off."
+	para "Peccato solo che"
+	line "ogni tanto provi"
+	cont "a scappare."
 	done
 
 AzaleaCharcoalNPC2:
-	ctxt "That landslide"
-	line "east of here has"
-	para "blocked off"
-	line "travelers."
+	ctxt "La frana a est"
+	line "blocca i"
+	cont "viaggiatori."
 
-	para "No matter for"
-	line "someone like"
-	para "myself though,"
-	line "I'll just climb it!"
+	para "Ma per uno come"
+	line "me non è niente:"
+	para "mi ci arrampico"
+	line "e via!"
 	done
 
 AzaleaCharcoal_MapEventHeader:: db 0, 0

@@ -9,119 +9,119 @@ Route68HiddenItem:
 	db GOLD_TOKEN
 
 Route68DirectionsSign:
-	ctxt "<LEFT> Acania Docks"
-	next "<RIGHT> Rijon Border"
+	ctxt "<LEFT> Molo Acania"
+	next "<RIGHT> Confine Rijon"
 	next "  (Hayward City)"
 	done
 
 Route68_Trainer_1:
 	trainer EVENT_ROUTE_68_TRAINER_1, OFFICER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Just don't cause"
-	line "any problems in"
-	cont "Rijon, please."
+	ctxt "Non creare guai"
+	line "a Rijon, mi"
+	cont "raccomando."
 
-	para "Naljo already has"
-	line "a pretty bad rep"
-	cont "over there."
+	para "Naljo ha già una"
+	line "brutta fama da"
+	cont "quelle parti."
 	done
 
 .before_battle_text
-	ctxt "You're thinking of"
-	line "leaving Naljo?"
+	ctxt "Pensi di lasciare"
+	line "Naljo?"
 
-	para "Can you handle it?"
+	para "Sei all'altezza?"
 	done
 
 .battle_won_text
-	ctxt "Looks like it."
+	ctxt "Direi di sì."
 	done
 
 Route68_Trainer_2:
 	trainer EVENT_ROUTE_68_TRAINER_2, SWIMMERM, 15, .before_battle_text, .battle_won_text
 
-	ctxt "What do you mean,"
-	line "<``>you don't really"
-	cont "recommend Naljo?<''>"
+	ctxt "In che senso"
+	line "<``>Naljo non te la"
+	cont "consiglio<''>?"
 	done
 
 .before_battle_text
-	ctxt "I'm from Rijon,"
-	line "just visiting to"
-	cont "experience Naljo."
+	ctxt "Vengo da Rijon,"
+	line "sono qui per"
+	cont "scoprire Naljo."
 	done
 
 .battle_won_text
-	ctxt "Oh yeah, I also"
-	line "like to battle"
-	cont "people from Naljo."
+	ctxt "Ah sì, mi piace"
+	line "anche lottare con"
+	cont "la gente di Naljo."
 	done
 
 Route68_Trainer_3:
 	trainer EVENT_ROUTE_68_TRAINER_3, SWIMMERM, 14, .before_battle_text, .battle_won_text
 
-	ctxt "The water is"
-	line "clearer here than"
-	para "everywhere else in"
-	line "Naljo."
+	ctxt "Qui l'acqua è più"
+	line "limpida che in"
+	para "ogni altro posto"
+	line "di Naljo."
 
-	para "You can see the"
-	line "#mon swimming"
-	cont "below us!"
+	para "Si vedono i"
+	line "#mon nuotare"
+	cont "sotto di noi!"
 	done
 
 .before_battle_text
-	ctxt "This is my"
-	line "favorite swimming"
-	cont "spot!"
+	ctxt "È il mio posto"
+	line "preferito per"
+	cont "nuotare!"
 	done
 
 .battle_won_text
-	ctxt "Whoops."
+	ctxt "Ops."
 	done
 
 Route68_Trainer_4:
 	trainer EVENT_ROUTE_68_TRAINER_4, SWIMMERF, 10, .before_battle_text, .battle_won_text
 
-	ctxt "I don't dunk my"
-	line "head, ever."
+	ctxt "Io la testa non"
+	line "la immergo mai."
 
-	para "My make-up would"
-	line "wash off!"
+	para "Mi si scioglie"
+	line "il trucco!"
 	done
 
 .before_battle_text
-	ctxt "When swimming, I"
-	line "do try to avoid"
-	para "dunking my head in"
-	line "the water."
+	ctxt "Quando nuoto"
+	line "cerco di non"
+	para "mettere la testa"
+	line "sott'acqua."
 	done
 
 .battle_won_text
-	ctxt "That was harsh."
+	ctxt "Che batosta."
 	done
 
 Route68_Trainer_5:
 	trainer EVENT_ROUTE_68_TRAINER_5, SWIMMERF, 11, .before_battle_text, .battle_won_text
 
-	ctxt "Some fly, some"
-	line "dig, some swim."
+	ctxt "C'è chi vola, chi"
+	line "scava, chi nuota."
 
-	para "I prefer swimming."
+	para "Per me, il nuoto."
 	done
 
 .before_battle_text
-	ctxt "So glad they built"
-	line "that dock town."
+	ctxt "Meno male che c'è"
+	line "la città dei moli."
 
-	para "I can rest between"
-	line "my swim to Torenia"
-	cont "from Hayward."
+	para "Mi riposo a metà"
+	line "nuotata tra"
+	cont "Hayward e Torenia."
 	done
 
 .battle_won_text
-	ctxt "Well, that tired"
-	line "me out all right."
+	ctxt "Be', questa sì"
+	line "che mi ha sfinita."
 	done
 
 Route68_MapEventHeader:: db 0, 0

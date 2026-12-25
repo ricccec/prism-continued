@@ -9,47 +9,44 @@ Route54HiddenItem:
 	db GOLD_TOKEN
 
 Route54Signpost:
-	ctxt "Merson Pass"
-	next "<UP> Merson Cave"
-	next "  Entrance"
+	ctxt "Passo Merson"
+	next "<UP> Ingresso della"
+	next "  Grotta Merson"
 	next "<RIGHT> Merson City"
 	done
 
 Route54_Trainer_1:
 	trainer EVENT_ROUTE_54_TRAINER_1, LASS, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Always prefer"
-	line "cute!"
+	ctxt "Sempre meglio ciò"
+	line "che è carino!"
 	done
 
 .before_battle_text
-	ctxt "Cutey cute cute!"
+	ctxt "Carino carinoso!"
 	done
 
 .battle_won_text
-	ctxt "Oh well, good"
-	line "game!"
+	ctxt "Vabbè, bella"
+	line "lotta!"
 	done
 
 Route54_Trainer_2:
 	trainer EVENT_ROUTE_54_TRAINER_2, SAGE, 7, .before_battle_text, .battle_won_text
 
-	ctxt "How you react to"
-	line "unexpected situa-"
-	para "tions is more"
-	line "important than the"
-	para "situations"
-	line "themselves."
+	ctxt "Come reagisci agli"
+	line "imprevisti conta"
+	para "più degli"
+	line "imprevisti stessi."
 	done
 
 .before_battle_text
-	ctxt "I have found inner"
-	line "peace."
+	ctxt "Ho trovato la pace"
+	line "interiore."
 	done
 
 .battle_won_text
-	ctxt "I remain"
-	line "emotionless."
+	ctxt "Resto impassibile."
 	done
 
 Route54_MapEventHeader:

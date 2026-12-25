@@ -90,79 +90,77 @@ PhloxLabF3CEO:
 	step_end
 
 .introduction_text
-	ctxt "I see you're here."
+	ctxt "Dunque eccoti qui."
 
-	para "A child cannot"
-	line "fathom all of the"
-	para "numerous factors"
-	line "that move this"
-	cont "world forward."
+	para "Un bambino non può"
+	line "capire i mille"
+	para "fattori che fanno"
+	line "andare avanti il"
+	cont "mondo."
 
-	para "They don't under-"
-	line "stand how little"
-	para "one can accomplish"
-	line "by clinging to"
-	para "such weak-minded,"
-	line "petty ideals."
+	para "Non capisce quanto"
+	line "poco si ottenga"
+	para "restando attaccati"
+	line "a ideali così"
+	para "deboli e"
+	line "meschini."
 
-	para "When I was young,"
-	line "I believed the"
-	para "improvement of"
-	line "#mon came from"
-	para "understanding the"
-	line "individuality,"
-	para "and so I set out"
-	line "to clone Pokemon"
-	para "in order to prove"
-	line "my hypothesis."
+	para "Da giovane credevo"
+	line "che per migliorare"
+	para "i #mon servisse"
+	line "capirne l'indivi-"
+	para "dualità: decisi"
+	line "quindi di clonarli"
+	para "per dimostrare la"
+	line "mia ipotesi."
 
-	para "Unfortunately,"
-	line "after the cloning"
-	para "incident which"
-	line "created Mewtwo,"
-	para "cloning of #mon"
-	line "was banned, and my"
-	para "life's work was"
-	line "stolen from me."
+	para "Purtroppo, dopo"
+	line "l'incidente che"
+	para "creò Mewtwo, la"
+	line "clonazione #mon"
+	para "fu vietata e il"
+	line "lavoro di una vita"
+	para "mi fu portato"
+	line "via."
 
-	para "I wanted to dis-"
-	line "cover the strength"
-	para "in the individual-"
-	line "ity of #mon."
+	para "Volevo scoprire la"
+	line "forza nell'indivi-"
+	para "dualità dei"
+	line "#mon."
 
-	para "Yet, it was the"
-	line "strength of an"
-	para "individual #mon"
-	line "that took away"
-	para "everything I'd"
-	line "built in life."
+	para "Eppure fu la forza"
+	line "di un #mon solo"
+	para "a togliermi tutto"
+	line "ciò che avevo"
+	para "costruito nella"
+	line "vita."
 
-	para "Since then, I've"
-	line "devoted my time"
-	para "into building a"
-	line "medical research"
-	para "company sworn to"
-	line "the advancement of"
-	para "mapping through"
-	line "the full genetic"
-	para "augmentation of"
-	line "all #mon."
+	para "Da allora mi sono"
+	line "dedicato a creare"
+	para "un'azienda di"
+	line "ricerca medica"
+	para "votata al"
+	line "progresso tramite"
+	para "il potenziamento"
+	line "genetico completo"
+	para "di tutti i"
+	line "#mon."
 
-	para "You may not agree"
-	line "with what I do,"
-	para "but it's men like"
-	line "me that keep the"
-	para "world moving ever"
-	line "forward, always."
+	para "Puoi non condivi-"
+	line "dere ciò che"
+	para "faccio, ma sono"
+	line "gli uomini come me"
+	para "a far progredire"
+	line "il mondo, sempre."
 
-	para "#mon are simply"
-	line "tools for us!"
+	para "Per noi i #mon"
+	line "sono solo arnesi!"
 
-	para "Battle me so you"
-	line "may know the"
-	para "superiority of the"
-	line "genetically-"
-	cont "altered #mon!"
+	para "Lotta con me e"
+	line "conoscerai la"
+	para "superiorità dei"
+	line "#mon alterati"
+	cont "geneticamente!"
 	sdone
 
 .battle_won_text
@@ -170,341 +168,341 @@ PhloxLabF3CEO:
 	done
 
 .officer_appears_text
-	ctxt "Well, well, we"
-	line "meet again, my"
-	cont "young friend."
+	ctxt "Bene, bene, ci"
+	line "rincontriamo,"
+	cont "giovane amico."
 
-	para "Once again, you've"
-	line "managed to do the"
-	cont "job of the police."
+	para "Di nuovo hai"
+	line "fatto tu il lavoro"
+	cont "della polizia."
 
-	para "I swear, you must"
-	line "be getting some"
-	para "extra information"
-	line "from someone on"
-	cont "the inside."
+	para "Scommetto che"
+	line "qualcuno di"
+	para "dentro ti passa"
+	line "informazioni"
+	cont "riservate."
 	sdone
 
 .officer_talks_to_black_text
-	ctxt "Anyways, you've"
-	line "done good work"
-	cont "here, kid."
+	ctxt "Comunque qui hai"
+	line "fatto un gran bel"
+	cont "lavoro, ragazzo."
 
-	para "Darn good work."
+	para "Davvero notevole."
 
-	para "Thanks to you,"
-	line "this corporation"
-	para "will pay hefty"
-	line "fines, and all"
-	para "those involved"
-	line "will be getting"
-	para "some prison time"
-	line "as well."
+	para "Grazie a te,"
+	line "questa azienda"
+	para "pagherà multe"
+	line "salate e tutti i"
+	para "coinvolti si"
+	line "faranno anche un"
+	para "bel po' di"
+	line "galera."
 	sdone
 
 .black_talks_text
-	ctxt "Black: And the"
-	line "#mon will be"
-	para "rehabilitated and"
-	line "sent back to their"
-	cont "original Trainers."
+	ctxt "Black: E i #mon"
+	line "saranno riabili-"
+	para "tati e restituiti"
+	line "ai loro Allenatori"
+	cont "originali."
 	sdone
 
 .officer_talks_to_player_text
-	ctxt "Officer: You know,"
-	line "kid, you did break"
-	cont "out of Saxifrage."
+	ctxt "Agente: Sai, però,"
+	line "tu sei evaso da"
+	cont "Saxifrage."
 
-	para "If you didn't help"
-	line "us out, you'd be"
-	cont "sent right back."
+	para "Se non ci avessi"
+	line "aiutato, saresti"
+	cont "già di nuovo lì."
 
-	para "But since you've"
-	line "helped out on our"
-	cont "investigations,"
-	para "I'm giving you a"
-	line "full pardon."
+	para "Ma visto l'aiuto"
+	line "nelle nostre"
+	cont "indagini,"
+	para "ti concedo la"
+	line "grazia piena."
 
-	para "Since this case is"
-	line "closed, it's time"
-	para "for me to go back"
-	line "to do what I enjoy"
-	cont "doing at home."
+	para "Ora che il caso è"
+	line "chiuso, posso"
+	para "tornare a fare ciò"
+	line "che amo, a casa"
+	cont "mia."
 
-	para "Being the one and"
-	line "only Gym Leader of"
-	cont "Spurge City."
+	para "Cioè l'unico e"
+	line "solo Capopalestra"
+	cont "di Spurge City."
 
-	para "I'm sure I'll be"
-	line "seeing you real"
-	cont "soon for a visit."
+	para "Sono certo che"
+	line "presto passerai a"
+	cont "trovarmi."
 
-	para "And the next time"
-	line "I see you, you"
-	para "should be prepared"
-	line "for a tough fight,"
-	para "because I don't"
-	line "just let anyone up"
-	para "to Rijon's League"
-	line "to show off my"
-	cont "precious badge."
+	para "E la prossima"
+	line "volta preparati a"
+	para "una lotta dura:"
+	line "non lascio salire"
+	para "chiunque alla Lega"
+	line "di Rijon a sfog-"
+	para "giare la mia"
+	line "preziosa"
+	cont "medaglia."
 	sdone
 
 PhloxLabF3Trainer1:
 	trainer EVENT_PHLOX_LAB_F3_TRAINER_1, SCIENTIST, 10, .before_battle_text, .battle_won_text
 
-	ctxt "Battling isn't my"
-	line "thing, really."
+	ctxt "Lottare non fa per"
+	line "me, davvero."
 
-	para "But the ones up"
-	line "ahead know what"
-	cont "they're doing."
+	para "Ma quelli più"
+	line "avanti sanno il"
+	cont "fatto loro."
 	done
 
 .before_battle_text
-	ctxt "Since I've been in"
-	line "charge of money,"
-	para "I've been setting"
-	line "aside some money"
-	para "for myself off the"
-	line "books, so I'm set."
+	ctxt "Da quando gestisco"
+	line "io i conti, metto"
+	para "da parte un po' di"
+	line "soldi in nero per"
+	para "me, quindi sono a"
+	line "posto."
 	done
 
 .battle_won_text
-	ctxt "You're looking at"
-	line "the new Executive"
-	cont "of Exeggutor!"
+	ctxt "Hai davanti il"
+	line "nuovo Exe-gutivo"
+	cont "degli Exeggutor!"
 	done
 
 PhloxLabF3Trainer2:
 	trainer EVENT_PHLOX_LAB_F3_TRAINER_2, SCIENTIST, 11, .before_battle_text, .battle_won_text
 
-	ctxt "This isn't what I"
-	line "want to do with my"
-	cont "life, honestly."
+	ctxt "Non è questo che"
+	line "voglio fare nella"
+	cont "vita, davvero."
 	done
 
 .before_battle_text
-	ctxt "I don't have time"
-	line "for this, kid."
+	ctxt "Non ho tempo per"
+	line "queste cose."
 
-	para "There's still a lot"
-	line "of timecards that"
-	cont "need filing."
+	para "Ho ancora un sacco"
+	line "di cartellini da"
+	cont "archiviare."
 	done
 
 .battle_won_text
-	ctxt "I guess I'll put in"
-	line "my two weeks<...>"
+	ctxt "Va bene, darò le"
+	line "dimissioni<...>"
 	done
 
 PhloxLabF3Trainer3:
 	trainer EVENT_PHLOX_LAB_F3_TRAINER_3, SCIENTIST, 12, .before_battle_text, .battle_won_text
 
-	ctxt "I should've waited"
-	line "until you beat the"
-	cont "CEO first, huh."
+	ctxt "Dovevo aspettare"
+	line "che battessi prima"
+	cont "il CEO, eh."
 	done
 
 .before_battle_text
-	ctxt "I'm glad you're"
-	line "taking over this"
-	cont "company for me."
+	ctxt "Che bello, stai"
+	line "conquistando"
+	cont "l'azienda per me."
 
-	para "Somebody had to,"
-	line "and once you do it"
-	para "I'll come from"
-	line "behind and steal"
-	cont "your victory!"
+	para "Qualcuno doveva"
+	line "farlo, e appena"
+	para "avrai finito io"
+	line "sbucherò a rubarti"
+	cont "la vittoria!"
 	done
 
 .battle_won_text
-	ctxt "Oh well<...>"
+	ctxt "Pazienza<...>"
 	done
 
 PhloxLabJournal_13:
 	jumptext .text
 
 .text
-	ctxt "May 25, 1999"
-	line "Former benefactor"
-	cont "has contacted us."
+	ctxt "25 mag 1999"
+	line "L'ex benefattore"
+	cont "si è rifatto vivo."
 
-	para "They claim to be"
-	line "experimenting with"
-	para "radio waves to"
-	line "induce evolution."
+	para "Dice di sperimen-"
+	line "tare onde radio"
+	para "per indurre"
+	line "l'evoluzione."
 
-	para "Premise is most"
-	line "intriguing."
+	para "Premessa molto"
+	line "interessante."
 
-	para "They have agreed"
-	line "to send more test"
-	para "subjects and their"
-	line "data in exchange"
-	para "for some of our"
-	line "enhanced #mon."
+	para "Manderà altri"
+	line "soggetti e i suoi"
+	para "dati in cambio"
+	line "di alcuni dei"
+	para "nostri #mon"
+	line "potenziati."
 
-	para "We have also been"
-	line "given many years"
-	cont "of funding!"
+	para "E ci ha garantito"
+	line "anni e anni di"
+	cont "fondi!"
 
-	para "These are very"
-	line "exciting times."
+	para "Tempi davvero"
+	line "entusiasmanti."
 	done
 
 PhloxLabJournal_14:
 	jumptext .text
 
 .text
-	ctxt "Aug 19, 2000"
-	line "Mahogany has gone"
-	para "quiet. Cause is"
-	line "undetermined."
+	ctxt "19 ago 2000"
+	line "Mogania tace."
+	para "Causa non"
+	line "determinata."
 
-	para "The last subjects"
-	line "have been received"
-	para "and experiments"
-	line "have begun."
+	para "Ricevuti gli"
+	line "ultimi soggetti,"
+	para "gli esperimenti"
+	line "sono iniziati."
 
-	para "Excellent results"
-	line "so far using the"
-	cont "radio method."
+	para "Risultati ottimi"
+	line "finora col metodo"
+	cont "radio."
 	done
 
 PhloxLabJournal_15:
 	jumptext .text
 
 .text
-	ctxt "May 13, 2005"
-	line "Funding has nearly"
-	cont "run dry."
+	ctxt "13 mag 2005"
+	line "I fondi sono quasi"
+	cont "esauriti."
 
-	para "No. 05 suggests we"
-	line "start to source"
-	para "from the local"
-	line "populace."
+	para "Il n. 05 propone"
+	line "di rifornirci"
+	para "dalla popolazione"
+	line "locale."
 
-	para "They reason no one"
-	line "cares for this"
-	para "town, ergo no one"
-	line "will be missed."
+	para "Dice che a nessuno"
+	line "importa di questo"
+	para "posto, ergo nessu-"
+	line "no verrà cercato."
 
-	para "Logic is sound."
-	line "Proceeding."
+	para "Logica solida."
+	line "Si procede."
 	done
 
 PhloxLabJournal_16:
 	jumptext .text
 
 .text
-	ctxt "Jul 20, 2009"
-	line "At last, we have"
-	para "been contacted by"
-	line "a new group."
+	ctxt "20 lug 2009"
+	line "Finalmente ci ha"
+	para "contattato un"
+	line "nuovo gruppo."
 
-	para "They have proposed"
-	line "a partnership."
+	para "Hanno proposto"
+	line "un'alleanza."
 
-	para "They are able to"
-	line "fund us, as well"
-	para "as gather test"
-	line "subjects."
+	para "Possono finanziar-"
+	line "ci e procurare"
+	para "anche i soggetti"
+	line "per i test."
 
-	para "This in exchange"
-	line "for our enhanced"
-	cont "#mon."
+	para "In cambio dei"
+	line "nostri #mon"
+	cont "potenziati."
 
-	para "We have agreed."
-	line "Production begins"
-	cont "immediately."
+	para "Abbiamo accettato."
+	line "La produzione"
+	cont "parte subito."
 	done
 
 PhloxLabJournal_17:
 	jumptext .text
 
 .text
-	ctxt "Jan 1, 2010"
-	line "Completed delivery"
-	para "of 6 enhanced"
-	line "Eevee from both"
-	para "methods of"
-	line "production."
+	ctxt "1 gen 2010"
+	line "Consegnati 6 Eevee"
+	para "potenziati,"
+	line "prodotti con"
+	para "entrambi i"
+	line "metodi."
 
-	para "All are performing"
-	line "exceptionally!"
+	para "Rendono tutti in"
+	line "modo eccezionale!"
 
-	para "We will no longer"
-	line "be short of raw"
-	cont "material."
+	para "La materia prima"
+	line "non ci mancherà"
+	cont "più."
 
-	para "We have finally"
-	line "perfected our"
-	cont "design."
+	para "Il progetto è"
+	line "finalmente"
+	cont "perfezionato."
 
-	para "We are going to be"
-	line "rich!"
+	para "Diventeremo"
+	line "ricchi!"
 	done
 
 PhloxLabJournal_18:
 	jumptext .text
 
 .text
-	ctxt "The date on this"
-	line "journal is recent;"
-	para "it looks like it"
-	line "has not been"
-	cont "finished yet<...>"
+	ctxt "La data di questo"
+	line "diario è recente;"
+	para "sembra che non sia"
+	line "ancora stato"
+	cont "finito<...>"
 
 	para "<...>"
 
-	para "Someone has broken"
-	line "into our lab and"
-	para "released our best"
-	line "test subjects!"
+	para "Qualcuno è entrato"
+	line "nel laboratorio e"
+	para "ha liberato i"
+	line "soggetti migliori!"
 
-	para "Our facilities"
-	line "have been damaged"
-	cont "significantly."
+	para "Le strutture hanno"
+	line "subìto gravi"
+	cont "danni."
 
-	para "I fear that what"
-	line "happened to the"
-	para "other labs over"
-	line "the years is"
-	para "finally happening"
-	line "to us."
+	para "Temo che ciò che è"
+	line "successo agli"
+	para "altri laboratori"
+	line "negli anni stia"
+	para "infine capitando"
+	line "anche a noi."
 
-	para "I shall not allow"
-	line "our efforts to be"
-	cont "in vain!"
+	para "Non permetterò che"
+	line "i nostri sforzi"
+	cont "siano stati vani!"
 
-	para "I have just sent"
-	line "copies of our"
-	para "plans, designs and"
-	line "research to anyone"
-	cont "I can reach."
+	para "Ho appena inviato"
+	line "copie di piani,"
+	para "progetti e ricer-"
+	line "che a chiunque sia"
+	cont "raggiungibile."
 
-	para "They will finish"
-	line "what we started,"
-	para "for the benefit of"
-	line "humanity!"
+	para "Finiranno ciò che"
+	line "abbiamo iniziato,"
+	para "per il bene"
+	line "dell'umanità!"
 
-	para "Even if I am"
-	line "arrested, surely"
-	para "no evidence will"
-	line "stick."
+	para "Anche se mi arres-"
+	line "teranno, nessuna"
+	para "prova potrà"
+	line "incastrarmi."
 
-	para "It's not like the"
-	line "subjects can talk"
-	para "(at least, not"
-	line "anymore), and even"
-	para "if they could, who"
-	line "would even beli-"
+	para "Non è che i sog-"
+	line "getti possano par-"
+	para "lare (ormai non"
+	line "più), e anche se"
+	para "potessero, chi mai"
+	line "ci credereb-"
 
 	para "<...>"
 
-	para "The file ends"
-	line "here."
+	para "Il testo finisce"
+	line "qui."
 	done
 
 PhloxLab3F_MapEventHeader:: db 0, 0

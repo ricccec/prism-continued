@@ -5,93 +5,90 @@ Route77Jewelers_MapScriptHeader:
 	db 0
 
 Route77JewelersRecipeBook:
-	ctxt "Recipes for making"
-	line "rings:"
+	ctxt "Ricette per creare"
+	line "anelli:"
 
-	para "Grass Ring:"
+	para "Anello Erba:"
 
-	para "One Leaf Stone,"
-	line "25 ash."
+	para "1 Pietrafoglia,"
+	line "25 cenere."
 
-	para "Fire Ring:"
+	para "Anello Fuoco:"
 
-	para "One Fire Stone,"
-	line "25 ash."
+	para "1 Pietrafocaia,"
+	line "25 cenere."
 
-	para "Water Ring:"
+	para "Anello Acqua:"
 
-	para "One Water Stone,"
-	line "50 ash."
+	para "1 Pietraidrica,"
+	line "50 cenere."
 
-	para "Thunder Ring:"
+	para "Anello Tuono:"
 
-	para "Two Thunderstones,"
-	line "50 ash."
+	para "2 Pietratuono,"
+	line "50 cenere."
 
-	para "Shiny Ring:"
+	para "AnelloBrillo:"
 
-	para "Three Shiny Stones"
-	line "and 75 ash."
+	para "3 Pietrabrillo"
+	line "e 75 cenere."
 
-	para "Dawn Ring:"
+	para "Anello Alba:"
 
-	para "Three Dawn Stones,"
-	line "75 ash."
+	para "3 Pietralbore,"
+	line "75 cenere."
 
-	para "Dusk Ring:"
+	para "Anello Nero:"
 
-	para "Three Dusk Stones,"
-	line "100 ash."
+	para "3 Neropietra,"
+	line "100 cenere."
 
-	para "Moon Ring:"
+	para "Anello Luna:"
 
-	para "Three Moon Stones,"
-	line "100 ash."
+	para "3 Pietralunare,"
+	line "100 cenere."
 	done
 
 Route77JewelersExplanationNPC:
-	ctxt "Ring making can"
-	line "be complicated."
+	ctxt "Creare anelli può"
+	line "essere complicato."
 
-	para "It costs one or"
-	line "more elemental"
-	para "stones and ash"
-	line "for each attempt."
+	para "Ogni tentativo"
+	line "costa una o più"
+	para "pietre elementali"
+	line "e della cenere."
 
-	para "You can collect"
-	line "ash by smelting"
-	para "coal, or by"
-	line "walking around"
-	cont "Firelight Caverns."
+	para "Raccogli cenere"
+	line "fondendo carbone"
+	para "o passeggiando"
+	line "per le Caverne"
+	cont "Firelight."
 
-	para "At level one,"
-	line "you can only make"
-	para "Grass Rings; but,"
-	line "as you get higher"
-	para "in level, you'll"
-	line "be able to make"
-	cont "more rings."
+	para "Al livello 1 crei"
+	line "solo Anelli Erba;"
+	para "ma salendo di"
+	line "livello potrai"
+	para "creare altri"
+	line "anelli."
 
-	para "There are seven"
-	line "different rings"
-	para "you can make, and"
-	line "each ring helps"
-	para "your #mon a"
-	line "different way in"
-	cont "battle!"
+	para "Gli anelli sono"
+	line "sette, e ognuno"
+	para "aiuta i #mon in"
+	line "un modo diverso"
+	cont "in lotta!"
 
-	para "Or, you can make"
-	line "batches of rings"
-	para "and sell them"
-	line "for profit."
+	para "Oppure puoi"
+	line "produrne in serie"
+	para "e venderli per"
+	line "guadagnarci."
 
-	para "Either way, ring"
-	line "making can make"
-	para "you broke, but"
-	line "if you keep at"
-	para "it, it's actually"
-	line "possible to make"
-	cont "a profit, too."
+	para "In ogni caso, gli"
+	line "anelli possono"
+	para "mandarti in"
+	line "rovina, ma con"
+	para "costanza si può"
+	line "anche andare in"
+	cont "attivo."
 	done
 
 Route77JewelersJeweler:
@@ -109,23 +106,22 @@ Route77JewelersSootSackDude:
 	closetextend
 
 .before_giving_soot_sack_text
-	ctxt "Funny."
+	ctxt "Buffo."
 
-	para "Wanting to make"
-	line "rings without a"
-	cont "Soot Sack."
+	para "Fare anelli senza"
+	line "un Sacco Cenere."
 
-	para "Well, I have a"
-	line "spare, so go ahead"
-	cont "and take mine."
+	para "Beh, ne ho uno di"
+	line "scorta: prendilo"
+	cont "pure."
 	sdone
 
 .already_gave_soot_sack_text
-	ctxt "Collect ash in"
-	line "that by walking"
-	para "around Firelight"
-	line "Caverns, or by"
-	cont "smelting coal!"
+	ctxt "Riempilo di cenere"
+	line "passeggiando per"
+	para "le Caverne"
+	line "Firelight o"
+	cont "fondendo carbone!"
 	done
 
 Route77Jewelers_MapEventHeader:

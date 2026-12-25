@@ -8,28 +8,29 @@ SaffronMagnetTrainEmployee:
 	farjump MagnetTrainScript
 
 SaffronMagnetTrainNPC1:
-	ctxt "Just riding on the"
-	line "train is a nice"
-	cont "way to relax."
+	ctxt "Un giro in treno è"
+	line "già di suo un bel"
+	para "modo per"
+	line "rilassarsi."
 	done
 
 SaffronMagnetTrainNPC2:
-	ctxt "<``>We're getting"
-	line "there<''>?"
+	ctxt "<``>Ci stiamo"
+	line "arrivando<''>?"
 
-	para "What is that"
-	line "supposed to mean?"
+	para "Che vorrebbe"
+	line "dire?"
 
-	para "I'm the one going"
-	line "there."
+	para "Sono io che ci"
+	line "sto andando."
 
-	para "They had better"
-	line "already be there!"
+	para "Loro è meglio che"
+	line "ci siano già!"
 
-	para "I don't want to run"
-	line "off the rails"
-	para "because they aren't"
-	line "there yet!"
+	para "Non voglio finire"
+	line "fuori dai binari"
+	para "perché loro non"
+	line "sono ancora là!"
 	done
 
 SaffronMagnetTrain_MapEventHeader:

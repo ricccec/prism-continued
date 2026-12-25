@@ -7,63 +7,62 @@ SaffronFightingDojo_MapScriptHeader:
 SaffronFightingDojo_Trainer_1:
 	trainer EVENT_SAFFRON_FIGHTING_DOJO_TRAINER_1, BLACKBELT_T, 7, .before_battle_text, .battle_won_text
 
-	ctxt "The prime fighters"
-	line "across the land"
-	cont "train here."
+	ctxt "I lottatori più"
+	line "forti del paese"
+	cont "si allenano qui."
 	done
 
 .before_battle_text
-	ctxt "Hoohah!"
+	ctxt "Huuhah!"
 
-	para "Where might you"
-	line "come from?"
+	para "E tu da dove"
+	line "verresti?"
 	done
 
 .battle_won_text
-	ctxt "Came to seek out"
-	line "our master, huh?"
+	ctxt "Cerchi il nostro"
+	line "maestro, eh?"
 	done
 
 SaffronFightingDojo_Trainer_2:
 	trainer EVENT_SAFFRON_FIGHTING_DOJO_TRAINER_2, BLACKBELT_T, 8, .before_battle_text, .battle_won_text
 
-	ctxt "We fear nothing"
-	line "tough, but psychic"
-	para "power frightens"
-	line "us!"
+	ctxt "I colpi non ci"
+	line "fanno paura, ma i"
+	para "poteri psichici"
+	line "ci terrorizzano!"
 	done
 
 .before_battle_text
-	ctxt "This Fighting Dojo"
-	line "belonged to the"
-	para "Elite Four's very"
-	line "own Koichi!"
+	ctxt "Questo Dojo di"
+	line "Lotta apparteneva"
+	para "a Koichi dei"
+	line "Superquattro!"
 
-	para "Don't underestimate"
-	line "us!"
+	para "Non ci"
+	line "sottovalutare!"
 	done
 
 .battle_won_text
-	ctxt "Master Koichi, I"
-	line "have failed you!"
+	ctxt "Maestro Koichi, ti"
+	line "ho deluso!"
 	done
 
 SaffronFightingDojo_Trainer_3:
 	trainer EVENT_SAFFRON_FIGHTING_DOJO_TRAINER_3, BLACKBELT_T, 9, .before_battle_text, .battle_won_text
 
-	ctxt "Wait <'>til you see"
-	line "our master!"
+	ctxt "Aspetta di vedere"
+	line "il nostro maestro!"
 	done
 
 .before_battle_text
-	ctxt "Do you like your"
-	line "mouth or fists"
-	cont "doing the talking?"
+	ctxt "Preferisci far"
+	line "parlare la bocca"
+	cont "o i pugni?"
 	done
 
 .battle_won_text
-	ctxt "I take it it's the"
-	line "latter."
+	ctxt "Direi la seconda."
 	done
 
 SaffronFightingDojoMaster:
@@ -93,51 +92,53 @@ SaffronFightingDojoMaster:
 	jumptext .received_item_text
 
 .already_battled_text
-	ctxt "Keep on getting"
-	line "stronger, because"
-	para "I'll always be"
-	line "training too!"
+	ctxt "Continua a farti"
+	line "più forte, perché"
+	para "anch'io non"
+	line "smetterò mai di"
+	cont "allenarmi!"
 	done
 
 .before_battle_text
-	ctxt "Hey!"
+	ctxt "Ehi!"
 
-	para "I am Kiyo, the"
-	line "Karate King!"
+	para "Sono Kiyo, il Re"
+	line "del Karate!"
 
-	para "Koichi's number one"
-	line "disciple!"
+	para "Discepolo numero"
+	line "uno di Koichi!"
 
-	para "You!"
+	para "Tu!"
 
-	para "Battle time!"
+	para "Si lotta!"
 
 	para "Hwaaarggh!"
 	sdone
 
 .battle_won_text
-	ctxt "I'm beaten!"
+	ctxt "Mi hai battuto!"
 
 	para "Waaaarggh!"
 	done
 
 .earned_item_text
-	ctxt "I'm crushed!"
+	ctxt "Sono a pezzi!"
 
-	para "You earned this"
-	line "belt!"
+	para "Questa cintura è"
+	line "tutta tua!"
 	sdone
 
 .received_item_text
-	ctxt "It'll make your"
-	line "fighting #mon"
-	para "even more"
-	line "powerful!"
+	ctxt "Renderà i tuoi"
+	line "#mon di tipo"
+	para "Lotta ancora più"
+	line "potenti!"
 	done
 
 .no_room_for_item_text
-	ctxt "You foolish child,"
-	line "make some room!"
+	ctxt "Che sciocchezza,"
+	line "fai un po' di"
+	cont "spazio!"
 	done
 
 SaffronFightingDojo_MapEventHeader:: db 0, 0

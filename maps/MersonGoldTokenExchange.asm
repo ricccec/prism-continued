@@ -101,21 +101,22 @@ MersonGoldTokenExchange_AfterFillingDex:
 	jumptext MersonGoldTokenExchange_Text_AfterFillingDex
 
 MersonGoldTokenExchange_Text_Intro:
-	ctxt "Hello, I am a huge"
-	line "fan of #mon!"
+	ctxt "Salve! Sono un"
+	line "gran fan dei"
+	cont "#mon!"
 
-	para "For every 30"
-	line "#mon you own, I"
-	para "will give you 4"
-	line "Gold Tokens."
+	para "Ogni 30 #mon"
+	line "che possiedi ti"
+	para "darò 4 Gettoni"
+	line "d'Oro."
 
-	para "Great deal, huh?"
+	para "Buon affare, no?"
 	sdone
 
 MersonGoldTokenExchange_Text_NeedMoreSpace:
-	ctxt "You need more"
-	line "space for your"
-	cont "gift!"
+	ctxt "Ti serve più"
+	line "spazio per il"
+	cont "regalo!"
 	done
 
 MersonGoldTokenExchange_Text_PassedMilestone:
@@ -124,8 +125,8 @@ MersonGoldTokenExchange_Text_PassedMilestone:
 	ld hl, .text
 	ret
 .text
-	ctxt "You passed the"
-	line "<STRBF1> milestone!"
+	ctxt "Hai superato il"
+	line "<STRBF1> traguardo!"
 	done
 
 MersonGoldTokenExchange_Text_RequirementsForMilestone:
@@ -141,12 +142,12 @@ MersonGoldTokenExchange_Text_RequirementsForMilestone:
 	ld hl, .text
 	ret
 .text
-	ctxt "You need to own"
+	ctxt "Devi possedere"
 	line "@"
 	deciram hTemp, 1, 3
-	ctxt " #mon in"
-	para "order to pass the"
-	line "<STRBF1> milestone!"
+	ctxt " #mon per"
+	para "superare il"
+	line "<STRBF1> traguardo!"
 	done
 
 MersonGoldTextExchange_GetMilestoneNumber:
@@ -167,99 +168,95 @@ MersonGoldTextExchange_GetMilestoneNumber:
 	ret
 
 MersonGoldTokenExchange_Text_OrdinalNumbers:
-	db "first@"
-	db "second@"
-	db "third@"
-	db "fourth@"
-	db "fifth@"
-	db "sixth@"
-	db "seventh@"
-	db "eighth@"
+	db "primo@"
+	db "secondo@"
+	db "terzo@"
+	db "quarto@"
+	db "quinto@"
+	db "sesto@"
+	db "settimo@"
+	db "ottavo@"
 
 MersonGoldTokenExchange_Text_FinishedDex:
-	ctxt "Impressive!"
+	ctxt "Notevole!"
 
-	para "You finished the"
-	line "Naljo #dex!"
+	para "Hai completato il"
+	line "#dex di Naljo!"
 
-	para "As promised, here"
-	line "is my very special"
-	cont "gift."
+	para "Come promesso,"
+	line "ecco il mio regalo"
+	cont "specialissimo."
 	sdone
 
 MersonGoldTokenExchange_Text_TicketGrantsAccessToShop:
-	ctxt "This ticket grants"
-	line "you access to a"
-	para "special shop some-"
-	line "where in Rijon."
+	ctxt "Questo biglietto"
+	line "ti dà accesso a un"
+	para "negozio speciale,"
+	line "da qualche parte"
+	cont "a Rijon."
 
-	para "Oh, I remember"
-	line "when I used to use"
-	para "it to buy the rare"
-	line "items they had for"
-	cont "sale."
+	para "Ah, quando lo"
+	line "usavo per comprare"
+	para "gli oggetti rari"
+	line "che vendevano<...>"
 
-	para "But I have no use"
-	line "for it anymore."
+	para "Ma ormai non mi"
+	line "serve più."
 
-	para "Oh, if only I"
-	line "could remember"
-	para "where it was, then"
-	line "I'd tell you."
+	para "Se solo ricordassi"
+	line "dov'era, te lo"
+	cont "direi."
 
-	para "All I can remember"
-	line "is taking the"
-	para "Magnet Train from"
-	line "Naljo to arrive"
-	cont "there."
+	para "Ricordo solo che"
+	line "ci arrivavo col"
+	para "Magnetotreno da"
+	line "Naljo."
 	done
 
 MersonGoldTokenExchange_Text_RequirementsForSpecialGift:
-	ctxt "I have a very"
-	line "special gift for"
-	para "those who complete"
-	line "the Naljo #dex!"
+	ctxt "Ho un regalo molto"
+	line "speciale per chi"
+	para "completa il"
+	line "#dex di Naljo!"
 
-	para "Come back when you"
-	line "complete it to get"
-	para "a very special"
-	line "gift."
+	para "Torna a trovarmi"
+	line "quando l'avrai"
+	cont "completato."
 	done
 
 MersonGoldTokenExchange_Text_AllICanRememberAboutSecretShop:
-	ctxt "Hmm<...> somewhere"
-	line "near the Magnet"
-	cont "Train<...>"
+	ctxt "Hmm<...> da qualche"
+	line "parte vicino al"
+	cont "Magnetotreno<...>"
 
-	para "Anyway, congratul-"
-	line "ations on your"
-	cont "accomplishment."
+	para "Comunque,"
+	line "congratulazioni"
+	cont "per l'impresa."
 
-	para "You've made a"
-	line "#mon fan very"
-	cont "happy."
+	para "Hai reso molto"
+	line "felice un fan dei"
+	cont "#mon."
 	done
 
 MersonGoldTokenExchange_Text_WhatSecretShopInSilphWarehouse:
-	ctxt "What? The shop is"
-	line "in the Silph"
-	cont "Warehouse?"
+	ctxt "Cosa? Il negozio è"
+	line "nel Deposito"
+	cont "Silph?"
 
-	para "Oh, I remember it"
-	line "now!"
+	para "Ah, ora ricordo!"
 
-	para "Well, enjoy what"
-	line "it has to offer!"
+	para "Goditi la sua"
+	line "merce!"
 	done
 
 MersonGoldTokenExchange_Text_AfterFillingDex:
-	ctxt "I'm still in shock"
-	line "and awe over your"
-	cont "accomplishment."
+	ctxt "Sono ancora"
+	line "sbalordito dalla"
+	cont "tua impresa."
 
-	para "You've made a"
-	line "#mon fan very"
-	cont "happy."
+	para "Hai reso molto"
+	line "felice un fan dei"
+	cont "#mon."
 	done
 
 MersonGoldTokenExchange_MapEventHeader:: db 0, 0

@@ -15,34 +15,34 @@ JaeruCity_GoldToken:
 	db GOLD_TOKEN
 
 JaeruCityCitySign:
-	ctxt "The impossible to"
-	next "pronounce city"
+	ctxt "La città dal nome"
+	next "impronunciabile"
 	done
 
 JaeruCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Sparky"
+	ctxt "Palestra #mon"
+	next "Capo: Sparky"
 	nl   ""
-	next "The Trainer that"
-	next "shocks everybody!"
+	next "L'Allenatore che"
+	next "folgora tutti!"
 	done
 
 JaeruCityNPC1:
-	ctxt "Sparky lost his"
-	line "edge; see for"
-	cont "yourself."
+	ctxt "Sparky ha perso"
+	line "lo smalto; va' a"
+	cont "vedere di persona."
 	done
 
 JaeruCityNPC2:
-	ctxt "They sell some of"
-	line "the best beer"
-	cont "right here!"
+	ctxt "Qui vendono una"
+	line "delle birre"
+	cont "migliori!"
 	done
 
 JaeruCityNPC3:
-	ctxt "If you go north,"
-	line "you'll end up at"
-	cont "the Rijon League."
+	ctxt "Andando a nord"
+	line "arriverai alla"
+	cont "Lega Rijon."
 	done
 
 JaeruCity_MapEventHeader:: db 0, 0

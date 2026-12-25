@@ -5,19 +5,19 @@ PhloxPokecenter_MapScriptHeader:
 	db 0
 
 PhloxPokecenterNPC1:
-	ctxt "I'm going to stay"
-	line "in here until it"
-	cont "warms up outside."
+	ctxt "Resto qui dentro"
+	line "finché fuori non"
+	cont "si scalda un po'."
 	done
 
 PhloxPokecenterNPC2:
-	ctxt "I say, this quiet"
-	line "mountain town is"
-	cont "intoxicating."
+	ctxt "Però, questo paese"
+	line "di montagna è"
+	cont "inebriante."
 
-	para "I may just buy a"
-	line "house and move"
-	cont "here to Phlox!"
+	para "Quasi quasi compro"
+	line "casa e mi"
+	cont "trasferisco qui!"
 	done
 
 PhloxPokecenter_MapEventHeader:

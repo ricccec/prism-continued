@@ -1,15 +1,15 @@
-	ctxt "Mushroom" ; species name
+	ctxt "Fungo" ; species name
 	done
 	dw 4, 45 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It spouts poison"
-	next "spores from the"
-	next "top of its head."
+	ctxt "Sparge spore"
+	next "velenose dalla"
+	next "cima della testa."
 	done
 .page2
-	ctxt "These spores cause"
-	next "pain all over if"
-	next "inhaled."
+	ctxt "Se inalate,"
+	next "provocano dolore"
+	next "in tutto il corpo."
 	done

@@ -16,16 +16,17 @@ SaffronMrPsychicNPC:
 	closetextend
 
 .before_giving_TM_text
-	ctxt "You were expecting"
-	line "this, right?"
+	ctxt "Te l'aspettavi,"
+	line "vero?"
 	sdone
 
 .after_giving_TM_text
-	ctxt "TM29 is Psychic."
+	ctxt "La MT29 è"
+	line "Psichico."
 
-	para "It may lower the"
-	line "target's Special"
-	cont "Defense."
+	para "Può ridurre la"
+	line "Dif. Speciale del"
+	cont "bersaglio."
 	done
 
 SaffronMrPsychic_MapEventHeader:

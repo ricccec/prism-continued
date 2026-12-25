@@ -48,42 +48,41 @@ SilphWarehouseF1Guard:
 	step_end
 
 SilphWarehouseF1GuardMoved:
-	ctxt "Please, enter as"
-	line "you wish."
+	ctxt "Prego, entra pure"
+	line "quando vuoi."
 	done
 
 SilphWarehouseF1Guard_Text_NotAllowedUpstairs:
-	ctxt "Sorry, you're not"
-	line "allowed up any"
-	para "further unless"
-	line "you're a Silph"
-	cont "employee."
+	ctxt "Spiacente, non"
+	line "puoi salire oltre"
+	para "se non lavori per"
+	line "la Silph."
 	prompt
 
 SilphWarehouseF1Guard_Text_NothingOfInterest:
-	ctxt "There isn't"
-	line "anything up there"
-	cont "of interest."
+	ctxt "Lassù non c'è"
+	line "niente di"
+	cont "interessante."
 	done
 
 SilphWarehouseF1Guard_Text_WaitIsThatShopTicket:
-	ctxt "Hold on."
+	ctxt "Un momento."
 
-	para "Is that the Shop"
-	line "Ticket?"
+	para "Quello è il Buono"
+	line "Spesa?"
 
-	para "Oh my, it really"
-	line "is!"
+	para "Caspita, lo è"
+	line "davvero!"
 
-	para "Trainers who are"
-	line "in possession of"
-	para "the Shop Ticket"
-	line "are known to be"
-	para "true champions of"
+	para "Gli Allenatori in"
+	line "possesso del"
+	para "Buono Spesa sono"
+	line "noti come veri"
+	para "campioni di"
 	line "#mon."
 
-	para "Please, enter as"
-	line "you wish."
+	para "Prego, entra pure"
+	line "quando vuoi."
 	sdone
 
 SilphWarehouseF1_MapEventHeader:

@@ -1,15 +1,14 @@
-	ctxt "Lightning" ; species name
+	ctxt "Luminoso" ; species name
 	done
 	dw 8, 245 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The negatively"
-	next "charged ions"
-	next "generated in its"
+	ctxt "Gli ioni negativi"
+	next "generati nel suo"
+	next "pelo producono un"
 	done
 .page2
-	ctxt "fur create a"
-	next "constant sparking"
-	next "noise."
+	ctxt "crepitio di scin-"
+	next "tille costante."
 	done

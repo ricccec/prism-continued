@@ -15,42 +15,42 @@ MilosF1_Rival:
 	jumptext .after_battle_text
 
 .before_battle_text
-	ctxt "Oh, look, it's the"
-	line "little kid who"
-	cont "just won't quit."
+	ctxt "Oh, guarda, il"
+	line "marmocchio che non"
+	cont "molla mai."
 
-	para "Your persistence"
-	line "is nothing but a"
-	para "nuisance to all"
-	line "Naljo residents."
+	para "La tua insistenza"
+	line "è solo un fastidio"
+	para "per tutti gli"
+	line "abitanti di Naljo."
 
-	para "I'm bloody tired of"
-	line "this little goody-"
-	para "two-shoes trying"
-	line "to hinder my big"
-	cont "ambitions again."
+	para "Sono stufo di"
+	line "questo santarello"
+	para "che intralcia di"
+	line "nuovo le mie"
+	cont "grandi ambizioni."
 
-	para "Your #mon"
-	line "better know how"
-	cont "to fight by now."
+	para "Spero che ormai i"
+	line "tuoi #mon"
+	cont "sappiano lottare."
 	done
 
 .battle_won_text
-	ctxt "I'm not hard"
-	line "enough on these"
-	cont "wimp #mon!"
+	ctxt "Sono troppo tenero"
+	line "con questi #mon"
+	cont "rammolliti!"
 	done
 
 .after_battle_text
-	ctxt "Look, I do what I"
-	line "gotta do, OK?"
+	ctxt "Senti, io faccio"
+	line "quel che devo, OK?"
 
-	para "A guy like me"
-	line "doesn't need to"
-	cont "explain himself."
+	para "Uno come me non"
+	line "deve spiegazioni a"
+	cont "nessuno."
 
-	para "Just<...> Just"
-	line "leave me alone."
+	para "Solo<...> lasciami"
+	line "in pace."
 	done
 
 MilosF1Officer:
@@ -91,98 +91,98 @@ MilosF1Officer:
 	ret
 
 .introduction_text
-	ctxt "I'm guarding this"
-	line "area right here."
+	ctxt "Sto sorvegliando"
+	line "questa zona."
 
-	para "Hm<...> Wait,"
-	line "who are you?"
+	para "Hm<...> Un attimo,"
+	line "tu chi sei?"
 
 	para "<...>"
 
-	para "I see."
+	para "Capisco."
 
-	para "Well, do you have"
-	line "any sort of ID<...>?"
+	para "Hai un documento"
+	line "d'identità<...>?"
 
-	para "A visa?"
+	para "Un visto?"
 
-	para "A passport?"
+	para "Un passaporto?"
 	sdone
 
 .before_battle_text
-	ctxt "Wait, you fit the"
-	line "profile of the"
-	para "wanted criminal"
-	line "we've been on the"
-	cont "lookout for."
+	ctxt "Alt! Corrispondi"
+	line "all'identikit del"
+	para "criminale che"
+	line "stiamo cercando."
 
-	para "A kid with spiky"
-	line "hair let us know"
-	para "of some foreigner"
-	line "that's vandalizing"
-	para "this area, and has"
-	line "been mistreating"
-	cont "poor #mon."
+	para "Un ragazzino coi"
+	line "capelli a punta ci"
+	para "ha segnalato uno"
+	line "straniero che"
+	para "vandalizza la zona"
+	line "e maltratta i"
+	cont "poveri #mon."
 
 	para "<...>"
 
-	para "Wait, so you can"
-	line "prove that you"
-	para "in fact treat your"
-	line "#mon with the"
-	para "love and respect"
-	line "that they deserve?"
+	para "Aspetta: puoi"
+	line "dimostrare di"
+	para "trattare i tuoi"
+	line "#mon con amore"
+	para "e il rispetto che"
+	line "meritano?"
 
-	para "Fine, let's see"
-	line "how you battle."
+	para "Bene, vediamo come"
+	line "te la cavi in"
+	cont "lotta."
 	sdone
 
 .battle_won_text
-	ctxt "I guess I stand"
-	line "corrected!"
+	ctxt "Devo proprio"
+	line "ricredermi!"
 	done
 
 .after_battle_text
-	ctxt "Well, you proved"
-	line "yourself, that"
-	cont "much I can say."
+	ctxt "Beh, hai dato"
+	line "prova di te,"
+	cont "questo sì."
 
-	para "However, you're"
-	line "still not allowed"
-	cont "to be here."
+	para "Però non puoi"
+	line "comunque stare"
+	cont "qui."
 
-	para "Come with me."
+	para "Vieni con me."
 	sdone
 
 .mission_text
-	ctxt "If you're willing"
-	line "to go undercover"
-	para "for me and find"
-	line "another criminal,"
-	cont "I'll let you stay."
+	ctxt "Se accetti di"
+	line "infiltrarti per me"
+	para "e scovare un altro"
+	line "criminale, ti"
+	cont "lascerò restare."
 
-	para "Palette Patrollers"
-	line "are loitering"
-	para "nearby, and I"
-	line "need your help"
-	para "arresting one of"
-	line "them."
+	para "Qui vicino ci sono"
+	line "dei Palette"
+	para "Patroller, e devi"
+	line "aiutarmi ad"
+	cont "arrestarne uno."
 
-	para "Here - take this"
-	line "suit, gain their"
-	para "trust, and bring"
-	line "them to me."
+	para "Tieni: mettiti"
+	line "questa divisa,"
+	para "guadagna la loro"
+	line "fiducia e portane"
+	cont "uno da me."
 	sdone
 
 .after_getting_changed_text
-	ctxt "You look<...>"
+	ctxt "Ti sta<...>"
 
-	para "Well<...>"
+	para "Beh<...>"
 
-	para "Interesting."
+	para "Interessante."
 
-	para "Lure one of those"
-	line "thugs back here."
+	para "Attira qui uno di"
+	line "quei teppisti."
 	done
 
 MilosF1_MapEventHeader:: db 0, 0

@@ -19,46 +19,44 @@ BrownsHouseF1Mom:
 	jumptext .after_TM_text
 
 .not_fought_yet_text
-	ctxt "I'm worried sick"
-	line "about my son"
-	cont "Brown."
+	ctxt "Sono in pena per"
+	line "mio figlio Brown."
 
-	para "If you ever find"
-	line "him, please let"
-	cont "me know he's OK."
+	para "Se mai lo trovi,"
+	line "fammi sapere che"
+	cont "sta bene."
 	done
 
 .give_TM_text
-	ctxt "What?"
+	ctxt "Cosa?"
 
-	para "Brown is in the"
-	line "Mystery Zone?"
+	para "Brown è nella"
+	line "Zona Misteriosa?"
 
-	para "He could have"
-	line "called, but at"
-	para "least I feel"
-	line "better knowing he's"
-	cont "safe."
+	para "Poteva almeno"
+	line "chiamare, ma mi"
+	para "consola sapere"
+	line "che è al sicuro."
 
-	para "Take this gift,"
-	line "please."
+	para "Accetta questo"
+	line "regalo, ti prego."
 	sdone
 
 .after_TM_text
-	ctxt "This TM holds a"
-	line "very special move,"
-	cont "Prism Spray."
+	ctxt "Questa MT contiene"
+	line "una mossa unica,"
+	cont "SpruzzoPrism."
 
-	para "This move's type is"
-	line "randomized every"
-	cont "time you use it!"
+	para "Il suo tipo cambia"
+	line "a caso ogni volta"
+	cont "che la usi!"
 	done
 
 .already_gave_TM_text
-	ctxt "Thank you again"
-	line "for putting a"
-	para "widow's mind at"
-	line "ease."
+	ctxt "Grazie ancora per"
+	line "aver dato pace al"
+	para "cuore di una"
+	line "vedova."
 	done
 
 BrownsHouseF1_MapEventHeader:: db 0, 0

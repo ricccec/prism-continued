@@ -5,63 +5,68 @@ GoldenrodGym_MapScriptHeader:
 	db 0
 
 GoldenrodGymSign:
-	ctxt "Goldenrod Gym"
+	ctxt "Palestra di"
+	line "Fiordoropoli"
 
-	para "Leader: Whitney"
+	para "Capopalestra:"
+	line "Chiara"
 	done
 
 GoldenrodGymGuide:
 	ctxt "Yo!"
 
-	para "Whitney here has"
-	line "always been made"
-	cont "out to be a sissy<...>"
+	para "Chiara è sempre"
+	line "passata per una"
+	cont "frignona<...>"
 
-	para "<...>but she's really"
-	line "toughened up!"
+	para "<...>ma si è fatta"
+	line "tosta davvero!"
 
-	para "She used to focus"
-	line "on Normal types,"
-	para "but she now uses"
-	line "Fairy types to"
-	para "cover their"
-	line "weaknesses!"
+	para "Prima puntava sui"
+	line "tipi Normale, ora"
+	para "usa i tipi"
+	line "Folletto per"
+	para "coprirne le"
+	line "debolezze!"
 	done
 
 GoldenrodGym_Trainer_1:
 	trainer EVENT_GOLDENROD_GYM_TRAINER_1, BEAUTY, 3, .before_battle_text, .battle_won_text
 
-	ctxt "You must be really"
-	line "good to beat me!"
+	ctxt "Per battermi devi"
+	line "essere davvero"
+	cont "in gamba!"
 
-	para "Never stop!"
+	para "Non fermarti mai!"
 	done
 
 .before_battle_text
-	ctxt "I can't wait to"
-	line "see your cute"
-	cont "#mon!"
+	ctxt "Non vedo l'ora di"
+	line "vedere i tuoi"
+	para "#mon"
+	line "carini!"
 
-	para "My #mon won't"
-	line "hold back!"
+	para "I miei non si"
+	line "tratterranno!"
 	done
 
 .battle_won_text
-	ctxt "Oh, is that it?"
+	ctxt "Oh, tutto qui?"
 	done
 
 GoldenrodGym_Trainer_2:
 	trainer EVENT_GOLDENROD_GYM_TRAINER_2, BEAUTY, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Normal #mon can"
-	line "learn all sorts of"
-	cont "moves from TMs."
+	ctxt "I #mon Normale"
+	line "imparano ogni tipo"
+	para "di mossa dalle"
+	line "MT."
 	done
 
 .before_battle_text
-	ctxt "Give it your best"
-	line "shot, 'cause I"
-	cont "will!"
+	ctxt "Dai il massimo,"
+	line "perché io lo"
+	cont "farò!"
 	done
 
 .battle_won_text
@@ -105,93 +110,94 @@ GoldenrodGymLeader:
 	endtext
 
 .before_battle_text
-	ctxt "Hi! I'm Whitney!"
+	ctxt "Ciao! Sono"
+	line "Chiara!"
 
-	para "I got into #mon"
-	line "years ago because"
-	cont "everyone else was!"
+	para "Mi sono data ai"
+	line "#mon anni fa"
+	para "perché lo facevano"
+	line "tutti!"
 
-	para "Guess it wasn't"
-	line "just a silly fad!"
+	para "A quanto pare non"
+	line "era solo una moda!"
 
-	para "I've gotten cuter"
-	line "and stronger over"
-	para "the years, so if"
-	line "you want my badge,"
-	para "you're going to"
-	line "have to earn it!"
+	para "Negli anni sono"
+	line "diventata più"
+	para "carina e più"
+	line "forte: se vuoi la"
+	para "mia medaglia,"
+	line "dovrai sudartela!"
 	sdone
 
 .battle_won_text
-	ctxt "Hey, that was"
-	line "good!"
+	ctxt "Ehi, niente"
+	line "male!"
 
-	para "I'm not going to"
-	line "cry. You earned my"
-	cont "badge!"
+	para "Non piangerò. La"
+	line "mia medaglia è"
+	cont "tua, meritata!"
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> received"
-	line "Plain Badge."
+	ctxt "<PLAYER> ottiene la"
+	line "Medaglia Piana."
 	done
 
 .after_battle_text
-	ctxt "I'm all out of"
-	line "those TMs, so you"
-	para "can have this"
-	line "instead."
+	ctxt "Ho finito le MT,"
+	line "quindi prendi"
+	para "questo al loro"
+	line "posto."
 	sdone
 
 .gave_magnet_pass_text
-	ctxt "Whitney hands you"
-	line "a Magnet Pass!"
+	ctxt "Chiara ti dà un"
+	line "Magnetopass!"
 	done
 
 .after_magnet_pass_text
-	ctxt "The Magnet Pass"
-	line "will allow you to"
-	para "take the Magnet"
-	line "Train back and"
-	para "forth from Johto"
-	line "to Kanto as many"
-	cont "times as you want!"
+	ctxt "Col Magnetopass"
+	line "puoi prendere il"
+	para "Magnetotreno tra"
+	line "Johto e Kanto"
+	para "tutte le volte che"
+	line "vuoi!"
 
-	para "I would go myself,"
-	line "but someone needs"
-	cont "to run the Gym!"
+	para "Ci andrei io, ma"
+	line "qualcuno deve"
+	para "mandare avanti la"
+	line "Palestra!"
 
-	para "Especially if the"
-	line "League makes me"
-	para "change my Gym's"
-	line "type, like Jasmine"
-	cont "had to do<...>"
+	para "Soprattutto se la"
+	line "Lega mi farà"
+	para "cambiare tipo,"
+	line "come è toccato a"
+	cont "Jasmine<...>"
 
-	para "It's not my fault"
-	line "they keep changing"
-	para "my cute Normal-"
-	line "type #mon into"
-	cont "different types!"
+	para "Non è colpa mia se"
+	line "continuano a cam-"
+	para "biare tipo ai miei"
+	line "adorabili #mon"
+	cont "Normale!"
 	done
 
 .full_pack_text
-	ctxt "You don't seem to"
-	line "have room for"
-	para "this, so I'll hold"
-	line "onto it for you"
-	cont "until you do, OK?"
+	ctxt "Non hai spazio,"
+	line "quindi te lo tengo"
+	para "io finché non ne"
+	line "fai, ok?"
 	done
 
 .try_give_pass_again_text
-	ctxt "Have you made room"
-	line "for this now?"
+	ctxt "Hai fatto spazio,"
+	line "adesso?"
 	sdone
 
 .already_battled_text
-	ctxt "I'm so happy that I"
-	line "get the chance to"
-	para "battle great"
-	line "Trainers like you!"
+	ctxt "Sono felice di"
+	line "poter lottare con"
+	para "grandi Allenatori"
+	line "come te!"
 	done
 
 GoldenrodGym_MapEventHeader:: db 0, 0

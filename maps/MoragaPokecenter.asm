@@ -5,34 +5,34 @@ MoragaPokecenter_MapScriptHeader:
 	db 0
 
 MoragaPokecenterNPC1:
-	ctxt "They renovated"
-	line "the nearby Power"
-	cont "Plant."
+	ctxt "Hanno rinnovato"
+	line "la Centrale qui"
+	cont "vicino."
 
-	para "They even let the"
-	line "#mon that were"
-	cont "there stay!"
+	para "E hanno lasciato"
+	line "lì i #mon che"
+	cont "ci vivevano!"
 
-	para "I caught an"
-	line "Electabuzz there!"
+	para "Io ci ho preso un"
+	line "Electabuzz!"
 	done
 
 MoragaPokecenterNPC2:
-	ctxt "Collecting Rijon"
-	line "badges?"
+	ctxt "Collezioni le"
+	line "Medaglie di Rijon?"
 
-	para "Well, you've got a"
-	line "tough road ahead"
-	cont "of you."
+	para "Beh, ti aspetta"
+	line "una strada in"
+	cont "salita."
 	done
 
 MoragaPokecenterNPC3:
-	ctxt "If I ever open a"
-	line "Gym, it'll be guys"
-	cont "only."
+	ctxt "Se mai aprirò una"
+	line "Palestra, sarà per"
+	cont "soli uomini."
 
-	para "It will blow"
-	line "everybody's mind."
+	para "Lascerà tutti a"
+	line "bocca aperta."
 	done
 
 MoragaPokecenter_MapEventHeader:: db 0, 0

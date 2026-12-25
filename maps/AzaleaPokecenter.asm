@@ -5,33 +5,35 @@ AzaleaPokecenter_MapScriptHeader:
 	db 0
 
 AzaleaPokecenterNPC1:
-	ctxt "I do not wish to"
-	line "disturb the land's"
-	cont "choices."
+	ctxt "Non voglio"
+	line "disturbare le"
+	para "scelte della"
+	line "terra."
 
-	para "As with the quake"
-	line "a few years back,"
-	para "the path will open"
-	line "on its own when it"
-	cont "chooses to."
+	para "Come col sisma di"
+	line "qualche anno fa,"
+	para "la via si aprirà"
+	line "da sola, quando"
+	cont "lo vorrà."
 	done
 
 AzaleaPokecenterNPC2:
-	ctxt "If you crack an"
-	line "apricorn open, you"
-	para "can catch #mon"
-	line "with it!"
+	ctxt "Se apri una"
+	line "Ghicocca, puoi"
+	para "catturarci i"
+	line "#mon!"
 
-	para "Before #balls"
-	line "were invented,"
-	para "people used"
-	line "apricorns."
+	para "Prima che si"
+	line "inventassero le"
+	para "# Ball, si"
+	line "usavano le"
+	cont "Ghicocche."
 	done
 
 AzaleaPokecenterNPC3:
-	ctxt "The landslide east"
-	line "of here blocked"
-	cont "off Route 33."
+	ctxt "La frana a est di"
+	line "qui ha bloccato"
+	cont "il Percorso 33."
 	done
 
 AzaleaPokecenter_MapEventHeader:: db 0, 0

@@ -14,12 +14,12 @@ Special_SpurgeMartBank:
 	ret
 
 .welcome_text
-	ctxt "Welcome to the"
-	line "Spurge Bank ATM."
+	ctxt "Benvenuti all'ATM"
+	line "di Banca Spurge."
 	prompt
 
 .logout_text
-	ctxt "Logging out<...>"
+	ctxt "Disconnessione<...>"
 	done
 
 SpurgeBank_CheckIfBankInitialized:
@@ -36,29 +36,29 @@ SpurgeBank_CheckIfBankInitialized:
 	jp PlayWaitSFX
 
 .explanation
-	ctxt "We offer direct"
-	line "deposit of battle"
-	cont "winnings."
+	ctxt "Offriamo il"
+	line "deposito diretto"
+	cont "delle vincite."
 
-	para "If enabled, up to"
-	line "25 percent of the"
-	para "money you win in"
-	line "battle will be"
-	para "automatically sent"
-	line "to your account."
+	para "Se attivo, fino"
+	line "al 25 percento"
+	para "dei soldi vinti"
+	line "in lotta verrà"
+	para "versato sul conto"
+	line "in automatico."
 
-	para "But first, let's"
-	line "set up an account."
+	para "Ma prima, creiamo"
+	line "un conto."
 
-	para "Would you like to"
-	line "enable direct"
-	para "deposit for your"
-	line "account?"
+	para "Vuoi attivare il"
+	line "deposito diretto"
+	para "per il tuo"
+	line "conto?"
 	done
 
 .created
-	ctxt "Your account has"
-	line "been created."
+	ctxt "Il tuo conto è"
+	line "stato creato."
 	prompt
 
 SpurgeBank_AccessBank:
@@ -97,24 +97,24 @@ SpurgeBank_AccessBank:
 	jr SpurgeBank_AccessBank
 
 .prompt_text
-	ctxt "What would you"
-	line "like to do?"
+	ctxt "Cosa vuoi"
+	line "fare?"
 	done
 
 .enable_direct_deposit_text
-	ctxt "Do you want to"
-	line "enable direct"
-	cont "depositing?"
+	ctxt "Vuoi attivare il"
+	line "deposito"
+	cont "diretto?"
 	done
 
 .completed_text
-	ctxt "Transaction"
-	line "completed."
+	ctxt "Transazione"
+	line "completata."
 	done
 
 .cancelled_text
-	ctxt "Transaction"
-	line "cancelled."
+	ctxt "Transazione"
+	line "annullata."
 	prompt
 
 SpurgeBankMenuHeader:
@@ -128,11 +128,11 @@ SpurgeBankMenuHeader:
 	db $80 ; flags
 	db 4 ; items
 SpurgeBank_DepositString:
-	db "Deposit@"
+	db "Deposita@"
 SpurgeBank_WithdrawString:
-	db "Withdraw@"
-	db "Change@"
-	db "Cancel@"
+	db "Preleva@"
+	db "Cambia@"
+	db "Annulla@"
 
 SpurgeBank_DepositMoney:
 	ld hl, wBankMoney + 2
@@ -161,24 +161,24 @@ SpurgeBank_DepositMoney:
 	ret
 
 .howmuch
-	ctxt "How much do you"
-	line "want to deposit?"
+	ctxt "Quanto vuoi"
+	line "depositare?"
 	done
 
 .zero
-	ctxt "You can't deposit"
-	line "nothing."
+	ctxt "Non puoi"
+	line "depositare zero."
 	prompt
 
 .notenough
-	ctxt "You don't have"
-	line "enough money."
+	ctxt "Non hai"
+	line "abbastanza soldi."
 	prompt
 
 .toomuch
-	ctxt "The amount would"
-	line "exceed your bank"
-	cont "account's limit."
+	ctxt "La cifra supera"
+	line "il limite del tuo"
+	cont "conto in banca."
 	prompt
 
 SpurgeBank_RestoreBackupMoney:
@@ -217,25 +217,24 @@ SpurgeBank_WithdrawMoney:
 	ret
 
 .howmuch
-	ctxt "How much do you"
-	line "want to withdraw?"
+	ctxt "Quanto vuoi"
+	line "prelevare?"
 	done
 
 .zero
-	ctxt "You can't withdraw"
-	line "nothing."
+	ctxt "Non puoi"
+	line "prelevare zero."
 	prompt
 
 .notenough
-	ctxt "You don't have"
-	line "enough money in"
-	cont "your account."
+	ctxt "Non hai abbastanza"
+	line "soldi sul conto."
 	prompt
 
 .toomuch
-	ctxt "You can't hold that"
-	line "much money in your"
-	cont "wallet."
+	ctxt "Non puoi tenere"
+	line "così tanti soldi"
+	cont "nel portafoglio."
 	prompt
 
 SpurgeBank_Compare999999MinusHLAndBC:
@@ -299,19 +298,20 @@ EnableOrDisableDirectDepositing:
 .dis
 	db "dis@"
 .en
-	db "en@"
+	db "@"
 
 .status_change_text
-	ctxt "Direct depositing"
-	line "has been <STRBF2>abled."
+	ctxt "Il deposito"
+	line "diretto è stato"
+	cont "<STRBF2>attivato."
 	prompt
 
 .explanation
-	ctxt "25 percent of the"
-	line "money you earn in"
-	para "battles will be"
-	line "automatically"
-	cont "deposited."
+	ctxt "Il 25 percento"
+	line "dei soldi vinti"
+	para "in lotta verrà"
+	line "depositato in"
+	cont "automatico."
 	prompt
 
 SpurgeBank_DoBankInterface:
@@ -408,11 +408,11 @@ SpurgeBank_DoBankInterface:
 	jp CloseWindow
 
 .SavedString
-	text "Saved"
+	text "In banca"
 	done
 
 .HeldString
-	text "Held"
+	text "Con te"
 	done
 
 BankInterfacePseudoMenuHeader:

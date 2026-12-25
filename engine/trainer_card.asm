@@ -375,13 +375,13 @@ SKILLOFFSET EQU "9" - "<THIN9>" ; $30
 	db "max"
 
 .TrainerCardSkillStrings
-	db "< >Money<LNBRK>"
-	db "< >Time<LNBRK>"
-	db "< >Badges<LNBRK>"
-	db "< >Mining<LNBRK>"
-	db "< >Jeweling<LNBRK>"
-	db "< >Smelting<LNBRK>"
-	db "< >Crafting<LNBRK>@"
+	db "< >Soldi< ><LNBRK>"
+	db "< >Ore <LNBRK>"
+	db "< >Medag.<LNBRK>"
+	db "< >Scavo<LNBRK>"
+	db "< >Gioielli   <LNBRK>"
+	db "< >Fusione <LNBRK>"
+	db "< >Creaz.  <LNBRK>@"
 
 .ID_No
 	db $ce, $cf, $ff ; ID NO
@@ -547,7 +547,7 @@ TrainerCard_Page2_LoadGFX:
 	jp FillBoxWithByte
 
 .status
-	db "▶Status@"
+	db "▶Stato@"
 
 .BadgesTilemap:
 	db $79, $7a, $7b, $7c, $7d, $ff ; "BADGES"

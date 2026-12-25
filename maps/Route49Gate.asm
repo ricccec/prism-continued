@@ -18,19 +18,19 @@ Route49GateNoBikeLeave:
 	step_end
 
 Route49NoBikeText:
-	ctxt "This is a steep"
-	line "road."
+	ctxt "Questa strada è"
+	line "molto ripida."
 
-	para "I can't let you"
-	line "through without a"
-	cont "Bicycle."
+	para "Non posso farti"
+	line "passare senza una"
+	cont "Bicicletta."
 	sdone
 
 Route49BikeText:
-	ctxt "Be careful."
+	ctxt "Fai attenzione."
 
-	para "Don't bike off of"
-	line "the docks."
+	para "Non pedalare fuori"
+	line "dai moli."
 	done
 
 Route49Gate_MapEventHeader:

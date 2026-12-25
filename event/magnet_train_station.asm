@@ -109,7 +109,7 @@ MagnetTrainWarpDataArray:
 	db "Rijon@"
 	db "Johto@"
 	db "Kanto@"
-	db "Cancel@"
+	db "Annulla@"
 
 .MagnetTrainBeforeWarpCallback:
 	sif >, 1, then
@@ -172,24 +172,25 @@ MagnetTrainWarpDataArray:
 	step_end
 
 .magnet_train_greetings_text
-	ctxt "Greetings!"
+	ctxt "Salve!"
 
-	para "Where can we take"
-	line "you today?"
+	para "Dove ti portiamo"
+	line "oggi?"
 	prompt
 
 .enter_train_text
-	ctxt "OK, please board"
-	line "the Magnet Train."
+	ctxt "Bene, sali pure"
+	line "sul Magnetotreno."
 	sdone
 
 .need_pass_text
-	ctxt "You need a Magnet"
-	line "Pass to go there."
+	ctxt "Ti serve un"
+	line "Magnetopass per"
+	cont "andare lì."
 	done
 
 .arrived_in_city_text
-	ctxt "Welcome to"
+	ctxt "Benvenuti a"
 	line "<STRBF3>,"
 	cont "<STRBF1>!"
 	done
@@ -211,10 +212,10 @@ MinecartWarpDataArray:
 	mapwarpcoords FIRELIGHT_MINECART, 12, 14
 
 .MinecartSeemsStableText:
-	ctxt "This mine cart"
-	line "seems stable!"
-	para "Where do you want"
-	line "to go?"
+	ctxt "Questo carrello"
+	line "sembra stabile!"
+	para "Dove vuoi"
+	line "andare?"
 	prompt
 
 .MinecartMenuHeader:
@@ -236,7 +237,7 @@ MinecartWarpDataArray:
 	db "Mound Cave@"
 	db "Clathrite Tunnel@"
 	db "Firelight Caverns@"
-	db "Cancel@"
+	db "Annulla@"
 
 .MinecartBeforeWarpCallback:
 	closetext

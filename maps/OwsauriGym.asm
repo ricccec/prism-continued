@@ -5,83 +5,84 @@ OwsauriGym_MapScriptHeader:
 	db 0
 
 OwsauriGymSign:
-	ctxt "Owsauri Gym"
-	line "Leader: Lily"
+	ctxt "Palestra Owsauri"
+	line "Capo: Lily"
 	done
 
 OwsauriGymGuide:
-	ctxt "Cold enough for"
-	line "ya?"
+	ctxt "Fa abbastanza"
+	line "freddo, eh?"
 
-	para "Lily loves her ice"
-	line "#mon, so if you"
-	para "bring something"
-	line "hot, her team will"
-	cont "melt away!"
+	para "Lily adora i suoi"
+	line "#mon Ghiaccio:"
+	para "porta qualcosa di"
+	line "caldo e la sua"
+	para "squadra si"
+	line "scioglierà!"
 	done
 
 OwsauriGym_Trainer_1:
 	trainer EVENT_OWSAURI_GYM_TRAINER_1, BOARDER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "Even with two"
-	line "layers of coats,"
-	para "I'm still getting"
-	line "chills."
+	ctxt "Anche con due"
+	line "giacche addosso"
+	para "ho ancora i"
+	line "brividi."
 
-	para "I guess the"
-	line "#mon like it."
+	para "Ai #mon però"
+	line "deve piacere."
 	done
 
 .before_battle_text
-	ctxt "Hang on, what's the"
-	line "rush?"
+	ctxt "Ehi, che fretta"
+	line "c'è?"
 
-	para "Chill out and"
-	line "battle, will ya?"
+	para "Rilassati e"
+	line "lotta, ok?"
 	done
 
 .battle_won_text
-	ctxt "Maybe that was too"
-	line "cold."
+	ctxt "Forse era troppo"
+	line "freddo."
 	done
 
 OwsauriGym_Trainer_2:
 	trainer EVENT_OWSAURI_GYM_TRAINER_2, BOARDER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "I also caught"
-	line "these #mon over"
-	cont "there!"
+	ctxt "Anche questi"
+	line "#mon li ho"
+	cont "catturati lassù!"
 	done
 
 .before_battle_text
-	ctxt "The slopes on top"
-	line "of Clathrite are"
-	cont "so gnarly, dude!"
+	ctxt "Le piste in cima"
+	line "al Clathrite sono"
+	cont "una bomba, bello!"
 	done
 
 .battle_won_text
-	ctxt "Whooooaaaaa!"
+	ctxt "Uooooaaaaa!"
 	done
 
 OwsauriGym_Trainer_3:
 	trainer EVENT_OWSAURI_GYM_TRAINER_3, BOARDER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Did'ya know that"
-	line "Lily used to be a"
-	para "DJ way off in"
-	line "Lavender?"
+	ctxt "Lo sapevi che"
+	line "Lily faceva la DJ"
+	para "laggiù a"
+	line "Lavandonia?"
 	done
 
 .before_battle_text
-	ctxt "Lily's so hot; I'm"
-	line "gonna win her"
-	cont "heart!"
+	ctxt "Lily è uno schian-"
+	line "to: conquisterò"
+	cont "il suo cuore!"
 	done
 
 .battle_won_text
-	ctxt "She likes good"
-	line "Trainers, so I'll"
-	cont "keep at it!"
+	ctxt "Le piacciono i"
+	line "bravi Allenatori:"
+	cont "non mollerò!"
 	done
 
 OwsauriGymLeader:
@@ -108,70 +109,73 @@ OwsauriGymLeader:
 	jumptext .after_giving_TM_text
 
 .already_battled_text
-	ctxt "Maybe when the"
-	line "Goldenrod Tower is"
-	para "repaired, I could"
-	line "start DJing there?"
+	ctxt "Magari quando la"
+	line "Radiotorre di"
+	para "Fiordoropoli sarà"
+	line "riparata, potrei"
+	cont "fare la DJ lì?"
 
-	para "I love living"
-	line "here, and"
-	para "Goldenrod's a lot"
-	line "closer than"
-	cont "Lavender is."
+	para "Adoro vivere qui,"
+	line "e Fiordoropoli è"
+	para "molto più vicina"
+	line "di Lavandonia."
 	done
 
 .introduction_text
-	ctxt "Hi! You're here to"
-	line "face me?"
+	ctxt "Ciao! Sei qui per"
+	line "sfidarmi?"
 
-	para "Great!"
+	para "Ottimo!"
 
-	para "I've always loved"
-	line "ice #mon, as"
-	para "well as the winter"
-	line "months!"
+	para "Ho sempre amato i"
+	line "#mon Ghiaccio"
+	para "e anche i mesi"
+	line "invernali!"
 
-	para "I moved here from"
-	line "Kanto when this"
-	para "Gym needed a"
-	line "leader!"
+	para "Mi sono trasferita"
+	line "qui da Kanto"
+	para "quando serviva un"
+	line "Capopalestra!"
 
-	para "Here's my team,"
-	line "comin' at ya!"
+	para "Ecco la mia squa-"
+	line "dra, all'attacco!"
 	sdone
 
 .battle_won_text
-	ctxt "I'm sad, but glad"
-	line "at the same time."
+	ctxt "Sono triste e"
+	line "felice allo"
+	cont "stesso tempo."
 
-	para "Thanks to our"
-	line "battle, I now know"
-	para "how I can improve"
-	line "as a Gym Leader!"
+	para "Grazie alla nostra"
+	line "lotta ora so come"
+	para "migliorare come"
+	line "Capopalestra!"
 
-	para "Here is my badge!"
+	para "Ecco la mia"
+	line "Medaglia!"
 	done
 
 .got_badge_text
-	ctxt "<PLAYER> received"
-	line "Hail Badge."
+	ctxt "<PLAYER> riceve"
+	line "la Medaglia"
+	cont "Grandine."
 	done
 
 .before_giving_TM_text
-	ctxt "You should take"
-	line "this special TM"
-	cont "too."
+	ctxt "Prendi anche"
+	line "questa MT"
+	cont "speciale."
 	sdone
 
 .after_giving_TM_text
-	ctxt "This is a special"
-	line "move called Freeze"
-	cont "Burn!"
+	ctxt "È una mossa spe-"
+	line "ciale chiamata"
+	cont "Gelustione!"
 
-	para "It's an ice move"
-	line "that has a chance"
-	para "to either freeze"
-	line "or burn!"
+	para "È una mossa di"
+	line "Ghiaccio che può"
+	para "congelare oppure"
+	line "scottare!"
 	done
 
 OwsauriGym_MapEventHeader:

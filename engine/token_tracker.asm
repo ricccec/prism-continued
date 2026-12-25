@@ -199,23 +199,23 @@ ENDM
 	tokentrackerpage .MersonTokensText, 3, 32, wTempTokenTrackerMersonInventory
 
 .TotalTokensText:
-	ctxt "total:    /100"
+	ctxt "totale:   /100"
 	done
 
 .FoundTokensText:
-	ctxt "found:"
+	ctxt "trovati:"
 	done
 
 .OverworldTokensText:
-	ctxt "Overworld Tokens"
+	ctxt "Gettoni sparsi"
 	done
 
 .BingoTokensText:
-	ctxt "Bingo Tokens"
+	ctxt "Gettoni Bingo"
 	done
 
 .MersonTokensText:
-	ctxt "Merson Tokens"
+	ctxt "Gettoni Merson"
 	done
 
 .QuestionMarks:
@@ -323,10 +323,10 @@ ENDM
 	jp PlaceText
 
 .MersonMilestoneString:
-	db "Merson Milestone @"
+	db "Traguardo Merson @"
 
 .PhloxBingoCardString:
-	db "Phlox Bingo Card @"
+	db "Bingo Phlox @"
 
 .PrintTokenNumber
 	push de
@@ -454,57 +454,57 @@ ENDM
 	db "8", 2
 
 .CaperMartString
-	ctxt "Caper Mart"
+	ctxt "Market Caper"
 	done
 
 .HappinessRaterString:
-	ctxt "Happiness Rater"
+	ctxt "Giudice Felicità"
 	done
 
 .HeathGymString:
-	ctxt "Heath Gym"
+	ctxt "Palestra Heath"
 	done
 
 .ToreniaMartString:
-	ctxt "Torenia Mart"
+	ctxt "Market Torenia"
 	done
 
 .Route69GateString:
-	ctxt "Route 69 Gate"
+	ctxt "Porta Percorso 69"
 	done
 
 .LaurelForestHouseString:
-	ctxt "Laurel Forest House"
+	ctxt "Casa Bosco Laurel"
 	done
 
 .ClathriteB2FString:
-	ctxt "Clathrite B2F"
+	ctxt "Clathrite 2PS"
 	done
 
 .SeashoreGymString:
-	ctxt "Seashore Gym"
+	ctxt "Palestra Seashore"
 	done
 
 .OwsauriGameCornerString:
-	ctxt "Owsauri Game Corner"
+	ctxt "Sala Giochi Owsauri"
 	done
 
 .Route61NorthGateString:
-	ctxt "Route 61 North Gate"
+	ctxt "Porta Nord Perc. 61"
 	done
 
 .MersonCaveB2FString:
-	ctxt "Merson Cave B2F"
+	ctxt "Grotta Merson 2PS"
 	done
 
 .MtBoulderB1FString:
-	ctxt "Mt. Boulder B1F"
+	ctxt "Monte Boulder 1PS"
 	done
 
 .SilkTunnelB5FString:
-	ctxt "Silk Tunnel B5F"
+	ctxt "Tunnel Silk 5PS"
 	done
 
 .Route34GateString:
-	ctxt "Route 34 Gate"
+	ctxt "Porta Percorso 34"
 	done

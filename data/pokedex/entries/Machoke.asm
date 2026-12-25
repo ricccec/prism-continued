@@ -1,15 +1,15 @@
-	ctxt "Superpower" ; species name
+	ctxt "Megaforza" ; species name
 	done
 	dw 15, 705 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "This tough #mon"
-	next "always stays in"
-	next "the zone. Its"
+	ctxt "Questo #mon te-"
+	next "nace è sempre"
+	next "concentrato. I"
 	done
 .page2
-	ctxt "muscles become"
-	next "thicker after"
-	next "every battle."
+	ctxt "suoi muscoli s'in-"
+	next "grossano dopo"
+	next "ogni lotta."
 	done

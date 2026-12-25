@@ -85,16 +85,16 @@ MtEmberSmallRoomNPC:
 	end
 
 .r_u_ready
-	ctxt "Ready kid?"
+	ctxt "Ci siamo?"
 	done
 .three
-	ctxt "Three..."
+	ctxt "Tre..."
 	done
 .two
-	ctxt "Two..."
+	ctxt "Due..."
 	done
 .one
-	ctxt "One..."
+	ctxt "Uno..."
 	done
 
 .player_moves_back
@@ -110,60 +110,62 @@ MtEmberSmallRoomNPC:
 	step_end
 
 .should_leave
-	ctxt "Maybe you should"
-	line "stay away..."
+	ctxt "Meglio se ti"
+	line "allontani..."
 	sdone
 
 .intro_text
-	ctxt "Hey kid, remember"
-	line "me?"
+	ctxt "Ehi, ti ricordi"
+	line "di me?"
 
-	para "I'm trying to get"
-	line "to Kindle Road."
+	para "Sto cercando di"
+	line "andare a Via"
+	cont "Tizzone."
 
-	para "This rock is very"
-	line "hard, though."
+	para "Però questa"
+	line "roccia è proprio"
+	cont "dura."
 	sdone
 
 .road_is_blocked_text
-	ctxt "I'm sorry, kid"
-	line "there's no way"
+	ctxt "Mi spiace, non"
+	line "c'è modo di"
 
-	para "to get to the"
-	line "other side."
+	para "arrivare"
+	line "dall'altra parte."
 	sdone
 
 .lit_the_fuse_text
 	ctxt "<...>"
 
-	para "So you're on a"
-	line "special mission"
-	cont "to get to One"
-	cont "Island?"
+	para "Quindi sei in"
+	line "missione speciale"
+	cont "e devi arrivare"
+	cont "a Primisola?"
 
-	para "Well, I guess this"
-	line "changes things<...>"
+	para "Beh, questo"
+	line "cambia le cose<...>"
 
-	para "Matter of fact, I"
-	line "still have one"
+	para "A dirla tutta, ho"
+	line "ancora un"
 
-	para "dynamite stick from"
-	line "the last time we"
-	cont "met."
+	para "candelotto di"
+	line "dinamite dalla"
+	cont "scorsa volta."
 
-	para "Let's blow this"
-	line "place out!"
+	para "Facciamo saltare"
+	line "tutto!"
 	sdone
 
 .dynamite_fight
-	ctxt "Well, that was"
-	line "fun!"
+	ctxt "Beh, è stato"
+	line "uno spasso!"
 
-	para "Before you go to"
-	line "Kindle Road<...>"
+	para "Prima che tu vada"
+	line "a Via Tizzone<...>"
 
-	para "How about a good"
-	line "<PKMN> battle?"
+	para "Che ne dici di"
+	line "una lotta <PKMN>?"
 	sdone
 
 .dynamite_lost_text
@@ -171,11 +173,12 @@ MtEmberSmallRoomNPC:
 	done
 
 .dynamite_leaves
-	ctxt "You're a good"
-	line "trainer, kid."
+	ctxt "Te la cavi"
+	line "proprio bene."
 
-	para "Come visit me and"
-	line "wife in Kin Island!"
+	para "Vieni a trovare"
+	line "me e mia moglie"
+	cont "a Kin Island!"
 	sdone
 
 .dynamite_walks_away

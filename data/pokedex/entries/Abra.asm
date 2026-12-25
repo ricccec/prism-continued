@@ -1,15 +1,15 @@
-	ctxt "Psi" ; species name
+	ctxt "Psico" ; species name
 	done
 	dw 9, 195 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It hypnotizes"
-	next "itself so that it"
-	next "can teleport away"
+	ctxt "Si ipnotizza da"
+	next "solo per poter"
+	next "teletrasportarsi"
 	done
 .page2
-	ctxt "when it senses"
-	next "danger, even"
-	next "if it is asleep."
+	ctxt "via quando avver-"
+	next "te un pericolo,"
+	next "anche nel sonno."
 	done

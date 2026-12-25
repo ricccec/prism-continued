@@ -9,8 +9,8 @@ Route59HiddenItem:
 	db GOLD_TOKEN
 
 Route59DirectionsSign:
-	ctxt "Jaeru Plains"
-	next "<UP> Silph Warehouse"
+	ctxt "Piana di Jaeru"
+	next "<UP> Deposito Silph"
 	next "<UP><RIGHT>Botan City"
 	next "<LEFT> Jaeru City"
 	done
@@ -18,53 +18,53 @@ Route59DirectionsSign:
 Route59_Trainer_1:
 	trainer EVENT_ROUTE_59_TRAINER_1, JUGGLER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Now that the"
-	line "tension in Botan"
-	para "city has calmed"
-	line "down, everyone"
-	para "is free to enter"
-	line "and exit at will."
+	ctxt "Ora che a Botan"
+	line "City la tensione"
+	para "si è calmata, si"
+	line "può entrare e"
+	para "uscire"
+	line "liberamente."
 	done
 
 .before_battle_text
-	ctxt "Botan City isn't"
-	line "quarantined"
-	cont "anymore!"
+	ctxt "Botan City non è"
+	line "più in"
+	cont "quarantena!"
 	done
 
 .battle_won_text
-	ctxt "Too bad they don't"
-	line "have a #mon"
-	cont "Center, because"
-	para "I could use one"
-	line "about now."
+	ctxt "Peccato non ci sia"
+	line "un Centro #mon:"
+	para "ora mi servirebbe"
+	line "proprio."
 	done
 
 Route59_Trainer_2:
 	trainer EVENT_ROUTE_59_TRAINER_2, FIREBREATHER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Time to pack up"
-	line "on more corn"
-	cont "starch."
+	ctxt "Ora di fare"
+	line "scorta di amido"
+	cont "di mais."
 	done
 
 .before_battle_text
-	ctxt "The middle of this"
-	line "grass field is the"
-	para "best place to"
-	line "practice my fire"
-	cont "breathing!"
+	ctxt "In mezzo a questo"
+	line "prato è il posto"
+	para "migliore per"
+	line "esercitarmi a"
+	cont "sputare fuoco!"
 	done
 
 .battle_won_text
-	ctxt "Calm down, you"
-	line "beat me."
+	ctxt "Calma, mi hai"
+	line "battuto."
 
-	para "It's not like"
-	line "you're the champ"
-	cont "or something."
+	para "Mica sei il"
+	line "Campione o"
+	cont "qualcosa del"
+	cont "genere."
 
-	para "Oh, wait."
+	para "Ah, aspetta."
 	done
 
 Route59_MapEventHeader:: db 0, 0

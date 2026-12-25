@@ -5,17 +5,17 @@ CastroMart_MapScriptHeader:
 	db 0
 
 CastroMartNPC1:
-	ctxt "Ether restores"
-	line "the PP of one of"
-	cont "your moves."
+	ctxt "L'Etere recupera"
+	line "i PP di una delle"
+	cont "tue mosse."
 	done
 
 CastroMartNPC2:
-	ctxt "Safe Goggles will"
-	line "prevent your"
-	para "#mon from"
-	line "being hurt by"
-	cont "weather effects."
+	ctxt "Gli Occhialoni"
+	line "proteggono i tuoi"
+	para "#mon dagli"
+	line "effetti del"
+	cont "meteo."
 	done
 
 CastroMart_MapEventHeader:: db 0, 0

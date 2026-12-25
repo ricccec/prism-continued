@@ -5,15 +5,16 @@ Apartments1B_MapScriptHeader:
 	db 0
 
 Apartments1BNPC:
-	ctxt "That Game Corner"
-	line "outside is so"
-	para "noisy, even at"
-	line "night."
+	ctxt "La Sala Giochi"
+	line "qui fuori è"
+	para "rumorosa, anche"
+	line "di notte."
 
-	para "Seems like they've"
-	line "never heard of a"
-	para "sound-deadening"
-	line "board."
+	para "Pare che non"
+	line "abbiano mai"
+	para "sentito parlare"
+	line "di pannelli"
+	cont "fonoassorbenti."
 	done
 
 Apartments1B_MapEventHeader:: db 0, 0

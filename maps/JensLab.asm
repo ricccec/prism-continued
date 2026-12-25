@@ -24,83 +24,85 @@ JensLabJen:
 	jumptext .free_mon_text
 
 .introduction_text
-	ctxt "Hello! They call"
-	line "me Jen, Prof."
-	para "Tim's assistant"
-	line "intern."
+	ctxt "Ciao! Mi chiamano"
+	line "Jen, sono la"
+	para "stagista del"
+	line "Prof. Tim."
 
-	para "Prof. Tim's been"
-	line "away for a while,"
-	para "so I've taken over"
-	line "his research for"
-	cont "now."
+	para "Il Prof. Tim è"
+	line "via da un po' e"
+	para "per ora porto"
+	line "avanti io le sue"
+	cont "ricerche."
 
-	para "Oh, you're the"
-	line "newest Rijon"
-	cont "League champion?"
+	para "Oh, sei tu il"
+	line "nuovo Campione"
+	para "della Lega di"
+	line "Rijon?"
 
-	para "I actually know of"
-	line "a secret battle"
-	para "retreat called the"
-	line "Battle Arcade."
+	para "Conosco un posto"
+	line "segreto per chi"
+	para "ama le lotte:"
+	line "l'Arcade Lotta."
 
-	para "If you collect all"
-	line "8 Rijon badges, I"
-	para "will give you a"
-	line "ticket there."
+	para "Se raccogli tutte"
+	line "le 8 Medaglie di"
+	para "Rijon, ti darò un"
+	line "biglietto per"
+	cont "andarci."
 
-	para "Good luck!"
+	para "Buona fortuna!"
 	done
 
 .not_enough_badges_text
-	ctxt "Hi there!"
+	ctxt "Ciao!"
 
-	para "Still don't have"
-	line "all the Rijon"
-	cont "badges?"
+	para "Non hai ancora"
+	line "tutte le Medaglie"
+	cont "di Rijon?"
 
-	para "Well, don't give"
-	line "up!"
+	para "Beh, non"
+	line "mollare!"
 	done
 
 .receive_ticket_text
-	ctxt "Amazing!"
+	ctxt "Fantastico!"
 
-	para "You were able to"
-	line "collect all of the"
-	cont "Rijon badges!"
+	para "Hai raccolto"
+	line "tutte le Medaglie"
+	cont "di Rijon!"
 
-	para "Take this ticket,"
-	line "head to Castro"
-	para "Valley's port and"
-	line "take the ship to"
-	cont "the Battle Arcade."
+	para "Prendi questo"
+	line "biglietto, va' al"
+	para "porto di Castro"
+	line "Valley e imbarcati"
+	para "per l'Arcade"
+	line "Lotta."
 	sdone
 
 .after_receiving_ticket_text
-	ctxt "There's always new"
-	line "and amazing"
-	para "discoveries about"
-	line "#mon to find!"
+	ctxt "Ci sono sempre"
+	line "nuove incredibili"
+	para "scoperte da fare"
+	line "sui #mon!"
 
-	para "I hope one day"
-	line "I'll be a #mon"
-	para "professor that's"
-	line "as smart as my"
-	cont "grandfather!"
+	para "Un giorno spero"
+	line "di essere una"
+	para "professoressa in"
+	line "gamba come mio"
+	cont "nonno!"
 	done
 
 .free_mon_text
-	ctxt "I'll also let you"
-	line "have one of these"
-	para "newly-hatched"
-	line "#mon."
+	ctxt "Ti lascio anche"
+	line "prendere uno di"
+	para "questi #mon"
+	line "appena nati."
 
-	para "A Trainer as"
-	line "skillful as you"
-	para "should be able to"
-	line "raise one of them"
-	cont "right!"
+	para "Chi ha la tua"
+	line "abilità saprà"
+	para "crescerne uno a"
+	line "dovere!"
 	done
 
 JensLabRedBall:
@@ -121,12 +123,12 @@ JensLabRedBall:
 	closetextend
 
 .ball_text
-	ctxt "It's a red"
-	line "#ball!"
+	ctxt "È una #ball"
+	line "rossa!"
 	done
 
 .mon_text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> ottiene"
 	line "Charmander!"
 	done
 
@@ -148,12 +150,12 @@ JensLabBlueBall:
 	closetextend
 
 .ball_text
-	ctxt "It's a blue"
-	line "#ball!"
+	ctxt "È una #ball"
+	line "blu!"
 	done
 
 .mon_text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> ottiene"
 	line "Squirtle!"
 	done
 
@@ -175,12 +177,12 @@ JensLabGreenBall:
 	closetextend
 
 .ball_text
-	ctxt "It's a green"
-	line "#ball!"
+	ctxt "È una #ball"
+	line "verde!"
 	done
 
 .mon_text
-	ctxt "<PLAYER> received"
+	ctxt "<PLAYER> ottiene"
 	line "Bulbasaur!"
 	done
 
@@ -215,15 +217,15 @@ JensLab_ConfirmMon:
 	jumptext .no_space_text
 
 .mon_text
-	ctxt "It's a <STRBF3>!"
+	ctxt "È un <STRBF3>!"
 
-	para "Want it?"
+	para "Lo vuoi?"
 	done
 
 .no_space_text
-	ctxt "Free up some space"
-	line "in your party or"
-	cont "your PC box!"
+	ctxt "Libera spazio in"
+	line "squadra o nel Box"
+	cont "del PC!"
 	done
 
 JensLabGoldTokenCollector1:
@@ -258,55 +260,52 @@ JensLabGoldTokenCollector:
 	jumptext .pick_one_text
 
 .introduction_text
-	ctxt "I am Prof Tim's"
-	line "aide."
+	ctxt "Sono assistente"
+	line "del Prof. Tim."
 
-	para "I might have an"
-	line "offer for you"
-	para "after you impress"
-	line "Jen over there."
+	para "Avrei un'offerta"
+	line "per te, dopo che"
+	para "avrai stupito Jen"
+	line "laggiù."
 	done
 
 .pending_gift_text
-	ctxt "Pick up your gift"
-	line "first!"
+	ctxt "Prima ritira il"
+	line "tuo regalo!"
 	done
 
 .already_exchanged_text
-	ctxt "Thanks for the"
-	line "tokens, my good"
-	cont "man!"
+	ctxt "Grazie mille per"
+	line "i gettoni!"
 	done
 
 .offer_text
-	ctxt "I am Prof Tim's"
-	line "aide, as well as a"
-	para "collector of Gold"
-	line "Tokens."
+	ctxt "Sono assistente"
+	line "del Prof. Tim e"
+	para "collezionista di"
+	line "Gettoni Oro."
 
-	para "If you give me"
-	line "eight, I'll let"
-	para "you have one of"
-	line "those #mon on"
-	cont "that table."
+	para "Se me ne dai"
+	line "otto, ti lascio"
+	para "uno dei #mon su"
+	line "quel tavolo."
 
-	para "Up for it?"
+	para "Ci stai?"
 	done
 
 .refused_text
-	ctxt "How could you say"
-	line "no to new #mon?"
+	ctxt "Come puoi dire no"
+	line "a nuovi #mon?"
 	done
 
 .not_enough_tokens_text
-	ctxt "Not enough, come"
-	line "back later."
+	ctxt "Non bastano,"
+	line "torna più tardi."
 	done
 
 .pick_one_text
-	ctxt "Great, now pick"
-	line "one off of the"
-	cont "table!"
+	ctxt "Bene, ora scegline"
+	line "uno dal tavolo!"
 	done
 
 JensLab_MapEventHeader:: db 0, 0

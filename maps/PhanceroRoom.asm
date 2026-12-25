@@ -43,8 +43,8 @@ PhanceroNPC:
 	done
 
 .get_balls_text
-	ctxt "You find your bag"
-	line "slightly heavier<...>"
+	ctxt "La Borsa ti sembra"
+	line "più pesante<...>"
 	sdone
 
 PhanceroEncounterData:

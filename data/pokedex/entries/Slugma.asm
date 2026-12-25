@@ -4,12 +4,11 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "These group to-"
-	next "gether in areas"
-	next "that are hotter"
+	ctxt "Si radunano in"
+	next "zone più calde"
+	next "del normale. Se si"
 	done
 .page2
-	ctxt "than normal. If it"
-	next "cools off, its"
-	next "skin hardens."
+	ctxt "raffredda, la sua"
+	next "pelle indurisce."
 	done

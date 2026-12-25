@@ -451,9 +451,9 @@ PachisiMoveBackwardsText:
 	jr PachisiBackwardsForwardsTextRoutine
 
 .backwards_string
-	db "backwards@"
+	db "indietro@"
 PachisiForwardsString:
-	db "forwards@"
+	db "avanti@"
 
 PachisiMoveForwardText:
 	start_asm
@@ -472,102 +472,102 @@ PachisiBackwardsForwardsTextRoutine:
 	ret
 
 .multiple_tiles_text
-	ctxt "Move @"
+	ctxt "Vai di @"
 	deciram hScriptVar, 1, 3
-	ctxt " tiles"
+	ctxt " caselle"
 	line "<STRBF3>!"
 	sdone
 
 .one_tile_text
-	ctxt "Move one tile"
+	ctxt "Vai di una casella"
 	line "<STRBF3>!"
 	sdone
 
 PachisiOutOfRollsText:
-	ctxt "You have run out"
-	line "of rolls."
+	ctxt "Hai esaurito"
+	line "i tiri."
 
-	para "The game is over."
+	para "Partita finita."
 	done
 
 HealTileText:
-	ctxt "Your #mon party"
-	line "was fully healed!"
+	ctxt "La tua squadra è"
+	line "guarita del tutto!"
 	sdone
 
 LostGameText:
-	ctxt "Nice try! Come"
-	line "back some other"
-	cont "time!"
+	ctxt "Ottimo tentativo!"
+	line "Torna a trovarci"
+	cont "un'altra volta!"
 	done
 
 AskLeaveText:
-	ctxt "Are you sure you"
-	line "want to leave the"
-	cont "game?"
+	ctxt "Vuoi davvero"
+	line "abbandonare la"
+	cont "partita?"
 	done
 
 PachisiRolledDiceText:
-	ctxt "You rolled a @"
+	ctxt "È uscito @"
 	deciram hScriptVar, 1, 3
 	text "!"
 	sdone
 
 PachisiAskRollFinalText:
-	ctxt "Last roll!"
-	line "Roll the dice?"
+	ctxt "Ultimo tiro!"
+	line "Lanci il dado?"
 	done
 
 PachisiAskRollText:
 	deciram hScriptVar, 1, 2
-	ctxt " rolls left."
-	line "Roll the dice?"
+	ctxt " tiri rimasti."
+	line "Lanci il dado?"
 	done
 
 PachisiTextNotEnoughMoney:
-	ctxt "You don't have"
-	line "enough money to"
-	cont "play."
+	ctxt "Non hai abbastanza"
+	line "soldi per"
+	cont "giocare."
 	done
 
 PachisiTextStartText:
-	ctxt "Welcome to the"
-	line "Pachisi Board!"
+	ctxt "Benvenuti al"
+	line "Tabellone Pachisi!"
 
-	para "It costs ¥2000 to"
-	line "play. Want to give"
-	cont "it a go?"
+	para "Giocare costa"
+	line "¥2000. Vuoi"
+	cont "provare?"
 	done
 
 PachisiMoneyText:
-	ctxt "You found ¥500!"
+	ctxt "Hai trovato ¥500!"
 	done
 
 PachisiMuncher:
-	ctxt "The Muncher nipped"
-	line "¥500 off of you!"
+	ctxt "Il Muncher ti ha"
+	line "sgraffignato ¥500!"
 	done
 
 PachisiDeathText:
-	ctxt "Uh oh!"
+	ctxt "Oh no!"
 
-	para "The game is now"
-	line "over."
+	para "La partita è"
+	line "finita."
 	sdone
 
 PachisiGetOneDieRollText:
-	ctxt "Gained one"
-	line "additional roll!"
+	ctxt "Ottieni un tiro"
+	line "in più!"
 	sdone
 
 PachisiGetDiceRollsText:
-	ctxt "Gained @"
+	ctxt "Ottieni @"
 	deciram hScriptVar, 1, 3
 	ctxt ""
-	line "additional rolls!"
+	line "tiri in più!"
 	sdone
 
 PachisiCongratsText:
-	ctxt "Congratulations!"
-	line "You have won!"
+	ctxt "Congratulazioni!"
+	line "Hai vinto!"
 	sdone

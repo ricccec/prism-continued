@@ -1,15 +1,15 @@
-	ctxt "Punching" ; species name
+	ctxt "Tirapugni" ; species name
 	done
 	dw 14, 502 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "To increase the"
-	next "strength of all"
-	next "its punch moves,"
+	ctxt "Per potenziare"
+	next "tutte le sue mos-"
+	next "se di pugno, ruo-"
 	done
 .page2
-	ctxt "it spins its arms"
-	next "just before making"
-	next "contact."
+	ctxt "ta le braccia un"
+	next "attimo prima"
+	next "dell'impatto."
 	done

@@ -1,15 +1,15 @@
-	ctxt "Big Jaw" ; species name
+	ctxt "Mascellone" ; species name
 	done
 	dw 11, 250 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The tips of its"
-	next "fangs are slanted"
-	next "backward. Once"
+	ctxt "Le punte delle"
+	next "zanne sono ricur-"
+	next "ve all'indietro:"
 	done
 .page2
-	ctxt "those fangs clamp"
-	next "down, the prey has"
-	next "no hope of escape."
+	ctxt "quando si serrano,"
+	next "la preda non ha"
+	next "scampo."
 	done

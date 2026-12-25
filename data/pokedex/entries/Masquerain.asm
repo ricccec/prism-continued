@@ -1,15 +1,15 @@
-	ctxt "Eyeball" ; species name
+	ctxt "Occhi" ; species name
 	done
 	dw 8, 36 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It flaps its four"
-	next "wings to hover"
-	next "and fly freely in"
+	ctxt "Sbatte le quattro"
+	next "ali per librarsi e"
+	next "volare liberamente"
 	done
 .page2
-	ctxt "any direction--to"
-	next "and fro and"
-	next "sideways."
+	ctxt "in ogni direzione:"
+	next "avanti, indietro e"
+	next "di lato."
 	done

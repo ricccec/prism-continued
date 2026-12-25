@@ -20,33 +20,33 @@ Route81GoodrodNPC:
 	endtext
 
 .introduction_text
-	ctxt "Hi!"
+	ctxt "Ciao!"
 
-	para "I'm the Fishing"
-	line "Guru's<...> uhm."
+	para "Sono il<...> uhm, del"
+	line "guru della pesca."
 
-	para "Well, I'm related"
-	line "to him somehow."
+	para "Beh, siamo parenti"
+	line "in qualche modo."
 
-	para "Anyway, I have a"
-	line "good rod called"
-	cont "Good Rod for you."
+	para "Comunque, ho un"
+	line "buon amo per te:"
+	cont "l'Amo Buono."
 
-	para "Enjoy!"
+	para "Buona pesca!"
 	done
 
 .already_gave_rod_text
-	ctxt "The Good Rod is a"
-	line "lot better than"
-	cont "that Old Rod."
+	ctxt "L'Amo Buono è"
+	line "molto meglio"
+	cont "dell'Amo Vecchio."
 
-	para "Hook and catch"
-	line "some real big"
-	cont "#mon for me!"
+	para "Aggancia qualche"
+	line "#mon bello"
+	cont "grosso per me!"
 	done
 
 .no_space_text
-	ctxt "Free some space!"
+	ctxt "Libera spazio!"
 	done
 
 Route81Goodrod_MapEventHeader:

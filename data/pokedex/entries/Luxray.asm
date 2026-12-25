@@ -1,14 +1,14 @@
-	ctxt "Gleam Eyes" ; species name
+	ctxt "Occhiluce" ; species name
 	done
 	dw 14, 420 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It can see clearly"
-	next "through walls to"
-	next "track down its"
+	ctxt "Vede chiaramente"
+	next "attraverso i muri"
+	next "per braccare le"
 	done
 .page2
-	ctxt "prey and seek its"
-	next "lost young."
+	ctxt "prede e cercare i"
+	next "piccoli smarriti."
 	done

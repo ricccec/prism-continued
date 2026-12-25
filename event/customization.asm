@@ -119,8 +119,8 @@ OxalisSalonCustomization::
 	jp DelayFrame
 
 .cancel_text
-	ctxt "Are you sure you"
-	line "want to cancel?"
+	ctxt "Vuoi davvero"
+	line "annullare?"
 	done
 
 ConfirmPlayerCustomization:
@@ -147,8 +147,8 @@ ConfirmPlayerCustomization:
 	jr ConfirmPlayerCustomization
 
 .text
-	ctxt "Is this the look"
-	line "you want?"
+	ctxt "Ti piace questo"
+	line "aspetto?"
 	prompt
 
 PlayerCust_InitRAM:
@@ -300,20 +300,20 @@ PlayerCust_InitModelSelection:
 .MenuData2
 	db %10000000 ; flags
 	db 6 ; items
-	db "Model 1@"
-	db "Model 2@"
-	db "Model 3@"
-	db "Model 4@"
-	db "Model 5@"
-	db "Model 6@"
+	db "Figura 1@"
+	db "Figura 2@"
+	db "Figura 3@"
+	db "Figura 4@"
+	db "Figura 5@"
+	db "Figura 6@"
 
 .BoyGirlString:
 	ctxt "A   B"
 	done
 
 .CharModelString:
-	ctxt "Char."
-	nl   "Model"
+	ctxt "Figura"
+	nl   "pers."
 	done
 
 PlayerCust_SelectModel:
@@ -432,17 +432,17 @@ PlayerCust_InitSkinToneSelection:
 .MenuData2
 	db %10000000 ; flags
 	db 7 ; items
-	db "Tone 1 ", SKIN_TONE_TILE, "@"
-	db "Tone 2 ", SKIN_TONE_TILE, "@"
-	db "Tone 3 ", SKIN_TONE_TILE, "@"
-	db "Tone 4 ", SKIN_TONE_TILE, "@"
-	db "Tone 5 ", SKIN_TONE_TILE, "@"
-	db "Tone 6 ", SKIN_TONE_TILE, "@"
-	db "Tone 7 ", SKIN_TONE_TILE, "@"
+	db "Tono 1 ", SKIN_TONE_TILE, "@"
+	db "Tono 2 ", SKIN_TONE_TILE, "@"
+	db "Tono 3 ", SKIN_TONE_TILE, "@"
+	db "Tono 4 ", SKIN_TONE_TILE, "@"
+	db "Tono 5 ", SKIN_TONE_TILE, "@"
+	db "Tono 6 ", SKIN_TONE_TILE, "@"
+	db "Tono 7 ", SKIN_TONE_TILE, "@"
 
 .SkinToneString
-	text "Skin"
-	nl   "Tone"
+	text "Tono"
+	nl   "pelle"
 	done
 
 SkinTonePalettes:
@@ -649,8 +649,8 @@ PlayerCust_InitClothesSelection:
 	dba UpdateOutfitColourMenus
 
 .OutfitColorString:
-	text "Outfit"
-	nl   "Color"
+	text "Colore"
+	nl   "abito"
 	done
 
 SliderBarAndSliderTile: INCBIN "gfx/customization/slider.2bpp"
@@ -661,23 +661,23 @@ SliderBarPalettes:
 	RGB 00, 00, 31
 
 CustomizationColourNames:
-	db "Blue@"
-	db "Coral@"
-	db "DodgerBlue@"
-	db "SpringGreen@"
-	db "YellowGreen@"
-	db "Green@"
-	db "OrangeRed@"
-	db "Red@"
-	db "GoldenRod@"
-	db "HotPink@"
-	db "CadetBlue@"
-	db "SeaGreen@"
-	db "Chocolate@"
-	db "BlueViolet@"
-	db "Firebrick@"
-	db "Custom@"
-	db "Cancel@"
+	db "Blu@"
+	db "Corallo@"
+	db "Blu Dodger@"
+	db "Primavera@"
+	db "Verdegiallo@"
+	db "Verde@"
+	db "Arancione@"
+	db "Rosso@"
+	db "Dorato@"
+	db "Rosa Acceso@"
+	db "Blu Cadetto@"
+	db "Verde Mare@"
+	db "Cioccolato@"
+	db "Violetto@"
+	db "Mattone@"
+	db "A scelta@"
+	db "Annulla@"
 
 CustomizationColors:
 	db 16
@@ -1251,8 +1251,8 @@ PlayerCust_Categories:
 	ret
 
 WhatAspectDoYouWantToChangeText:
-	ctxt "What aspect do you"
-	line "want to change?"
+	ctxt "Cosa vuoi"
+	line "cambiare?"
 	done
 
 PlayerCust_MenuHeader:
@@ -1270,12 +1270,12 @@ PlayerCust_MenuHeader:
 	dw .Strings
 
 .Strings
-	db "Model@"
-	db "SkinTone@"
-	db "Outfit@"
-	db "Restart@"
-	db "Done@"
-	db "Cancel@"
+	db "Figura@"
+	db "Pelle@"
+	db "Abito@"
+	db "Da capo@"
+	db "Fine@"
+	db "Annulla@"
 
 PlayerCust_CategoryMenuItems:
 .InitialMenu

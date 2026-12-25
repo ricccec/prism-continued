@@ -1,15 +1,15 @@
-	ctxt "Stringspit" ; species name
+	ctxt "Tela" ; species name
 	done
 	dw 5, 85 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "If prey becomes"
-	next "ensnared in its"
-	next "nest of spun"
+	ctxt "Se una preda resta"
+	next "impigliata nella"
+	next "tela che ha"
 	done
 .page2
-	ctxt "string, it waits"
-	next "motionlessly until"
-	next "it becomes dark."
+	ctxt "tessuto, attende"
+	next "immobile fino al"
+	next "buio."
 	done

@@ -5,43 +5,44 @@ MersonGym_MapScriptHeader:
 	db 0
 
 MersonGymSign:
-	ctxt "Merson City"
-	line "#mon Gym"
+	ctxt "Palestra #mon"
+	line "di Merson City"
 	done
 
 MersonGymGuide:
-	ctxt "Karpman's a big"
-	line "fan of water"
-	cont "#mon."
+	ctxt "Karpman è un gran"
+	line "fan dei #mon"
+	cont "d'Acqua."
 
-	para "You battled an"
-	line "annoying water Gym"
-	cont "leader in Naljo?"
+	para "A Naljo hai"
+	line "sfidato una"
+	para "Capopalestra"
+	line "d'Acqua odiosa?"
 
-	para "Oh, wow, I don't"
-	line "mean to be"
-	para "negative, but she"
-	line "sounds awful."
+	para "Wow, non per"
+	line "sparlare, ma"
+	para "sembra proprio"
+	line "tremenda."
 	done
 
 MersonGymTrainer:
 	trainer EVENT_MERSON_GYM_TRAINER_1, CAMPER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I thought I had a"
-	line "chance against"
-	cont "you!"
+	ctxt "Pensavo di avere"
+	line "una possibilità"
+	cont "contro di te!"
 
-	para "Maybe I shouldn't"
-	line "be so optimistic."
+	para "Forse sono troppo"
+	line "ottimista."
 	done
 
 .before_battle_text
-	ctxt "Stop right there!"
+	ctxt "Alt! Fermati lì!"
 	done
 
 .battle_won_text
-	ctxt "I have to win"
-	line "these battles<...>"
+	ctxt "Io queste lotte"
+	line "dovrei vincerle<...>"
 	done
 
 MersonGymLeader:
@@ -68,66 +69,68 @@ MersonGymLeader:
 	jumptext .after_TM_text
 
 .already_won_text
-	ctxt "You impressed me."
+	ctxt "Mi hai colpito."
 
-	para "Keep getting those"
-	line "Rijon badges."
+	para "Continua a vincere"
+	line "le Medaglie di"
+	cont "Rijon."
 	done
 
 .introduction_text
-	ctxt "I'm Karpman."
+	ctxt "Sono Karpman."
 
-	para "I train only"
-	line "Water-type"
-	cont "#mon!"
+	para "Alleno solo"
+	line "#mon di tipo"
+	cont "Acqua!"
 
-	para "Fire is useless"
-	line "against my mighty"
-	cont "water attacks!"
+	para "Il Fuoco non può"
+	line "nulla contro i"
+	para "miei possenti"
+	line "attacchi d'Acqua!"
 
-	para "You don't look"
-	line "intimidated<...>"
+	para "Non hai l'aria"
+	line "spaventata<...>"
 
-	para "What's wrong with"
-	line "you?"
+	para "Ma che hai?"
 
-	para "Well, whatever."
+	para "Vabbè, fa lo"
+	line "stesso."
 
-	para "Let the fight"
-	line "begin!"
+	para "Che la lotta"
+	line "abbia inizio!"
 	sdone
 
 .battle_won_text
-	ctxt "Looks like I need"
-	line "to respect your"
-	cont "authority!"
+	ctxt "Mi sa che devo"
+	line "rispettare la tua"
+	cont "autorità!"
 
-	para "Go ahead and take"
-	line "the Marine Badge."
+	para "Prendi pure la"
+	line "Medaglia Marina."
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "Marine Badge."
+	ctxt "<PLAYER> riceve la"
+	line "Medaglia Marina."
 	done
 
 .before_TM_text
-	ctxt "The Marine Badge"
-	line "will make your"
-	para "#mon even"
-	line "stronger!"
+	ctxt "La Medaglia Marina"
+	line "renderà i tuoi"
+	para "#mon ancora"
+	line "più forti!"
 
-	para "Also, take this"
-	line "gift."
+	para "E prendi anche"
+	line "questo regalo."
 	sdone
 
 .after_TM_text
-	ctxt "Storm Front will"
-	line "deal damage and"
-	cont "start a rainstorm."
+	ctxt "Tempesta infligge"
+	line "danni e scatena"
+	cont "la pioggia."
 
-	para "It's ideal for all"
-	line "water #mon."
+	para "È l'ideale per i"
+	line "#mon d'Acqua."
 	done
 
 MersonGym_MapEventHeader:: db 0, 0

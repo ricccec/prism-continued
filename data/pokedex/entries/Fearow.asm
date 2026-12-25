@@ -1,15 +1,15 @@
-	ctxt "Beak" ; species name
+	ctxt "Becco" ; species name
 	done
 	dw 12, 380 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It uses its long"
-	next "beak to attack. It"
-	next "has a surprisingly"
+	ctxt "Attacca col lungo"
+	next "becco. La sua"
+	next "portata è sorpren-"
 	done
 .page2
-	ctxt "long reach, so it"
-	next "must be treated"
-	next "with caution."
+	ctxt "dente: va trat-"
+	next "tato con molta"
+	next "cautela."
 	done

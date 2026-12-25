@@ -20,20 +20,20 @@ ToreniaCelebrityNPC:
 .before_giving_apricorn_text
 	ctxt "<...>"
 
-	para "I hate being a"
-	line "celebrity."
+	para "Odio essere una"
+	line "celebrità."
 
-	para "If you get out of"
-	line "my house, I'll give"
-	cont "you this."
+	para "Se esci da casa"
+	line "mia, ti do"
+	cont "questo."
 	done
 
 .already_gave_item_text
-	ctxt "Why do people"
-	line "think it's OK to"
-	para "just walk into my"
-	line "house without my"
-	cont "permission?"
+	ctxt "Perché la gente"
+	line "pensa di poter"
+	para "entrare in casa"
+	line "mia senza il mio"
+	cont "permesso?"
 	done
 
 ToreniaCelebrityFearow:

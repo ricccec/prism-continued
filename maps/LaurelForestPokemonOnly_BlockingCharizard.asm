@@ -32,38 +32,39 @@ LaurelForestPokemonOnlyBrainwashedCharizard:
 .not_in_its_right_mind_text
 	ctxt "<...>"
 
-	para "Snarl<...>"
+	para "Grrr<...>"
 
-	para "Looks like it's not"
-	line "in its right mind<...>"
+	para "Non sembra essere"
+	line "in sé<...>"
 
-	para "I wonder what"
-	line "happened to it?"
+	para "Chissà cosa gli"
+	line "è successo."
 	sdone
 
 .placed_curo_shards_text
-	ctxt "You placed three"
-	line "Curo Shards on"
-	cont "Charizard's head."
+	ctxt "Metti tre Scaglie"
+	line "Curo sulla testa"
+	cont "di Charizard."
 
-	para "Gruhh<...> What?"
+	para "Gruhh<...> Cosa?"
 
-	para "Where am I?"
+	para "Dove sono?"
 
-	para "Who are you?"
+	para "Chi sei?"
 
-	para "Was I standing"
-	line "around all day?"
+	para "Sono stato qui"
+	line "fermo tutto il"
+	cont "giorno?"
 
-	para "That's just plain"
-	line "unacceptable!"
+	para "È semplicemente"
+	line "inaccettabile!"
 
-	para "I have so many"
-	line "things to do!"
+	para "Ho un sacco di"
+	line "cose da fare!"
 	sdone
 
 .fight_text
-	ctxt "Do you want to"
-	line "fight this"
+	ctxt "Vuoi lottare con"
+	line "questo"
 	cont "Charizard?"
 	done

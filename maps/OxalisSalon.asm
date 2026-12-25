@@ -39,88 +39,89 @@ OxalisSalonStylistScript:
 	jumptext .no_change_text
 
 .introduction_text
-	ctxt "Hi there, sweetie!"
+	ctxt "Ciao, tesoro!"
 
-	para "Unhappy with the"
-	line "way you look?"
+	para "Non ti piace il"
+	line "tuo aspetto?"
 
-	para "Your worries will"
-	line "be over once I"
-	para "give you a stylish"
-	line "makeover!"
+	para "Niente paura: ci"
+	line "penso io con un"
+	para "restyling alla"
+	line "moda!"
 
-	para "It's only ¥1000!"
+	para "Solo ¥1000!"
 	done
 
 .said_yes_text
-	ctxt "Wonderful!"
+	ctxt "Magnifico!"
 
-	para "Let's get started!"
+	para "Cominciamo!"
 	sdone
 
 .said_no_text
-	ctxt "That's a big"
-	line "disappointment."
+	ctxt "Che grande"
+	line "delusione."
 
-	para "Please reconsider"
-	line "in the future."
+	para "Ripensaci, in"
+	line "futuro."
 	done
 
 .no_money_text
-	ctxt "You can't pay with"
-	line "piggy bank scraps."
+	ctxt "Non si paga con"
+	line "gli spiccioli del"
+	cont "salvadanaio."
 
-	para "Come back when you"
-	line "have enough."
+	para "Torna quando ne"
+	line "avrai abbastanza."
 	done
 
 .done_text
-	ctxt "There we go!"
+	ctxt "Ecco fatto!"
 
-	para "You look a lot"
-	line "better now!"
+	para "Adesso sì che hai"
+	line "un bell'aspetto!"
 
-	para "Come again!"
+	para "Torna presto!"
 	done
 
 .no_change_text
-	ctxt "What? You didn't"
-	line "change your look"
-	cont "at all!"
+	ctxt "Come? Non hai"
+	line "cambiato look per"
+	cont "niente!"
 
-	para "In that case, I'll"
-	line "give you a refund."
+	para "In tal caso ti"
+	line "rimborso."
 
-	para "Come back when you"
-	line "want a different"
-	cont "look."
+	para "Torna quando"
+	line "vorrai un look"
+	cont "diverso."
 	done
 
 OxalisSalonNPC1:
-	ctxt "That lady is a"
-	line "true genius!"
+	ctxt "Quella signora è"
+	line "un vero genio!"
 
-	para "You should see my"
-	line "before picture!"
+	para "Dovresti vedere"
+	line "com'ero prima!"
 	done
 
 OxalisSalonNPC2:
-	ctxt "Try not to look"
-	line "too different!"
+	ctxt "Non stravolgerti"
+	line "troppo!"
 
-	para "One time I got a"
-	line "makeover, and my"
-	para "#mon didn't even"
-	line "recognize me!"
+	para "Una volta, dopo"
+	line "un restyling, i"
+	para "miei #mon non"
+	line "mi riconoscevano!"
 	done
 
 OxalisSalonNPC3:
-	ctxt "Hair like this"
-	line "takes some proper"
-	cont "time and care."
+	ctxt "Capelli così"
+	line "richiedono tempo"
+	cont "e cura."
 
-	para "Thus, I come here"
-	line "all the time!"
+	para "Perciò vengo qui"
+	line "in continuazione!"
 	done
 
 OxalisSalon_MapEventHeader: ;filler

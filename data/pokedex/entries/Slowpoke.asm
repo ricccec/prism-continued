@@ -1,15 +1,14 @@
-	ctxt "Dopey" ; species name
+	ctxt "Ronfone" ; species name
 	done
 	dw 12, 360 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is always so"
-	next "absent-minded that"
-	next "it won't react,"
+	ctxt "È sempre così"
+	next "distratto che non"
+	next "reagisce nemmeno"
 	done
 .page2
-	ctxt "even if its"
-	next "flavorful tail is"
-	next "bitten."
+	ctxt "se gli mordono la"
+	next "coda saporita."
 	done

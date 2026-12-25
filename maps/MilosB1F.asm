@@ -28,83 +28,85 @@ MilosB1FLemonadeDude:
 	jumptext .gave_lemonade_text
 
 .already_got_razor_fang_text
-	ctxt "That Razor Fang"
-	line "sure is"
-	cont "intriguing."
+	ctxt "Quell'Affilodente"
+	line "è davvero"
+	cont "intrigante."
 
-	para "I found it in a"
-	line "lower floor."
+	para "L'ho trovato in un"
+	line "piano più in"
+	cont "basso."
 
-	para "Rumor has it that"
-	line "it belonged to"
-	para "some ancient"
-	line "civilization."
+	para "Pare appartenesse"
+	line "a un'antica"
+	cont "civiltà."
 	done
 
 .intro_text
-	ctxt "I love lemonade!"
+	ctxt "Adoro il"
+	line "Lemonsucco!"
 
-	para "If you get me a"
-	line "glass of lemonade,"
-	para "I'll give you a"
-	line "neat artifact!"
+	para "Se me ne porti un"
+	line "bicchiere, ti darò"
+	para "un bel reperto"
+	line "antico!"
 
-	para "So, what do you"
-	line "say<...> will you"
-	cont "give me one?"
+	para "Allora, che dici<...>"
+	line "me lo dai?"
 	done
 
 .said_no_text
-	ctxt "Well, that's not"
-	line "very nice."
+	ctxt "Beh, non è molto"
+	line "gentile."
 	done
 
 .no_lemonade_text
-	ctxt "You can't fool"
-	line "me; you don't have"
-	para "a single glass of"
-	line "lemonade!"
+	ctxt "Non puoi fregarmi:"
+	line "non hai neanche"
+	para "un bicchiere di"
+	line "Lemonsucco!"
 	done
 
 .gave_lemonade_text
-	ctxt "Wonderful, can't"
-	line "wait to drink this"
-	cont "stuff!"
+	ctxt "Magnifico, non"
+	line "vedo l'ora di"
+	cont "berlo!"
 
-	para "Wait a second<...>"
+	para "Un momento<...>"
 
-	para "Haven't you ever"
-	line "heard of a cooler?"
+	para "Mai sentito"
+	line "parlare di"
+	cont "borsa frigo?"
 
-	para "Or at least a"
+	para "O almeno di un"
 	line "thermos?"
 	done
 
 .no_room_text
-	ctxt "You have no room"
-	line "for the artifact!"
+	ctxt "Non hai spazio per"
+	line "il reperto!"
 
-	para "I can't take your"
-	line "lemonade and give"
-	cont "you nothing back<...>"
+	para "Non posso prendere"
+	line "il Lemonsucco"
+	para "senza darti niente"
+	line "in cambio<...>"
 	done
 
 MilosB1F_YellowPatroller:
 	trainer EVENT_MILOS_B1F_TRAINER_1, PATROLLER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Look, I'm having a"
-	line "real bad day."
+	ctxt "Senti, oggi è una"
+	line "giornataccia."
 
-	para "I don't want to"
-	line "talk to you."
+	para "Non ho voglia di"
+	line "parlarti."
 	done
 
 .before_battle_text
-	ctxt "Seriously?"
+	ctxt "Sul serio?"
 	done
 
 .battle_won_text
-	ctxt "Hey, come on now!"
+	ctxt "Ehi, ma dai!"
 	done
 
 MilosB1FCutscene:
@@ -180,179 +182,187 @@ MilosB1FCutscene:
 	step_end
 
 .text_1
-	ctxt "Black: So, boss."
+	ctxt "Black: Allora,"
+	line "capo."
 
-	para "When are we gonna"
-	line "get paid for this?"
+	para "Quando ci pagate"
+	line "per questo lavoro?"
 	sdone
 
 .text_2
-	ctxt "No. 13: You'll get"
-	line "paid when you do"
-	cont "your job!"
+	ctxt "N. 13: Sarete"
+	line "pagati quando"
+	para "farete il vostro"
+	line "lavoro!"
 	sdone
 
 .text_3
-	ctxt "Yellow: But we"
-	line "have been doing"
-	cont "our job properly!"
+	ctxt "Yellow: Ma noi lo"
+	line "stiamo facendo per"
+	cont "bene!"
 	sdone
 
 .text_4
-	ctxt "No. 08: Oh yeah,"
-	line "missy? Then tell"
-	para "me about this: why"
-	line "are the cops"
-	para "suspecting that"
-	line "something fishy's"
-	para "going on in the"
-	line "underground city?"
+	ctxt "N. 08: Ah sì,"
+	line "signorina? Allora"
+	para "spiegami perché la"
+	line "polizia sospetta"
+	para "che ci sia del"
+	line "losco nella città"
+	cont "sotterranea?"
 	sdone
 
 .text_5
-	ctxt "Black: It probably"
-	line "has something to"
-	para "do with all of"
-	line "those big, weird"
-	cont "earthquakes<...>"
+	ctxt "Black: Sarà per"
+	line "tutti quegli"
+	para "strani terremoti"
+	line "così forti<...>"
 	sdone
 
 .text_6
-	ctxt "Green: <``>Missy<''>?"
+	ctxt "Green:"
+	line "<``>Signorina<''>?"
 
-	para "Wait<...> Dude."
+	para "Aspetta<...> Amico."
 
-	para "You're a girl?"
+	para "Sei una ragazza?"
 	sdone
 
 .text_7
-	ctxt "Yellow: Of course"
-	line "I am! We went to"
-	para "high school tog-"
-	line "ether, remember!?"
+	ctxt "Yellow: Certo che"
+	line "sì! Abbiamo fatto"
+	para "il liceo insieme,"
+	line "ricordi!?"
 	sdone
 
 .text_8
-	ctxt "Green: <...>I don't"
-	line "remember our high"
-	para "school allowing"
-	line "girls on campus."
+	ctxt "Green: <...>Non mi"
+	line "risulta che il"
+	para "nostro liceo"
+	line "ammettesse le"
+	cont "ragazze."
 	sdone
 
 .text_9
-	ctxt "Yellow: Yeah, they"
-	line "let me in anyway."
+	ctxt "Yellow: Già, mi"
+	line "hanno fatta"
+	cont "entrare lo stesso."
 
-	para "Have a problem"
-	line "with that, huh?"
+	para "Qualche problema,"
+	line "eh?"
 	sdone
 
 .text_10
-	ctxt "No. 13: Is this"
-	line "what you guys call"
-	cont "<``>doing your job<''>?"
+	ctxt "N. 13: Sarebbe"
+	line "questo <``>fare il"
+	cont "vostro lavoro<''>?"
 	sdone
 
 .text_11
-	ctxt "No. 08: I can't"
-	line "believe the boss"
-	cont "hired these guys."
+	ctxt "N. 08: Non posso"
+	line "credere che il"
+	para "capo abbia assunto"
+	line "questi qui."
 	sdone
 
 .text_12
-	ctxt "No. 13: Could you"
-	line "guys please just"
-	para "SHUT UP and do"
-	line "your darn job?"
+	ctxt "N. 13: Potete fare"
+	line "SILENZIO e fare il"
+	para "vostro maledetto"
+	line "lavoro?"
 
-	para "No cops!"
+	para "Niente polizia!"
 
-	para "Got it?"
+	para "Chiaro?"
 	sdone
 
 .text_13
-	ctxt "Yellow: Got it,"
-	line "but the cops aren't"
-	para "whom you should be"
-	line "worried about<...>"
+	ctxt "Yellow: Chiaro, ma"
+	line "non è della"
+	para "polizia che dovete"
+	line "preoccuparvi<...>"
 	sdone
 
 .text_14
-	ctxt "Green: There's some"
-	line "kid from a distant"
-	para "region who keeps"
-	line "getting in our"
-	cont "way!"
+	ctxt "Green: C'è un"
+	line "ragazzino di una"
+	para "regione lontana"
+	line "che continua a"
+	cont "intralciarci!"
 	sdone
 
 .text_15
-	ctxt "Black: Naturally,"
-	line "no matter what we"
-	para "do, we'll end up"
-	line "facing that, uhm,"
-	cont "<``>annoyance<''> again."
+	ctxt "Black: Ovviamente,"
+	line "qualunque cosa"
+	para "facciamo, ci"
+	line "ritroveremo quel,"
+	para "ehm, <``>fastidio<''>"
+	line "tra i piedi."
 	sdone
 
 .text_16
-	ctxt "Yellow: It's like,"
-	line "our fate I guess."
+	ctxt "Yellow: Sarà il"
+	line "nostro destino,"
+	cont "immagino."
 	sdone
 
 .text_17
-	ctxt "Green: Totally."
+	ctxt "Green: Già."
 	sdone
 
 .text_18
-	ctxt "No. 13: Well, if"
-	line "that's the case<...>"
+	ctxt "N. 13: Beh, se è"
+	line "così<...>"
 
-	para "I'll just let the"
-	line "boss know about"
-	cont "this <``>prodigy<''>."
+	para "Riferirò al capo"
+	line "di questo"
+	cont "<``>prodigio<''>."
 	sdone
 
 .text_19
-	ctxt "No. 08: But we'll"
-	line "take care of him."
+	ctxt "N. 08: Ma ce ne"
+	line "occuperemo noi."
 	sdone
 
 .text_20
-	ctxt "No. 13: Don't worry"
-	line "about it."
+	ctxt "N. 13: Non"
+	line "preoccupatevi."
 	sdone
 
 .text_21
-	ctxt "No. 08: Anyway,"
-	line "you three let your"
-	para "boss know to keep"
-	line "going with these<...>"
-	cont "<``>distractions<''>."
+	ctxt "N. 08: Comunque,"
+	line "voi tre dite al"
+	para "vostro capo di"
+	line "continuare con"
+	para "queste<...>"
+	line "<``>distrazioni<''>."
 
-	para "We're really close"
-	line "to finishing our"
-	cont "project, at last."
+	para "Siamo vicinissimi"
+	line "a completare il"
+	cont "progetto, ormai."
 	sdone
 
 .text_22
-	ctxt "Green: That was"
-	line "some pretty cool"
-	para "banter we had"
-	line "going on there."
+	ctxt "Green: Però che"
+	line "bel siparietto"
+	cont "abbiamo fatto."
 	sdone
 
 .text_23
-	ctxt "Yellow: Yeah, but"
-	line "why don't you know"
-	cont "my gender<...>?"
+	ctxt "Yellow: Sì, ma"
+	line "come fai a non"
+	para "sapere se sono"
+	line "maschio o"
+	cont "femmina<...>?"
 
-	para "I thought we were"
-	line "together for ages!"
+	para "Credevo stessimo"
+	line "insieme da anni!"
 	sdone
 
 .text_24
-	ctxt "Green: We are WHAT"
-	line "now? <...>Why do you"
-	cont "think that?"
+	ctxt "Green: Stiamo"
+	line "COSA? <...>Perché"
+	cont "pensi questo?"
 	sdone
 
 .text_25
@@ -360,10 +370,9 @@ MilosB1FCutscene:
 	prompt
 
 .text_26
-	ctxt "Green: Hang on,"
-	line "it's sometimes"
-	para "hard to hear with"
-	line "this helmet on."
+	ctxt "Green: Aspetta, a"
+	line "volte col casco"
+	cont "non si sente bene."
 	sdone
 
 MilosB1F_MapEventHeader:: db 0, 0

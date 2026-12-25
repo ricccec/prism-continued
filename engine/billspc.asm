@@ -225,10 +225,10 @@ BillsPCDepositMenuHeader:
 .MenuData2
 	db $80 ; flags
 	db 4 ; items
-	db "Deposit@"
-	db "Stats@"
-	db "Release@"
-	db "Cancel@"
+	db "Deposita@"
+	db "Dati@"
+	db "Libera@"
+	db "Annulla@"
 
 _WithdrawPKMN:
 	ld hl, wOptions
@@ -432,10 +432,10 @@ BillsPC_Withdraw:
 .MenuData
 	db $80 ; flags
 	db 4 ; items
-	db "Withdraw@"
-	db "Stats@"
-	db "Release@"
-	db "Cancel@"
+	db "Preleva@"
+	db "Dati@"
+	db "Libera@"
+	db "Annulla@"
 
 _MovePKMNWithoutMail:
 	ld hl, wOptions
@@ -625,9 +625,9 @@ _MovePKMNWithoutMail:
 .MenuData2
 	db $80 ; flags
 	db 3 ; items
-	db "Move@"
-	db "Stats@"
-	db "Cancel@"
+	db "Sposta@"
+	db "Dati@"
+	db "Annulla@"
 
 .PrepInsertCursor
 	xor a
@@ -876,7 +876,7 @@ BillsPC_BoxName:
 	jp PlaceString
 
 .PartyPKMN:
-	db "Party <PK><MN>@"
+	db "Squadra <PK><MN>@"
 
 PCMonInfo:
 ; Display a monster's pic and
@@ -1107,7 +1107,7 @@ BillsPC_RefreshTextboxes:
 	ret
 
 .CancelString
-	text "Cancel"
+	text "Annulla"
 	done
 
 .PlaceNickname
@@ -1739,7 +1739,7 @@ MovePKMNWitoutMail_InsertMon:
 	jpba SaveGameDataFromMoveMon
 
 .Saving_LeaveOn
-	ctxt "Saving… Leave ON!"
+	ctxt "Salvo… lascia ON!"
 	done
 
 .Jumptable
@@ -1951,70 +1951,70 @@ PCSelectLZ: INCBIN "gfx/pc/pc.2bpp.lz"
 PCMailGFX:  INCBIN "gfx/pc/pc_mail.2bpp"
 
 PCString_ChooseaPKMN:
-	text "Choose a <PK><MN>."
+	text "Scegli un <PK><MN>."
 	done
 
 PCString_WhatsUp:
-	ctxt "What's up?"
+	ctxt "Che vuoi fare?"
 	done
 
 PCString_ReleasePKMN:
-	text "Release <PK><MN>?"
+	text "Liberare <PK><MN>?"
 	done
 
 PCString_MoveToWhere:
-	ctxt "Move to where?"
+	ctxt "Spostare dove?"
 	done
 
 PCString_ItsYourLastPKMN:
-	ctxt "It's your last <PK><MN>!"
+	ctxt "È l'ultimo <PK><MN>!"
 	done
 
 PCString_TheresNoRoom:
-	ctxt "There's no room!"
+	ctxt "Non c'è posto!"
 	done
 
 PCString_NoMoreUsablePKMN:
-	ctxt "No more usable <PK><MN>!"
+	ctxt "Non hai altri <PK><MN>!"
 	done
 
 PCString_ReleasedPKMN:
-	text "Released <PK><MN>."
+	text "Hai liberato <PK><MN>."
 	done
 
 PCString_Bye:
-	text "Bye,"
+	text "Addio,"
 	done
 
 PCString_Stored:
-	ctxt "Stored "
+	ctxt "Messo "
 	done
 
 PCString_Got:
-	db "Got @"
+	db "Preso @"
 
 PCString_BoxFull:
-	ctxt "The Box is full."
+	ctxt "Il Box è pieno."
 	done
 
 PCString_PartyFull:
-	ctxt "The party's full!"
+	ctxt "Squadra piena!"
 	done
 
 PCString_NoReleasingEGGS:
-	ctxt "No releasing Eggs!"
+	ctxt "Non liberi l'Uovo!"
 	done
 
 PCString_CantDepositThis:
-	ctxt "Can't deposit this!"
+	ctxt "Non depositabile!"
 	done
 
 PCString_CantReleaseThis:
-	ctxt "Can't release this!"
+	ctxt "Non liberabile!"
 	done
 
 PCString_CantMoveThisPKMN:
-	ctxt "Can't move this <PKMN>!"
+	ctxt "<PKMN> non si sposta!"
 	done
 
 _ChangeBox:
@@ -2173,7 +2173,7 @@ BillsPC_PrintBoxName:
 	jp PlaceString
 
 .Current
-	ctxt "Current"
+	ctxt "Attuale"
 	done
 
 BillsPC_ChangeBoxSubmenu:
@@ -2256,17 +2256,17 @@ BillsPC_ChangeBoxSubmenu:
 .MenuData2
 	db $80 ; flags
 	db 4 ; items
-	db "Switch@"
-	db "Name@"
-	db "Print@"
-	db "Quit@"
+	db "Cambia@"
+	db "Nome@"
+	db "Stampa@"
+	db "Esci@"
 
 BillsPC_PlaceChooseABoxString:
 	ld de, .ChooseABox
 	jr BillsPC_PlaceChangeBoxString
 
 .ChooseABox
-	ctxt "Choose a Box."
+	ctxt "Scegli un Box."
 	done
 
 BillsPC_PlaceWhatsUpString:
@@ -2274,7 +2274,7 @@ BillsPC_PlaceWhatsUpString:
 	jr BillsPC_PlaceChangeBoxString
 
 .WhatsUp
-	ctxt "What's up?"
+	ctxt "Che vuoi fare?"
 	done
 
 BillsPC_PlaceEmptyBoxString_SFX:
@@ -2284,7 +2284,7 @@ BillsPC_PlaceEmptyBoxString_SFX:
 	jp KillPlayWaitSFX
 
 .NoMonString
-	ctxt "There's no #mon."
+	ctxt "Nessun #mon."
 	done
 
 BillsPC_PlaceChangeBoxString:
@@ -2375,11 +2375,11 @@ _BillsPC:
 	dw .strings
 
 .strings
-	db "Withdraw <PK><MN>@"
-	db "Deposit <PK><MN>@"
-	db "Change Box@"
-	db "Move <PK><MN>@"
-	db "See ya!@"
+	db "Preleva <PK><MN>@"
+	db "Deposita <PK><MN>@"
+	db "Cambia Box@"
+	db "Sposta <PK><MN>@"
+	db "A presto!@"
 
 .Jumptable
 	dw BillsPC_WithdrawMenu

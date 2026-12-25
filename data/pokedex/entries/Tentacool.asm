@@ -1,15 +1,14 @@
-	ctxt "Jellyfish" ; species name
+	ctxt "Medusa" ; species name
 	done
 	dw 9, 455 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "As it floats along"
-	next "on the waves, it"
-	next "uses its toxic"
+	ctxt "Mentre fluttua"
+	next "sulle onde, punge"
+	next "con i tentacoli"
 	done
 .page2
-	ctxt "feelers to stab"
-	next "anything it"
-	next "touches."
+	ctxt "velenosi tutto ciò"
+	next "che tocca."
 	done

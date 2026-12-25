@@ -29,12 +29,12 @@ PrisonF1ChangeBlockArrayEntrySizeEnd:
 PrisonF1ChangeBlockArrayEnd:
 
 PrisonF1CellSignpost:
-	ctxt "Don't try to jump"
-	line "and escape."
+	ctxt "Niente salti per"
+	line "tentare la fuga."
 
-	para "Don't forget,"
-	line "you're here"
-	cont "forever."
+	para "Non dimenticare:"
+	line "resterai qui"
+	cont "per sempre."
 	done
 
 PrisonF1BlackPatroller:
@@ -51,152 +51,148 @@ PrisonF1BlackPatroller:
 	endtext
 
 .intro_text
-	ctxt "I recognize you."
+	ctxt "Io ti riconosco."
 
-	para "You went under-"
-	line "cover and landed"
-	cont "me up in here."
+	para "Per colpa della"
+	line "tua infiltrazione"
+	cont "sono finito qui."
 
-	para "I could easily"
-	line "blame you for my"
-	cont "being in here, but"
-	para "I spent a good"
-	line "deal of my time"
-	para "here just thinking"
-	line "about my life"
-	cont "decisions."
+	para "Potrei dare a te"
+	line "la colpa, ma ho"
+	cont "passato molto"
+	para "tempo qui dentro"
+	line "a riflettere sulle"
+	para "scelte della mia"
+	line "vita."
 
-	para "Not just my own"
-	line "choices, but the"
-	para "kind of choices"
-	line "that get all of us"
-	para "to change the road"
-	line "we've set out on."
+	para "Non solo le mie:"
+	line "il tipo di scelte"
+	para "che spinge ognuno"
+	line "di noi a cambiare"
+	para "la strada che ha"
+	line "imboccato."
 
-	para "Me, I joined a"
-	line "group of #mon"
-	para "Trainers who were"
-	line "extreme in their"
-	para "means of attaining"
-	line "their philosophy."
+	para "Io mi sono unito a"
+	line "un gruppo di Alle-"
+	para "natori estremi nei"
+	line "mezzi per imporre"
+	para "la propria"
+	line "filosofia."
 
-	para "We used anything,"
-	line "such as psychic"
-	para "oppression with"
-	line "our #mon, to"
-	cont "get our way."
+	para "Usavamo di tutto,"
+	line "perfino l'oppres-"
+	para "sione psichica coi"
+	line "nostri #mon per"
+	cont "averla vinta."
 
-	para "I believed I was"
-	line "doing good<...>"
+	para "Credevo di fare"
+	line "del bene<...>"
 
-	para "<...>that I was doing"
-	line "a service to our"
-	para "future generations"
-	line "by finding ways to"
-	para "radically improve"
-	line "growth of #mon."
+	para "<...>di rendere un"
+	line "servizio alle"
+	para "generazioni future"
+	line "migliorando radi-"
+	para "calmente la cre-"
+	line "scita dei #mon."
 
-	para "I believed what I"
-	line "was doing was good"
-	para "until our run-ins"
-	line "with you started:"
-	para "you, just a humble"
-	line "Trainer, who, with"
-	para "a team of ordinary"
-	line "#mon, bested"
-	para "our genetically"
-	line "superior ones."
+	para "Ci ho creduto fino"
+	line "ai primi scontri"
+	para "con te: tu, umile"
+	line "Allenatore che,"
+	para "con una squadra di"
+	line "#mon qualunque,"
+	para "hai battuto i no-"
+	line "stri geneticamente"
+	cont "superiori."
 
-	para "You showed real"
-	line "respect to your"
-	para "#mon team and"
-	line "crafted an extrem-"
-	para "ely positive bond"
-	line "between them."
+	para "Hai mostrato vero"
+	line "rispetto per la"
+	para "tua squadra e"
+	line "creato un legame"
+	para "estremamente"
+	line "positivo con loro."
 
-	para "The world needs"
-	line "more Trainers like"
-	cont "you, not like us."
+	para "Al mondo servono"
+	line "più Allenatori"
+	cont "come te, non noi."
 
-	para "Here, take this."
+	para "Tieni, prendi."
 
-	para "You deserve this"
-	line "more than me."
+	para "Lo meriti più"
+	line "di me."
 	sdone
 
 .after_give_card_text
-	ctxt "It's a card I found"
-	line "on the ground."
+	ctxt "È una carta che ho"
+	line "trovato per terra."
 
-	para "This card lets you"
-	line "access the roof."
+	para "Con questa si"
+	line "accede al tetto."
 
-	para "The basement's door"
-	line "is locked by some"
-	cont "special code."
+	para "La porta del sot-"
+	line "terraneo è chiusa"
+	cont "da un codice."
 
-	para "That's where they"
-	line "keep the unruly"
-	cont "#mon of prison."
+	para "È lì che tengono"
+	line "i #mon ribelli"
+	cont "della prigione."
 
-	para "Someone else might"
-	line "know the passcode."
+	para "Qualcun altro sa-"
+	line "prà la password."
 	done
 
 .after_card_explanation_text
-	ctxt "Worry about"
-	line "yourself."
+	ctxt "Pensa ai fatti"
+	line "tuoi."
 	done
 
 PrisonF1_Trainer_1:
 	trainer EVENT_PRISON_F1_TRAINER_1, COOLTRAINERM, 10, .before_battle_text, .battle_won_text
 
-	ctxt "You seem like a"
-	line "sensible young"
-	para "kid, with a very"
-	line "sensible kind of"
-	cont "lifestyle."
+	ctxt "Sembri una giovane"
+	line "persona sensata,"
+	para "con uno stile di"
+	line "vita molto"
+	cont "sensato."
 
-	para "You pursue the"
-	line "life that you want"
-	para "over the life you"
-	line "are expected to"
-	para "live, and because"
-	line "of that decision,"
-	para "great things will"
-	line "happen to you and"
-	para "to those with whom"
-	line "you've interacted."
+	para "Insegui la vita"
+	line "che vuoi, non"
+	para "quella che gli al-"
+	line "tri si aspettano,"
+	para "e grazie a questa"
+	line "scelta accadranno"
+	para "grandi cose a te e"
+	line "a chi ti è stato"
+	cont "vicino."
 
-	para "If you want some"
-	line "real trustworthy"
-	para "info: try and go"
-	line "up to the roof."
+	para "Se vuoi un'infor-"
+	line "mazione affidabi-"
+	para "le: prova a salire"
+	line "sul tetto."
 
-	para "A bunch of the"
-	line "prison guards go"
-	para "up there to have a"
-	line "drink and smoke"
-	cont "during breaks."
+	para "Molte guardie"
+	line "salgono lì a bere"
+	para "e fumare durante"
+	line "le pause."
 
-	para "Some of them may"
-	line "even be so drunk"
-	para "they slip you the"
-	line "secret password."
+	para "Qualcuna sarà così"
+	line "ubriaca da farsi"
+	para "scappare la pass-"
+	line "word segreta."
 	done
 
 .before_battle_text
-	ctxt "Prison actually"
-	line "isn't too bad."
+	ctxt "La prigione non è"
+	line "poi così male."
 
-	para "At least I don't"
-	line "have to pay my"
-	cont "student loans."
+	para "Almeno non pago le"
+	line "rate del prestito"
+	cont "universitario."
 	done
 
 .battle_won_text
-	ctxt "More interest,"
-	line "more pain."
+	ctxt "Più interessi,"
+	line "più dolori."
 	done
 
 PrisonF1_Trainer_2:
@@ -226,68 +222,66 @@ PrisonF1_Trainer_2:
 	end
 
 .before_battle_text
-	ctxt "<...>I hope my girl"
-	line "Jasmine is still"
-	para "waiting for me on"
-	line "the outside."
+	ctxt "<...>Spero che la mia"
+	line "Jasmine mi stia"
+	para "ancora aspettando"
+	line "là fuori."
 	done
 
 .battle_won_text
-	ctxt "No fair! I wasn't"
-	line "paying attention!"
+	ctxt "Non vale! Ero"
+	line "distratto!"
 	done
 
 .after_battle_text
-	ctxt "Sorry, young one,"
-	line "I don't have any"
-	para "information to"
-	line "spare with you."
+	ctxt "Mi spiace, ma non"
+	line "ho informazioni"
+	para "da condividere"
+	line "con te."
 	sdone
 
 PrisonF1_Trainer_3:
 	trainer EVENT_PRISON_F1_TRAINER_3, BIKER, 9, .before_battle_text, .battle_won_text, NULL, .Script
 
 .before_battle_text
-	ctxt "They're letting"
-	line "kids into this"
-	cont "place too, now?"
+	ctxt "Adesso fanno"
+	line "entrare anche i"
+	cont "ragazzini qui?"
 
-	para "Prison is hereby"
-	line "officially uncool."
+	para "Da oggi la prigio-"
+	line "ne non è più cool."
 	done
 
 .battle_won_text
-	ctxt "I just can't"
-	line "believe this!"
+	ctxt "Non ci posso"
+	line "credere!"
 
-	para "Prison has ended"
-	line "up becoming some"
-	para "place for trendy"
-	line "hipsters to get"
-	para "locked up for non-"
-	line "violent <``>civil"
-	cont "disobedience<''>."
+	para "La prigione è di-"
+	line "ventata un posto"
+	para "dove gli hipster"
+	line "alla moda finisco-"
+	para "no per <``>disobbe-"
+	line "dienza civile<''>"
+	cont "non violenta."
 	done
 
 .give_key_text
-	ctxt "The only reason"
-	line "why I let myself"
-	para "get locked up in"
-	line "here is to get me"
-	cont "some respect."
+	ctxt "Mi sono fatto rin-"
+	line "chiudere qui solo"
+	para "per guadagnarmi un"
+	line "po' di rispetto."
 
-	para "<...>Which is why I"
-	line "don't need this key"
-	cont "anymore."
+	para "<...>Ecco perché que-"
+	line "sta chiave non mi"
+	cont "serve più."
 	sdone
 
 .after_key_text
-	ctxt "The only reason"
-	line "why I let myself"
-	para "get locked up in"
-	line "here is to get"
-	para "some respect from"
-	line "my peers."
+	ctxt "Mi sono fatto rin-"
+	line "chiudere qui solo"
+	para "per guadagnarmi il"
+	line "rispetto dei miei"
+	cont "simili."
 	done
 
 .Script
@@ -306,7 +300,7 @@ PrisonF1_TrainerGiveKey:
 	closetextend
 
 .no_room_text
-	ctxt "Free some space."
+	ctxt "Libera spazio."
 	done
 
 PrisonF1_Trainer_4:
@@ -322,24 +316,24 @@ PrisonF1_Trainer_4:
 	jump PrisonF1_TrainerGiveKey
 
 .before_battle_text
-	ctxt "I need some space."
+	ctxt "Mi serve spazio."
 	done
 
 .battle_won_text
-	ctxt "You just made a"
-	line "very big mistake"
-	cont "there, kid."
+	ctxt "Hai appena fatto"
+	line "un grosso errore,"
+	cont "piccoletto."
 	done
 
 .give_key_text
-	ctxt "If you take this"
-	line "rusty key off my"
-	para "hands, I won't"
-	line "bother with you."
+	ctxt "Se mi togli di"
+	line "mano questa chiave"
+	para "arrugginita, ti"
+	line "lascio in pace."
 	sdone
 
 .after_give_key_text
-	ctxt "Scram!"
+	ctxt "Sparisci!"
 	done
 
 PrisonF1_Trainer_5:
@@ -355,34 +349,34 @@ PrisonF1_Trainer_5:
 	jump PrisonF1_TrainerGiveKey
 
 .before_battle_text
-	ctxt "You out for some"
-	line "information?"
+	ctxt "Sei a caccia di"
+	line "informazioni?"
 
-	para "Well, how about a"
-	line "battle instead?"
+	para "Che ne dici invece"
+	line "di una lotta?"
 	done
 
 .battle_won_text
-	ctxt "Darn, you're good!"
+	ctxt "Però, sei forte!"
 	done
 
 .give_key_text
-	ctxt "Heh, it's been so"
-	line "long since I had"
-	para "felt that thrill"
-	line "of battling."
+	ctxt "Eh, era tanto che"
+	line "non provavo il"
+	para "brivido di una"
+	line "lotta."
 
-	para "Also, sorry, kid,"
-	line "I don't have any"
-	para "useful information"
-	line "for you, really."
+	para "E scusa, ma non ho"
+	line "informazioni utili"
+	para "per te, davvero."
 
-	para "I do have a key,"
-	line "though, somewhere."
+	para "Però una chiave ce"
+	line "l'ho, da qualche"
+	cont "parte."
 	sdone
 
 .after_give_key_text
-	ctxt "Get outta here!"
+	ctxt "Vattene via!"
 	done
 
 PrisonF1_Trainer_6:
@@ -398,25 +392,25 @@ PrisonF1_Trainer_6:
 	jump PrisonF1_TrainerGiveKey
 
 .before_battle_text
-	ctxt "Hey there, friend!"
+	ctxt "Ehilà, amico!"
 	done
 
 .battle_won_text
-	ctxt "What was that?"
+	ctxt "Che è successo?"
 	done
 
 .give_key_text
-	ctxt "I can't believe"
-	line "you, after all"
-	cont "we've been through!"
+	ctxt "Non ci credo, dopo"
+	line "tutto quello che"
+	cont "abbiamo passato!"
 
-	para "Just, please, take"
-	line "this key and go!"
+	para "Ti prego, prendi"
+	line "la chiave e vai!"
 	sdone
 
 .after_give_key_text
-	ctxt "Say no more, just"
-	line "let me be!"
+	ctxt "Non dire altro,"
+	line "lasciami stare!"
 	done
 
 PrisonF1_Trainer_7:
@@ -454,24 +448,24 @@ PrisonF1_Trainer_7:
 	jump PrisonF1_TrainerGiveKey
 
 .before_battle_text
-	ctxt "It's awfully cold"
-	line "in here<...>"
+	ctxt "Fa un freddo cane"
+	line "qui dentro<...>"
 	done
 
 .battle_won_text
-	ctxt "Well, at least"
-	line "that warmed me up."
+	ctxt "Beh, almeno mi"
+	line "sono scaldato."
 	done
 
 .give_key_text
-	ctxt "If you take this"
-	line "key, will you"
-	cont "please just go?"
+	ctxt "Se ti do questa"
+	line "chiave, te ne vai,"
+	cont "per favore?"
 	sdone
 
 .after_give_key_text
-	ctxt "I'll just eat and"
-	line "gain blubber."
+	ctxt "Io mangio e metto"
+	line "su ciccia."
 	done
 
 PrisonF1_BlockableTrainerMovesLeft:

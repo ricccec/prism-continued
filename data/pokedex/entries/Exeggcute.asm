@@ -1,15 +1,15 @@
-	ctxt "Egg" ; species name
+	ctxt "Uovo" ; species name
 	done
 	dw 4, 25 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "If even one is"
-	next "separated from the"
-	next "group, the energy"
+	ctxt "Se anche uno solo"
+	next "si separa dal"
+	next "gruppo, il legame"
 	done
 .page2
-	ctxt "bond between the"
-	next "six will make them"
-	next "rejoin instantly."
+	ctxt "energetico tra i"
+	next "sei li fa riunire"
+	next "all'istante."
 	done

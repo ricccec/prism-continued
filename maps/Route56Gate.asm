@@ -5,8 +5,8 @@ Route56Gate_MapScriptHeader:
 	db 0
 
 Route56GateNPC:
-	ctxt "You seem fine, go"
-	line "ahead."
+	ctxt "Mi sembri a posto,"
+	line "vai pure."
 	done
 
 Route56Gate_MapEventHeader:

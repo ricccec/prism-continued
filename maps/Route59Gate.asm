@@ -5,16 +5,17 @@ Route59Gate_MapScriptHeader:
 	db 0
 
 Route59GateGuard:
-	ctxt "Sorry, Botan City"
-	line "is quarantined"
-	para "until the boss"
-	line "says it's OK."
+	ctxt "Spiacente, Botan"
+	line "City è in"
+	para "quarantena finché"
+	line "il capo non dà"
+	cont "l'OK."
 
-	para "Oh, you're stuck"
-	line "in there?"
+	para "Oh, sei lì dentro"
+	line "senza uscita?"
 
-	para "Oh well, not my"
-	line "problem."
+	para "Vabbè, non è un"
+	line "problema mio."
 	done
 
 Route59Gate_MapEventHeader:

@@ -1,15 +1,15 @@
-	ctxt "Moonlight" ; species name
+	ctxt "Lucelunare" ; species name
 	done
 	dw 10, 270 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "On the night of a"
-	next "full moon, or when"
-	next "it gets excited,"
+	ctxt "Nelle notti di"
+	next "luna piena, o se"
+	next "si eccita, gli"
 	done
 .page2
-	ctxt "the ring patterns"
-	next "on its body glow"
-	next "yellow."
+	ctxt "anelli sul corpo"
+	next "brillano di luce"
+	next "gialla."
 	done

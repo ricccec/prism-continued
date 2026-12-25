@@ -1,15 +1,15 @@
-	ctxt "Swallow" ; species name
+	ctxt "Rondinella" ; species name
 	done
 	dw 3, 23 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It has a gutsy"
-	next "spirit that makes"
-	next "it bravely take on"
+	ctxt "Ha uno spirito"
+	next "coraggioso che lo"
+	next "spinge a sfidare"
 	done
 .page2
-	ctxt "tough foes. It"
-	next "flies in search of"
-	next "warm climates."
+	ctxt "rivali tenaci."
+	next "Vola in cerca di"
+	next "climi caldi."
 	done

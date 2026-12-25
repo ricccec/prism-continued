@@ -446,28 +446,28 @@ ItemBall:
 	jp TossItem
 
 .no_shakes_text
-	ctxt "Oh no! The #mon"
-	line "broke free!"
+	ctxt "Oh no! Il #mon"
+	line "si è liberato!"
 	prompt
 
 .one_shake_text
-	ctxt "Aww! It appeared"
-	line "to be caught!"
+	ctxt "Ah! Sembrava"
+	line "preso!"
 	prompt
 
 .two_shakes_text
-	ctxt "Aargh!"
-	line "Almost had it!"
+	ctxt "Argh!"
+	line "C'eri quasi!"
 	prompt
 
 .three_shakes_text
-	ctxt "Shoot! It was so"
-	line "close too!"
+	ctxt "Peccato! Era"
+	line "quasi preso!"
 	prompt
 
 .caught_text
-	ctxt "Gotcha! <EMON>"
-	line "was caught!@"
+	ctxt "Preso! <EMON>"
+	line "è stato catturato!@"
 	start_asm
 	push bc
 	ld de, MUSIC_NONE
@@ -482,9 +482,9 @@ ItemBall:
 	ret
 
 .sent_to_PC_text
-	ctxt "<MINB> was"
-	line "sent to <STRBF1>"
-	cont "in Bill's PC!@"
+	ctxt "<MINB> va nel"
+	line "<STRBF1> del"
+	cont "PC di Bill!@"
 	start_asm
 	sbk BANK(sBoxCount)
 	ld a, [sBoxCount]
@@ -497,22 +497,22 @@ ItemBall:
 
 .filled_box_text
 	ctxt ""
-	para "You've completely"
-	line "filled <STRBF1>!@"
+	para "Hai riempito"
+	line "tutto <STRBF1>!@"
 .prompt
 	prompt
 
 .added_to_pokedex_text
-	ctxt "<EMON>'s data"
-	line "was newly added to"
-	cont "the #dex.@"
+	ctxt "Dati di <EMON>"
+	line "registrati"
+	cont "nel #dex.@"
 	start_asm
 	ld de, SFX_SLOT_MACHINE_START
 	jp Text_PlaySFXAndPrompt
 
 .ask_nickname_text
-	ctxt "Give a nickname to"
-	line "<STRBF1>?"
+	ctxt "Dai un soprannome"
+	line "a <STRBF1>?"
 	done
 
 CalculateModifiedCatchRate:
@@ -788,8 +788,8 @@ UseBallInTrainerBattle:
 	jp PrintText
 
 .text
-	ctxt "The trainer"
-	line "blocked the Ball!"
+	ctxt "L'Allenatore ha"
+	line "deviato la Ball!"
 
-	para "Don't be a thief!"
+	para "Non si ruba!"
 	prompt

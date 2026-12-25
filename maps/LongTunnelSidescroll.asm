@@ -33,36 +33,36 @@ LongTunnelSidescrollGuard:
 	step_end
 
 .no_pass_text_1
-	ctxt "Hello."
+	ctxt "Salve."
 
-	para "I can't let you"
-	line "through without"
-	cont "a Rijon Pass."
+	para "Non posso farti"
+	line "passare senza un"
+	cont "Pass Rijon."
 
-	para "Come back when"
-	line "you have one."
+	para "Torna quando ne"
+	line "avrai uno."
 	done
 
 .no_pass_text_2
-	ctxt "A Rijon Pass is"
-	line "required to pass."
+	ctxt "Serve un Pass"
+	line "Rijon per passare."
 	done
 
 .gave_rijon_pass_text
-	ctxt "<PLAYER> handed the"
-	line "Rijon Pass to"
-	cont "the guard."
+	ctxt "<PLAYER> consegna"
+	line "il Pass Rijon"
+	cont "alla guardia."
 	prompt
 
 .before_leaving_text
-	ctxt "Let me verify"
-	line "this card<...>"
+	ctxt "Fammi verificare"
+	line "la tessera<...>"
 
-	para "It looks like you"
-	line "are good to go!"
+	para "Tutto in regola:"
+	line "puoi andare!"
 
-	para "Enjoy the Rijon"
-	line "region!"
+	para "Goditi la regione"
+	line "di Rijon!"
 	sdone
 
 LongTunnelSidescroll_MapEventHeader:: db 0, 0

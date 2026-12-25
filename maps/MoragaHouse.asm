@@ -5,16 +5,16 @@ MoragaHouse_MapScriptHeader:
 	db 0
 
 MoragaHouseNPC1:
-	ctxt "Papa always likes"
-	line "to act nostalgic."
+	ctxt "A papà piace fare"
+	line "il nostalgico."
 	done
 
 MoragaHouseNPC2:
-	ctxt "This town's crime"
-	line "rate has grown"
-	para "ever since they"
-	line "added that Botan"
-	cont "train station."
+	ctxt "Qui il crimine è"
+	line "in aumento"
+	para "da quando hanno"
+	line "aperto la stazione"
+	cont "di Botan."
 	done
 
 MoragaHouse_MapEventHeader:: db 0, 0

@@ -1,15 +1,15 @@
-	ctxt "Insect" ; species name
+	ctxt "Insetto" ; species name
 	done
 	dw 10, 300 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The small bugs it"
-	next "eats appear only"
-	next "at night, so it"
+	ctxt "I piccoli insetti"
+	next "di cui si nutre"
+	next "escono solo di"
 	done
 .page2
-	ctxt "sleeps in a hole"
-	next "in a tree until"
-	next "night falls."
+	ctxt "notte: dorme nel"
+	next "cavo di un albero"
+	next "fino al tramonto."
 	done

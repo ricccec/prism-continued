@@ -1,15 +1,16 @@
-	ctxt "Electric" ; species name
+	ctxt "Elettrico" ; species name
 	done
 	dw 16, 526 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Legendary bird"
-	next "#mon. They say"
-	next "lightning caused"
+	ctxt "È un leggendario"
+	next "#mon uccello."
+	next "Si dice che i"
 	done
 .page2
-	ctxt "by the flapping of"
-	next "its wings causes"
-	next "summer storms."
+	ctxt "fulmini del suo"
+	next "batter d'ali"
+	next "causino i"
+	next "temporali estivi."
 	done

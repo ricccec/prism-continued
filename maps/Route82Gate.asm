@@ -5,10 +5,10 @@ Route82Gate_MapScriptHeader:
 	db 0
 
 Route82GateGuard:
-	ctxt "If you can't swim,"
-	line "or use Surf, I"
-	para "recommend heading"
-	line "back to the city."
+	ctxt "Se non sai nuotare"
+	line "né usare Surf, ti"
+	para "conviene tornare"
+	line "in città."
 	done
 
 Route82Gate_MapEventHeader:

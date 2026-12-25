@@ -10,73 +10,72 @@ OwsauriCity_MapScriptHeader:
 	return
 
 OwsauriCityStatExpAnalyzerSign:
-	ctxt "#mon in-depth"
+	ctxt "Analisi #mon"
 	done
 
 OwsauriCityNameRaterSign:
-	ctxt "Name Rater"
+	ctxt "Esperto di nomi"
 	done
 
 OwsauriCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Lily"
+	ctxt "Palestra #mon"
+	next "Capo: Lily"
 	nl   ""
-	next "The cold 'n icy"
-	next "Trainer!"
+	next "L'Allenatrice del"
+	next "freddo gelido!"
 	done
 
 OwsauriCityNPC1:
-	ctxt "All those air"
-	line "conditioners in"
-	para "that Gym forced"
-	line "various people to"
-	para "renovate the local"
-	line "Power Plant."
+	ctxt "Tutti quei condi-"
+	line "zionatori in"
+	para "Palestra hanno"
+	line "costretto a rifare"
+	para "la Centrale"
+	line "locale."
 
-	para "I guess the ice"
-	line "#mon must be"
-	para "comfortable in"
-	line "there."
+	para "I #mon di"
+	line "Ghiaccio lì"
+	para "dentro staranno"
+	line "comodi, immagino."
 	done
 
 OwsauriCityNPC2:
-	ctxt "I'm just tending to"
-	line "the garden<...>"
+	ctxt "Sto solo curando"
+	line "il giardino<...>"
 
-	para "I got these"
-	line "flowers from"
+	para "Questi fiori"
+	line "vengono da"
 	cont "Johto!"
 	done
 
 OwsauriCityNPC3:
-	ctxt "They added a bunch"
-	line "of new games to"
-	cont "the Game Corner."
+	ctxt "Hanno aggiunto"
+	line "tanti nuovi giochi"
+	cont "alla Sala Giochi."
 
-	para "I was getting"
-	line "tired of only"
-	cont "slots."
+	para "Mi ero stancato"
+	line "delle sole"
+	cont "slot."
 	done
 
 OwsauriCityNPC4:
-	ctxt "When that earth-"
-	line "quake hit in"
-	para "Goldenrod a couple"
-	line "of years ago, and"
-	para "they had to re-"
-	line "build some of the"
-	para "buildings there,"
-	line "we had quite a few"
-	para "of those people"
-	line "move here."
+	ctxt "Quando il terre-"
+	line "moto colpì"
+	para "Fiordoropoli un"
+	line "paio di anni fa,"
+	para "e dovettero rico-"
+	line "struire alcuni"
+	para "edifici, parecchia"
+	line "gente si trasferì"
+	cont "qui."
 
-	para "Some moved back"
-	line "after the"
-	para "construction, but"
-	line "others stayed."
+	para "Dopo i lavori"
+	line "alcuni sono tor-"
+	para "nati, altri sono"
+	line "rimasti qui."
 
-	para "I'm always open to"
-	line "diversity!"
+	para "Io accolgo sempre"
+	line "la diversità!"
 	done
 
 OwsauriCity_MapEventHeader:: db 0, 0

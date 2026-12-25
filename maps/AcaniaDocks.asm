@@ -11,64 +11,64 @@ AcaniaDocks_SetFlyFlag:
 	return
 
 AcaniaDocksTownSign:
-	ctxt "Dock byway to the"
-	next "world"
+	ctxt "Il molo che apre"
+	next "al mondo"
 	done
 
 AcaniaDocksLighthouseSign:
-	ctxt "Fire"
-	next "Lighthouse"
+	ctxt "Faro"
+	next "del Fuoco"
 	done
 
 AcaniaDocksGymSign:
-	ctxt "Acania Gym"
-	next "Leader: Ayaka"
+	ctxt "Palestra Acania"
+	next "Capo: Ayaka"
 	nl   ""
-	next "The toxic"
-	next "trainer!"
+	next "L'Allenatrice"
+	next "tossica!"
 	done
 
 AcaniaDocksNPC1:
-	ctxt "My Eevee evolved"
-	line "into a Glaceon"
-	para "while training"
-	line "it hard in the"
-	cont "Clathrite Tunnel."
+	ctxt "Il mio Eevee si è"
+	line "evoluto in Glaceon"
+	para "mentre lo allenavo"
+	line "duramente nel"
+	cont "Tunnel Clathrite."
 
-	para "However, my wife's"
-	line "Eevee evolved into"
-	cont "a Leafeon instead!"
+	para "L'Eevee di mia"
+	line "moglie invece è"
+	cont "diventato Leafeon!"
 
-	para "I'm not sure why,"
-	line "but the theory I"
-	para "have is that we"
-	line "were in vastly"
-	cont "different areas."
+	para "Non so il perché,"
+	line "ma la mia teoria"
+	para "è che eravamo in"
+	line "zone del tutto"
+	cont "diverse."
 	done
 
 AcaniaDocksNPC2:
-	ctxt "Do you see the"
-	line "lighthouse there?"
+	ctxt "Vedi il faro"
+	line "laggiù?"
 
-	para "The Guardians dis-"
-	line "allowed building"
-	cont "it, way back then."
+	para "I Guardiani, tanto"
+	line "tempo fa, ne"
+	cont "vietarono la"
+	cont "costruzione."
 
-	para "Who knows where"
-	line "they are now, or"
-	para "if they're even"
-	line "still alive<...>"
+	para "Chissà dove sono"
+	line "ora, o se siano"
+	para "ancora vivi<...>"
 	done
 
 AcaniaDocksNPC3:
-	ctxt "It's crazy!"
+	ctxt "È assurdo!"
 
-	para "This used to be"
-	line "nothing but sea!"
+	para "Qui una volta"
+	line "c'era solo mare!"
 
-	para "Who knows where"
-	line "they'll build the"
-	cont "next Naljo town?"
+	para "Chissà dove sarà"
+	line "la prossima città"
+	cont "di Naljo?"
 	done
 
 AcaniaDocksNPC4:
@@ -83,25 +83,25 @@ AcaniaDocksNPC4:
 	jumptext .describeTM
 
 .giveTM
-	ctxt "The calm sea is"
-	line "so relaxing."
+	ctxt "Il mare calmo è"
+	line "così rilassante."
 
-	para "I can fall asleep"
-	line "just standing here"
-	cont "and staring at it."
+	para "Potrei dormire"
+	line "qui in piedi,"
+	cont "solo a guardarlo."
 
-	para "Your #mon can"
-	line "fall asleep too,"
-	cont "with this."
+	para "Con questa, anche"
+	line "i tuoi #mon"
+	cont "possono dormire."
 	sdone
 
 .describeTM
-	ctxt "TM44 is Rest."
+	ctxt "La MT44 è Riposo."
 
-	para "Your #mon will"
-	line "fall asleep and"
-	para "recover all of"
-	line "its health!"
+	para "Il tuo #mon si"
+	line "addormenta e"
+	para "recupera tutti"
+	line "i suoi PS!"
 	done
 
 AcaniaDocks_MapEventHeader:: db 0, 0

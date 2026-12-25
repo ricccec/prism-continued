@@ -12,86 +12,88 @@ HauntedForest_MapScriptHeader:
 HauntedForest_Trainer_1:
 	trainer EVENT_HAUNTED_FOREST_TRAINER_1, SAGE, 2, .before_battle_text, .battle_won_text
 
-	ctxt "A jug fills drop"
-	line "by drop."
+	ctxt "Una brocca si"
+	line "riempie goccia a"
+	cont "goccia."
 	done
 
 .before_battle_text
-	ctxt "An insincere and"
-	line "evil friend is"
-	para "more to be feared"
-	line "than a wild beast."
+	ctxt "Un amico falso e"
+	line "malvagio è più"
+	para "temibile di una"
+	line "bestia feroce."
 
-	para "A wild beast may"
-	line "wound your body,"
+	para "La bestia può"
+	line "ferirti il corpo,"
 
-	para "but an evil friend"
-	line "- he will wound"
-	cont "your very mind."
+	para "ma l'amico"
+	line "malvagio ferirà"
+	cont "la tua mente."
 	done
 
 .battle_won_text
-	ctxt "Ambition is like"
-	line "love, impatient"
-	para "both of delays"
-	line "and rivals."
+	ctxt "L'ambizione è"
+	line "come l'amore:"
+	para "insofferente di"
+	line "attese e rivali."
 	done
 
 HauntedForest_Trainer_2:
 	trainer EVENT_HAUNTED_FOREST_TRAINER_2, SAGE, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Hatred does not"
-	line "cease by hatred,"
-	cont "but only by love."
+	ctxt "L'odio non cessa"
+	line "con l'odio, ma"
+	cont "solo con l'amore."
 
-	para "This is the true"
-	line "eternal rule."
+	para "Questa è l'eterna"
+	line "vera legge."
 	done
 
 .before_battle_text
-	ctxt "For those who live"
-	line "wisely in life,"
-	para "even death itself"
-	line "isn't to be feared."
+	ctxt "Per chi vive con"
+	line "saggezza, nemmeno"
+	para "la morte è da"
+	line "temere."
 	done
 
 .battle_won_text
-	ctxt "He is able who"
-	line "thinks he is able."
+	ctxt "È capace chi"
+	line "crede di essere"
+	cont "capace."
 	done
 
 HauntedForest_Trainer_3:
 	trainer EVENT_HAUNTED_FOREST_TRAINER_3, MEDIUM, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Better than a"
-	line "thousand hollow"
-	para "words, is one word"
-	line "that brings peace."
+	ctxt "Meglio di mille"
+	line "parole vuote è"
+	para "una sola parola"
+	line "che porta pace."
 	done
 
 .before_battle_text
-	ctxt "Believe nothing,"
-	line "no matter where"
-	para "you read it, or"
-	line "who said it, no"
-	para "matter if I have"
-	line "said it - unless"
-	para "it agrees with"
-	line "your own reason"
-	para "and your own"
-	line "common sense."
+	ctxt "Non credere a"
+	line "nulla, ovunque tu"
+	para "lo legga e"
+	line "chiunque l'abbia"
+	para "detto, anche se"
+	line "l'ho detto io -"
+	para "a meno che non"
+	line "concordi con la"
+	para "tua ragione e il"
+	line "tuo buon senso."
 	done
 
 .battle_won_text
-	ctxt "Have compassion"
-	line "for all beings,"
-	para "rich and poor"
-	line "alike. Each has"
-	cont "their suffering."
+	ctxt "Abbi compassione"
+	line "di ogni essere,"
+	para "ricco o povero."
+	line "Ognuno ha le sue"
+	cont "sofferenze."
 
-	para "Some suffer too"
-	line "much, others far"
-	cont "too little."
+	para "Alcuni soffrono"
+	line "troppo, altri"
+	cont "troppo poco."
 	done
 
 HauntedForestRedGravestone:
@@ -152,53 +154,53 @@ HauntedForestTealGravestone:
 	closetextend
 
 .touch_it_text
-	ctxt "Touch it?"
+	ctxt "La tocchi?"
 	done
 
 .right_text
-	ctxt "That sound is"
-	line "reassuring!"
+	ctxt "Che suono"
+	line "rassicurante!"
 	sdone
 
 .wrong_text
-	ctxt "That doesn't sound"
-	line "right."
+	ctxt "Questo suono non"
+	line "convince."
 	sdone
 
 .got_key_text
-	ctxt "A hand reaches out"
-	line "of the ground and"
-	cont "hands you a key!"
+	ctxt "Una mano spunta"
+	line "dal terreno e ti"
+	cont "porge una chiave!"
 	sdone
 
 HauntedForestRedGravestoneText:
-	ctxt "It's a red"
-	line "gravestone."
+	ctxt "È una lapide"
+	line "rossa."
 	sdone
 
 HauntedForestGreyGravestoneText:
-	ctxt "It's a grey"
-	line "gravestone."
+	ctxt "È una lapide"
+	line "grigia."
 	sdone
 
 HauntedForestBlueGravestoneText:
-	ctxt "It's a blue"
-	line "gravestone."
+	ctxt "È una lapide"
+	line "blu."
 	sdone
 
 HauntedForestYellowGravestoneText:
-	ctxt "It's a yellow"
-	line "gravestone."
+	ctxt "È una lapide"
+	line "gialla."
 	sdone
 
 HauntedForestBrownGravestoneText:
-	ctxt "It's a brown"
-	line "gravestone."
+	ctxt "È una lapide"
+	line "marrone."
 	sdone
 
 HauntedForestTealGravestoneText:
-	ctxt "It's a teal"
-	line "gravestone."
+	ctxt "È una lapide"
+	line "verde acqua."
 	sdone
 
 HauntedForest_MapEventHeader:: db 0, 0

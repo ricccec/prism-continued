@@ -1,15 +1,15 @@
-	ctxt "Pig" ; species name
+	ctxt "Maiale" ; species name
 	done
 	dw 4, 65 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It uses the tip of"
-	next "its nose to dig"
-	next "for food. Its nose"
+	ctxt "Scava col muso in"
+	next "cerca di cibo. Il"
+	next "suo naso è così"
 	done
 .page2
-	ctxt "is so tough that"
-	next "even frozen ground"
-	next "poses no problem."
+	ctxt "duro che neanche"
+	next "il suolo gelato è"
+	next "un problema."
 	done

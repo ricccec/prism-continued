@@ -112,13 +112,13 @@ MysteryZoneRedBattle:
 .victory_text
 	ctxt "Brown: Wow!"
 
-	para "That was amazing!"
+	para "Che spettacolo!"
 
-	para "It's official."
+	para "È ufficiale."
 
-	para "Let's all welcome"
-	line "<PLAYER> to the"
-	cont "Mystery League!"
+	para "Diamo il benvenuto"
+	line "a <PLAYER> nella"
+	cont "Lega Misteriosa!"
 	sdone
 
 MysteryZoneLeagueRed_MapEventHeader:: db 0, 0

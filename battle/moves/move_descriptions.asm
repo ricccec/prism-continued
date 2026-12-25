@@ -263,93 +263,93 @@ UnknownMoveDescription:
 	done
 
 PoundDescription:
-	ctxt "Pounds with fore-"
-	next "legs or tail."
+	ctxt "Colpisce con zampe"
+	next "o coda."
 	done
 
 DoubleslapDescription:
-	ctxt "Repeatedly slaps"
-	next "2-5 times."
+	ctxt "Schiaffeggia il"
+	next "nemico 2-5 volte."
 	done
 
 FinalChanceDescription:
-	ctxt "Restores HP for 3"
-	next "turns then faints."
+	ctxt "Recupera PS per 3"
+	next "turni, poi va KO."
 	done
 
 FairyWindDescription:
-	ctxt "Strikes the target"
-	next "with a fairy wind."
+	ctxt "Colpisce con un"
+	next "vento fatato."
 	done
 
 FirePunchDescription:
-	ctxt "A fiery punch. May"
-	next "cause a burn."
+	ctxt "Pugno infuocato."
+	next "Può scottare."
 	done
 
 IcePunchDescription:
-	ctxt "An icy punch. May"
-	next "cause freezing."
+	ctxt "Pugno di ghiaccio."
+	next "Può congelare."
 	done
 
 ThunderpunchDescription:
-	ctxt "An electric punch."
-	next "It may paralyze."
+	ctxt "Pugno elettrico."
+	next "Può paralizzare."
 	done
 
 ScratchDescription:
-	ctxt "Scratches with"
-	next "sharp claws."
+	ctxt "Graffia con"
+	next "unghie affilate."
 	done
 
 BulkUpDescription:
-	ctxt "Raises user's att-"
-	next "ack and defense."
+	ctxt "Aumenta Attacco e"
+	next "Difesa."
 	done
 
 DrainingKissDescription:
-	ctxt "Steals the foe's"
-	next "HP with a kiss."
+	ctxt "Ruba PS al nemico"
+	next "con un bacio."
 	done
 
 SwordsDanceDescription:
-	ctxt "A dance that in-"
-	next "creases Attack."
+	ctxt "Danza che aumenta"
+	next "l'Attacco."
 	done
 
 CutDescription:
-	ctxt "Cuts using claws,"
-	next "scythes, etc."
+	ctxt "Taglia con unghie,"
+	next "falci, ecc."
 	done
 
 GustDescription:
-	ctxt "Whips up a strong"
-	next "gust of wind."
+	ctxt "Solleva una forte"
+	next "raffica di vento."
 	done
 
 WingAttackDescription:
-	ctxt "Strikes the target"
-	next "with wings."
+	ctxt "Colpisce il nemico"
+	next "con le ali."
 	done
 
 WhirlwindDescription:
-	ctxt "Blows away the foe"
-	next "& ends battle."
+	ctxt "Soffia via il ne-"
+	next "mico: fine lotta."
 	done
 
 FlyDescription:
-	ctxt "1st turn: Fly"
-	next "2nd turn: Attack"
+	ctxt "Turno 1: vola."
+	next "Turno 2: attacca."
 	done
 
 NaturePowerDescription:
-	ctxt "Varies depending"
-	next "on the location."
+	ctxt "Varia a seconda"
+	next "del luogo."
 	done
 
 VineWhipDescription:
-	ctxt "Whips the foe with"
-	next "slender vines."
+	ctxt "Frusta il nemico"
+	next "con liane sottili."
 	done
 
 ZenHeadbuttDescription:
@@ -362,58 +362,58 @@ RockSlideDescription:
 AstonishDescription:
 IronHeadDescription:
 DarkPulseDescription:
-	ctxt "May cause the foe"
-	next "to flinch."
+	ctxt "Può far tentennare"
+	next "il nemico."
 	done
 
 ThunderFangDescription:
-	ctxt "May cause flinches"
-	next "or paralysis."
+	ctxt "Può far tentennare"
+	next "o paralizzare."
 	done
 
 SupersonicDescription:
-	ctxt "Sound waves that"
-	next "cause confusion."
+	ctxt "Onde sonore che"
+	next "confondono."
 	done
 
 DragonPulseDescription:
-	ctxt "Attack with a ball"
-	next "of shining light."
+	ctxt "Attacca con una"
+	next "sfera di luce."
 	done
 
 DoubleKickDescription:
-	ctxt "A double kicking"
-	next "attack."
+	ctxt "Attacca con un"
+	next "doppio calcio."
 	done
 
 CosmicPowerDescription:
-	ctxt "Raises Defense and"
-	next "Special Defense."
+	ctxt "Aumenta Difesa e"
+	next "Dif. Speciale."
 	done
 
 LaughingGasDescription:
-	ctxt "Attack and lower"
-	next "both attack stats."
+	ctxt "Attacca e riduce"
+	next "Attacco e Att. Sp."
 	done
 
 HiJumpKickDescription:
-	ctxt "May miss, damaging"
-	next "the user."
+	ctxt "Se fallisce, chi"
+	next "la usa si ferisce."
 	done
 
 SandAttackDescription:
-	ctxt "Reduces accuracy"
-	next "by throwing sand."
+	ctxt "Lancia sabbia e"
+	next "riduce precisione."
 	done
 
 PowerBalladDescription:
-	ctxt "Always increases"
-	next "physical attack."
+	ctxt "Aumenta sempre"
+	next "l'Attacco fisico."
 	done
 
 TackleDescription:
-	ctxt "A full-body charge"
-	next "attack."
+	ctxt "Si lancia addosso"
+	next "al nemico."
 	done
 
 ThunderDescription:
@@ -423,18 +423,18 @@ ThunderboltDescription:
 LickDescription:
 DragonbreathDescription:
 ShockSmogDescription:
-	ctxt "An attack that may"
-	next "cause paralysis."
+	ctxt "Attacco che può"
+	next "paralizzare."
 	done
 
 WrapDescription:
-	ctxt "Squeezes the foe"
-	next "for 2-5 turns."
+	ctxt "Stritola il nemico"
+	next "per 2-5 turni."
 	done
 
 HailDescription:
-	ctxt "Starts a hailstorm"
-	next "for five turns."
+	ctxt "Scatena grandine"
+	next "per cinque turni."
 	done
 
 DoubleEdgeDescription:
@@ -442,13 +442,13 @@ BraveBirdDescription:
 TakeDownDescription:
 WildChargeDescription:
 HeadSmashDescription:
-	ctxt "A tackle that also"
-	next "hurts the user."
+	ctxt "Carica che feri-"
+	next "sce anche chi usa."
 	done
 
 TailWhipDescription:
-	ctxt "Lowers the foe's"
-	next "Defense."
+	ctxt "Riduce la Difesa"
+	next "del nemico."
 	done
 
 SmogDescription:
@@ -456,50 +456,50 @@ PoisonStingDescription:
 SludgeBombDescription:
 SludgeDescription:
 PoisonJabDescription:
-	ctxt "An attack that may"
-	next "poison the target."
+	ctxt "Attacco che può"
+	next "avvelenare."
 	done
 
 MoonblastDescription:
-	ctxt "Atacks using the"
-	next "power of the moon."
+	ctxt "Attacca con la"
+	next "forza della luna."
 	done
 
 PinMissileDescription:
-	ctxt "Fires pins that"
-	next "strike 2-5 times."
+	ctxt "Spilli che colpi-"
+	next "scono 2-5 volte."
 	done
 
 LeerDescription:
-	ctxt "Reduces the foe's"
-	next "Defense."
+	ctxt "Riduce la Difesa"
+	next "del nemico."
 	done
 
 GrowlDescription:
-	ctxt "Reduces the foe's"
-	next "Attack."
+	ctxt "Riduce l'Attacco"
+	next "del nemico."
 	done
 
 RoarDescription:
-	ctxt "Scares wild foes"
-	next "to end battle."
+	ctxt "Spaventa il nemico"
+	next "e chiude la lotta."
 	done
 
 HypnosisDescription:
 SleepPowderDescription:
 SingDescription:
-	ctxt "May cause the foe"
-	next "to fall asleep."
+	ctxt "Può addormentare"
+	next "il nemico."
 	done
 
 DisableDescription:
-	ctxt "Disables the foe's"
-	next "most recent move."
+	ctxt "Blocca l'ultima"
+	next "mossa del nemico."
 	done
 
 AcidDescription:
-	ctxt "An attack that may"
-	next "lower Defense."
+	ctxt "Attacco che può"
+	next "ridurre la Difesa."
 	done
 
 EmberDescription:
@@ -507,82 +507,82 @@ FlamethrowerDescription:
 FireBlastDescription:
 BurningMistDescription:
 FlameWheelDescription:
-	ctxt "An attack that may"
-	next "inflict a burn."
+	ctxt "Attacco che può"
+	next "scottare."
 	done
 
 MistDescription:
-	ctxt "Prevents stat"
-	next "reduction."
+	ctxt "Impedisce il calo"
+	next "delle statistiche."
 	done
 
 WaterGunDescription:
-	ctxt "Squirts water to"
-	next "attack."
+	ctxt "Attacca con uno"
+	next "spruzzo d'acqua."
 	done
 
 HydroPumpDescription:
-	ctxt "A powerful water-"
-	next "type attack."
+	ctxt "Potente attacco"
+	next "di tipo Acqua."
 	done
 
 SurfDescription:
-	ctxt "A strong water-"
-	next "type attack."
+	ctxt "Un forte attacco"
+	next "di tipo Acqua."
 	done
 
 IceBeamDescription:
 BlizzardDescription:
 PowderSnowDescription:
-	ctxt "An attack that may"
-	next "freeze the foe."
+	ctxt "Attacco che può"
+	next "congelare."
 	done
 
 BubbleDescription:
 BubblebeamDescription:
-	ctxt "An attack that may"
-	next "lower Speed."
+	ctxt "Attacco che può"
+	next "ridurre Velocità."
 	done
 
 FreezeBurnDescription:
-	ctxt "Can either freeze"
-	next "or burn the foe."
+	ctxt "Congela o scotta"
+	next "il nemico."
 	done
 
 HyperBeamDescription:
-	ctxt "1st turn: Attack"
-	next "2nd turn: Rest"
+	ctxt "Turno 1: attacca."
+	next "Turno 2: riposa."
 	done
 
 PeckDescription:
-	ctxt "Jabs the foe with"
-	next "a beak, etc."
+	ctxt "Colpisce il nemico"
+	next "col becco, ecc."
 	done
 
 DrillPeckDescription:
-	ctxt "A strong, spin-"
-	next "ning-peck attack."
+	ctxt "Potente beccata"
+	next "rotante."
 	done
 
 LavaPoolDescription:
-	ctxt "Opens up a lava"
-	next "pool underneath."
+	ctxt "Apre una pozza di"
+	next "lava nel terreno."
 	done
 
 CounterDescription:
-	ctxt "Returns a physical"
-	next "blow double."
+	ctxt "Ridà il doppio dei"
+	next "danni fisici."
 	done
 
 NightShadeDescription:
 SeismicTossDescription:
-	ctxt "Damage is equal to"
-	next "the user's level."
+	ctxt "Danni pari al li-"
+	next "vello di chi usa."
 	done
 
 StrengthDescription:
-	ctxt "A powerful physi-"
-	next "cal attack."
+	ctxt "Un potente attac-"
+	next "co fisico."
 	done
 
 AbsorbDescription:
@@ -590,71 +590,71 @@ MegaDrainDescription:
 LeechLifeDescription:
 GigaDrainDescription:
 DrainPunchDescription:
-	ctxt "Steals 1/2 of the"
-	next "damage inflicted."
+	ctxt "Assorbe 1/2 dei"
+	next "danni inflitti."
 	done
 
 LeechSeedDescription:
-	ctxt "Steals HP from the"
-	next "foe on every turn."
+	ctxt "Ruba PS al nemico"
+	next "a ogni turno."
 	done
 
 GrowthDescription:
-	ctxt "Raises both"
-	next "Atk ratings."
+	ctxt "Aumenta entrambi"
+	next "gli Attacchi."
 	done
 
 SkyAttackDescription:
 SolarbeamDescription:
-	ctxt "1st turn: Prepare"
-	next "2nd turn: Attack"
+	ctxt "Turno 1: carica."
+	next "Turno 2: attacca."
 	done
 
 PoisonPowderDescription:
 PoisonGasDescription:
-	ctxt "A move that may"
-	next "poison the foe."
+	ctxt "Mossa che può"
+	next "avvelenare."
 	done
 
 ThunderWaveDescription:
 StunSporeDescription:
-	ctxt "A move that may"
-	next "paralyze the foe."
+	ctxt "Mossa che può"
+	next "paralizzare."
 	done
 
 HyperVoiceDescription:
-	ctxt "Uses a destructive"
-	next "blast of sound."
+	ctxt "Un'onda sonora"
+	next "devastante."
 	done
 
 FireSpinDescription:
-	ctxt "Traps foe in fire"
-	next "for 2-5 turns."
+	ctxt "Intrappola nel"
+	next "fuoco 2-5 turni."
 	done
 
 RockThrowDescription:
-	ctxt "Drops rocks on the"
-	next "enemy."
+	ctxt "Scaglia rocce sul"
+	next "nemico."
 	done
 
 EarthquakeDescription:
-	ctxt "Tough but useless"
-	next "vs. flying foes."
+	ctxt "Forte, ma inutile"
+	next "sui tipi Volante."
 	done
 
 NastyPlotDescription:
-	ctxt "Sharply raises"
-	next "Special Attack."
+	ctxt "Aumenta molto"
+	next "l'Att. Speciale."
 	done
 
 DigDescription:
-	ctxt "1st turn: Burrow"
-	next "2nd turn: Attack"
+	ctxt "Turno 1: scava."
+	next "Turno 2: attacca."
 	done
 
 ToxicDescription:
-	ctxt "A poison move with"
-	next "increasing damage."
+	ctxt "Avvelena con danni"
+	next "crescenti."
 	done
 
 EnergyBallDescription:
@@ -663,163 +663,163 @@ EarthPowerDescription:
 BugBuzzDescription:
 FlashCannonDescription:
 ShadowBallDescription:
-	ctxt "An attack that may"
-	next "lower Sp. Def."
+	ctxt "Attacco che può"
+	next "ridurre Dif. Sp."
 	done
 
 DragonDanceDescription:
-	ctxt "Raises the user's"
-	next "Attack and Speed."
+	ctxt "Aumenta Attacco e"
+	next "Velocità."
 	done
 
 AgilityDescription:
-	ctxt "Sharply increases"
-	next "the user's Speed."
+	ctxt "Aumenta molto la"
+	next "Velocità."
 	done
 
 QuickAttackDescription:
 AquaJetDescription:
-	ctxt "Lets the user get"
-	next "in the first hit."
+	ctxt "Permette di col-"
+	next "pire per primi."
 	done
 
 RageDescription:
-	ctxt "Raises Attack if"
-	next "the user is hit."
+	ctxt "L'Attacco sale se"
+	next "si viene colpiti."
 	done
 
 TeleportDescription:
-	ctxt "A move for fleeing"
-	next "from battle."
+	ctxt "Mossa per fuggire"
+	next "dalla lotta."
 	done
 
 ScreechDescription:
-	ctxt "Sharply reduces"
-	next "the foe's Defense."
+	ctxt "Riduce molto la"
+	next "Difesa del nemico."
 	done
 
 MinimizeDescription:
 DoubleTeamDescription:
-	ctxt "Heightens evasive-"
-	next "ness."
+	ctxt "Aumenta l'elusio-"
+	next "ne di chi la usa."
 	done
 
 RecoverDescription:
 SoftboiledDescription:
-	ctxt "Restores HP by 1/2"
-	next "the max HP."
+	ctxt "Recupera metà dei"
+	next "PS massimi."
 	done
 
 DefenseCurlDescription:
 HardenDescription:
-	ctxt "Raises the user's"
-	next "Defense."
+	ctxt "Aumenta la Difesa"
+	next "di chi la usa."
 	done
 
 MudSlapDescription:
 SmokescreenDescription:
-	ctxt "Lowers the foe's"
-	next "accuracy."
+	ctxt "Riduce la preci-"
+	next "sione del nemico."
 	done
 
 SweetKissDescription:
 ConfuseRayDescription:
-	ctxt "A move that causes"
-	next "confusion."
+	ctxt "Mossa che causa"
+	next "confusione."
 	done
 
 BarrierDescription:
 AcidArmorDescription:
-	ctxt "Sharply increases"
-	next "user's Defense."
+	ctxt "Aumenta molto la"
+	next "Difesa."
 	done
 
 LightScreenDescription:
-	ctxt "Ups Sp. Def with"
-	next "a wall of light."
+	ctxt "Alza la Dif. Sp."
+	next "con muro di luce."
 	done
 
 HazeDescription:
-	ctxt "Eliminates all"
-	next "stat changes."
+	ctxt "Azzera le modifi-"
+	next "che statistiche."
 	done
 
 ReflectDescription:
-	ctxt "Raises Defense"
-	next "with a barrier."
+	ctxt "Alza la Difesa"
+	next "con una barriera."
 	done
 
 FocusEnergyDescription:
-	ctxt "Raises the criti-"
-	next "cal hit ratio."
+	ctxt "Aumenta il tasso"
+	next "di brutti colpi."
 	done
 
 MetronomeDescription:
-	ctxt "Randomly uses any"
-	next "#mon move."
+	ctxt "Usa a caso una"
+	next "mossa dei #mon."
 	done
 
 MirrorMoveDescription:
-	ctxt "Counters with the"
-	next "same move."
+	ctxt "Risponde con la"
+	next "stessa mossa."
 	done
 
 SelfdestructDescription:
-	ctxt "Powerful but makes"
-	next "the user faint."
+	ctxt "Potente, ma chi"
+	next "la usa va KO."
 	done
 
 MetallurgyDescription:
-	ctxt "Makes the user"
-	next "Steel-type."
+	ctxt "Rende chi la usa"
+	next "di tipo Acciaio."
 	done
 
 StormFrontDescription:
-	ctxt "An attack that may"
-	next "start a downpour."
+	ctxt "Attacco che può"
+	next "far piovere."
 	done
 
 AuraSphereDescription:
 SwiftDescription:
 FeintAttackDescription:
-	ctxt "An attack that"
-	next "never misses."
+	ctxt "Attacco che non"
+	next "fallisce mai."
 	done
 
 DustDevilDescription:
-	ctxt "An attack that may"
-	next "start a sandstorm."
+	ctxt "Può scatenare una"
+	next "bufera di sabbia."
 	done
 
 AmnesiaDescription:
-	ctxt "Sharply raises the"
-	next "user's Sp. Def."
+	ctxt "Aumenta molto la"
+	next "Dif. Speciale."
 	done
 
 IronDefenseDescription:
-	ctxt "Sharply raises the"
-	next "user's Defense."
+	ctxt "Aumenta molto la"
+	next "Difesa di chi usa."
 	done
 
 MachPunchDescription:
 BulletPunchDescription:
-	ctxt "A fast punch that"
-	next "lands first."
+	ctxt "Pugno rapido: col-"
+	next "pisce per primo."
 	done
 
 DreamEaterDescription:
-	ctxt "Steals HP from a"
-	next "sleeping victim."
+	ctxt "Ruba PS a chi"
+	next "sta dormendo."
 	done
 
 PrismSprayDescription:
-	ctxt "Randomly chooses"
-	next "its attack type."
+	ctxt "Sceglie a caso il"
+	next "tipo d'attacco."
 	done
 
 TransformDescription:
-	ctxt "The user assumes"
-	next "the foe's guise."
+	ctxt "Prende le sembian-"
+	next "ze del nemico."
 	done
 
 PsybeamDescription:
@@ -827,64 +827,64 @@ ConfusionDescription:
 DizzyPunchDescription:
 SignalBeamDescription:
 NoisePulseDescription:
-	ctxt "An attack that may"
-	next "cause confusion."
+	ctxt "Attacco che può"
+	next "confondere."
 	done
 
 SpringBudsDescription:
-	ctxt "Has a chance of"
-	next "seeding the foe."
+	ctxt "Può piantare semi"
+	next "sul nemico."
 	done
 
 FlashDescription:
-	ctxt "Blinds the foe to"
-	next "reduce accuracy."
+	ctxt "Acceca e riduce la"
+	next "precisione."
 	done
 
 SplashDescription:
-	ctxt "Has no effect"
-	next "whatsoever."
+	ctxt "Non ha alcun"
+	next "effetto."
 	done
 
 ExplosionDescription:
-	ctxt "Very powerful but"
-	next "makes user faint."
+	ctxt "Potentissima, ma"
+	next "chi la usa va KO."
 	done
 
 XScissorDescription:
-	ctxt "Slashes the foe in"
-	next "a cross pattern."
+	ctxt "Colpisce il nemico"
+	next "con un taglio a X."
 	done
 
 DragonClawDescription:
-	ctxt "Slashes the foe"
-	next "with sharp claws."
+	ctxt "Lacera il nemico"
+	next "con gli artigli."
 	done
 
 RestDescription:
-	ctxt "Sleep for 2 turns"
-	next "to fully recover."
+	ctxt "Dorme 2 turni e"
+	next "recupera tutto."
 	done
 
 MetalClawDescription:
 MeteorMashDescription:
-	ctxt "An attack that may"
-	next "up user's Attack."
+	ctxt "Attacco che può"
+	next "alzare l'Attacco."
 	done
 
 VoidSphereDescription:
-	ctxt "Ignores the foe's"
-	next "types."
+	ctxt "Ignora i tipi del"
+	next "nemico."
 	done
 
 ConversionDescription:
-	ctxt "Change user's type"
-	next "to a move's type."
+	ctxt "Prende il tipo di"
+	next "una propria mossa."
 	done
 
 TriAttackDescription:
-	ctxt "Fires three kinds"
-	next "of beams at once."
+	ctxt "Lancia tre raggi"
+	next "in un colpo solo."
 	done
 
 PsychoCutDescription:
@@ -895,339 +895,339 @@ AeroblastDescription:
 RazorLeafDescription:
 KarateChopDescription:
 CrossChopDescription:
-	ctxt "Has a high criti-"
-	next "cal hit ratio."
+	ctxt "Probabile brutto"
+	next "colpo."
 	done
 
 SubstituteDescription:
-	ctxt "Makes a decoy with"
-	next "1/4 user's max HP."
+	ctxt "Crea un sosia con"
+	next "1/4 dei PS max."
 	done
 
 StruggleDescription:
-	ctxt "Used only if all"
-	next "PP are exhausted."
+	ctxt "Si usa solo a PP"
+	next "esauriti."
 	done
 
 BassTremorDescription:
-	ctxt "A powerful sound"
-	next "based attack."
+	ctxt "Potente attacco"
+	next "sonoro."
 	done
 
 ThiefDescription:
-	ctxt "An attack that may"
-	next "steal a held item."
+	ctxt "Attacco che può"
+	next "rubare strumenti."
 	done
 
 MindReaderDescription:
-	ctxt "Ensures the next"
-	next "attack will hit."
+	ctxt "Il prossimo attac-"
+	next "co andrà a segno."
 	done
 
 AerialAceDescription:
-	ctxt "A speedy and una-"
-	next "voidable attack."
+	ctxt "Attacco rapido e"
+	next "infallibile."
 	done
 
 FlareBlitzDescription:
-	ctxt "Has sharp recoil"
-	next "and may burn."
+	ctxt "Forte contraccol-"
+	next "po. Può scottare."
 	done
 
 CurseDescription:
-	ctxt "Works differently"
-	next "for ghost-types."
+	ctxt "Cambia effetto per"
+	next "i tipi Spettro."
 	done
 
 ReversalDescription:
 FlailDescription:
-	ctxt "Stronger if the"
-	next "user's HP is low."
+	ctxt "Più forte se i PS"
+	next "sono bassi."
 	done
 
 Conversion2Description:
-	ctxt "The user's type is"
-	next "made resistant."
+	ctxt "Cambia tipo per"
+	next "resistere meglio."
 	done
 
 SpiteDescription:
-	ctxt "Cuts the PP of the"
-	next "foe's last move."
+	ctxt "Riduce i PP dell'"
+	next "ultima mossa."
 	done
 
 ProtectDescription:
-	ctxt "Foils attack that"
-	next "turn. It may fail."
+	ctxt "Evita gli attacchi"
+	next "ma può fallire."
 	done
 
 StringShotDescription:
 ScaryFaceDescription:
 CottonSporeDescription:
-	ctxt "Sharply reduces"
-	next "the foe's Speed."
+	ctxt "Riduce molto la"
+	next "Velocità nemica."
 	done
 
 BellyDrumDescription:
-	ctxt "Cut HP in 1/2"
-	next "to max attack."
+	ctxt "Dimezza i PS e al-"
+	next "za Attacco al max."
 	done
 
 PlayRoughDescription:
-	ctxt "An attack that may"
-	next "lower attack."
+	ctxt "Attacco che può"
+	next "ridurre l'Attacco."
 	done
 
 SpikesDescription:
-	ctxt "Hurts foes when"
-	next "they switch out."
+	ctxt "Ferisce i nemici"
+	next "al cambio."
 	done
 
 ZapCannonDescription:
-	ctxt "An attack that"
-	next "always paralyzes."
+	ctxt "Attacco che para-"
+	next "lizza sempre."
 	done
 
 ForesightDescription:
-	ctxt "Negates accuracy"
-	next "reduction moves."
+	ctxt "Annulla i cali di"
+	next "precisione."
 	done
 
 DestinyBondDescription:
-	ctxt "The foe faints if"
-	next "the user does."
+	ctxt "Se chi usa va KO,"
+	next "anche il nemico."
 	done
 
 PerishSongDescription:
-	ctxt "Both user and foe"
-	next "faint in 3 turns."
+	ctxt "Entrambi vanno KO"
+	next "dopo 3 turni."
 	done
 
 IcyWindDescription:
-	ctxt "An icy attack that"
-	next "lowers Speed."
+	ctxt "Attacco gelido che"
+	next "cala la Velocità."
 	done
 
 SeedBombDescription:
-	ctxt "Bombards w/ seeds"
-	next "& deals damage."
+	ctxt "Bombarda il nemico"
+	next "di semi."
 	done
 
 WillOWispDescription:
-	ctxt "Inflicts a burn"
-	next "on the foe."
+	ctxt "Infligge una scot-"
+	next "tatura al nemico."
 	done
 
 OutrageDescription:
-	ctxt "Works 2-3 turns"
-	next "and confuses user."
+	ctxt "Dura 2-3 turni e"
+	next "confonde chi usa."
 	done
 
 SandstormDescription:
-	ctxt "Starts a sandstorm"
-	next "for five turns."
+	ctxt "Tempesta di sabbia"
+	next "per cinque turni."
 	done
 
 EndureDescription:
-	ctxt "Always leaves at"
-	next "least 1HP."
+	ctxt "Resta sempre con"
+	next "almeno 1 PS."
 	done
 
 CharmDescription:
-	ctxt "Sharply lowers the"
-	next "foe's Attack."
+	ctxt "Riduce molto"
+	next "l'Attacco nemico."
 	done
 
 VaporizeDescription:
-	ctxt "Makes the foe part"
-	next "Water-type."
+	ctxt "Il nemico diventa"
+	next "in parte Acqua."
 	done
 
 SwaggerDescription:
-	ctxt "Causes confusion"
-	next "and raises Attack."
+	ctxt "Confonde, ma alza"
+	next "l'Attacco nemico."
 	done
 
 CalmMindDescription:
-	ctxt "Raises user's Sp."
-	next "Atk & Sp. Def."
+	ctxt "Alza Att. Speciale"
+	next "e Dif. Speciale."
 	done
 
 SparkDescription:
-	ctxt "An attack that may"
-	next "cause paralysis."
+	ctxt "Attacco che può"
+	next "paralizzare."
 	done
 
 RolloutDescription:
 FuryCutterDescription:
-	ctxt "Successive hits"
-	next "raise power."
+	ctxt "La potenza sale a"
+	next "ogni colpo."
 	done
 
 SteelWingDescription:
-	ctxt "Stiff wings strike"
-	next "the foe."
+	ctxt "Colpisce con ali"
+	next "d'acciaio."
 	done
 
 MeanLookDescription:
-	ctxt "Prevents fleeing"
-	next "or switching."
+	ctxt "Impedisce fuga o"
+	next "cambio."
 	done
 
 AttractDescription:
-	ctxt "Makes the opposite"
-	next "gender infatuated."
+	ctxt "Infatua il sesso"
+	next "opposto."
 	done
 
 SleepTalkDescription:
-	ctxt "Randomly attacks"
-	next "while asleep."
+	ctxt "Attacca a caso"
+	next "mentre dorme."
 	done
 
 HealBellDescription:
-	ctxt "Eliminates all"
-	next "status problems."
+	ctxt "Cura tutti i pro-"
+	next "blemi di stato."
 	done
 
 ReturnDescription:
-	ctxt "An attack that is"
-	next "based on loyalty."
+	ctxt "Attacco basato"
+	next "sull'affetto."
 	done
 
 FrustrationDescription:
-	ctxt "An attack based on"
-	next "lack of loyalty."
+	ctxt "Attacco basato"
+	next "sul poco affetto."
 	done
 
 SafeguardDescription:
-	ctxt "Prevents all"
-	next "status problems."
+	ctxt "Previene i pro-"
+	next "blemi di stato."
 	done
 
 PainSplitDescription:
-	ctxt "Average both"
-	next "battler's HP."
+	ctxt "Fa la media dei PS"
+	next "dei due #mon."
 	done
 
 SacredFireDescription:
-	ctxt "An attack that may"
-	next "inflict a burn."
+	ctxt "Attacco che può"
+	next "scottare."
 	done
 
 MagnitudeDescription:
-	ctxt "A ground attack"
-	next "with random power."
+	ctxt "Attacco Terra di"
+	next "potenza casuale."
 	done
 
 DynamicpunchDescription:
-	ctxt "An attack that"
-	next "always confuses."
+	ctxt "Attacco che con-"
+	next "fonde sempre."
 	done
 
 MegahornDescription:
-	ctxt "A powerful charge"
-	next "attack."
+	ctxt "Carica di grande"
+	next "potenza."
 	done
 
 BatonPassDescription:
-	ctxt "Switches while"
-	next "keeping effects."
+	ctxt "Passa gli effetti"
+	next "a chi subentra."
 	done
 
 EncoreDescription:
-	ctxt "Makes the foe re-"
-	next "peat last move."
+	ctxt "Il nemico ripete"
+	next "l'ultima mossa."
 	done
 
 PursuitDescription:
-	ctxt "Heavily strikes"
-	next "switching #mon."
+	ctxt "Colpisce forte i"
+	next "#mon al cambio."
 	done
 
 RapidSpinDescription:
-	ctxt "A high-speed"
-	next "spinning attack."
+	ctxt "Attacco rotante"
+	next "ad alta velocità."
 	done
 
 SweetScentDescription:
-	ctxt "Reduces the foe's"
-	next "evasiveness."
+	ctxt "Riduce l'elusione"
+	next "del nemico."
 	done
 
 IronTailDescription:
-	ctxt "An attack that may"
-	next "reduce Defense."
+	ctxt "Attacco che può"
+	next "ridurre la Difesa."
 	done
 
 MorningSunDescription:
 SynthesisDescription:
 MoonlightDescription:
-	ctxt "Restores HP"
-	next "(varies by time)."
+	ctxt "Recupera PS (va-"
+	next "ria con l'ora)."
 	done
 
 HiddenPowerDescription:
-	ctxt "The type varies"
-	next "with the #mon."
+	ctxt "Il tipo varia da"
+	next "#mon a #mon."
 	done
 
 TwisterDescription:
-	ctxt "Whips up a tornado"
-	next "to attack."
+	ctxt "Attacca con un"
+	next "tornado."
 	done
 
 RainDanceDescription:
-	ctxt "Boosts Water-type"
-	next "moves for 5 turns."
+	ctxt "Potenzia le mosse"
+	next "Acqua per 5 turni."
 	done
 
 SunnyDayDescription:
-	ctxt "Boosts Fire-type"
-	next "moves for 5 turns."
+	ctxt "Potenzia le mosse"
+	next "Fuoco per 5 turni."
 	done
 
 BoilDescription:
-	ctxt "Super-effective"
-	next "against Water."
+	ctxt "Superefficace"
+	next "sui tipi Acqua."
 	done
 
 CrystalBoltDescription:
-	ctxt "Electric attack"
-	next "hits Ground."
+	ctxt "Mossa Elettro che"
+	next "colpisce i Terra."
 	done
 
 ExtremespeedDescription:
-	ctxt "A powerful first-"
-	next "strike move."
+	ctxt "Potente mossa che"
+	next "agisce per prima."
 	done
 
 AncientpowerDescription:
-	ctxt "An attack that may"
-	next "raise all stats."
+	ctxt "Può aumentare ogni"
+	next "statistica."
 	done
 
 FutureSightDescription:
-	ctxt "An attack that"
-	next "hits on 3rd turn."
+	ctxt "L'attacco arriva"
+	next "al terzo turno."
 	done
 
 CrunchDescription:
 RockSmashDescription:
 MiasmaDescription:
-	ctxt "An attack that may"
-	next "lower Defense."
+	ctxt "Attacco che può"
+	next "ridurre la Difesa."
 	done
 
 SteelEaterDescription:
-	ctxt "Super-effective"
-	next "against Steel."
+	ctxt "Superefficace sui"
+	next "tipi Acciaio."
 	done
 
 GhostHammerDescription:
-	ctxt "Ghost attack"
-	next "hits Normal."
+	ctxt "Mossa Spettro che"
+	next "ferisce i Normale."
 	done
 
 PowerGemDescription:
-	ctxt "Attacks with a"
-	next "sparkling light."
+	ctxt "Attacca con una"
+	next "luce scintillante."
 	done

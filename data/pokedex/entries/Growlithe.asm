@@ -1,15 +1,15 @@
-	ctxt "Puppy" ; species name
+	ctxt "Cagnolino" ; species name
 	done
 	dw 7, 190 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It controls a big"
-	next "territory. If it"
-	next "detects an unknown"
+	ctxt "Controlla un va-"
+	next "sto territorio."
+	next "Se fiuta un odore"
 	done
 .page2
-	ctxt "smell, it roars"
-	next "loudly to force"
-	next "out the intruder."
+	ctxt "sconosciuto, rug-"
+	next "gisce per scaccia-"
+	next "re l'intruso."
 	done

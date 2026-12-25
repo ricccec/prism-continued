@@ -7,76 +7,76 @@ SenecaCavernsF1_MapScriptHeader:
 SenecaCavernsF1_Trainer_1:
 	trainer EVENT_SENECACAVERNSF1_TRAINER_1, BURGLAR, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Now I gotta walk"
-	line "all the way down"
-	para "to the #mon"
-	line "Center."
+	ctxt "Ora mi tocca"
+	line "andare a piedi"
+	para "fino al Centro"
+	line "#mon."
 	done
 
 .before_battle_text
-	ctxt "There's no way a"
-	line "kid like you can"
-	cont "handle me!"
+	ctxt "Impossibile che un"
+	line "frugoletto come te"
+	cont "mi tenga testa!"
 	done
 
 .battle_won_text
-	ctxt "Beaten at my own"
-	line "game<...>"
+	ctxt "Battuto al mio"
+	line "stesso gioco<...>"
 	done
 
 SenecaCavernsF1_Trainer_2:
 	trainer EVENT_SENECACAVERNSF1_TRAINER_2, BIRD_KEEPER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "Once I heal them"
-	line "up, they'll be"
-	para "ready to take you"
-	line "down."
+	ctxt "Appena li curo,"
+	line "saranno pronti a"
+	cont "farti a pezzi."
 	done
 
 .before_battle_text
-	ctxt "Behold, your avian"
-	line "adversaries!"
+	ctxt "Ammira i tuoi"
+	line "avversari alati!"
 	done
 
 .battle_won_text
-	ctxt "What bad luck!"
+	ctxt "Che sfortuna!"
 	done
 
 SenecaCavernsF1_Trainer_3:
 	trainer EVENT_SENECACAVERNSF1_TRAINER_3, GUITARIST, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Nothing is ever"
-	line "going to keep me"
-	cont "from rockin'!"
+	ctxt "Niente mi"
+	line "impedirà mai di"
+	cont "fare del rock!"
 	done
 
 .before_battle_text
-	ctxt "Great acoustics in"
-	line "here, huh?"
+	ctxt "Che bella acustica"
+	line "qui, eh?"
 	done
 
 .battle_won_text
-	text "Ouch!"
+	text "Ahia!"
 	done
 
 SenecaCavernsF1_Trainer_4:
 	trainer EVENT_SENECACAVERNSF1_TRAINER_4, FIREBREATHER, 9, .before_battle_text, .battle_won_text
 
-	ctxt "Some people think"
-	line "the east side of"
-	para "this cave contains"
-	line "the Rijon League."
+	ctxt "C'è chi pensa che"
+	line "il lato est della"
+	para "grotta ospiti la"
+	line "Lega Rijon."
 
-	para "Very funny."
+	para "Molto divertente."
 	done
 
 .before_battle_text
-	ctxt "Flamethrower!"
+	ctxt "Lanciafiamme!"
 	done
 
 .battle_won_text
-	ctxt "Great. Now I need"
-	line "a Burn Heal."
+	ctxt "Ottimo. Ora mi"
+	line "serve un"
+	cont "Antiscottat."
 	done
 
 SenecaCavernsF1_MapEventHeader:

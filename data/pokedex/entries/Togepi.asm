@@ -1,15 +1,14 @@
-	ctxt "Spike Ball" ; species name
+	ctxt "Pallapunte" ; species name
 	done
 	dw 3, 15 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is considered"
-	next "to be a symbol of"
-	next "good luck. Its"
+	ctxt "È considerato un"
+	next "simbolo di buona"
+	next "sorte. Si dice che"
 	done
 .page2
-	ctxt "shell is said to"
-	next "be filled with"
-	next "happiness."
+	ctxt "il suo guscio sia"
+	next "colmo di felicità."
 	done

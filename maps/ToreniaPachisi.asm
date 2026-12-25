@@ -8,15 +8,16 @@ ToreniaPachisiGameOperator:
 	farjump PachisiGameTorenia
 
 ToreniaPachisiNPC:
-	ctxt "This game is just"
-	line "about pure luck<...>"
+	ctxt "Questo gioco è"
+	line "pura fortuna<...>"
 
-	para "Which is why I"
-	line "always lose at"
-	cont "this, naturally."
+	para "Ecco perché ci"
+	line "perdo sempre,"
+	cont "ovviamente."
 
-	para "Nope, no pity for"
-	line "an old man<...>"
+	para "Eh no, nessuna"
+	line "pietà per un"
+	cont "vecchietto<...>"
 	done
 
 ToreniaPachisi_MapEventHeader:

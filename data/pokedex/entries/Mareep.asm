@@ -1,15 +1,14 @@
-	ctxt "Wool" ; species name
+	ctxt "Lana" ; species name
 	done
 	dw 6, 78 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It stores lots of"
-	next "air in its soft"
-	next "fur, allowing it"
+	ctxt "Accumula molta"
+	next "aria nel soffice"
+	next "manto: così sta"
 	done
 .page2
-	ctxt "to stay cool in"
-	next "summer and warm"
-	next "in winter."
+	ctxt "fresco d'estate e"
+	next "caldo d'inverno."
 	done

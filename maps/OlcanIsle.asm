@@ -7,168 +7,171 @@ OlcanIsle_MapScriptHeader:
 OlcanIsleSeagallop:
 	ctxt "Seagallop Ferry"
 	nl   ""
-	next "Sorry, currently"
-	next "out of service."
+	next "Spiacenti, ora"
+	next "fuori servizio."
 	done
 
 OlcanIsleTritorch:
-	ctxt "<UP> Mt. Tritorch"
+	ctxt "<UP> Monte Tritorch"
 	done
 
 OlcanIsleNPC1:
-	ctxt "Rankor comprises"
-	line "all the islands"
-	para "between Tunod and"
+	ctxt "Rankor comprende"
+	line "tutte le isole"
+	para "tra Tunod e"
 	line "Johto."
 
-	para "It may not seem"
-	line "like much, but"
-	para "they have their"
-	line "own League and"
-	para "many breathtaking"
-	line "landmarks!"
+	para "Non sembrerà un"
+	line "granché, ma hanno"
+	para "una Lega tutta"
+	line "loro e tanti"
+	para "posti mozza-"
+	line "fiato!"
 	done
 
 OlcanIsle_Trainer_1:
 	trainer EVENT_OLCAN_ISLE_TRAINER_1, BLACKBELT_T, 12, .before_battle_text, .battle_won_text
 
-	ctxt "Rankor's trainers"
-	line "are on average the"
-	para "strongest in the"
-	line "world."
+	ctxt "Gli Allenatori di"
+	line "Rankor sono in"
+	para "media i più forti"
+	line "del mondo."
 
-	para "You'd best be up"
-	line "for the challenge."
+	para "Preparati alla"
+	line "sfida."
 	done
 
 .before_battle_text
-	ctxt "Hey, trainer!"
+	ctxt "Ehi, tu!"
 
-	para "You've just set"
-	line "foot in the Rankor"
-	cont "region."
+	para "Hai appena messo"
+	line "piede nella"
+	cont "regione di Rankor."
 
-	para "Let's see what"
-	line "you're worth."
+	para "Vediamo quanto"
+	line "vali."
 	done
 
 .battle_won_text
-	ctxt "I see you're not"
-	line "just anyone."
+	ctxt "Vedo che non sei"
+	line "una persona"
+	cont "qualunque."
 	done
 
 OlcanIsle_Trainer_2:
 	trainer EVENT_OLCAN_ISLE_TRAINER_2, HIKER, 16, .before_battle_text, .battle_won_text
 
-	ctxt "Olcan Isle is home"
-	line "to Mt. Tritorch,"
-	cont "an active volcano."
+	ctxt "Olcan Isle ospita"
+	line "il Monte Tritorch,"
+	cont "un vulcano attivo."
 
-	para "The weather here"
-	line "is usually really"
-	cont "hot!"
+	para "Qui il clima è"
+	line "quasi sempre"
+	cont "caldissimo!"
 	done
 
 .before_battle_text
 	ctxt "Tunod?"
 
-	para "Sorry, kiddo,"
-	line "this island is"
-	para "part of the Rankor"
-	line "Archipelago."
+	para "Spiacente, questa"
+	line "isola fa parte"
+	para "dell'arcipelago"
+	line "di Rankor."
 	done
 
 .battle_won_text
-	ctxt "Wow! You're no"
-	line "ordinary tourist!"
+	ctxt "Wow! Non sei un"
+	line "semplice turista!"
 	done
 
 OlcanIsle_Trainer_3:
 	trainer EVENT_OLCAN_ISLE_TRAINER_3, POKEMANIAC, 5, .before_battle_text, .battle_won_text
 
-	ctxt "Rankor is like a"
-	line "home for strong"
-	cont "trainers."
+	ctxt "Rankor è come una"
+	line "casa per gli"
+	cont "Allenatori forti."
 
-	para "We can't let that"
-	line "be taken away from"
-	cont "us!"
+	para "Non lasceremo che"
+	line "ce la portino"
+	cont "via!"
 	done
 
 .before_battle_text
-	ctxt "Tunod is trying to"
-	line "annex our proud"
-	cont "Rankor region!"
+	ctxt "Tunod vuole"
+	line "annettersi la"
+	cont "nostra fiera"
+	cont "Rankor!"
 
-	para "But we elite"
-	line "trainers can and"
-	para "will stand against"
-	line "it!"
+	para "Ma noi Allenatori"
+	line "d'élite sapremo"
+	para "opporci con ogni"
+	line "mezzo!"
 	done
 
 .battle_won_text
-	ctxt "Amazing! You're"
-	line "free to stay here"
-	cont "anytime."
+	ctxt "Fantastico! Puoi"
+	line "restare qui"
+	cont "quanto vuoi."
 	done
 
 OlcanIsle_Trainer_4:
 	trainer EVENT_OLCAN_ISLE_TRAINER_4, MINER, 6, .before_battle_text, .battle_won_text
 
-	ctxt "A boulder fell and"
-	line "blocked the way to"
-	cont "Mt. Tritorch."
+	ctxt "Un masso è caduto"
+	line "bloccando la via"
+	cont "per il Tritorch."
 
-	para "Most people inside"
-	line "left by air, but"
-	para "some didn't mind"
-	line "staying in there"
-	cont "to train."
+	para "Molti sono usciti"
+	line "per via aerea, ma"
+	para "qualcuno è rimasto"
+	line "lì dentro ad"
+	cont "allenarsi."
 
-	para "That's Rankor's"
-	line "trainers for you."
+	para "Gli Allenatori di"
+	line "Rankor sono così."
 	done
 
 .before_battle_text
-	ctxt "Sorry, trainer,"
-	line "the path is gonna"
-	para "be out for a"
-	line "while."
+	ctxt "Spiacente, il"
+	line "sentiero resterà"
+	para "chiuso per un"
+	line "bel po'."
 
-	para "How about a"
-	line "battle instead?"
+	para "Che ne dici di"
+	line "una lotta?"
 	done
 
 .battle_won_text
-	ctxt "Phew<...> The heat"
-	line "is a real pain."
+	ctxt "Fiuu<...> Questo"
+	line "caldo è un vero"
+	cont "supplizio."
 	done
 
 OlcanIsle_Trainer_5:
 	trainer EVENT_OLCAN_ISLE_TRAINER_5, SWIMMERF, 15, .before_battle_text, .battle_won_text
 
-	ctxt "The water here is"
-	line "really warm!"
+	ctxt "L'acqua qui è"
+	line "proprio calda!"
 
-	para "When I heard the"
-	line "Ferry was down, I"
-	para "surfed all the way"
-	line "here to enjoy a"
-	para "nice swim free"
-	line "from tourists!"
+	para "Saputo del"
+	line "traghetto fermo,"
+	para "sono venuta a"
+	line "nuoto: finalmente"
+	para "una nuotata senza"
+	line "turisti!"
 	done
 
 .before_battle_text
-	ctxt "Hey there!"
+	ctxt "Ehilà!"
 
-	para "What brings you"
-	line "here on this"
-	cont "remote island?"
+	para "Cosa ti porta su"
+	line "quest'isola"
+	cont "remota?"
 	done
 
 .battle_won_text
-	ctxt "You came all the"
-	line "way from Naljo?"
+	ctxt "Vieni fin da"
+	line "Naljo?"
 	done
 
 OlcanIsle_MapEventHeader:: db 0, 0

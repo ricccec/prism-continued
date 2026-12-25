@@ -5,17 +5,18 @@ AcaniaHouse_MapScriptHeader:
 	db 0
 
 AcaniaHouseNPC:
-	ctxt "This was a decent"
-	line "place to live in,"
+	ctxt "Era un buon posto"
+	line "dove vivere,"
 
-	para "until that Gym"
-	line "Leader showed up."
+	para "finché non è"
+	line "arrivata quella"
+	cont "Capopalestra."
 
-	para "She uses Gas-"
-	line "type #mon,"
+	para "Usa #mon di"
+	line "tipo Gas,"
 
-	para "and the foul odor"
-	line "is unpleasant."
+	para "e la puzza è"
+	line "insopportabile."
 	done
 
 AcaniaHouseAggron:
@@ -26,7 +27,7 @@ AcaniaHouseAggron:
 	endtext
 
 .text
-	ctxt "Aggron: Rwar!"
+	ctxt "Aggron: Groar!"
 	done
 
 AcaniaHouse_MapEventHeader:: db 0, 0

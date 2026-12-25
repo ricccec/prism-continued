@@ -56,8 +56,8 @@ HauntedMansionBasementDoor3:
 	dbbw 14, 12, EVENT_HAUNTED_MANSION_BASEMENT_DOOR_3
 
 .locked_text
-	ctxt "The door is"
-	line "locked."
+	ctxt "La porta è"
+	line "chiusa a chiave."
 	done
 
 HauntedMansionBasementPhanceroBoulder:

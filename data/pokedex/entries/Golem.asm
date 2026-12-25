@@ -1,15 +1,15 @@
-	ctxt "Megaton" ; species name
+	ctxt "Megatone" ; species name
 	done
 	dw 14, 3000 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its rock-like body"
-	next "is so durable,"
-	next "even high-powered"
+	ctxt "Il suo corpo roc-"
+	next "cioso è così duro"
+	next "che neanche la"
 	done
 .page2
-	ctxt "dynamite blasts"
-	next "fail to scratch"
-	next "its rugged hide."
+	ctxt "dinamite riesce a"
+	next "scalfire la sua"
+	next "scorza."
 	done

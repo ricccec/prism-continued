@@ -11,28 +11,28 @@ SouthRijonGate_MapScriptHeader:
 	return
 
 SouthRijonGateDirectionsSign:
-	ctxt "<UP> Merson City"
-	next "<DOWN> Border"
+	text "<UP> Merson City"
+	next "<DOWN> Confine"
 	done
 
 SouthRijonGateBorderSign:
 	signpostheader 2
-	ctxt "Border currently"
-	next "closed due to an"
-	next "infectious virus."
+	ctxt "Confine chiuso per"
+	next "colpa di un virus"
+	next "contagioso."
 	nl   ""
-	next "Wear a mask!"
+	next "Su la mascherina!"
 	done
 
 SouthRijonGate_NPC_1:
-	text "They've shut the"
-	line "border down!"
+	text "Hanno chiuso il"
+	line "confine!"
 
-	para "The sign says they"
-	line "are worried about"
-	cont "some disease."
+	para "Il cartello dice"
+	line "che temono una"
+	cont "malattia."
 
-	para "I think it's just"
+	para "Per me è solo"
 	line "paranoia."
 	done
 

@@ -418,7 +418,7 @@ PlacePartyNicknames:
 	jp PlaceText
 
 .CANCEL
-	text "Cancel"
+	text "Annulla"
 	done
 
 PlacePartyHPBar:
@@ -790,11 +790,11 @@ PlacePartyMonEvoStoneCompatibility:
 	jp GetFarByteAndIncrement
 
 String_Able:
-	text "Able"
+	text "Può"
 	done
 
 String_NotAble:
-	text "Not able"
+	text "Non può"
 	done
 
 PlacePartyMonGender:
@@ -837,15 +837,15 @@ PlacePartyMonGender:
 	ret
 
 .male
-	text "♂…Male"
+	text "♂Maschio"
 	done
 
 .female
-	text "♀…Female"
+	text "♀Femmina"
 	done
 
 .unknown
-	text "…Unknown"
+	text "…Ignoto"
 	done
 
 PlaceFirstSecondThird:
@@ -891,13 +891,13 @@ PlaceFirstSecondThird:
 	ret
 
 .Strings:
-	db "FIRST@"
-	db "SECOND@"
-	db "THIRD@"
+	db "PRIMO@"
+	db "SECONDO@"
+	db "TERZO@"
 .Unable
-	db "UNABLE@"
+	db "ESCLUSO@"
 .NotRegistered
-	db "ABLE@"
+	db "IDONEO@"
 
 PartyMenuCheckEgg:
 	ld a, LOW(wPartySpecies)
@@ -1114,7 +1114,7 @@ PrintPartyMenuText:
 	ret
 
 .YouHaveNoPKMNString
-	text "You have no <PK><MN>!"
+	text "Non hai <PK><MN>!"
 	done
 
 PartyMenuStrings:
@@ -1131,33 +1131,33 @@ PartyMenuStrings:
 	dw .ChooseAMonString
 
 .ChooseAMonString
-	ctxt "Choose a #mon."
+	ctxt "Scegli un #mon."
 	done
 
 .UseOnWhichPKMNString
-	text "Use on@"
+	text "Usare su@"
 	text_jump .SpaceWhichPKMNString
 
 .WhichPKMNString
-	text "Which <PK><MN>?"
+	text "Quale <PK><MN>?"
 	done
 
 .TeachWhichPKMNString
-	text "Teach@"
-	text_jump .SpaceWhichPKMNString
+	text "Insegnare a chi?"
+	done
 
 .MoveToWhereString
-	ctxt "Move to where?"
+	ctxt "Spostare dove?"
 	done
 
 .ToWhichPKMNString
-	text "To@"
+	text "A@"
 .SpaceWhichPKMNString
-	text " which <PK><MN>?"
+	text " quale <PK><MN>?"
 	done
 
 .SwapItemWhereString
-	ctxt "Move item where?"
+	ctxt "Spostarlo dove?"
 	done
 
 PrintPartyMenuActionText:

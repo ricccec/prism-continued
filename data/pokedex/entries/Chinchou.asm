@@ -1,15 +1,15 @@
-	ctxt "Angler" ; species name
+	ctxt "Pescatore" ; species name
 	done
 	dw 5, 120 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its antennae, whi-"
-	next "ch evolved from a"
-	next "fin, have both po-"
+	ctxt "Nelle sue antenne,"
+	next "evolutesi da una"
+	next "pinna, scorrono"
 	done
 .page2
-	ctxt "sitive and neg-"
-	next "ative charges flo-"
-	next "wing through them."
+	ctxt "cariche sia posi-"
+	next "tive che"
+	next "negative."
 	done

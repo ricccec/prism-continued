@@ -6,18 +6,18 @@ Route67Pokecenter_MapScriptHeader:
 	db 0
 
 Route67PokecenterNPC:
-	ctxt "Up ahead is Seneca"
-	line "Caverns."
+	ctxt "Più avanti ci sono"
+	line "le Caverne Seneca."
 
-	para "It became a very"
-	line "popular place for"
-	para "Trainers after the"
-	line "warp was added."
+	para "Da quando c'è il"
+	line "teletrasporto gli"
+	para "Allenatori ci"
+	line "vanno in massa."
 
-	para "They practice with"
-	line "other Trainers to"
-	para "prepare for the"
-	line "Rijon League."
+	para "Si allenano tra"
+	line "loro in vista"
+	para "della Lega"
+	line "Rijon."
 	done
 
 Route67Pokecenter_MapEventHeader:

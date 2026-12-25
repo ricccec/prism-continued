@@ -62,25 +62,25 @@ Route52Gate_BurglarSendsYouBack:
 	step_end
 
 .burglar_text
-	ctxt "Where d'ya think"
-	line "you're going?"
+	ctxt "Dove credi di"
+	line "andare?"
 
-	para "Road's closed!"
+	para "Strada chiusa!"
 
-	para "Unless ya wanna"
-	line "pay the toll<...>"
+	para "A meno che tu non"
+	line "paghi il pedaggio<...>"
 
 	done
 
 .player_gave_money
-	ctxt "Y'know what?"
-	line "Keep your money!"
-	cont "I ain't takin' it!"
+	ctxt "Sai che c'è?"
+	line "Tieniti i soldi!"
+	cont "Non li voglio!"
 
 	sdone
 
 .player_refuses
-	ctxt "Then get lost!"
+	ctxt "Allora sparisci!"
 
 	sdone
 
@@ -99,5 +99,5 @@ Route52Gate_BurglarSendsYouBack:
 .burglar_menu_options
 	db $80 ;print the text one tile to the right of the border
 	db 2 ;option count
-	db "Give 'em ¥9999@"
-	db "No thanks@"
+	db "Dagli ¥9999@"
+	db "No, grazie@"

@@ -28,23 +28,23 @@ Route77Guard_AfterIlk:
 	jumptext .regular_text
 
 .regular_text
-	ctxt "Oh, hello again!"
+	ctxt "Oh, di nuovo qui!"
 
-	para "I heard everything"
-	line "from Prof. Ilk."
+	para "Il Prof. Ilk mi ha"
+	line "raccontato tutto."
 
-	para "Good luck to you!"
+	para "In bocca al lupo!"
 	done
 
 .give_HM_text
-	ctxt "Looks like you've"
-	line "got clearance to"
-	cont "pass."
+	ctxt "Pare che tu abbia"
+	line "il permesso di"
+	cont "passare."
 
-	para "Next time, use"
-	line "this HM to get to"
-	para "Caper Ridge"
-	line "faster!"
+	para "La prossima volta"
+	line "usa questa MN per"
+	para "arrivare prima a"
+	line "Cresta Caper!"
 	sdone
 
 Route77Guard_BeforeIlk:
@@ -62,192 +62,193 @@ Route77Guard_BeforeIlk:
 	jumptext .after_HM_text
 
 .no_clearance_text
-	ctxt "I can't let you"
-	line "past without a"
-	cont "valid clearance."
+	ctxt "Senza un permesso"
+	line "valido non posso"
+	cont "farti passare."
 
-	para "We suffered a bad"
-	line "earthquake here."
+	para "C'è stato un"
+	line "brutto terremoto."
 
-	para "If only we could"
-	line "get some expert to"
-	cont "assist us<...>"
+	para "Se solo un esperto"
+	line "potesse darci una"
+	cont "mano<...>"
 
-	para "Like that guy<...>"
-	line "What's he called,"
+	para "Tipo quel tale<...>"
+	line "Come si chiama,"
 	cont "<``>Prof. Silk<''>?"
 
 	para "<...>"
 
-	para "What? Oh, he's"
-	line "called Prof. Ilk?"
+	para "Che? Ah, si chiama"
+	line "Prof. Ilk?"
 
-	para "You know that"
-	line "crazy professor?"
+	para "Conosci quel"
+	line "professore matto?"
 
-	para "Maybe he can help"
-	line "in this situation."
+	para "Forse può aiutarci"
+	line "in questa"
+	cont "situazione."
 
-	para "He knows more"
-	line "about this strange"
-	cont "region than I do."
+	para "Conosce questa"
+	line "strana regione"
+	cont "meglio di me."
 
 	para "<...>"
 
-	para "Very well, you got"
-	line "yourself a deal"
-	cont "here."
+	para "E va bene,"
+	line "affare fatto."
 
-	para "This HM will help"
-	line "you get back to"
-	para "Caper Ridge much"
-	line "faster."
+	para "Questa MN ti farà"
+	line "tornare a Cresta"
+	para "Caper molto più"
+	line "in fretta."
 	sdone
 
 .after_HM_text
-	ctxt "HM02 is Fly."
+	ctxt "La MN02 è Volo."
 
-	para "Your #mon will"
-	line "be able to fly"
-	para "you to important"
-	line "places you've"
-	cont "already visited!"
+	para "I tuoi #mon"
+	line "potranno portarti"
+	para "in volo nei posti"
+	line "importanti già"
+	cont "visitati!"
 
-	para "You can visit any"
-	line "town or any place"
-	para "that's shown on"
-	line "your map as a"
-	cont "black diamond."
+	para "Puoi raggiungere"
+	line "ogni città o luogo"
+	para "segnato sulla"
+	line "Cartina con un"
+	cont "rombo nero."
 
-	para "Make sure to talk"
-	line "to Prof. Ilk and"
-	para "I'll get you a"
-	line "clearance to pass."
+	para "Parla col Prof."
+	line "Ilk e ti farò"
+	para "avere il permesso"
+	line "di passare."
 	done
 
 .no_badge_text
-	ctxt "I was instructed"
-	line "to just guard this"
-	cont "bridge for now."
+	ctxt "Ho l'ordine di"
+	line "sorvegliare il"
+	cont "ponte, per ora."
 
-	para "Maybe, if you had"
-	line "more badges, I"
-	para "would feel more"
-	line "comfortable to"
-	cont "let you through."
+	para "Con qualche"
+	line "Medaglia in più,"
+	para "forse mi sentirei"
+	line "di farti passare."
 	done
 
 Route77_Trainer_1:
 	trainer EVENT_ROUTE_77_TRAINER_1, FISHER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Time to add to"
-	line "my collection."
+	ctxt "Ora amplio la mia"
+	line "collezione."
 	done
 
 .before_battle_text
-	ctxt "I've been reelin'"
-	line "them in today!"
+	ctxt "Oggi abboccano"
+	line "tutti!"
 	done
 
 .battle_won_text
-	ctxt "Sploosh!"
+	ctxt "Splash!"
 	done
 
 Route77_Trainer_2:
 	trainer EVENT_ROUTE_77_TRAINER_2, FISHER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Not big enough?"
+	ctxt "Non è abbastanza"
+	line "grosso?"
 	done
 
 .before_battle_text
-	ctxt "My catch is HUGE!"
+	ctxt "Che pesca ENORME!"
 
-	para "Just LOOK at it!"
+	para "Ma GUARDA qua!"
 	done
 
 .battle_won_text
-	ctxt "Uh<...> What?"
+	ctxt "Eh<...> Cosa?"
 	done
 
 Route77_Trainer_3:
 	trainer EVENT_ROUTE_77_TRAINER_3, FISHER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Forget training,"
-	line "I'll just catch"
-	cont "strong ones!"
+	ctxt "Altro che"
+	line "allenare: li pesco"
+	cont "già forti!"
 	done
 
 .before_battle_text
-	ctxt "Caught two big"
-	line "#mon!"
+	ctxt "Ho pescato due"
+	line "grossi #mon!"
 	done
 
 .battle_won_text
-	text "OW!"
+	text "AHI!"
 	done
 
 Route77_Trainer_4:
 	trainer EVENT_ROUTE_77_TRAINER_4, YOUNGSTER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "I released them"
-	line "back in the wild."
+	ctxt "Li ho liberati in"
+	line "natura."
 	done
 
 .before_battle_text
-	ctxt "I just had to"
-	line "catch these<...>"
+	ctxt "Questi dovevo"
+	line "proprio prenderli<...>"
 	done
 
 .battle_won_text
-	ctxt "Ugh, no fair."
+	ctxt "Uff, non vale."
 	done
 
 Route77_Trainer_5:
 	trainer EVENT_ROUTE_77_TRAINER_5, CAMPER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Hmm<...> I'll get cold"
-	line "with my warm"
-	cont "#mon fainted."
+	ctxt "Mmm<...> Coi miei"
+	line "#mon caldi KO,"
+	cont "avrò freddo."
 
 	para "<...>"
 
-	para "You're saying I"
-	line "should head for a"
-	cont "#mon Center?"
+	para "Dici che dovrei"
+	line "andare al Centro"
+	cont "#mon?"
 
-	para "No need, I'll heal"
-	line "them naturally."
+	para "No, li curerò in"
+	line "modo naturale."
 	done
 
 .before_battle_text
-	ctxt "Camping outside,"
-	line "gotta love it."
+	ctxt "Campeggiare"
+	line "all'aperto, che"
+	cont "meraviglia."
 	done
 
 .battle_won_text
-	ctxt "Well, who will"
-	line "warm me up now?"
+	ctxt "Beh, ora chi mi"
+	line "scalda?"
 	done
 
 Route77_Trainer_6:
 	trainer EVENT_ROUTE_77_TRAINER_6, PICNICKER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Guess I should've"
-	line "trained them a bit"
-	cont "more first<...>"
+	ctxt "Forse dovevo"
+	line "allenarli un po'"
+	cont "prima<...>"
 	done
 
 .before_battle_text
-	ctxt "I just caught"
-	line "three #mon!"
+	ctxt "Ho appena preso"
+	line "tre #mon!"
 
-	para "Now, time to make"
-	line "them fight!"
+	para "Ora li faccio"
+	line "lottare!"
 	done
 
 .battle_won_text
-	ctxt "Well, that was a"
-	line "bit fun, at least."
+	ctxt "Beh, almeno è"
+	line "stato divertente."
 	done
 
 Route77_MapEventHeader:: db 0, 0

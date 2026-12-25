@@ -1,14 +1,15 @@
-	ctxt "Firefly" ; species name
+	ctxt "Lucciola" ; species name
 	done
 	dw 6, 177 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "With its sweet"
-	next "aroma, it guides"
-	next "Volbeat to draw"
+	ctxt "Col suo dolce"
+	next "aroma guida i"
+	next "Volbeat a dise-"
 	done
 .page2
-	ctxt "signs with light"
-	next "in the night sky."
+	ctxt "gnare scie di luce"
+	next "nel cielo"
+	next "notturno."
 	done

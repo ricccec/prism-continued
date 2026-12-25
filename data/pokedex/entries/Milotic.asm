@@ -1,15 +1,14 @@
-	ctxt "Tender" ; species name
+	ctxt "Tenerezza" ; species name
 	done
 	dw 62, 1620 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is the world's"
-	next "most beautiful"
-	next "#mon. There are"
+	ctxt "È il #mon più"
+	next "bello del mondo."
+	next "Molte opere d'arte"
 	done
 .page2
-	ctxt "many works of"
-	next "art featuring"
+	ctxt "ritraggono"
 	next "Milotic."
 	done

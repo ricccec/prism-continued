@@ -10,93 +10,97 @@ Route84HiddenItem:
 
 Route84DirectionsSign:
 	ctxt "<LEFT> Phlox Town"
-	next "<RIGHT> Clathrite"
-	nl   "  Tunnel"
+	next "<RIGHT> Tunnel"
+	nl   "  Clathrite"
 	done
 
 Route84_Trainer_1:
 	trainer EVENT_ROUTE_84_TRAINER_1, COOLTRAINERM, 9, .before_battle_text, .battle_won_text
 
-	ctxt "Not even a little"
-	line "bit surprised?"
+	ctxt "Nemmeno un po'"
+	line "di sorpresa?"
 	done
 
 .before_battle_text
-	ctxt "You've just been"
-	line "fully ambushed!"
+	ctxt "Imboscata in"
+	line "piena regola!"
 
-	para "Roll for"
-	line "initiative!"
+	para "Tira per"
+	line "l'iniziativa!"
 	done
 
 .battle_won_text
-	ctxt "Awww, you're no"
-	line "fun<...> Boring."
+	ctxt "Uffa, non sai"
+	line "stare al gioco<...>"
+	cont "Che noia."
 	done
 
 Route84_Trainer_2:
 	trainer EVENT_ROUTE_84_TRAINER_2, SKIER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Sometimes I like"
-	line "to ski on the snow"
-	cont "with my #mon!"
+	ctxt "A volte mi piace"
+	line "sciare sulla neve"
+	cont "coi miei #mon!"
 
-	para "Fun, huh?"
+	para "Bello, eh?"
 	done
 
 .before_battle_text
-	ctxt "That's a very fun"
-	line "obstacle course"
-	para "for skilled skiers"
-	line "such as myself!"
+	ctxt "Che bel percorso a"
+	line "ostacoli per chi"
+	para "sa sciare bene"
+	line "come me!"
 	done
 
 .battle_won_text
-	ctxt "Dang it."
+	ctxt "Accidenti."
 	done
 
 Route84_Trainer_3:
 	trainer EVENT_ROUTE_84_TRAINER_3, SKIER, 2, .before_battle_text, .battle_won_text
 
-	ctxt "This region's odd"
-	line "geography is said"
-	para "to come from old"
-	line "legendary #mon."
+	ctxt "Si dice che la"
+	line "strana geografia"
+	para "della regione sia"
+	line "opera di #mon"
+	cont "antichi e"
+	cont "leggendari."
 
-	para "They made this the"
-	line "perfect place for"
-	cont "some skating!"
+	para "L'hanno resa il"
+	line "posto perfetto"
+	cont "per sciare!"
 	done
 
 .before_battle_text
-	ctxt "This region has"
-	line "some really weird"
-	cont "geography<...>"
+	ctxt "Questa regione ha"
+	line "una geografia"
+	cont "ben strana<...>"
 	done
 
 .battle_won_text
-	ctxt "Not that I'm"
-	line "complaining!"
+	ctxt "Non che mi"
+	line "lamenti!"
 	done
 
 Route84_Trainer_4:
 	trainer EVENT_ROUTE_84_TRAINER_4, HIKER, 13, .before_battle_text, .battle_won_text
 
-	ctxt "I don't even need a"
-	line "compass, hahaha!"
+	ctxt "Non mi serve"
+	line "neanche la"
+	cont "bussola, ahahah!"
 	done
 
 .before_battle_text
-	ctxt "That tunnel wasn't"
-	line "much trouble."
+	ctxt "Quel tunnel non è"
+	line "stato un problema."
 
-	para "Just need to keep"
-	line "proper track of"
-	cont "where you're going!"
+	para "Basta tenere ben"
+	line "d'occhio dove si"
+	cont "sta andando!"
 	done
 
 .battle_won_text
-	ctxt "Hold it."
+	ctxt "Un momento."
 	done
 
 Route84_MapEventHeader:: db 0, 0

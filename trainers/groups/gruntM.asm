@@ -1,6 +1,6 @@
 GruntMGroup:
 	; 1
-	db "Grunt@"
+	db "Recluta@"
 
 	db TRAINERTYPE_NORMAL
 

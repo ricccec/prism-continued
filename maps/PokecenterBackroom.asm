@@ -302,134 +302,135 @@ PokeCenter2F_Movement_Spin_LookDown:
 	step_end
 
 Text_BattleReceptionistIntro:
-	ctxt "Welcome to Cable"
-	line "Club Colosseum."
+	ctxt "Ecco il Colosseo"
+	line "del Cavoclub."
 
-	para "You may battle a"
-	line "friend here."
+	para "Qui puoi lottare"
+	line "contro un amico."
 
-	para "Would you like to"
-	line "battle?"
+	para "Vuoi fare una"
+	line "lotta?"
 	done
 
 Text_TradeReceptionistIntro:
-	ctxt "Welcome to Cable"
-	line "Trade Center."
+	ctxt "Ecco la Sala"
+	line "Scambi Cavoclub."
 
-	para "You may trade your"
-	line "#mon here with"
-	cont "a friend."
+	para "Qui puoi scambiare"
+	line "i tuoi #mon con"
+	cont "un amico."
 
-	para "Would you like to"
-	line "trade?"
+	para "Vuoi fare uno"
+	line "scambio?"
 	done
 
 Text_TimeCapsuleReceptionistIntro:
-	ctxt "Welcome to Cable"
-	line "Club Time Capsule."
+	ctxt "Ecco il Giratempo"
+	line "del Cavoclub."
 
-	para "You can travel to"
-	line "the past and trade"
-	cont "your #mon."
+	para "Puoi viaggiare nel"
+	line "passato e scambia-"
+	cont "re i tuoi #mon."
 
-	para "Would you like to"
-	line "trade across time?"
+	para "Vuoi fare scambi"
+	line "nel tempo?"
 	done
 
 Text_FriendNotReady:
-	ctxt "Your friend is not"
-	line "ready."
+	ctxt "Il tuo amico non è"
+	line "pronto."
 	prompt
 
 Text_MustSaveGame:
-	ctxt "Before opening the"
-	line "link, you must"
-	cont "save your game."
+	ctxt "Prima di aprire il"
+	line "collegamento devi"
+	cont "salvare."
 	done
 
 Text_PleaseWait:
-	ctxt "Please wait."
+	ctxt "Attendi, prego."
 	done
 
 Text_LinkTimedOut:
-	ctxt "The link has been"
-	line "closed because of"
-	cont "inactivity."
+	ctxt "Il collegamento è"
+	line "stato chiuso per"
+	cont "inattività."
 
-	para "Please contact"
-	line "your friend and"
-	cont "come again."
+	para "Contatta il tuo"
+	line "amico e torna"
+	cont "quando vuoi."
 	prompt
 
 Text_PleaseComeAgain:
-	ctxt "Please come again."
+	ctxt "Torna a trovarci."
 	prompt
 
 Text_PleaseComeIn:
-	ctxt "Please come in."
+	ctxt "Prego, entra."
 	prompt
 
 Text_TemporaryStagingInLinkRoom:
-	ctxt "We'll put you in"
-	line "the link room for"
-	cont "the time being."
+	ctxt "Per ora ti faccia-"
+	line "mo accomodare in"
+	cont "sala collegamento."
 	done
 
 Text_CantLinkToThePast:
-	ctxt "You can't link to"
-	line "the past here."
+	ctxt "Qui non ci si col-"
+	line "lega al passato."
 	prompt
 
 Text_IncompatibleRooms:
-	ctxt "Incompatible rooms"
-	line "were chosen."
+	ctxt "Le sale scelte non"
+	line "sono compatibili."
 	prompt
 
 Text_PleaseEnter:
-	ctxt "Please enter."
+	ctxt "Entra pure."
 	prompt
 
 Text_RejectNewMon:
-	ctxt "Sorry - <STRBF1>"
-	line "can't be taken."
+	ctxt "Spiacente: non"
+	line "puoi portare"
+	cont "<STRBF1>."
 	done
 
 Text_RejectMonWithNewMove:
-	ctxt "You can't take the"
-	line "<STRBF1> with a"
+	ctxt "Non puoi portare"
+	line "<STRBF1> se sa"
 	cont "<STRBF2>."
 	done
 
 Text_TimeCapsuleClosed:
-	ctxt "I'm sorry - the"
-	line "Time Capsule is"
-	cont "being adjusted."
+	ctxt "Spiacente: il"
+	line "Giratempo è in"
+	cont "manutenzione."
 	done
 
 Text_TradeRoomClosed:
-	ctxt "I'm sorry - the"
-	line "Trade Machine is"
-	cont "being adjusted."
+	ctxt "Spiacente: la"
+	line "Macchina Scambi è"
+	cont "in manutenzione."
 	done
 
 Text_BattleRoomClosed:
-	ctxt "I'm sorry - the"
-	line "Battle Machine is"
-	cont "being adjusted."
+	ctxt "Spiacente: la"
+	line "Macchina Lotte è"
+	cont "in manutenzione."
 	done
 
 Text_OhPleaseWait:
-	ctxt "Oh, please wait."
+	ctxt "Oh, attendi."
 	done
 
 Text_ChangeTheLook:
-	ctxt "We need to change"
-	line "the look here…"
+	ctxt "Dobbiamo cambiare"
+	line "lo stile qui<...>"
 	done
 
 Text_LikeTheLook:
-	ctxt "How does this"
-	line "style look to you?"
+	ctxt "Che te ne pare di"
+	line "questo stile?"
 	done
 
 PokecenterBackroom_MapEventHeader:: db 0, 0

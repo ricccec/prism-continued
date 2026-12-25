@@ -33,87 +33,90 @@ GoldenrodMartB1F_Rival:
 	closetextend
 
 .before_battle_text
-	ctxt "Oh, 'sup?"
+	ctxt "Oh, come butta?"
 
-	para "I claimed this"
-	line "basement as my"
-	cont "hideaway."
+	para "Ho fatto di"
+	line "questo scantinato"
+	cont "il mio rifugio."
 
-	para "No one's been down"
-	line "here for years."
+	para "Nessuno scende"
+	line "qui da anni."
 
-	para "People want to see"
-	line "me behind bars"
-	para "forever, but we"
-	line "both know that'll"
-	para "worsen my mental"
-	line "state."
+	para "La gente mi vuole"
+	line "dietro le sbarre"
+	para "per sempre, ma"
+	line "sappiamo che la"
+	para "mia testa ne"
+	line "uscirebbe solo"
+	cont "peggio."
 
-	para "When they release"
-	line "me, they'll find"
-	para "a reason to throw"
-	line "me behind bars"
-	cont "again."
+	para "Quando mi"
+	line "rilasceranno,"
+	para "troveranno un"
+	line "motivo per"
+	para "sbattermi di"
+	line "nuovo in cella."
 
-	para "This spot is"
-	line "perfect for hiding"
-	para "from the Naljo"
-	line "cops, and I don't"
-	para "think anyone in"
-	line "Johto's heard of"
-	cont "me."
+	para "Questo posto è"
+	line "perfetto per"
+	para "nascondersi dalla"
+	line "polizia di Naljo,"
+	para "e non credo che"
+	line "in Johto mi"
+	cont "conoscano."
 
-	para "I can start over"
-	line "with a new name."
+	para "Posso ripartire"
+	line "con un nuovo"
+	cont "nome."
 
-	para "If you don't"
-	line "believe me, take"
-	para "a look at how I"
-	line "treat my #mon"
-	cont "now."
+	para "Se non mi credi,"
+	line "guarda come"
+	para "tratto ora i"
+	line "miei #mon."
 	done
 
 .defeated_text
-	ctxt "I can't regret"
-	line "this; I just need"
-	para "to pick up the"
-	line "pieces."
+	ctxt "Inutile pentirsi."
+	line "Ora devo solo"
+	para "raccogliere i"
+	line "pezzi."
 	done
 
 .give_TM_text
-	ctxt "I really have no"
-	line "use for this TM"
-	cont "anymore."
+	ctxt "Questa MT non mi"
+	line "serve proprio"
+	cont "più."
 
-	para "Maybe you'll find"
-	line "some use for it."
+	para "Magari a te"
+	line "tornerà utile."
 	done
 
 .after_TM_text
-	ctxt "If my little"
-	line "Charmander could" ; FIXME: wot? Shouldn't it be Bagon? UPDATE: I assume he refers to a Charmander he ditched
-	cont "see me now<...>"
+	ctxt "Se il mio piccolo"
+	line "Charmander" ; FIXME: wot? Shouldn't it be Bagon? UPDATE: I assume he refers to a Charmander he ditched
+	cont "potesse vedermi"
+	cont "ora<...>"
 
-	para "I hope he doesn't"
-	line "feel like it was"
-	cont "his fault."
+	para "Spero non pensi"
+	line "che sia stata"
+	cont "colpa sua."
 
-	para "It was mine."
+	para "La colpa era mia."
 
-	para "Life isn't fair,"
-	line "but I shouldn't"
-	para "have done what I"
-	line "did."
+	para "La vita è"
+	line "ingiusta, ma non"
+	para "dovevo fare ciò"
+	line "che ho fatto."
 	sdone
 
 .after_battle_text
-	ctxt "There's only so"
-	line "much I can do<...>"
+	ctxt "Più di così non"
+	line "posso fare<...>"
 
-	para "Many people will"
-	line "never forgive"
-	para "me, but it's"
-	line "understandable."
+	para "In molti non mi"
+	line "perdoneranno mai,"
+	para "ma è"
+	line "comprensibile."
 	sdone
 
 GoldenrodMartB1F_MapEventHeader:: db 0, 0

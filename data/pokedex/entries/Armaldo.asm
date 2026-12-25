@@ -1,14 +1,15 @@
-	ctxt "Plate" ; species name
+	ctxt "Piastre" ; species name
 	done
 	dw 15, 682 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It went ashore"
-	next "after evolving."
-	next "Its entire body is"
+	ctxt "Con l'evoluzione"
+	next "è passato alla"
+	next "terraferma. Il"
 	done
 .page2
-	ctxt "clad in a sturdy"
-	next "armor."
+	ctxt "suo corpo è rico-"
+	next "perto da una so-"
+	next "lida corazza."
 	done

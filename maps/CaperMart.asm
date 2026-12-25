@@ -15,36 +15,37 @@ CaperMartAttendant:
 	pokemart MART_STANDARD, CAPER_STANDARD_MART
 
 .closed_text
-	ctxt "Sorry."
+	ctxt "Spiacente."
 
-	para "We're stocking"
-	line "up on inventory."
+	para "Stiamo rifornendo"
+	line "il magazzino."
 
-	para "Please come back"
-	line "later."
+	para "Torna più tardi,"
+	line "per favore."
 	done
 
 CaperMartNPC1:
-	ctxt "I was once accused"
-	line "of shoplifting."
+	ctxt "Una volta mi hanno"
+	line "accusato di furto."
 
-	para "I was just trying"
-	line "to figure out what"
-	cont "I wanted to buy!"
+	para "Stavo solo"
+	line "decidendo che"
+	cont "cosa comprare!"
 	done
 
 CaperMartNPC2:
-	ctxt "It's waaay too"
-	line "cold outside."
+	ctxt "Fuori fa troooppo"
+	line "freddo."
 
-	para "I'm staying indoors"
-	line "until things start"
-	cont "warming up."
+	para "Me ne sto al caldo"
+	line "finché il tempo"
+	cont "non migliora."
 	done
 
 CaperMartNPC3:
-	ctxt "Can't you see I'm"
-	line "busy here?"
+	ctxt "Non vedi che sono"
+	line "nel bel mezzo di"
+	cont "qualcosa?"
 	done
 
 CaperMart_MapEventHeader:: db 0, 0

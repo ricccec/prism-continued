@@ -14,60 +14,59 @@ MoragaTown_GoldToken:
 	db GOLD_TOKEN
 
 MoragaTownGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Lois"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	next "Lois"
 	nl   ""
-	next "The harmonious"
-	next "grassy Trainer!"
+	next "L'armoniosa"
+	next "Allenatrice Erba!"
 	done
 
 MoragaTownTownSign:
-	ctxt "Not really a town"
-	next "at all"
+	ctxt "Non proprio una"
+	next "vera città"
 	done
 
 MoragaTownClosedSign:
-	ctxt "Closed for"
-	next "renovations."
+	ctxt "Chiuso per"
+	next "ristrutturazione."
 	done
 
 MoragaTownNPC1:
-	ctxt "Why would someone"
-	line "plant the flowers"
-	para "in front of the"
-	line "entrance way?"
+	ctxt "Chi è che pianta i"
+	line "fiori proprio"
+	para "davanti"
+	line "all'ingresso?"
 
-	para "They keep getting"
-	line "stepped on!"
+	para "Vengono sempre"
+	line "calpestati!"
 	done
 
 MoragaTownNPC2:
-	ctxt "I heard they're"
-	line "putting a museum"
-	para "in this big"
-	line "building."
+	ctxt "Pare che in questo"
+	line "palazzo apriranno"
+	cont "un museo."
 
-	para "We could use some"
-	line "culture."
+	para "Un po' di cultura"
+	line "non guasta."
 	done
 
 MoragaTownNPC3:
-	ctxt "These narrow paths"
-	line "often create"
-	para "annoying walls of"
-	line "people."
+	ctxt "In questi vicoli"
+	line "si formano muri"
+	cont "di gente."
 
-	para "Getting them to"
-	line "move is harder"
-	para "than waking up a"
+	para "Farli spostare è"
+	line "più dura che"
+	para "svegliare uno"
 	line "Snorlax."
 	done
 
 MoragaTownNPC4:
-	ctxt "Why they won't let"
-	line "an old man visit"
-	para "the Gym is beyond"
-	line "me!"
+	ctxt "Perché a un"
+	line "vecchio non fanno"
+	para "visitare la"
+	line "Palestra? Mah!"
 	done
 
 MoragaTown_MapEventHeader:: db 0, 0

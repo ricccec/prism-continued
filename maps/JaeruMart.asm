@@ -5,22 +5,22 @@ JaeruMart_MapScriptHeader:
 	db 0
 
 JaeruMartNPC1:
-	ctxt "Don't drink too"
-	line "much of that beer."
+	ctxt "Non esagerare con"
+	line "quella birra."
 
-	para "It's strange, but"
-	line "#mon enjoy it"
-	cont "too!"
+	para "È strano, ma"
+	line "piace anche ai"
+	cont "#mon!"
 
-	para "Ha!"
+	para "Ah!"
 	done
 
 JaeruMartNPC2:
-	ctxt "Thunderstones are"
-	line "so pretty!"
+	ctxt "Le Pietratuono"
+	line "sono così belle!"
 
-	para "I like to collect"
-	line "them!"
+	para "Mi piace"
+	line "collezionarle!"
 	done
 
 JaeruMart_MapEventHeader:: db 0, 0

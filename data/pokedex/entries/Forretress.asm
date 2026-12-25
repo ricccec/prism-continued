@@ -1,15 +1,15 @@
-	ctxt "Bagworm" ; species name
+	ctxt "Larva" ; species name
 	done
 	dw 12, 1258 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Usually found"
-	next "hanging on to a"
-	next "fat tree trunk. It"
+	ctxt "Di solito sta ap-"
+	next "peso a un grosso"
+	next "tronco. Spara"
 	done
 .page2
-	ctxt "shoots out bits of"
-	next "its shell when it"
-	next "sees action."
+	ctxt "pezzi del suo gu-"
+	next "scio quando fiuta"
+	next "l'azione."
 	done

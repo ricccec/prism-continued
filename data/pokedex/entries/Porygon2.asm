@@ -1,15 +1,15 @@
-	ctxt "Virtual" ; species name
+	ctxt "Virtuale" ; species name
 	done
 	dw 6, 325 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "This manmade"
-	next "#mon evolved"
-	next "from the latest"
+	ctxt "Questo #mon"
+	next "creato dall'uomo è"
+	next "frutto di nuove"
 	done
 .page2
-	ctxt "technology. It"
-	next "may have unprog-"
-	next "rammed reactions."
+	ctxt "tecnologie. Può"
+	next "avere reazioni non"
+	next "programmate."
 	done

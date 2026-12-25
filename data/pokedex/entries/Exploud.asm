@@ -1,11 +1,11 @@
-	ctxt "Loud Noise" ; species name
+	ctxt "Fragore" ; species name
 	done
 	dw 15, 840 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its howls can be"
-	next "heard over @"
+	ctxt "I suoi ululati si"
+	next "sentono a oltre @"
 	start_asm
 	ld a, [wOptions2]
 	and 1 << 2
@@ -14,15 +14,15 @@
 	ld hl, .imperial_entry
 	ret
 .metric_entry
-	ctxt "ten"
-	next "kilometers away."
+	ctxt "dieci"
+	next "chilometri."
 	done
 .imperial_entry
-	ctxt "six"
-	next "miles away."
+	ctxt "sei"
+	next "miglia."
 	done
 .page2
-	ctxt "It emits all sorts"
-	next "of noises from the"
-	next "ports on its body."
+	ctxt "Emette suoni di"
+	next "ogni tipo dai fori"
+	next "sul suo corpo."
 	done

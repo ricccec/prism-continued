@@ -311,36 +311,35 @@ BlackjackGetDealerCardFaceDown:
 	jp GetCardFromDeck
 
 BlackjackWelcome:
-	ctxt "Welcome to"
+	ctxt "Benvenuti al"
 	line "Blackjack!"
 
-	para "Want to play?"
+	para "Vuoi giocare?"
 	done
 
 BlackjackNotEnoughCoinsText:
-	ctxt "You don't have"
-	line "enough coins."
+	ctxt "Non hai abbastanza"
+	line "monete."
 	done
 
 DisplayCount:
-	ctxt "Your total: @"
+	ctxt "Il tuo totale: @"
 	deciram wTempNumber, 1, 0
 	text ""
 	sdone
 
 DisplayDealerCount:
-	ctxt "Dealer total: @"
+	ctxt "Totale banco: @"
 	deciram wTempNumber, 1, 0
 	text ""
 	sdone
 
 BlackjackBustedText:
-	ctxt "You busted!"
+	ctxt "Hai sballato!"
 	done
 
 BlackjackWhatToDo:
-	ctxt "What do you want"
-	line "to do?"
+	ctxt "Cosa vuoi fare?"
 	done
 
 BlackjackDealersHandText:
@@ -348,29 +347,29 @@ BlackjackDealersHandText:
 	done
 
 DealerStandsText:
-	ctxt "Dealer stands."
+	ctxt "Il banco sta."
 	done
 
 PushText:
-	ctxt "Push!"
+	ctxt "Pareggio!"
 	done
 
 YouWonText:
-	ctxt "You won!"
+	ctxt "Hai vinto!"
 	done
 
 DealerDisplaysWholeDeck:
-	ctxt "Dealer reveals the"
-	line "face down card."
+	ctxt "Il banco rivela la"
+	line "carta coperta."
 	sdone
 
 DealerBustedText:
-	ctxt "The dealer busted!"
+	ctxt "Il banco sballa!"
 	sdone
 
 BetAmountText:
-	ctxt "How much do you"
-	line "want to bet?"
+	ctxt "Quanto vuoi"
+	line "puntare?"
 	done
 
 BlackjackMenu:
@@ -383,11 +382,11 @@ BlackjackMenu:
 .options
 	db $80
 	db 5
-	db "Hit@"
-	db "Stand@"
-	db "Double Down@"
-	db "Your hand@"
-	db "Dealer's hand@"
+	db "Carta@"
+	db "Stai@"
+	db "Raddoppia@"
+	db "La tua mano@"
+	db "Mano banco@"
 
 BlackjackBetMenu:
 	db $40 ; flags

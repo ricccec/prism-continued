@@ -5,13 +5,12 @@ CastroDock_MapScriptHeader:
 	db 0
 
 CastroDockNPC:
-	ctxt "You need a"
-	line "special ticket"
-	para "to board the"
-	line "ferry."
+	ctxt "Serve un biglietto"
+	line "speciale per"
+	para "salire sul"
+	line "traghetto."
 
-	para "Do they still"
-	line "make those?"
+	para "Li fanno ancora?"
 	done
 
 CastroDockSailor:
@@ -46,31 +45,33 @@ CastroDockSailor:
 	step_end
 
 .want_to_go_text:
-	ctxt "Wonderful!"
+	ctxt "Magnifico!"
 
-	para "Would you like to"
-	line "board and head to"
-	cont "the Battle Arcade?"
+	para "Vuoi salire a"
+	line "bordo e andare"
+	para "all'Arcade"
+	line "Lotta?"
 	done
 
 BattleArcadeFerrySailor_Text_Welcome:
-	ctxt "Welcome to the"
-	line "Arcade Ferry!"
+	ctxt "Benvenuti sul"
+	line "Traghetto Arcade!"
 
-	para "Do you have a"
-	line "ticket?"
+	para "Hai il"
+	line "biglietto?"
 	sdone
 
 BattleArcadeFerrySailor_Text_Departing:
-	ctxt "Great!"
+	ctxt "Ottimo!"
 
-	para "We'll depart right"
-	line "now!"
+	para "Si parte"
+	line "subito!"
 	sdone
 
 BattleArcadeFerrySailor_Text_NoTicket:
-	ctxt "Sorry, no ticket,"
-	line "no entry!"
+	ctxt "Mi spiace: niente"
+	line "biglietto, niente"
+	cont "traghetto!"
 	done
 
 CastroDock_MapEventHeader:: db 0, 0

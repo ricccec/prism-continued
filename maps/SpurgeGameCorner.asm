@@ -60,14 +60,14 @@ GameCornerMemoryGame::
 	db NUGGET
 
 .need_25_coins_text
-	ctxt "You need 25 coins"
-	line "to play this."
+	ctxt "Servono 25 monete"
+	line "per giocare."
 	done
 
 .you_won_text
-	ctxt "Congratulations!"
+	ctxt "Congratulazioni!"
 
-	line "You have won!"
+	line "Hai vinto!"
 	sdone
 
 SpurgeGameCornerCardFlip::
@@ -91,8 +91,8 @@ SpurgeGameCornerExchangeCounterOpening:
 	jumptext .no_coin_case_text
 
 .no_coin_case_text
-	ctxt "Oh? You don't have"
-	line "a Coin Case."
+	ctxt "Oh? Non hai un"
+	line "Portamonete."
 	done
 
 SpurgeGameCornerMonExchange:
@@ -181,7 +181,7 @@ GameCornerMonExchange_GetMon::
 
 .is_that_right_text
 	ctxt "<STRBF1>,"
-	line "is that right?"
+	line "giusto?"
 	done
 
 SpurgeGameCornerTMExchange:
@@ -247,148 +247,150 @@ SpurgeGameCornerCoinCaseSeller:
 	closetextend
 
 .after_sale_text
-	ctxt "Coin Case?"
+	ctxt "Portamonete?"
 
-	para "What Coin Case?"
+	para "Quale Portamonete?"
 	done
 
 .will_sell_text
 	ctxt "Psst<...>"
 
-	para "I'll sell you a"
-	line "Coin Case."
+	para "Ti vendo un"
+	line "Portamonete."
 
-	para "I just need ¥1000"
-	line "in return."
+	para "Mi bastano ¥1000"
+	line "in cambio."
 
-	para "Deal?"
+	para "Affare fatto?"
 	done
 
 .declined_text
-	ctxt "Then go away."
+	ctxt "Allora sparisci."
 	done
 
 .accepted_text
-	ctxt "I thought so."
+	ctxt "Lo immaginavo."
 	sdone
 
 .not_enough_money_text
 	ctxt "<...>"
 
-	para "Let me know when"
-	line "you actually have"
-	cont "money."
+	para "Fatti vivo quando"
+	line "avrai dei soldi"
+	cont "veri."
 	done
 
 SpurgeGameCornerNPC1:
-	ctxt "24× on the first"
-	line "try!"
+	ctxt "24× al primo"
+	line "colpo!"
 
-	para "Go, me!"
+	para "Sono un mito!"
 	done
 
 SpurgeGameCornerNPC2:
-	ctxt "This row is all"
-	line "card memory!"
+	ctxt "Questa fila è"
+	line "tutta memory!"
 
-	para "Match two cards"
-	line "and win a prize."
+	para "Abbina due carte"
+	line "e vinci un premio."
 
-	para "You have five"
-	line "chances to match"
-	para "pairs, which means"
-	line "you can win up to"
-	para "five prizes each"
-	line "time playing!"
+	para "Hai cinque"
+	line "occasioni per"
+	para "fare coppie: puoi"
+	line "vincere fino a"
+	para "cinque premi a"
+	line "partita!"
 
-	para "Be careful,"
-	line "though; it costs"
-	cont "25 coins to play<...>"
+	para "Occhio, però:"
+	line "giocare costa 25"
+	cont "monete<...>"
 	done
 
 SpurgeGameCornerNPC3:
-	ctxt "These are the slot"
-	line "machines."
+	ctxt "Queste sono le"
+	line "slot machine."
 
-	para "I sure hope you"
-	line "know how these"
-	cont "work by now<...>"
+	para "Spero che ormai tu"
+	line "sappia come"
+	cont "funzionano<...>"
 	done
 
 SpurgeGameCornerNPC4:
-	ctxt "This row is the"
-	line "classic card game."
+	ctxt "Questa fila è il"
+	line "classico gioco di"
+	cont "carte."
 	done
 
 SpurgeGameCornerNPC5:
 	ctxt "Blackjack!"
 
-	para "Get as close to"
-	line "21 as you can."
+	para "Avvicinati a 21"
+	line "il più possibile."
 
-	para "If you go over,"
-	line "you lose!"
+	para "Se lo superi, hai"
+	line "perso!"
 	done
 
 SpurgeGameCornerNPC6:
 	ctxt "Video Poker!"
 
-	para "Ten coins per try!"
+	para "Dieci monete a"
+	line "partita!"
 	done
 
 SpurgeGameCornerNPC7:
-	ctxt "Why aren't these"
-	line "deuces wild?"
+	ctxt "Perché qui i due"
+	line "non sono jolly?"
 	done
 
 SpurgeGameCornerNPC8:
-	ctxt "I heard you can"
-	line "win Rare Candies"
-	cont "with this."
+	ctxt "Dicono che qui si"
+	line "vincano Caramelle"
+	cont "Rare."
 
-	para "But, of course, I"
-	line "have bad luck<...>"
+	para "Ma io, ovvio, sono"
+	line "sfortunato<...>"
 	done
 
 SpurgeGameCornerNPC9:
-	ctxt "If I keep playing"
-	line "these slot games,"
-	para "it's gonna take me"
-	line "forever to win a"
-	para "TM33, Ice Punch,"
-	line "for my Snorunt."
+	ctxt "Se continuo a"
+	line "giocare alle slot,"
+	para "mi ci vorrà una"
+	line "vita per vincere"
+	para "la MT33, cioè"
+	line "Gelopugno, per il"
+	cont "mio Snorunt."
 	done
 
 SpurgeGameCornerNPC10:
-	ctxt "I bet 100, had a"
-	line "good hand, doubled"
-	cont "down, then lost."
+	ctxt "Ho puntato 100,"
+	line "avevo una buona"
+	para "mano, ho raddop-"
+	line "piato e ho perso."
 
-	para "Oh well, try"
-	line "again<...>"
+	para "Vabbè, riprovo<...>"
 	done
 
 SpurgeGameCornerNPC11:
-	ctxt "The music they"
-	line "play in this place"
-	para "sounds awfully"
-	line "familiar."
+	ctxt "La musica che"
+	line "mettono qui mi"
+	para "suona terribil-"
+	line "mente familiare."
 
-	para "I can't remember"
-	line "where I've heard it"
-	cont "before<...>"
+	para "Non ricordo dove"
+	line "l'ho già sentita<...>"
 
-	para "Wasn't it made by"
-	line "those two robots?"
+	para "Non era di quei"
+	line "due robot?"
 	done
 
 GameCorner_SaveYourCoinsComeAgain::
 	jumptext .text
 
 .text
-	ctxt "OK. Please save"
-	line "your coins and"
-	cont "come again!"
+	ctxt "OK. Metti da"
+	line "parte le monete e"
+	cont "torna a trovarci!"
 	done
 
 SpurgeGameCorner_MapEventHeader:: db 0, 0

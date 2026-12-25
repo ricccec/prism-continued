@@ -5,14 +5,15 @@ HeathGate_MapScriptHeader:
 	db 0
 
 HeathGateGuard:
-	ctxt "We put in more"
-	line "route gates for"
-	cont "higher security."
+	ctxt "Abbiamo aggiunto"
+	line "altre porte sui"
+	para "percorsi per più"
+	line "sicurezza."
 
-	para "Some freaks have"
-	line "been running"
-	para "around vandalizing"
-	line "everything."
+	para "Certi tipi strani"
+	line "vanno in giro a"
+	para "vandalizzare"
+	line "tutto."
 	done
 
 HeathGateTrigger:
@@ -37,97 +38,106 @@ HeathGateTrigger:
 	step_end
 
 .initial_text
-	ctxt "Hey, I need to"
-	line "talk to you."
+	ctxt "Ehi, devo"
+	line "parlarti."
 	sdone
 
 .before_HM_text
-	ctxt "Please keep quiet"
-	line "about me ignoring"
-	cont "that battle."
+	ctxt "Non dire a"
+	line "nessuno che ho"
+	para "ignorato quella"
+	line "lotta."
 
-	para "Huh? Why I didn't"
-	line "stop Mr. Spandex"
-	cont "that you fought?"
+	para "Eh? Perché non ho"
+	line "fermato il sig."
+	para "Spandex con cui"
+	line "hai lottato?"
 
-	para "He yelled at me"
-	line "when I called his"
-	cont "outfit spandex."
+	para "Mi ha urlato"
+	line "contro quando ho"
+	para "detto che vestiva"
+	line "di spandex."
 
-	para "My hurt feelings"
-	line "made me decide to"
-	cont "take a break."
+	para "Ci sono rimasto"
+	line "male e ho deciso"
+	para "di prendermi una"
+	line "pausa."
 
-	para "If you keep quiet,"
-	line "I'll give you this"
-	cont "nifty HM."
+	para "Se non fai la"
+	line "spia, ti do"
+	para "questa bella"
+	line "MN."
 	sdone
 
 .after_HM_text
-	ctxt "HM01 is Cut!"
+	ctxt "La MN01 è Taglio!"
 
-	para "You'll be able to"
-	line "clear small bushes"
-	cont "blocking your way."
+	para "Potrai eliminare"
+	line "i cespugli che ti"
+	cont "bloccano la via."
 
-	para "Such as the bush"
-	line "east of here."
+	para "Come quello a est"
+	line "di qui."
 
-	para "You'll need the"
-	line "Nature Badge in"
+	para "Però ti servirà"
+	line "la Medaglia Natura"
 
-	para "order to use it,"
-	line "though."
+	para "per poterla"
+	line "usare."
 	done
 
 HeathGate_PatrollerRed:
 	trainer EVENT_HEATH_GATE_BEAT_RED_PATROLLER, PATROLLER, 15, .before_battle_text, .battle_won_text
 
-	ctxt "I don't like you."
+	ctxt "Non mi piaci."
 
-	para "None of us do."
+	para "Non piaci a"
+	line "nessuno di noi."
 
-	para "Just<...> make"
-	line "everything in the"
-	para "world right, and"
-	line "surrender."
+	para "Dai<...> rimetti a"
+	line "posto il mondo"
+	para "e arrenditi."
 	done
 
 .before_battle_text
-	ctxt "Oh great, it's you."
+	ctxt "Oh, fantastico."
+	line "Sei tu."
 
-	para "I heard all about"
-	line "what you did from"
-	para "that<...> annoying<...>"
+	para "So tutto quello"
+	line "che hai fatto da"
+	para "quella<...> seccante<...>"
 	line "Pink Patroller."
 
-	para "You have no right"
-	line "to mess with my"
-	cont "group like that."
+	para "Non hai il"
+	line "diritto di"
+	para "intralciare così"
+	line "il mio gruppo."
 
-	para "Guess I'll just"
-	line "have to teach you"
-	cont "a lesson or two."
+	para "Dovrò proprio"
+	line "darti una bella"
+	cont "lezione."
 	done
 
 .battle_won_text
-	ctxt "What is it with"
-	line "everyone!?"
+	ctxt "Ma che ha la"
+	line "gente!?"
 
-	para "I, once one of the"
-	line "greatest Trainers"
-	para "in the world, was"
-	line "beaten by a mere"
-	cont "child!"
+	para "Io, un tempo tra"
+	line "i più grandi"
+	para "Allenatori al"
+	line "mondo, battuto da"
+	para "una mezzatacca"
+	line "qualsiasi!"
 
-	para "No matter, I have"
-	line "big plans that'll"
-	para "make everything in"
-	line "Naljo right again."
+	para "Non importa: ho"
+	line "grandi piani per"
+	para "rimettere a posto"
+	line "Naljo."
 
-	para "You got lucky this"
-	line "time, but I'll be"
-	cont "back. Count on it."
+	para "Stavolta ti è"
+	line "andata bene, ma"
+	para "tornerò. Puoi"
+	line "contarci."
 	done
 
 HeathGate_MapEventHeader:: db 0, 0

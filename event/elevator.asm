@@ -153,7 +153,7 @@ Elevator_GetCurrentFloorText:
 	ret
 
 Elevator_CurrentFloorText:
-	db "Now on:@"
+	db "Piano:@"
 
 Elevator_GetCurrentFloorString:
 	push hl
@@ -254,4 +254,4 @@ FloorToString:
 ._11f
 	db "11F@"
 .roof
-	db "Roof@"
+	db "Tetto@"

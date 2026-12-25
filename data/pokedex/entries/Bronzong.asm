@@ -1,15 +1,15 @@
-	ctxt "Bronze Ball" ; species name
+	ctxt "Squibronzo" ; species name
 	done
 	dw 13, 1870 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It brought rains"
-	next "by opening portals"
-	next "to another world."
+	ctxt "Portava la piog-"
+	next "gia aprendo var-"
+	next "chi verso un al-"
 	done
 .page2
-	ctxt "It was revered as"
-	next "a bringer of"
-	next "harvests."
+	ctxt "tro mondo. Era"
+	next "venerato come por-"
+	next "tatore di messi."
 	done

@@ -18,24 +18,25 @@ Route50GateNoBikeLeave:
 	step_end
 
 Route50NoBikeText:
-	ctxt "This is a steep"
-	line "road."
+	ctxt "Questa strada è"
+	line "molto ripida."
 
-	para "I can't let you"
-	line "through without a"
-	cont "Bicycle."
+	para "Non posso farti"
+	line "passare senza una"
+	cont "Bicicletta."
 	sdone
 
 Route50GateGuardText:
-	ctxt "We've had problems"
-	line "with vandalism on"
-	para "the observation"
-	line "deck."
-	para "So we walled it"
-	line "off."
-	para "Now people are"
-	line "spray-painting the"
-	cont "wall<...>"
+	ctxt "Abbiamo avuto"
+	line "problemi di"
+	para "vandalismo sulla"
+	line "terrazza"
+	cont "panoramica."
+	para "Così l'abbiamo"
+	line "murata."
+	para "Ora la gente fa i"
+	line "graffiti sul"
+	cont "muro<...>"
 	done
 
 Route50Gate_MapEventHeader:

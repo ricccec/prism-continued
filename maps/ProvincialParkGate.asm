@@ -64,9 +64,9 @@ ProvincialParkGateAttendant:
 .regular_menu_options
 	db $80 ;print the text one tile to the right of the border
 	db 3 ;option count
-	db "Enter challenge@"
-	db "Instructions@"
-	db "No thanks@"
+	db "Partecipa@"
+	db "Istruzioni@"
+	db "No, grazie@"
 
 .weekend_menu_header
 	db $40 ;flags
@@ -77,10 +77,10 @@ ProvincialParkGateAttendant:
 .weekend_menu_options
 	db $80 ;print the text one tile to the right of the border
 	db 4 ;option count
-	db "Enter challenge@"
-	db "Weekend special@"
-	db "Instructions@"
-	db "No thanks@"
+	db "Partecipa@"
+	db "Offerta weekend@"
+	db "Istruzioni@"
+	db "No, grazie@"
 
 .game_menu_header
 	db $40 ;flags
@@ -91,121 +91,118 @@ ProvincialParkGateAttendant:
 .game_menu_options
 	db $80 ;print the text one tile to the right of the border
 	db 3 ;option count
-	db "10 minutes ¥2000@"
-	db "20 minutes ¥3500@"
-	db "30 minutes ¥5000@"
+	db "10 minuti ¥2000@"
+	db "20 minuti ¥3500@"
+	db "30 minuti ¥5000@"
 
 .introduction_text
-	ctxt "There is a chall-"
-	line "enge going on here"
-	cont "at the park."
+	ctxt "C'è una sfida in"
+	line "corso qui al"
+	cont "parco."
 
-	para "Interested?"
+	para "Ti interessa?"
 	done
 
 .denied_text
-	ctxt "Fine then, enjoy"
-	line "the park."
+	ctxt "E va bene, goditi"
+	line "il parco."
 
 	para "<...>"
 
-	para "What do you mean,"
-	line "I should sound"
-	para "more interested in"
-	line "my job?"
+	para "In che senso"
+	line "dovrei sembrare"
+	para "più interessato"
+	line "al mio lavoro?"
 
-	para "Look, I'm just told"
-	line "what to say, not"
-	cont "how to say it."
+	para "Senti, mi dicono"
+	line "cosa dire, non"
+	cont "come dirlo."
 
-	para "If you have a"
-	line "problem with that,"
-	para "take it up with"
-	line "the higher-ups."
+	para "Se ti crea"
+	line "problemi, parlane"
+	para "con i piani"
+	line "alti."
 	done
 
 .which_mode_text
-	ctxt "How long do you"
-	line "want to play for?"
+	ctxt "Per quanto tempo"
+	line "vuoi giocare?"
 	done
 
 .weekend_special_text
-	ctxt "The weekend's"
-	line "special challenge"
-	para "is 15 minutes for"
-	line "¥2500. Interested?"
+	ctxt "L'offerta del"
+	line "weekend è di 15"
+	para "minuti a ¥2500."
+	line "Ti interessa?"
 	done
 
 .no_money_text
-	ctxt "Come on, this isn't"
-	line "a charity."
+	ctxt "E dai, mica è"
+	line "beneficenza."
 
-	para "If you don't have"
-	line "the #bucks,"
-	para "then there's no"
-	line "reason for you to"
-	cont "keep bothering me."
+	para "Se non hai i"
+	line "#dollari,"
+	para "non c'è motivo di"
+	line "continuare a"
+	cont "scocciarmi."
 	done
 
 .instructions_text
-	ctxt "-sighs-"
+	ctxt "-sospira-"
 
-	para "Fine<...> here are"
-	line "the instructions."
+	para "Va bene<...> ecco"
+	line "le istruzioni."
 
-	para "Each spot might"
-	line "contain balls, a"
-	para "#mon, or"
-	line "nothing at all."
+	para "Ogni punto può"
+	line "contenere Ball,"
+	para "un #mon o"
+	line "niente del tutto."
 
-	para "If you battle the"
-	line "#mon or pick up"
-	para "the items, the"
-	line "spot will become"
-	cont "empty for a while."
+	para "Se lotti col"
+	line "#mon o prendi"
+	para "gli strumenti, il"
+	line "punto resterà"
+	cont "vuoto per un po'."
 
-	para "Empty spots will"
-	line "regenerate after a"
-	cont "minute or so."
+	para "I punti vuoti si"
+	line "rigenerano dopo"
+	cont "circa un minuto."
 
-	para "The #mon you'll"
-	line "find here are"
-	para "stronger than the"
-	line "ones found in the"
-	para "wild elsewhere,"
-	line "and will be shiny"
-	cont "more often."
+	para "I #mon che"
+	line "trovi qui sono più"
+	para "forti di quelli"
+	line "selvatici altrove,"
+	para "e più spesso"
+	line "cromatici."
 
-	para "You cannot use"
-	line "your own #"
-	para "Balls here. You"
-	line "will be given a"
-	para "supply of Park"
-	line "Balls, and you can"
-	para "use the balls you"
-	line "find in the park"
-	cont "as well."
+	para "Qui non puoi"
+	line "usare le tue"
+	cont "# Ball."
+	para "Ti verrà data una"
+	line "scorta di Park"
+	para "Ball, e puoi usare"
+	line "anche le Ball che"
+	cont "trovi nel parco."
 
-	para "You will have to"
-	line "return the Park"
-	para "Balls you don't"
-	line "use. You cannot"
-	para "take with you the"
-	line "balls you find"
-	para "either, but we'll"
-	line "keep those for"
-	cont "your next visits."
+	para "Le Park Ball non"
+	line "usate vanno"
+	para "restituite. Non"
+	line "puoi nemmeno"
+	para "portare via le"
+	line "Ball trovate, ma"
+	para "le terremo per le"
+	line "prossime visite."
 
-	para "You will also have"
-	line "a time limit. Once"
-	para "the time is up,"
-	line "the PA will notify"
-	para "you and you will"
-	line "be taken back to"
-	cont "the entrance."
+	para "Avrai anche un"
+	line "limite di tempo."
+	para "Allo scadere,"
+	line "l'altoparlante ti"
+	para "avviserà e ti"
+	line "riporteremo"
+	cont "all'ingresso."
 
-	para "So, are you"
-	line "interested or not?"
+	para "Allora, ti"
+	line "interessa o no?"
 	done
 
 ProvincialParkGate_MapEventHeader:

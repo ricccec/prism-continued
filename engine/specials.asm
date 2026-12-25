@@ -353,6 +353,6 @@ ConvertDayToText:
 	jp CopyName2
 
 .day_names
-	db "Sun@Mon@Tues@Wednes@Thurs@Fri@Satur@"
+	db "Domenica@Lunedì@Martedì@Mercoledì@Giovedì@Venerdì@Sabato@"
 .day_string
-	db "day@"
+	db "@"

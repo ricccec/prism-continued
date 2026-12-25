@@ -1,15 +1,15 @@
-	ctxt "Seed" ; species name
+	ctxt "Seme" ; species name
 	done
 	dw 10, 130 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "The bulb on its"
-	next "back grows as it"
-	next "absorbs nutrients."
+	ctxt "Il bulbo sul dor-"
+	next "so cresce assor-"
+	next "bendo nutrimento."
 	done
 .page2
-	ctxt "The bulb gives off"
-	next "a pleasant aroma"
-	next "when it blooms."
+	ctxt "Quando fiorisce,"
+	next "emana un gradevo-"
+	next "le profumo."
 	done

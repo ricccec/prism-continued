@@ -16,10 +16,11 @@ AcquaPhloxEntrance_MapScriptHeader:
 	farjump AcquaWarpMod
 
 AcquaPhloxEntranceBlockingHiker:
-	ctxt "Did you know? The"
-	line "tides in this cave"
-	para "change about three"
-	line "times a day."
+	ctxt "Lo sapevi? Le"
+	line "maree in questa"
+	para "grotta cambiano"
+	line "circa tre volte"
+	cont "al giorno."
 	done
 
 AcquaPhloxEntrance_MapEventHeader:: db 0, 0

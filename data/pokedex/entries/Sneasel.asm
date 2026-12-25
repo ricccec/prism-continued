@@ -1,15 +1,15 @@
-	ctxt "Sharp Claw" ; species name
+	ctxt "Lamartigli" ; species name
 	done
 	dw 9, 280 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "This cunning"
-	next "#mon hides"
-	next "under the cover"
+	ctxt "Questo #mon"
+	next "astuto si cela"
+	next "nell'oscurità in"
 	done
 .page2
-	ctxt "of darkness,"
-	next "waiting to attack"
-	next "its prey."
+	ctxt "attesa di"
+	next "attaccare le sue"
+	next "prede."
 	done

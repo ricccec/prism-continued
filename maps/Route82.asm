@@ -10,7 +10,7 @@ Route82HiddenItem:
 
 Route82DirectionsSign:
 	ctxt "<LEFT> Torenia City"
-	next "<RIGHT> Acania Docks"
+	next "<RIGHT> Molo Acania"
 	done
 
 Route82IslandSign:
@@ -20,43 +20,43 @@ Route82IslandSign:
 Route82_Trainer_1:
 	trainer EVENT_ROUTE_82_TRAINER_1, FISHER, 12, .before_battle_text, .battle_won_text
 
-	ctxt "-sigh- It wouldn't"
-	line "surprise me at all"
-	para "if the Relicanth"
-	line "were dispersing."
+	ctxt "Ahh<...> Non mi"
+	line "stupirebbe se i"
+	para "Relicanth stessero"
+	line "sparendo."
 
-	para "I heard that some"
-	line "people are now"
-	para "dumping pollution"
-	line "into the ocean."
+	para "Pare che qualcuno"
+	line "ora scarichi"
+	para "veleni dritti"
+	line "nell'oceano."
 	done
 
 .before_battle_text
-	ctxt "I'm gonna catch me"
-	line "a Relicanth!"
+	ctxt "Mi prenderò un bel"
+	line "Relicanth!"
 	done
 
 .battle_won_text
-	ctxt "Dang!"
+	ctxt "Mannaggia!"
 	done
 
 Route82_Trainer_2:
 	trainer EVENT_ROUTE_82_TRAINER_2, FISHER, 13, .before_battle_text, .battle_won_text
 
-	ctxt "I fished while"
-	line "riding my #mon"
-	para "until it couldn't"
-	line "take it anymore."
+	ctxt "Pescavo in groppa"
+	line "al mio #mon,"
+	para "finché lui non"
+	line "ne ha potuto più."
 
-	para "Now I fish on the"
-	line "docks instead."
+	para "Ora pesco dai"
+	line "moli, invece."
 	done
 
 .before_battle_text
-	ctxt "I think some of"
-	line "the rarest fish"
-	para "#mon hide under"
-	line "these very docks."
+	ctxt "Credo che i pesci"
+	line "#mon più rari"
+	para "si nascondano"
+	line "sotto questi moli."
 	done
 
 .battle_won_text
@@ -66,27 +66,27 @@ Route82_Trainer_2:
 Route82_Trainer_3:
 	trainer EVENT_ROUTE_82_TRAINER_3, COOLTRAINERF, 3, .before_battle_text, .battle_won_text
 
-	ctxt "It always makes me"
-	line "excited to see"
-	para "other people with"
-	line "strong #mon."
+	ctxt "Vedere gente con"
+	line "#mon forti mi"
+	para "entusiasma"
+	line "sempre."
 
-	para "It's not every day"
-	line "that I meet people"
-	para "who can put up a"
-	line "good fight."
+	para "Non capita tutti i"
+	line "giorni di trovare"
+	para "chi sa darmi"
+	line "filo da torcere."
 	done
 
 .before_battle_text
-	ctxt "Hey, you look"
-	line "pretty tough!"
+	ctxt "Ehi, hai l'aria"
+	line "tosta!"
 
-	para "Can I see your"
-	line "#mon, please?"
+	para "Mi mostri i tuoi"
+	line "#mon, ti va?"
 	done
 
 .battle_won_text
-	ctxt "That was fun!"
+	ctxt "Che divertimento!"
 	done
 
 Route82_MapEventHeader:

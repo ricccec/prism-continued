@@ -1,15 +1,15 @@
-	ctxt "Superpower" ; species name
+	ctxt "Megaforza" ; species name
 	done
 	dw 16, 1300 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "With four arms"
-	next "that react more"
-	next "quickly than it"
+	ctxt "Con quattro brac-"
+	next "cia più rapide"
+	next "del pensiero, può"
 	done
 .page2
-	ctxt "can think, it can"
-	next "execute many"
-	next "punches at once."
+	ctxt "sferrare molti"
+	next "pugni in un colpo"
+	next "solo."
 	done

@@ -26,16 +26,16 @@ PrintDayOfWeek:
 	jp PlaceString
 
 .Days
-	db "Sun@"
-	db "Mon@"
-	db "Tues@"
-	db "Wednes@"
-	db "Thurs@"
-	db "Fri@"
-	db "Satur@"
+	db "Domenica@"
+	db "Lunedì@"
+	db "Martedì@"
+	db "Mercoledì@"
+	db "Giovedì@"
+	db "Venerdì@"
+	db "Sabato@"
 
 .Day
-	db "day@"
+	db "@"
 
 NewGame_ClearTileMapEtc:
 	xor a
@@ -325,23 +325,23 @@ Continue_BuildNumberCheck:
 
 .InvalidBuildNumberText
 	; use 'dtxt' instead of 'nl' (and 'nl' instead of 'next') after 20-character lines, because the line ends after 20 characters
-	ctxt "  VERSION MISMATCH"
+	ctxt " VERSIONE DIVERSA"
 
-	next "Your save file seems"
-	dtxt "to come from another"
-	dtxt "version of the game."
+	next "Il salvataggio pare"
+	dtxt "di un'altra versio-"
+	dtxt "ne del gioco."
 
-	nl   "  You may need to"
-	nl   "patch your save file"
-	dtxt "to continue playing."
+	nl   " Forse va aggior-"
+	nl   "nato con una patch"
+	dtxt "per poter giocare."
 
-	nl   " Please follow the"
-	nl   "  instructions at:"
+	nl   " Segui le istru-"
+	nl   "  zioni su:"
 	nl   "  rainbowdevs.com/"
 	nl   "    prism-setup"
 
-	next "Current build:  {04d:BUILD_NUMBER}"
-	dtxt "Your save file: ????"
+	next "Build attuale:  {04d:BUILD_NUMBER}"
+	dtxt "Salvataggio:    ????"
 	done
 
 SpawnAfterRed:
@@ -377,11 +377,11 @@ Continue_CheckRTC_RestartClock:
 	ret
 
 .overflow_text
-	ctxt "The clock's time"
-	line "may be wrong."
+	ctxt "L'orologio potreb-"
+	line "be essere errato."
 
-	para "Please reset the"
-	line "time."
+	para "Reimposta"
+	line "l'ora."
 	prompt
 
 FinishContinueFunction:
@@ -472,10 +472,10 @@ Continue_LoadMenuHeader:
 .MenuData2_Dex
 	db $00 ; flags
 	db 4 ; items
-	db "Player@"
-	db "Badges@"
+	db "Gioc.@"
+	db "Medaglie@"
 	db "#dex@"
-	db "Time@"
+	db "Tempo@"
 
 .MenuHeader_NoDex
 	db $40 ; flags
@@ -487,10 +487,10 @@ Continue_LoadMenuHeader:
 .MenuData2_NoDex
 	db $00 ; flags
 	db 4 ; items
-	db "Player <PLAYER>@"
-	db "Badges@"
+	db "Gioc.  <PLAYER>@"
+	db "Medaglie@"
 	db " @"
-	db "Time@"
+	db "Tempo@"
 
 Continue_DisplayBadgesDexPlayerName:
 	call MenuBoxCoord2Tile
@@ -650,21 +650,21 @@ IntroductionSpeech:
 	jp PrintText
 
 .greetings
-	ctxt "Greetings!"
+	ctxt "Salve!"
 
-	para "Welcome to the"
-	line "world of #mon."
+	para "Benvenuto nel"
+	line "mondo dei #mon."
 
-	para "I'm<...> well, that"
-	line "doesn't matter."
+	para "Io sono<...> beh,"
+	line "non importa."
 
-	para "Anyway<...>"
+	para "Comunque<...>"
 	prompt
 
 .inhabited_by_pokemon
-	ctxt "This world is in-"
-	line "habited by crea-"
-	para "tures that we call"
+	ctxt "Questo mondo è"
+	line "abitato da crea-"
+	para "ture che chiamiamo"
 	line "#mon."
 	done
 	start_asm
@@ -678,88 +678,85 @@ IntroductionSpeech:
 	prompt
 
 .brief_history
-	ctxt "People and #mon"
-	line "live and support"
-	cont "each other."
+	ctxt "Umani e #mon"
+	line "vivono aiutandosi"
+	cont "a vicenda."
 
-	para "Some people play"
-	line "with #mon, some"
-	cont "people study them."
+	para "C'è chi gioca"
+	line "con i #mon, chi"
+	cont "invece li studia."
 
-	para "Others even battle"
-	line "their #mon and"
-	para "strive to be"
-	line "champions."
+	para "Altri ancora li"
+	line "allenano e punta-"
+	para "no a diventare"
+	line "campioni."
 	prompt
 
 .red
-	ctxt "This is Red."
+	ctxt "Questo è Red."
 
-	para "Hailing from"
-	line "Pallet Town in the"
-	para "Kanto region, he"
-	line "successfully"
-	para "became the region's"
-	line "#mon Champ<...>"
+	para "Partito da"
+	line "Biancavilla, nella"
+	para "regione di Kanto,"
+	line "è riuscito a"
+	para "diventarne il"
+	line "Campione #mon<...>"
 
-	para "<...>while also taking"
-	line "down the corrupt"
+	para "<...>sconfiggendo"
+	line "anche il corrotto"
 	cont "Team Rocket."
 	prompt
 
 .gold
-	ctxt "Meet Gold."
+	ctxt "Ecco Gold."
 
-	para "Also a young"
-	line "Trainer, he left"
-	para "home from New Bark"
-	line "in Johto, and"
-	para "worked his way to"
-	line "to the top<...>"
+	para "Anche lui, giovane"
+	line "Allenatore, parte"
+	para "da Borgo"
+	line "Foglianova, Johto,"
+	para "e si fa strada"
+	line "fino in cima<...>"
 
-	para "<...>challenging many"
-	line "tough and"
-	para "troublesome foes"
-	line "along the way."
+	para "<...>affrontando ri-"
+	line "vali tenaci e"
+	cont "pericolosi."
 	prompt
 
 .introduce_self
-	ctxt "<...>but you!"
+	ctxt "<...>ma tu!"
 
-	para "You, too, are"
-	line "destined for"
-	cont "greatness!"
+	para "Anche tu farai"
+	line "grandi cose!"
 
-	para "Why not tell me a"
-	line "little about"
-	cont "yourself?"
+	para "Perché non mi"
+	line "parli un po' di"
+	cont "te?"
 	prompt
 
 .name
-	ctxt "Finally, could you"
-	line "please tell me"
-	cont "your name?"
+	ctxt "Per finire, mi"
+	line "diresti il tuo"
+	cont "nome?"
 	prompt
 
 .ending
-	ctxt "<PLAYER>, are you"
-	line "ready?"
+	ctxt "<PLAYER>, ci sei?"
 
-	para "Your very own"
-	line "#mon story is"
-	cont "about to unfold."
+	para "La tua storia"
+	line "#mon sta per"
+	cont "cominciare."
 
-	para "You'll face fun"
-	line "times and tough"
-	cont "challenges."
+	para "Vivrai momenti"
+	line "felici e sfide"
+	cont "difficili."
 
-	para "A world of dreams"
-	line "and adventures"
-	para "with #mon"
-	line "awaits! Let's go!"
+	para "Un mondo di sogni"
+	line "e avventure coi"
+	para "#mon ti aspetta!"
+	line "Andiamo!"
 
-	para "I'm sure I'll see"
-	line "you later!"
+	para "Sono certo che ci"
+	line "rivedremo presto!"
 	done
 
 FadeOutIntroPic:

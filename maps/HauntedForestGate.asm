@@ -9,10 +9,12 @@ HauntedForestGate_RubyEgg:
 	db RUBY_EGG
 
 HauntedForestGateGuard:
-	ctxt "Ghosts can change"
-	line "their landscape,"
-	para "so enter at your"
-	line "own risk."
+	ctxt "I fantasmi"
+	line "cambiano il"
+	cont "paesaggio,"
+	para "quindi entra a"
+	line "tuo rischio e"
+	cont "pericolo."
 	done
 
 HauntedForestGate_MapEventHeader:: db 0, 0

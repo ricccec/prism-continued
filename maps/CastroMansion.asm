@@ -9,13 +9,14 @@ CastroMansion_GoldToken:
 	db GOLD_TOKEN
 
 CastroMansionNPC:
-	ctxt "What?"
+	ctxt "Che c'è?"
 
-	para "This dump is"
-	line "being renovated."
+	para "Stanno"
+	line "ristrutturando"
+	cont "questa topaia."
 
-	para "I am on break, so"
-	line "please let me be."
+	para "Sono in pausa,"
+	line "lasciami in pace."
 	done
 
 CastroMansion_MapEventHeader:: db 0, 0

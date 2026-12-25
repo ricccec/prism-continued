@@ -1,15 +1,15 @@
-	ctxt "Big Voice" ; species name
+	ctxt "Vocione" ; species name
 	done
 	dw 10, 405 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It shouts loudly"
-	next "by inhaling air,"
-	next "and then uses"
+	ctxt "Urla a squarcia-"
+	next "gola inspirando"
+	next "aria e usando poi"
 	done
 .page2
-	ctxt "its well-built"
-	next "stomach muscles"
-	next "to exhale."
+	ctxt "i muscoli saldi"
+	next "dell'addome per"
+	next "espirare."
 	done

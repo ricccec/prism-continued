@@ -5,21 +5,23 @@ SoutherlyMart_MapScriptHeader:
 	db 0
 
 SoutherlyMartNPC1:
-	ctxt "I'm here to study"
-	line "the odd paranormal"
-	para "activity in the"
-	line "Espo Forest."
+	ctxt "Sono qui a"
+	line "studiare la strana"
+	para "attività"
+	line "paranormale del"
+	cont "Bosco Espo."
 	done
 
 SoutherlyMartNPC2:
-	ctxt "X Special boosts a"
-	line "#mon's Special"
-	cont "Attack in battle."
+	ctxt "Att. Spec. X alza"
+	line "l'Att. Speciale di"
+	cont "un #mon in"
+	cont "lotta."
 
-	para "I thought it would"
-	line "increase its"
-	para "Special Defense"
-	line "as well<...>"
+	para "Credevo alzasse"
+	line "anche la sua"
+	para "Dif. Speciale,"
+	line "e invece<...>"
 	done
 
 SoutherlyMart_MapEventHeader:

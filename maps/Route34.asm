@@ -5,119 +5,120 @@ Route34_MapScriptHeader:
 	db 0
 
 Route34DirectionsSign:
-	ctxt "<UP> Goldenrod City"
-	next "<DOWN> Ilex Forest"
-	next "<DOWN><RIGHT>Azalea Town"
+	ctxt "<UP> Fiordoropoli"
+	next "<DOWN> Bosco di Lecci"
+	next "<DOWN><RIGHT>Azalina"
 	done
 
 Route34EmptyHouseSign:
-	ctxt "Sold"
+	ctxt "Venduta"
 
-	para "Looks like nobody"
-	line "lives here yet<...>"
+	para "Pare che non ci"
+	line "abiti ancora"
+	cont "nessuno<...>"
 	done
 
 Route34ApricornAdSign:
 	signpostheader 1
-	ctxt "Talented Trainers"
-	nl   "can make their"
-	nl   "own #balls!"
+	ctxt "Gli Allenatori di"
+	nl   "talento si fanno"
+	nl   "le # Ball!"
 
-	next "Search through"
-	nl   "Rijon to find"
-	nl   "apricorn trees."
+	next "Cerca in giro per"
+	nl   "Rijon gli alberi"
+	nl   "di Ghicocche."
 	done
 
 Route34_Trainer_1:
 	trainer EVENT_ROUTE_34_TRAINER_1, COOLTRAINERF, 5, .before_battle_text, .battle_won_text
 
-	ctxt "I won't give up"
-	line "just because a"
-	para "strong Trainer"
-	line "beat me!"
+	ctxt "Non mi arrendo"
+	line "solo perché un"
+	para "Allenatore forte"
+	line "mi ha battuta!"
 	done
 
 .before_battle_text
-	ctxt "Are you the Rijon"
-	line "champion?"
+	ctxt "Sei tu il Campione"
+	line "di Rijon?"
 
-	para "Let me have a"
-	line "practice battle"
-	cont "with you."
+	para "Fai una lotta di"
+	line "allenamento con"
+	cont "me."
 	done
 
 .battle_won_text
-	ctxt "I can never win!"
+	ctxt "Non vinco mai!"
 	done
 
 Route34_Trainer_2:
 	trainer EVENT_ROUTE_34_TRAINER_2, BIRD_KEEPER, 10, .before_battle_text, .battle_won_text
 
-	ctxt "I gotta keep"
-	line "trying."
+	ctxt "Devo continuare"
+	line "a provarci."
 
-	para "After all, a life"
-	line "without failure is"
-	para "a life without"
-	line "experience."
+	para "Dopotutto, una"
+	line "vita senza errori"
+	para "è una vita senza"
+	line "esperienza."
 	done
 
 .before_battle_text
-	ctxt "I graduated at the"
-	line "top of my class!"
+	ctxt "Mi sono diplomato"
+	line "primo del corso!"
 
-	para "The class was"
+	para "Il corso era"
 	line "#mon!"
 	done
 
 .battle_won_text
-	ctxt "I may not be the"
-	line "best, but I enjoy"
-	cont "the sport of it!"
+	ctxt "Non sarò il"
+	line "migliore, ma mi"
+	cont "diverto a lottare!"
 	done
 
 Route34_Trainer_3:
 	trainer EVENT_ROUTE_34_TRAINER_3, POKEFANM, 3, .before_battle_text, .battle_won_text
 
-	ctxt "Never give up,"
+	ctxt "Mai mollare,"
 	line "yeah, yeah!"
 	done
 
 .before_battle_text
-	ctxt "Keep on training,"
+	ctxt "Allenati sempre,"
 	line "yeah, yeah!"
 	done
 
 .battle_won_text
-	ctxt "Keep on trying,"
+	ctxt "Provaci ancora,"
 	line "yeah, yeah!"
 	done
 
 Route34NPC1:
-	ctxt "Hey, kid."
+	ctxt "Ehi, tu."
 
-	para "What is this"
-	line "place, you ask?"
+	para "Che posto è"
+	line "questo, chiedi?"
 
-	para "A mega money-"
-	line "Miltank, that's"
-	cont "what!"
+	para "Una mega Miltank"
+	line "da mungere soldi,"
+	cont "ecco cosa!"
 
-	para "The couple who"
-	line "owned this place"
-	para "abandoned it when"
-	line "the quake struck."
+	para "La coppia che"
+	line "possedeva il posto"
+	para "l'ha abbandonato"
+	line "dopo il terremoto."
 
-	para "I<...> acquired it and"
-	line "sold it to an"
-	para "investor in the"
-	line "Onwa region for"
-	para "quite a pretty"
-	line "penny."
+	para "Io l'ho<...> acquisito"
+	line "e rivenduto a un"
+	para "investitore della"
+	line "regione di Onwa"
+	para "per un bel"
+	line "gruzzolo."
 
-	para "This disaster has"
-	line "turned out to be"
-	cont "very profitable!"
+	para "Questo disastro si"
+	line "sta rivelando"
+	cont "molto redditizio!"
 	done
 
 Route34_MapEventHeader:

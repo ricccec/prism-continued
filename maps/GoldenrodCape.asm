@@ -13,30 +13,31 @@ GoldenrodCape_Trainer_1:
 
 	ctxt "<...>"
 
-	para "But her aim is"
-	line "gettin' better!"
+	para "Però la sua mira"
+	line "sta migliorando!"
 
 	para "<...>"
-	line "Tough crowd."
+	line "Che pubblico"
+	cont "difficile."
 	done
 
 .before_battle_text
-	ctxt "My ex-wife still"
-	line "misses me<...>"
+	ctxt "Alla mia ex manco"
+	line "ancora<...>"
 	done
 
 .battle_won_text
-	ctxt "But her aim is"
-	line "gettin' better!"
+	ctxt "Però la sua mira"
+	line "sta migliorando!"
 	done
 
 GoldenrodCapeMagnetTrainSign:
 	signpostheader 2
-	ctxt "Do not trespass"
-	next "on the railway."
+	ctxt "Vietato l'accesso"
+	next "ai binari."
 	nl
-	next "Maximum fine:"
-	next "¥1,000,000"
+	next "Multa massima:"
+	next "¥1.000.000"
 	done
 
 GoldenrodCape_MapEventHeader:: db 0, 0

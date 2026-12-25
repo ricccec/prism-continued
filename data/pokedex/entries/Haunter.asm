@@ -4,12 +4,12 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "It hides in the"
-	next "dark, planning to"
-	next "take the life of"
+	ctxt "Si cela nel buio,"
+	next "pronto a prendersi"
+	next "la vita del pros-"
 	done
 .page2
-	ctxt "the next living"
-	next "thing that wanders"
-	next "close by."
+	ctxt "simo essere vi-"
+	next "vente che gli"
+	next "passa vicino."
 	done

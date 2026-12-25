@@ -700,83 +700,83 @@ CreditsStrings:
 .Staff
 	ctxt "      #mon"
 	next "       Prism"
-	next "      Credits"
+	next "      Crediti"
 	done
 
 .initial_1
-	ctxt "Lots of people"
-	next "did a lot of work."
-	next "Mostly anonymous."
+	ctxt "Tante persone"
+	next "hanno lavorato qui,"
+	next "perlopiù anonime."
 	done
 
 .initial_2
-	ctxt "But we'd rather use"
-	next "these credits to"
-	next "thank some people."
+	ctxt "Ma questi crediti"
+	next "li usiamo per"
+	next "ringraziare alcuni."
 	done
 
 .kbm_1
-	ctxt "Thanks to"
-	next "Koolboyman, for"
-	next "having made the"
+	ctxt "Grazie a"
+	next "Koolboyman, per"
+	next "aver creato la"
 	done
 
 .kbm_2
-	ctxt "original version"
-	next "of this game, wor-"
-	next "king for 8 years."
+	ctxt "versione originale"
+	next "del gioco, in 8"
+	next "anni di lavoro."
 	done
 
 .original_devs_1
-	ctxt "Thanks to the"
-	next "original dev team,"
-	next "who made this game"
+	ctxt "Grazie al team di"
+	next "sviluppo originale,"
+	next "che ha reso questo"
 	done
 
 .original_devs_2
-	ctxt "possible, and"
-	next "almost finished"
-	next "it."
+	ctxt "gioco possibile e"
+	next "l'ha quasi"
+	next "finito."
 	done
 
 .leakers_1
-	ctxt "To the leakers,"
-	next "thanks to whom"
-	next "everyone can still"
+	ctxt "Ai leaker, grazie"
+	next "ai quali tutti"
+	next "possono ancora"
 	done
 
 .leakers_2
-	ctxt "play the game, and"
-	next "thanks to whom we"
-	next "can develop on it."
+	ctxt "giocarci, e grazie"
+	next "ai quali possiamo"
+	next "ancora svilupparlo."
 	done
 
 .game_freak_1
-	ctxt "And thanks to Game"
-	next "Freak and their"
-	next "associates, for"
+	ctxt "E grazie a Game"
+	next "Freak e associati,"
+	next "per aver creato"
 	done
 
 .game_freak_2
-	ctxt "creating this"
-	next "amazing franchise"
-	next "that started it"
+	ctxt "questa fantastica"
+	next "serie, da cui è"
+	next "iniziato"
 	done
 
 .game_freak_3
-	ctxt "all."
-	next "Please buy their"
-	next "great games."
+	ctxt "tutto."
+	next "Comprate i loro"
+	next "splendidi giochi."
 	done
 
 .you
-	ctxt "Finally, thank you"
-	next "for playing this"
-	next "game!"
+	ctxt "Infine, grazie a"
+	next "te per aver"
+	next "giocato!"
 	done
 
 .closing
-	ctxt "Congratulations on"
-	next "your victory!"
+	ctxt "Congratulazioni"
+	next "per la vittoria!"
 	next "-RainbowDevs, 2017"
 	done

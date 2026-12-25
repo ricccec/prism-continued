@@ -21,24 +21,25 @@ CastroSuperRodNPC:
 	endtext
 
 .after_rod_text
-	ctxt "If you see any of"
-	line "my family, say hi!"
+	ctxt "Se incontri i"
+	line "miei parenti,"
+	cont "salutameli!"
 	done
 
 .love_fishing_text
-	ctxt "You love fishing?"
+	ctxt "Ami la pesca?"
 
-	para "Well then, take"
-	line "this gift!"
+	para "Allora prendi"
+	line "questo regalo!"
 	sdone
 
 .received_rod_text
-	ctxt "<PLAYER> received"
-	line "Super Rod!"
+	ctxt "<PLAYER> ottiene"
+	line "Super Amo!"
 	done
 
 .no_space_text
-	ctxt "Free some space!"
+	ctxt "Libera spazio!"
 	done
 
 CastroSuperRod_MapEventHeader:: db 0, 0

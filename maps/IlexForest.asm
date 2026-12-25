@@ -9,23 +9,23 @@ IlexForest_GoldToken:
 	db GOLD_TOKEN
 
 IlexForestShrine:
-	ctxt "Ilex Forest"
-	line "Shrine<...>"
+	ctxt "Il santuario del"
+	line "Bosco di Lecci<...>"
 
-	para "It's in honor of"
-	line "the forest's"
-	cont "protector<...>"
+	para "È in onore del"
+	line "protettore del"
+	cont "bosco<...>"
 	done
 
 IlexForestSign:
 	signpostheader 2
 
-	ctxt "Ilex Forest's"
-	next "overgrown trees"
-	next "block sunlight!"
+	ctxt "Gli alberi del"
+	next "Bosco di Lecci"
+	next "celano il sole!"
 	nl   ""
-	next "Watch out for"
-	next "dropped items!"
+	next "Occhio agli"
+	next "oggetti caduti!"
 	done
 
 IlexForest_MapEventHeader:: db 0, 0

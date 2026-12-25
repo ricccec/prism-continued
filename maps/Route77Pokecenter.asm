@@ -5,18 +5,19 @@ Route77Pokecenter_MapScriptHeader:
 	db 0
 
 Route77PokecenterNPC1:
-	ctxt "#mon Center near"
-	line "a cave? Good idea!"
+	ctxt "Un Centro #mon"
+	line "vicino a una"
+	cont "grotta? Ottimo!"
 	done
 
 Route77PokecenterNPC2:
-	ctxt "Underneath the"
-	line "cave, there used"
-	cont "to be a town."
+	ctxt "Sotto la grotta"
+	line "una volta c'era"
+	cont "una città."
 
-	para "So, it makes sense"
-	line "that there's a"
-	cont "#mon Center."
+	para "Quindi un Centro"
+	line "#mon qui ha"
+	cont "senso."
 	done
 
 Route77Pokecenter_MapEventHeader:

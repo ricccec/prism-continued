@@ -5,32 +5,34 @@ PhaceliaMart_MapScriptHeader:
 	db 0
 
 PhaceliaMartNPC1:
-	ctxt "Why do we need"
-	line "all of these"
-	cont "cities?"
+	ctxt "A che ci servono"
+	line "tutte queste"
+	cont "città?"
 
-	para "I enjoy the calm"
-	line "countryside."
+	para "A me piace la"
+	line "campagna"
+	cont "tranquilla."
 
-	para "An old man like"
-	line "me can't take"
-	para "any more stress"
-	line "in his life, but"
-	para "the construction"
-	line "sounds keep"
-	cont "waking me up."
+	para "Un vecchio come"
+	line "me non regge"
+	para "altro stress, ma"
+	line "i rumori del"
+	para "cantiere mi"
+	line "svegliano sempre."
 	done
 
 PhaceliaMartNPC2:
-	ctxt "Andre is a beast!"
+	ctxt "Andre è una"
+	line "bestia!"
 
-	para "He opened a Gym"
-	line "here before they"
-	para "started building"
-	line "the city."
+	para "Ha aperto una"
+	line "Palestra qui"
+	para "prima che costru-"
+	line "issero la città."
 
-	para "A Gym in a cave,"
-	line "imagine that?"
+	para "Una Palestra in"
+	line "una grotta, ti"
+	cont "rendi conto?"
 	done
 
 PhaceliaMart_MapEventHeader:: db 0, 0

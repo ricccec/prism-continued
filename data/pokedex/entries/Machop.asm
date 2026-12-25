@@ -1,15 +1,15 @@
-	ctxt "Superpower" ; species name
+	ctxt "Megaforza" ; species name
 	done
 	dw 8, 195 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It trains by"
-	next "lifting rocks in"
-	next "the mountains. It"
+	ctxt "Si allena sulle"
+	next "montagne sollevan-"
+	next "do rocce. Riesce"
 	done
 .page2
-	ctxt "can even pick up a"
-	next "Graveler with"
-	next "ease."
+	ctxt "a sollevare con"
+	next "facilità perfino"
+	next "un Graveler."
 	done

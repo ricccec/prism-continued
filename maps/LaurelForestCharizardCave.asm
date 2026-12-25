@@ -39,13 +39,13 @@ LaurelForestCharizardCaveButton2:
 	end
 
 LaurelForestCharizardCave_PushedButtonText:
-	ctxt "You pushed the"
-	line "button."
+	ctxt "Hai premuto il"
+	line "pulsante."
 	sdone
 
 LaurelForestCharizardCave_AlreadyPushedText:
-	ctxt "The button has al-"
-	line "ready been pushed."
+	ctxt "Il pulsante è già"
+	line "stato premuto."
 	done
 
 LaurelForestCharizardCaveCharmander:
@@ -54,10 +54,10 @@ LaurelForestCharizardCaveCharmander:
 	jumptext .text
 
 .text
-	ctxt "That was close."
-	line "Thank goodness!"
+	ctxt "C'è mancato poco."
+	line "Meno male!"
 
-	para "I was saved!"
+	para "Sono salvo!"
 	done
 
 LaurelForestCharizardCaveMom:
@@ -66,14 +66,14 @@ LaurelForestCharizardCaveMom:
 	jumptext .text
 
 .text
-	ctxt "I often question"
-	line "how my partner"
-	para "wants to raise our"
-	line "child<...> but you"
-	para "must understand"
-	line "that this is"
-	para "tradition in his"
-	line "family."
+	ctxt "Spesso mi chiedo"
+	line "come il mio"
+	para "compagno voglia"
+	line "crescere nostro"
+	para "figlio<...> ma devi"
+	line "capire che è una"
+	para "tradizione della"
+	line "sua famiglia."
 	done
 
 LaurelForestCharizardCaveDad:
@@ -124,90 +124,93 @@ LaurelForestCharizardCaveDad:
 	step_end
 
 .first_interaction_text
-	ctxt "I'm disappointed"
-	line "in my son<...>"
+	ctxt "Mio figlio mi ha"
+	line "deluso<...>"
 
-	para "He needed outside"
-	line "help to get home,"
-	para "rather than just"
-	line "simply swimming"
-	cont "across the water."
+	para "Ha avuto bisogno"
+	line "d'aiuto per"
+	para "tornare a casa,"
+	line "invece di"
+	para "attraversare a"
+	line "nuoto l'acqua."
 
-	para "I guess he can't"
-	line "swim<...> and it's"
-	para "good that we found"
-	line "out."
+	para "Immagino non"
+	line "sappia nuotare<...>"
+	para "e meglio averlo"
+	line "scoperto."
 
 	para "<...>"
 
-	para "What do you mean,"
-	line "you're looking"
-	cont "for Curo Shards?"
+	para "Come sarebbe, stai"
+	line "cercando delle"
+	cont "Scaglie Curo?"
 
-	para "Some scientists"
-	line "chained us down"
-	para "recently just to"
-	line "dig out a tunnel."
+	para "Certi scienziati"
+	line "ci hanno"
+	para "incatenati solo"
+	line "per scavare un"
+	cont "tunnel."
 
-	para "Of course, I was"
-	line "able to break out"
-	para "alone and free my"
-	line "partner just fine."
+	para "Ovviamente mi"
+	line "sono liberato da"
+	para "solo e ho slegato"
+	line "la mia compagna."
 
-	para "I was hoping my"
-	line "child would manage"
-	para "to free himself,"
-	line "and show his inner"
-	cont "strength, but<...>"
+	para "Speravo che mio"
+	line "figlio si"
+	para "liberasse da sé,"
+	line "mostrando la sua"
+	para "vera forza,"
+	line "invece<...>"
 
-	para "Anyway, putting"
-	line "parenting aside<...>"
+	para "Comunque, genitori"
+	line "a parte<...>"
 
-	para "I remember one of"
-	line "them going on and"
-	para "on about how he"
-	line "lost some shard,"
-	para "so maybe it's in"
-	line "that tunnel?"
+	para "Ricordo che uno"
+	line "di loro si"
+	para "lamentava di aver"
+	line "perso una scaglia:"
+	para "magari è in quel"
+	line "tunnel?"
 
-	para "I blocked it off"
-	line "to keep my son"
-	cont "from exploring."
+	para "L'ho bloccato per"
+	line "impedire a mio"
+	para "figlio di andare"
+	line "a esplorare."
 
-	para "If you want to go"
-	line "down there and"
-	para "play with<...>"
-	line "whatever those"
-	para "human scums made,"
-	line "be my guest."
+	para "Se vuoi scendere"
+	line "a giocare con<...>"
+	para "quello che hanno"
+	line "fatto quelle"
+	para "canaglie di umani,"
+	line "fai pure."
 
-	para "I'll clear it for"
-	line "you, because only"
-	para "someone as strong"
-	line "as I can."
+	para "Ti apro la via:"
+	line "solo uno forte"
+	para "come me può"
+	line "farlo."
 	sdone
 
 .already_moved_boulder_text
-	ctxt "These humans may"
-	line "be annoying and"
-	cont "pathetic, but<...>"
+	ctxt "Questi umani"
+	line "saranno fastidiosi"
+	cont "e patetici, ma<...>"
 
-	para "They are pushing"
-	line "my offspring to"
-	para "the limit, much"
-	line "further than I was"
-	para "pushed by my own"
-	line "father."
+	para "Stanno spingendo"
+	line "mio figlio al"
+	para "limite, ben oltre"
+	line "quanto fece mio"
+	para "padre con me."
 
-	para "We will keep the"
-	line "honorable blood-"
-	para "line of our family"
-	line "going forever."
+	para "La nobile stirpe"
+	line "della nostra"
+	para "famiglia andrà"
+	line "avanti per sempre."
 	done
 
 LaurelForestCharizardCaveBoulder:
-	ctxt "A heavy boulder"
-	line "blocks the way."
+	ctxt "Un pesante macigno"
+	line "blocca la via."
 	done
 
 LaurelForestCharizardCave_MapEventHeader:: db 0, 0

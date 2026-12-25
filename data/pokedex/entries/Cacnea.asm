@@ -4,12 +4,12 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "By storing water"
-	next "in its body, this"
-	next "desert dweller"
+	ctxt "Accumulando acqua"
+	next "nel corpo, questo"
+	next "abitante del de-"
 	done
 .page2
-	ctxt "can survive for 30"
-	next "days without any"
-	next "water."
+	ctxt "serto sopravvive"
+	next "30 giorni senza"
+	next "bere."
 	done

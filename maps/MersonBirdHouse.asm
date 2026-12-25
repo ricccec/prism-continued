@@ -16,34 +16,32 @@ MersonBirdHouseDude:
 	closetextend
 
 .before_TM_text
-	ctxt "Ha!"
+	ctxt "Ah!"
 
-	para "The swiftness of"
-	line "a bird #mon"
-	para "cannot be"
-	line "outmatched!"
+	para "La rapidità di un"
+	line "#mon uccello è"
+	cont "imbattibile!"
 
-	para "You seem like a"
-	line "traveler just"
-	para "like me, just"
-	line "bursting with"
-	cont "courage!"
+	para "Mi sembri una"
+	line "persona in"
+	para "viaggio come me,"
+	line "che trabocca di"
+	cont "coraggio!"
 
-	para "It feels like you"
-	line "can love this TM"
-	cont "just like I do!"
+	para "Sento che amerai"
+	line "questa MT quanto"
+	cont "la amo io!"
 	sdone
 
 .after_TM_text
-	ctxt "TM62 is Sky"
-	line "Attack!"
+	ctxt "La MT62 è"
+	line "Aeroattacco!"
 
-	para "It takes one turn"
-	line "to charge, but"
-	para "afterwards, it"
-	line "deals a very"
-	para "devastating blow"
-	line "to your foe!"
+	para "Serve un turno di"
+	line "carica, ma poi"
+	para "infligge un colpo"
+	line "devastante al"
+	cont "nemico!"
 	done
 
 MersonBirdHouseSwellow:
@@ -54,7 +52,7 @@ MersonBirdHouseSwellow:
 	endtext
 
 .text
-	ctxt "Swellow: Kaw!"
+	ctxt "Swellow: Craa!"
 	done
 
 MersonBirdHouseXatu:

@@ -5,68 +5,66 @@ MersonCaveB1F_MapScriptHeader:
 	db 0
 
 MersonCaveB1FDirectionsSign:
-	ctxt "<LEFT> Route 54"
+	ctxt "<LEFT> Percorso 54"
 	done
 
 MersonCaveB1F_Trainer_1:
 	trainer EVENT_MERSON_CAVE_B1F_TRAINER_1, BUG_CATCHER, 5, .before_battle_text, .battle_won_text
 
-	ctxt "I've battled"
-	line "several people"
-	para "who chose to"
-	line "travel through"
-	cont "this cave."
+	ctxt "Ho lottato con"
+	line "tanta gente di"
+	para "passaggio in"
+	line "questa grotta."
 	done
 
 .before_battle_text
-	ctxt "I've almost found"
-	line "my way out!"
+	ctxt "Ho quasi trovato"
+	line "l'uscita!"
 	done
 
 .battle_won_text
-	ctxt "Oh well, my bugs"
-	line "still grow"
-	cont "stronger!"
+	ctxt "Vabbè, i miei"
+	line "insetti diventano"
+	cont "comunque forti!"
 	done
 
 MersonCaveB1F_Trainer_2:
 	trainer EVENT_MERSON_CAVE_B1F_TRAINER_2, HIKER, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Cave structures"
-	line "are known to"
-	para "change every once"
-	line "in a while."
+	ctxt "Le grotte cambiano"
+	line "forma di tanto in"
+	cont "tanto."
 
-	para "You never know"
-	line "what's new!"
+	para "Non sai mai cosa"
+	line "c'è di nuovo!"
 	done
 
 .before_battle_text
-	ctxt "Always a good hike"
-	line "through this cave."
+	ctxt "Sempre una bella"
+	line "scarpinata, in"
+	cont "questa grotta."
 	done
 
 .battle_won_text
-	ctxt "It just never"
-	line "gets old!"
+	ctxt "Non stanca mai!"
 	done
 
 MersonCaveB1F_Trainer_3:
 	trainer EVENT_MERSON_CAVE_B1F_TRAINER_3, LASS, 2, .before_battle_text, .battle_won_text
 
-	ctxt "Maybe there's areas"
-	line "that only #mon"
-	cont "have explored."
+	ctxt "Forse ci sono zone"
+	line "esplorate solo"
+	cont "dai #mon."
 	done
 
 .before_battle_text
-	ctxt "This cave's like"
-	line "a confusing maze."
+	ctxt "Questa grotta è un"
+	line "vero labirinto."
 	done
 
 .battle_won_text
-	ctxt "Well, that wasn't"
-	line "cool."
+	ctxt "Beh, che"
+	line "figuraccia!"
 	done
 
 MersonCaveB1F_MapEventHeader:: db 0, 0

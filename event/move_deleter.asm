@@ -50,48 +50,49 @@ MoveDeletion:
 	jp PrintText
 
 .OnlyOneMoveText
-	ctxt "That #mon knows"
-	line "only one move."
+	ctxt "Quel #mon sa"
+	line "una sola mossa."
 	done
 
 .ConfirmDeleteText
-	ctxt "Oh, make it forget"
+	ctxt "Faccio scordare"
 	line "<STRBF1>?"
 	done
 
 .MoveDeletedText
-	ctxt "Done! Your #mon"
-	line "forgot the move."
+	ctxt "Fatto! Il #mon"
+	line "scorda la mossa."
 	done
 
 .EggText
-	ctxt "An Egg doesn't know"
-	line "any moves!"
+	ctxt "Un Uovo non sa"
+	line "nessuna mossa!"
 	done
 
 .DeclinedDeletionText
-	ctxt "No? Then, come"
-	line "visit me again."
+	ctxt "No? Allora torna"
+	line "a trovarmi."
 	done
 
 .AskWhichMoveText
-	ctxt "Which move should"
-	line "it forget, then?"
+	ctxt "Quale mossa deve"
+	line "scordare?"
 	prompt
 
 .IntroText
-	ctxt "Um<...> Oh, yes, I'm"
-	line "the Move Deleter."
+	ctxt "Ehm<...> Ah, sì, sono"
+	line "il Dimenticamosse."
 
-	para "I can make #mon"
-	line "forget moves."
+	para "Faccio scordare"
+	line "le mosse ai"
+	cont "#mon."
 
-	para "Shall I make a"
-	line "#mon forget?"
+	para "Ne faccio scordare"
+	line "una a un #mon?"
 	done
 
 .AskWhichMonText
-	ctxt "Which #mon?"
+	ctxt "Quale #mon?"
 	prompt
 
 .DeleteMove

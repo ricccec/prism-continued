@@ -1,12 +1,12 @@
 MonMenuOptionStrings:
-	db "Stats@"
-	db "Switch@"
-	db "Item@"
-	db "Cancel@"
-	db "Moves@"
-	db "Mail@"
-	db "Error!@"
-	db "Item@"
+	db "Dati@"
+	db "Sposta@"
+	db "Strum.@"
+	db "Annulla@"
+	db "Mosse@"
+	db "Posta@"
+	db "Errore!@"
+	db "Strum.@"
 
 MonMenuOptions:
 
@@ -293,6 +293,6 @@ BattleMonMenuHeader:
 .menu_data_2
 	db $c0 ; flags
 	db 3 ; items
-	db "Switch@"
-	db "Stats@"
-	db "Cancel@"
+	db "Sposta@"
+	db "Dati@"
+	db "Chiudi@"

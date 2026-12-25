@@ -5,22 +5,22 @@ FarawayIslandOutside_MapScriptHeader:
 	db 0
 
 FarawayIslandOutsideSign:
-	ctxt "The writing is"
-	line "fading, as if it"
-	para "had been written a"
-	line "long time ago<...>"
+	ctxt "La scritta è"
+	line "sbiadita, come se"
+	para "risalisse a molto"
+	line "tempo fa<...>"
 
 	para "<...>"
 
-	para "<...>ber, 6th day."
-	line "If any human<...>"
-	para "sets foot here<...>"
-	line "again<...> et it"
-	para "be a kindhearted"
-	line "pers<...>"
+	para "<...>bre, giorno 6."
+	line "Se mai un umano<...>"
+	para "metterà piede"
+	line "qui<...> che sia"
+	para "una persona di"
+	line "buon cuo<...>"
 
-	para "<...>with that"
-	line "hope, I depar<...>"
+	para "<...>con questa"
+	line "speranza, io par<...>"
 
 	para "<...> <...>"
 	line "<...>ji"

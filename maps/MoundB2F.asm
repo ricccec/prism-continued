@@ -64,39 +64,40 @@ MoundLightSwitch:
 	end
 
 .already_on_text
-	ctxt "The lights in"
-	line "the room are"
-	cont "already on."
+	ctxt "Le luci della"
+	line "stanza sono già"
+	cont "accese."
 	done
 
 .description_text
-	ctxt "An Electric"
-	line "#mon or move"
-	para "could start this"
-	line "light generator."
+	ctxt "Un #mon o una"
+	line "mossa di tipo"
+	para "Elettro potrebbe"
+	line "avviare questo"
+	cont "generatore."
 	sdone
 
 .use_mon_text
-	ctxt "Use <STRBF2> to"
-	line "start the light"
-	cont "generator?"
+	ctxt "Usare <STRBF2>"
+	line "per avviare il"
+	cont "generatore?"
 	done
 
 MoundB2F_PaletteBlack:
 	trainer EVENT_MOUND_B2F_PALETTE_BLACK, PATROLLER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "I don't know what"
-	line "we're doing; all"
-	para "I care about is"
-	line "the money."
+	ctxt "Non so cosa"
+	line "stiamo facendo:"
+	para "a me interessano"
+	line "solo i soldi."
 	done
 
 .before_battle_text
-	ctxt "I just do what"
-	line "the boss says."
+	ctxt "Io eseguo gli"
+	line "ordini del capo."
 
-	para "If I get paid,"
-	line "I won't complain."
+	para "Finché mi pagano,"
+	line "non mi lamento."
 	done
 
 .battle_won_text
@@ -106,18 +107,19 @@ MoundB2F_PaletteBlack:
 MoundB2F_PaletteYellow:
 	trainer EVENT_MOUND_B2F_PALETTE_YELLOW, PATROLLER, 3, .before_battle_text, .battle_won_text
 
-	ctxt "My boyfriend,"
-	line "Palette Green,"
-	para "won't be happy"
-	line "about this!"
+	ctxt "Il mio ragazzo,"
+	line "Palette Green, non"
+	para "sarà contento di"
+	line "questa storia!"
 	done
 
 .before_battle_text
-	ctxt "I'm a super hero!"
+	ctxt "Sono una"
+	line "supereroina!"
 	done
 
 .battle_won_text
-	ctxt "No fair!"
+	ctxt "Non vale!"
 	done
 
 MoundB2F_MapEventHeader::

@@ -5,10 +5,10 @@ Route55GateUnderground_MapScriptHeader:
 	db 0
 
 Route55GateUndergroundNPC:
-	ctxt "This tunnel leads"
-	line "to Route 52, aka"
-	para "the Hayward"
-	line "Docks."
+	ctxt "Questo tunnel"
+	line "porta al Percorso"
+	para "52, cioè i moli"
+	line "di Hayward."
 	done
 
 Route55GateUnderground_MapEventHeader:

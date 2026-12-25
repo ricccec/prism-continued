@@ -397,7 +397,7 @@ HatchEggs:
 	jp .loop
 
 .Text_HatchEgg
-	text "Huh?"
+	text "Eh?"
 	para "@"
 	start_asm
 	ld hl, wVramState
@@ -419,15 +419,16 @@ HatchEggs:
 	ret
 
 .CameOutOfItsEgg
-	ctxt "<STRBF1> came"
-	line "out of its egg!@"
+	ctxt "È uscito"
+	line "<STRBF1>!@"
 	start_asm
 	ld de, SFX_CAUGHT_MON
 	jp Text_PlaySFXAndPrompt
 
 .Text_NicknameHatchling
-	ctxt "Give a nickname to"
-	line "<STRBF1>?"
+	ctxt "Vuoi dare un"
+	line "soprannome a"
+	cont "<STRBF1>?"
 	done
 
 InitEggMoves:
@@ -924,20 +925,19 @@ Special_DayCareMon_Continue:
 	jp PrintText
 
 DayCareMonLeftWithDudeText:
-	text "It's @"
+	text "È @"
 	text_from_ram wBreedMon2Nick
 	ctxt ""
-	line "that was left with"
-	cont "the Day-Care Dude."
+	line "lasciato al tizio"
+	cont "della Pensione."
 	done
 
 DayCareMonLeftWithChickText:
-	text "It's @"
+	text "È @"
 	text_from_ram wBreedMon1Nick
 	ctxt ""
-	line "that was left with"
-	para "the Day-Care"
-	line "Chick."
+	line "lasciato alla tipa"
+	cont "della Pensione."
 	done
 
 DayCareMonCompatibilityText:
@@ -963,26 +963,26 @@ DayCareMonCompatibilityText:
 	ret
 
 .AllAlone
-	ctxt "It's brimming with"
-	line "energy."
+	ctxt "Scoppia di"
+	line "energia."
 	prompt
 
 .Incompatible
-	ctxt "It has no interest"
-	line "in <STRBF1>."
+	ctxt "Non è interessato"
+	line "a <STRBF1>."
 	prompt
 
 .HighCompatibility
-	ctxt "It appears to care"
-	line "for <STRBF1>."
+	ctxt "Sembra affezionato"
+	line "a <STRBF1>."
 	prompt
 
 .ModerateCompatibility
-	ctxt "It's friendly with"
+	ctxt "Va d'accordo con"
 	line "<STRBF1>."
 	prompt
 
 .SlightCompatibility
-	ctxt "It shows interest"
-	line "in <STRBF1>."
+	ctxt "Mostra interesse"
+	line "per <STRBF1>."
 	prompt

@@ -5,43 +5,43 @@ SaxifragePokecenter_MapScriptHeader:
 	db 0
 
 SaxifragePokecenterNPC1:
-	ctxt "They don't allow"
-	line "the locked up"
-	para "#mon to use"
-	line "the #mon"
-	cont "Center<...>"
+	ctxt "Ai #mon"
+	line "reclusi non è"
+	para "permesso usare il"
+	line "Centro #mon<...>"
 
-	para "I believe some"
-	line "#mon don't know"
-	cont "any better."
+	para "Credo che certi"
+	line "#mon non ci"
+	cont "arrivino proprio."
 
-	para "Most of them were"
-	line "poorly raised"
-	para "and abused by"
-	line "their Trainers."
+	para "Molti sono stati"
+	line "cresciuti male e"
+	para "maltrattati dai"
+	line "loro Allenatori."
 	done
 
 SaxifragePokecenterNPC2:
-	ctxt "This island is"
-	line "very unkempt."
+	ctxt "Quest'isola è"
+	line "davvero malmessa."
 
-	para "Wild #mon still"
-	line "roam freely and"
-	para "bother anyone"
-	line "choosing to visit."
+	para "I #mon"
+	line "selvatici girano"
+	para "ancora liberi e"
+	line "disturbano chi"
+	cont "viene in visita."
 	done
 
 SaxifragePokecenterNPC3:
-	ctxt "I think the"
-	line "conditions for"
-	para "the prisoners"
-	line "are very cruel."
+	ctxt "Trovo che le"
+	line "condizioni dei"
+	para "detenuti siano"
+	line "disumane."
 
-	para "Both humans and"
-	line "#mon can go"
-	para "days without"
-	line "being given a"
-	cont "meal."
+	para "Umani e #mon"
+	line "possono passare"
+	para "giorni senza"
+	line "ricevere un"
+	cont "pasto."
 	done
 
 SaxifragePokecenter_MapEventHeader:

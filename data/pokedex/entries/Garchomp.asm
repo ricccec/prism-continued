@@ -4,11 +4,11 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "It flies at speeds"
-	next "equal to a jet"
-	next "fighter plane. It"
+	ctxt "Vola alla velocità"
+	next "di un jet da com-"
+	next "battimento. Non"
 	done
 .page2
-	ctxt "never allows its"
-	next "prey to escape."
+	ctxt "lascia mai fuggi-"
+	next "re la sua preda."
 	done

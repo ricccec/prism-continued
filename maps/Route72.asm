@@ -10,9 +10,9 @@ Route72HiddenItem:
 
 Route72DirectionsSign:
 	ctxt "<UP>  Oxalis City"
-	next "<DOWN><LEFT> Caper Ridge"
-	next "<DOWN><RIGHT> Clathrite"
-	next "   Tunnel"
+	next "<DOWN><LEFT> Cresta Caper"
+	next "<DOWN><RIGHT> Tunnel"
+	next "   Clathrite"
 	done
 
 Route72IslandSign:
@@ -22,24 +22,24 @@ Route72IslandSign:
 Route72_Trainer_1:
 	trainer EVENT_ROUTE_72_TRAINER_1, YOUNGSTER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "It's hard work"
-	line "being a Trainer!"
+	ctxt "Che faticaccia"
+	line "fare l'Allenatore!"
 
-	para "You never know"
-	line "what your opponent"
-	cont "has in store!"
+	para "Non sai mai cosa"
+	line "ha in serbo"
+	cont "l'avversario!"
 	done
 
 .before_battle_text
-	ctxt "Hey there!"
+	ctxt "Ehilà!"
 
-	para "If two Trainers"
-	line "meet eye to eye,"
-	cont "the battle begins!"
+	para "Se due Allenatori"
+	line "si incrociano, la"
+	cont "lotta ha inizio!"
 	done
 
 .battle_won_text
-	ctxt "What happened?"
+	ctxt "Cos'è successo?"
 	done
 
 Route72_Trainer_2:
@@ -47,58 +47,59 @@ Route72_Trainer_2:
 
 	ctxt "Bleh!"
 
-	para "If you were my"
-	line "teacher, I'd have"
-	cont "gotten an F!"
+	para "Se tu fossi il mio"
+	line "prof, avrei preso"
+	cont "un bel 2!"
 	done
 
 .before_battle_text
-	ctxt "Education is the"
-	line "key to success."
+	ctxt "L'istruzione è la"
+	line "chiave del"
+	cont "successo."
 	done
 
 .battle_won_text
-	ctxt "No! I failed!"
+	ctxt "No! Bocciato!"
 	done
 
 Route72_Trainer_3:
 	trainer EVENT_ROUTE_72_TRAINER_3, PICNICKER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Never become a"
-	line "negative nancy!"
+	ctxt "Non diventare mai"
+	line "una lagna!"
 	done
 
 .before_battle_text
-	ctxt "Oh, hey there."
+	ctxt "Oh, ciao."
 
-	para "Can I interest"
-	line "you in a battle?"
+	para "Ti va una bella"
+	line "lotta?"
 	done
 
 .battle_won_text
-	ctxt "Oh well!"
+	ctxt "Pazienza!"
 
-	para "That was fun!"
+	para "Mi sono divertita!"
 	done
 
 Route72_Trainer_4:
 	trainer EVENT_ROUTE_72_TRAINER_4, POKEFANM, 1, .before_battle_text, .battle_won_text
 
-	ctxt "I used all my sick"
-	line "and vacation days"
-	para "to collect Pikachu"
-	line "merchandise!"
+	ctxt "Ho usato ferie e"
+	line "malattie per far"
+	para "collezione di"
+	line "gadget di Pikachu!"
 	done
 
 .before_battle_text
-	ctxt "Who's the biggest"
-	line "Pikachu fan?"
+	ctxt "Chi è il più gran"
+	line "fan di Pikachu?"
 
-	para "Look no further."
+	para "Eccolo qui."
 	done
 
 .battle_won_text
-	ctxt "My Pikachu<...>"
+	ctxt "Pikachu mio<...>"
 	done
 
 Route72_MapEventHeader:: db 0, 0

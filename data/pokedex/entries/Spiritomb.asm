@@ -1,15 +1,15 @@
-	ctxt "Forbidden" ; species name
+	ctxt "Proibito" ; species name
 	done
 	dw 10, 1080 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It was bound to a"
-	next "fissure in an Odd"
-	next "Keystone as"
+	ctxt "Fu imprigionato"
+	next "nella fessura di"
+	next "una Roccianima per"
 	done
 .page2
-	ctxt "punishment for"
-	next "misdeeds 500 years"
-	next "ago."
+	ctxt "punire i suoi"
+	next "misfatti di 500"
+	next "anni fa."
 	done

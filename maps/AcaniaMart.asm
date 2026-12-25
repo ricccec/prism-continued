@@ -5,9 +5,9 @@ AcaniaMart_MapScriptHeader:
 	db 0
 
 AcaniaMartNPC:
-	ctxt "The Gold Tokens"
-	line "are too cleverly"
-	cont "hidden for me!"
+	ctxt "I Gettoni Oro"
+	line "sono troppo ben"
+	cont "nascosti per me!"
 	done
 
 AcaniaMart_MapEventHeader:: db 0, 0

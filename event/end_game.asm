@@ -23,8 +23,8 @@ HallOfFame_SaveTheGame:
 	jp SetPalettes
 
 .SavingRecordDontTurnOff
-	text "SAVING RECORD<...>"
-	line "DON'T TURN OFF!"
+	text "SALVATAGGIO<...>"
+	line "NON SPEGNERE!"
 	done
 
 RedCredits_PrepVideoData:

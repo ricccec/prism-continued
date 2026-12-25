@@ -9,78 +9,82 @@ Route62HiddenItem:
 	db GOLD_TOKEN
 
 Route62Sign:
-	ctxt "Castro Field"
-	next "The path to many"
-	next "cities!"
+	ctxt "Campi Castro"
+	next "La via per molte"
+	next "città!"
 	done
 
 Route62_Trainer_1:
 	trainer EVENT_ROUTE_62_TRAINER_1, GENTLEMAN, 3, .before_battle_text, .battle_won_text
 
-	ctxt "I must respect"
-	line "their beliefs."
+	ctxt "Devo rispettare le"
+	line "loro convinzioni."
 
-	para "Another way to get"
-	line "to Eagulou is an"
-	para "underground path"
-	line "connecting to"
-	cont "Moraga."
+	para "Un altro modo per"
+	line "arrivare a Eagulou"
+	para "è un passaggio"
+	line "sotterraneo che"
+	para "si collega a"
+	line "Moraga."
 
-	para "I hope that one"
-	line "isn't blocked off"
-	cont "too!"
+	para "Spero non abbiano"
+	line "bloccato anche"
+	cont "quello!"
 	done
 
 .before_battle_text
-	ctxt "I'm late for my"
-	line "meeting!"
+	ctxt "Sono in ritardo"
+	line "per la riunione!"
 	done
 
 .battle_won_text
-	ctxt "I guess they have"
-	line "a good reason for"
-	para "blocking off the"
-	line "Eagulou path."
+	ctxt "Avranno un buon"
+	line "motivo per aver"
+	para "bloccato la via"
+	line "per Eagulou."
 	done
 
 Route62_Trainer_2:
 	trainer EVENT_ROUTE_62_TRAINER_2, BLACKBELT_T, 11, .before_battle_text, .battle_won_text
 
-	ctxt "They seemed wise,"
-	line "they must have a"
-	cont "good reason."
+	ctxt "Sembravano saggi:"
+	line "avranno un buon"
+	cont "motivo."
 	done
 
 .before_battle_text
-	ctxt "It appears fists"
-	line "alone won't get"
-	cont "me to Joe's Gym."
+	ctxt "Pare che i pugni"
+	line "da soli non mi"
+	para "portino alla"
+	line "Palestra di Joe."
 	done
 
 .battle_won_text
-	ctxt "If the path was"
-	line "open, this team"
-	para "would own that"
-	line "Gym!"
+	ctxt "Se la via fosse"
+	line "aperta, questa"
+	para "squadra avrebbe"
+	line "già quella"
+	cont "Palestra!"
 	done
 
 Route62_Trainer_3:
 	trainer EVENT_ROUTE_62_TRAINER_3, SAGE, 6, .before_battle_text, .battle_won_text
 
-	ctxt "I have to stick"
-	line "with my friends."
+	ctxt "Devo restare coi"
+	line "miei amici."
 
-	para "They're all scared"
-	line "of Varaneous."
+	para "Hanno tutti paura"
+	line "di Varaneous."
 	done
 
 .before_battle_text
-	ctxt "Ah, so you've"
-	line "met my friends?"
+	ctxt "Ah, quindi hai"
+	line "conosciuto i miei"
+	cont "amici?"
 	done
 
 .battle_won_text
-	ctxt "Unfriendly."
+	ctxt "Che modi scortesi."
 	done
 
 Route62_MapEventHeader:

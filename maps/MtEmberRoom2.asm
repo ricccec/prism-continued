@@ -7,29 +7,29 @@ MtEmberRoom2_MapScriptHeader:
 MtEmberRoom2_Trainer:
 	trainer EVENT_MT_EMBER_ROOM2_TRAINER, FIREBREATHER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Fire types also"
-	line "recover well with"
-	para "a local source of"
-	line "heat."
+	ctxt "I tipi Fuoco si"
+	line "riprendono bene"
+	para "vicino a una"
+	line "fonte di calore."
 
-	para "That's another"
-	line "reason to train in"
-	cont "this volcano."
+	para "Un motivo in più"
+	line "per allenarsi in"
+	cont "questo vulcano."
 
-	para "You should try it!"
+	para "Dovresti provare!"
 	done
 
 .before_battle_text
-	ctxt "I train in the"
-	line "volcano here to"
-	para "keep my #mon"
-	line "happy."
+	ctxt "Mi alleno nel"
+	line "vulcano per far"
+	para "felici i miei"
+	line "#mon."
 
-	para "They like it hot!"
+	para "Amano il caldo!"
 	done
 
 .battle_won_text
-	ctxt "Hot hot HOT!"
+	ctxt "Caldo caldo CALDO!"
 	done
 
 MtEmberRoom2_MapEventHeader:: db 0, 0

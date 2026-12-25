@@ -5,17 +5,19 @@ HaywardEarthquakeLab_MapScriptHeader:
 	db 0
 
 HaywardEarthquakeLabNPC1:
-	ctxt "When an earthquake"
-	line "is about to hit,"
-	para "we send a warning"
-	line "to everybody so"
-	para "they can get"
-	line "somewhere safe."
+	ctxt "Quando sta per"
+	line "arrivare un"
+	cont "terremoto,"
+	para "mandiamo a tutti"
+	line "un avviso, così"
+	para "possono mettersi"
+	line "al sicuro."
 
-	para "Unfortunately, we"
-	line "can't detect them"
-	para "as early as other"
-	line "natural disasters."
+	para "Purtroppo non"
+	line "li rileviamo con"
+	para "lo stesso"
+	line "anticipo di altri"
+	cont "disastri."
 	done
 
 HaywardEarthquakeLabNPC2:
@@ -33,43 +35,42 @@ HaywardEarthquakeLabNPC2:
 	ret
 
 .kilometers_text
-	db "kilometers@"
+	db "chilometri@"
 .miles_text
-	db "miles@"
+	db "miglia@"
 
 .text
-	ctxt "People buried some"
-	line "strange orbs in"
-	cont "Naljo."
+	ctxt "Qualcuno seppellì"
+	line "delle strane"
+	cont "sfere in Naljo."
 
-	para "While buried, the"
-	line "orbs' powers"
-	para "flowed through the"
-	line "plates for several"
-	cont "<STRBF2>." ;selected unit of measurement
+	para "Sottoterra, il"
+	line "loro potere fluì"
+	para "nelle placche per"
+	line "vari <STRBF2>." ;selected unit of measurement
 
-	para "But once they were"
-	line "dug up, the plates"
-	para "were suddenly"
-	line "without their"
-	cont "powers."
+	para "Ma una volta"
+	line "dissotterrate,"
+	para "le placche"
+	line "persero di colpo"
+	cont "quel potere."
 
-	para "This caused the"
-	line "plates to shift,"
-	para "which led to very"
-	line "large earthquakes."
+	para "Così le placche"
+	line "si spostarono,"
+	para "causando enormi"
+	line "terremoti."
 
-	para "The first orb was"
-	line "found 5 years ago,"
-	para "which triggered an"
-	line "earthquake up in"
+	para "La prima sfera fu"
+	line "trovata 5 anni"
+	para "fa, scatenando un"
+	line "terremoto su in"
 	cont "Johto."
 
-	para "Goldenrod City was"
-	line "destroyed, but I"
-	para "hear they're almost"
-	line "done rebuilding"
-	cont "everything."
+	para "Fiordoropoli fu"
+	line "distrutta, ma la"
+	para "ricostruzione è"
+	line "ormai quasi"
+	cont "finita."
 	done
 
 HaywardEarthquakeLab_MapEventHeader:: db 0, 0

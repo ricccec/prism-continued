@@ -5,50 +5,53 @@ PrisonWorkout_MapScriptHeader:
 	db 0
 
 PrisonWorkoutTrashCan:
-	ctxt "There's only"
-	line "trash in here."
+	ctxt "C'è solo"
+	line "spazzatura qui."
 	done
 
 PrisonWorkoutNPC1:
-	ctxt "I heard that this"
-	line "island used to be"
-	para "the resting ground"
-	line "of the legendary"
-	cont "Naljo Guardians."
+	ctxt "Ho sentito che"
+	line "quest'isola era il"
+	para "luogo di riposo"
+	line "dei leggendari"
+	para "Guardiani di"
+	line "Naljo."
 
-	para "Humans and other"
-	line "#mon were not"
-	para "allowed to visit"
-	line "the island."
+	para "Umani e altri"
+	line "#mon non"
+	para "potevano visitare"
+	line "l'isola."
 
-	para "However, the hired"
-	line "construction crew"
-	cont "didn't care;"
-	para "they had their"
-	line "orders to build"
-	para "a prison, so they"
-	line "built it over this"
-	cont "historic landmark."
+	para "Ma alla squadra di"
+	line "operai non"
+	cont "importava:"
+	para "avevano l'ordine"
+	line "di costruire una"
+	para "prigione, e"
+	line "l'hanno costruita"
+	para "su questo luogo"
+	line "storico."
 	done
 
 PrisonWorkoutNPC2:
-	ctxt "Working out is the"
-	line "only joy I get out"
-	cont "of life now<...>"
+	ctxt "L'allenamento è"
+	line "l'unica gioia che"
+	cont "mi resta<...>"
 
-	para "However, it doesn't"
-	line "fill the void."
+	para "Però non riempie"
+	line "il vuoto."
 
-	para "At the time I was"
-	line "arrested, they"
-	para "separated me and"
-	line "my #mon<...>"
+	para "Quando mi hanno"
+	line "arrestato, mi"
+	para "hanno separato dai"
+	line "miei #mon<...>"
 
-	para "The friendship I"
-	line "had with them"
-	para "is much stronger"
-	line "than my body could"
-	cont "ever become."
+	para "L'amicizia che"
+	line "avevo con loro è"
+	para "molto più forte di"
+	line "quanto il mio"
+	para "corpo potrà mai"
+	line "diventare."
 	done
 
 PrisonWorkoutKeyGuy:
@@ -68,33 +71,33 @@ PrisonWorkoutKeyGuy:
 .give_key_text
 	ctxt "Hah!"
 
-	para "What do you want,"
-	line "you little wimp?"
+	para "Che cosa vuoi,"
+	line "mezza cartuccia?"
 
-	para "Looking for keys?"
+	para "Cerchi le chiavi?"
 
-	para "Well yeah, I got"
-	line "a spare one."
+	para "Beh sì, ne ho"
+	line "una di scorta."
 
-	para "I don't need it,"
-	line "because I'm tough"
-	para "enough to live the"
-	line "prison life."
+	para "Non mi serve:"
+	line "sono abbastanza"
+	para "tosto per la vita"
+	line "di prigione."
 	sdone
 
 .key_given_text
-	ctxt "You need to keep"
-	line "getting tougher."
+	ctxt "Devi continuare"
+	line "a irrobustirti."
 
-	para "You'll need real"
-	line "toughness to"
-	cont "survive in here."
+	para "Serve vera tempra"
+	line "per sopravvivere"
+	cont "qua dentro."
 	done
 
 .no_space_text
-	ctxt "Free up some"
-	line "space first"
-	cont "actually."
+	ctxt "Prima però fai"
+	line "spazio nella"
+	cont "Borsa."
 	done
 
 PrisonWorkoutGuard:
@@ -120,74 +123,72 @@ PrisonWorkoutGuard:
 	jumptext .password_text
 
 .already_beaten_text
-	ctxt "Hey kid."
+	ctxt "Ehi, tu."
 
-	para "You should start"
-	line "with the lightest"
-	cont "training weights."
+	para "Dovresti partire"
+	line "dai pesi più"
+	cont "leggeri."
 
-	para "It's going to be"
-	line "a looong time"
-	para "before you get"
-	line "even close to"
-	cont "the other guys."
+	para "Ci vorrà taaanto"
+	line "tempo prima che"
+	para "ti avvicini agli"
+	line "altri qui dentro."
 	done
 
 .before_battle_text
-	ctxt "Oh geez!"
+	ctxt "Oh cavolo!"
 
-	para "Kid, you scared"
-	line "the stones out of"
-	cont "me."
+	para "Mi hai fatto"
+	line "prendere un colpo!"
 
-	para "There's been a"
-	line "lot of paranormal"
-	para "activity around"
-	line "this place."
+	para "C'è stata molta"
+	line "attività"
+	para "paranormale da"
+	line "queste parti."
 
-	para "I know what will"
-	line "calm me down."
+	para "So io cosa mi"
+	line "calmerà."
 
-	para "A #mon battle!"
+	para "Una lotta #mon!"
 	sdone
 
 .battle_won_text
-	ctxt "This is"
-	line "ridiculous."
+	ctxt "È ridicolo."
 	done
 
 .after_winning_text
-	ctxt "Be careful"
-	line "downstairs."
+	ctxt "Fai attenzione"
+	line "di sotto."
 
-	para "Those #mon are"
-	line "unpredictable."
+	para "Quei #mon sono"
+	line "imprevedibili."
 	done
 
 .password_text
-	ctxt "What's that?"
+	ctxt "Come dici?"
 
-	para "Johnny-boy said"
-	line "it's okay to give"
-	cont "you the password?"
+	para "Johnny ha detto"
+	line "che posso darti"
+	cont "la password?"
 
 	para "Ah, OK."
-	line "Sorry about that."
+	line "Scusa allora."
 
-	para "The password to"
-	line "the main gate is:"
+	para "La password del"
+	line "cancello è:"
 	cont "Wigglyjelly."
 
-	para "It's a combination"
-	line "of my favorite"
-	para "sweets and Grady's"
-	line "childhood #mon!"
+	para "Unisce i miei"
+	line "dolci preferiti e"
+	para "il #mon"
+	line "d'infanzia di"
+	cont "Grady!"
 
-	para "Or was it:"
+	para "O forse era:"
 	line "Jigglydoughnut<...>?"
 
-	para "No, no, no! I'm"
-	line "certain it's"
+	para "No, no, no! Sono"
+	line "certo che è"
 	cont "Wigglyjelly!"
 	done
 
@@ -202,17 +203,17 @@ PrisonWorkoutNurse:
 	jumptext .after_healing_text
 
 .before_healing_text
-	ctxt "You look tired."
+	ctxt "Hai l'aria stanca."
 
-	para "Here, take a rest."
+	para "Su, riposati qui."
 	sdone
 
 .after_healing_text
-	ctxt "There we go, you"
-	line "look a lot better."
+	ctxt "Ecco fatto, hai un"
+	line "aspetto migliore."
 
-	para "Come back whenever"
-	line "you need a rest."
+	para "Torna quando vuoi"
+	line "riposare."
 	done
 
 PrisonWorkout_MapEventHeader:

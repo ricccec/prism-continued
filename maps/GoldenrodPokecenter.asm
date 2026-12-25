@@ -5,38 +5,36 @@ GoldenrodPokecenter_MapScriptHeader:
 	db 0
 
 GoldenrodPokecenterNPC1:
-	ctxt "I helped rebuild"
-	line "Goldenrod after"
-	para "that huge"
-	line "earthquake a"
-	para "couple of years"
-	line "ago."
+	ctxt "Ho aiutato a"
+	line "ricostruire"
+	para "Fiordoropoli dopo"
+	line "il grande"
+	para "terremoto di"
+	line "qualche anno fa."
 
-	para "We're not done"
-	line "yet; we still"
-	para "have to rebuild"
-	line "the Radio Tower."
+	para "Non è finita:"
+	line "dobbiamo ancora"
+	para "ricostruire la"
+	line "Radiotorre."
 	done
 
 GoldenrodPokecenterNPC2:
-	ctxt "If you had a radio"
-	line "before Goldenrod"
-	para "was shook up, you"
-	line "could listen to"
-	para "music broadcasted"
-	line "by the Radio"
-	cont "Tower."
+	ctxt "Se avevi una"
+	line "radio prima del"
+	para "terremoto, potevi"
+	line "sentire la musica"
+	para "trasmessa dalla"
+	line "Radiotorre."
 	done
 
 GoldenrodPokecenterNPC3:
-	ctxt "The number of"
-	line "different kinds"
-	para "of #mon in the"
-	line "world keeps"
-	para "growing, because"
-	line "there's always"
-	para "new #mon to"
-	line "discover."
+	ctxt "Le specie di"
+	line "#mon nel mondo"
+	para "continuano ad"
+	line "aumentare:"
+	para "c'è sempre un"
+	line "nuovo #mon da"
+	cont "scoprire."
 	done
 
 GoldenrodPokecenter_MapEventHeader:: db 0, 0

@@ -1,15 +1,15 @@
-	ctxt "Shadow" ; species name
+	ctxt "Ombra" ; species name
 	done
 	dw 15, 405 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Hiding in people's"
-	next "shadows at night,"
-	next "it absorbs their"
+	ctxt "Di notte si cela"
+	next "nelle ombre della"
+	next "gente e ne assor-"
 	done
 .page2
-	ctxt "heat. The chill it"
-	next "causes makes the"
-	next "victims shake."
+	ctxt "be il calore. Il"
+	next "gelo fa tremare"
+	next "le sue vittime."
 	done

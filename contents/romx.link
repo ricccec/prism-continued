@@ -37,7 +37,6 @@ ROMX $08
 ROMX $09
 	"Code 6"
 	"Songs small 13"
-	"Effect Commands (extra)"
 
 ROMX $0A
 	"Code 7"
@@ -60,7 +59,6 @@ ROMX $0D
 ROMX $0E
 	"Code 9"
 	"Map Scripts 1"
-	"DED small 7"
 
 ROMX $0F
 	"Battle Core"
@@ -72,12 +70,10 @@ ROMX $10
 
 ROMX $11
 	"Code 11"
-	"Songs 1"
 
 ROMX $12
 	"Code 12"
 	"Map Scripts 2"
-	"Pachisi"
 
 ROMX $13
 	"Code 13"
@@ -93,25 +89,21 @@ ROMX $14
 ROMX $15
 	"Map Scripts 3"
 	"Battle Tower Map Scripts"
-	"Judge Text"
 
 ROMX $16
 	"Songs 8"
 	"DED small 4"
 
 ROMX $17
-	"Pic Pointers"
 	"Map Scripts 5"
 
 ROMX $18
 	"Code 15"
 	"Map Scripts 6"
 	"Pokeicons 1"
-	"Park Minigame"
 
 ROMX $19
 	"Map Scripts 7"
-	"Pokemon Overworld Sprites small 1"
 
 ROMX $1A
 	"Map Scripts 8"
@@ -200,6 +192,7 @@ ROMX $2B
 	"Pokeicons 2"
 
 ROMX $2C
+	"Judge Text"
 	"Code 20"
 	"DED small 8"
 	"Map block data 6"
@@ -220,7 +213,6 @@ ROMX $30
 	"Daycare"
 
 ROMX $31
-	"Pics small 4"
 	"Sprites 4"
 	"Bingo"
 
@@ -274,9 +266,9 @@ ROMX $3B
 	"Songs 6"
 
 ROMX $3C
+	"Pics small 4"
 	"Code 26"
 	"Battle Text"
-	"Sound Effects 1"
 
 ROMX $3D
 	"Map Scripts 4"
@@ -496,6 +488,9 @@ ROMX $73
 	"Tilesets 10"
 
 ROMX $74
+	"Pokemon Overworld Sprites small 1"
+	"DED small 7"
+	"Pic Pointers"
 	"Tilesets 11"
 
 ROMX $75
@@ -504,8 +499,13 @@ ROMX $75
 	"Map Scripts small 1"
 
 ROMX $76
+	"Pachisi"
+	"Songs 1"
+	"Park Minigame"
 	"Enemy Trainers"
 
 ROMX $77
+	"Effect Commands (extra)"
+	"Sound Effects 1"
 	"Map Scripts 17"
 	

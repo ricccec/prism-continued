@@ -1,15 +1,15 @@
-	ctxt "Iron Ball" ; species name
+	ctxt "Bronzo" ; species name
 	done
 	dw 5, 605 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Ancient people"
-	next "believed that the"
-	next "Bronzor's back"
+	ctxt "Gli antichi crede-"
+	next "vano che il moti-"
+	next "vo sul dorso di"
 	done
 .page2
-	ctxt "pattern contained"
-	next "a mysterious"
-	next "power."
+	ctxt "Bronzor racchiu-"
+	next "desse un potere"
+	next "misterioso."
 	done

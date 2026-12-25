@@ -73,75 +73,76 @@ PURGE entry
 	step_end
 
 .pikachu_not_outside_forest_text
-	ctxt "Hey, we don't need"
-	line "to look for"
-	para "berries outside of"
-	line "the forest."
+	ctxt "Ehi, non serve"
+	line "cercare bacche"
+	para "fuori dalla"
+	line "foresta."
 
-	para "I'm sure there are"
-	line "tasty berries here"
-	para "that are just"
-	line "waiting to be"
-	cont "discovered!"
+	para "Di sicuro qui ci"
+	line "sono bacche"
+	para "squisite che"
+	line "aspettano solo di"
+	cont "essere scoperte!"
 	sdone
 
 .butterfree_not_outside_forest_text
-	ctxt "Oh, we don't need"
-	line "to check here."
+	ctxt "Oh, qui non serve"
+	line "controllare."
 
-	para "I know my baby"
-	line "well, and I know"
-	para "that he'll never"
-	line "try leaving the"
-	cont "forest."
+	para "Conosco bene il"
+	line "mio piccolo: non"
+	para "proverebbe mai a"
+	line "lasciare la"
+	cont "foresta."
 	sdone
 
 .caterpie_not_outside_forest_text
-	ctxt "Mommy can't be"
-	line "past here!"
+	ctxt "La mamma non può"
+	line "essere qui oltre!"
 
-	para "We've always lived"
-	line "in this forest and"
-	para "have never left or"
-	line "stepped out."
+	para "Abbiamo sempre"
+	line "vissuto in questa"
+	para "foresta, senza"
+	line "mai uscirne."
 
-	para "I know that she's"
-	line "somewhere else!"
+	para "So che è da"
+	line "qualche altra"
+	cont "parte!"
 	sdone
 
 .pikachu_not_in_lab_text
-	ctxt "Hey, there won't be"
-	line "any berries in a"
-	cont "human building."
+	ctxt "Ehi, non ci"
+	line "saranno bacche in"
+	cont "un posto di umani."
 
-	para "Let's look"
-	line "somewhere else."
+	para "Cerchiamo da"
+	line "un'altra parte."
 	sdone
 
 .butterfree_not_in_lab_text
-	ctxt "You don't imagine"
-	line "he's in here<...>?"
+	ctxt "Non penserai che"
+	line "sia qui dentro<...>?"
 
-	para "No, I've always"
-	line "told my baby to"
-	para "never wander into"
-	line "any places with"
-	cont "humans."
+	para "No, ho sempre"
+	line "detto al mio"
+	para "piccolo di non"
+	line "entrare mai dove"
+	cont "ci sono umani."
 
-	para "Let's move away"
-	line "from here."
+	para "Allontaniamoci"
+	line "da qui."
 	sdone
 
 .caterpie_not_in_lab_text
-	ctxt "Mommy can't be"
-	line "here!"
+	ctxt "La mamma non può"
+	line "essere qui!"
 
-	para "She's always told"
-	line "me to stay away"
-	para "from the human"
-	line "place!"
+	para "Mi ha sempre"
+	line "detto di stare"
+	para "lontano dal posto"
+	line "degli umani!"
 
-	para "Let's continue"
-	line "searching"
-	cont "elsewhere!"
+	para "Continuiamo a"
+	line "cercare"
+	cont "altrove!"
 	sdone

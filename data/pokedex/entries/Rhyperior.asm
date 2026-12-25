@@ -1,15 +1,14 @@
-	ctxt "Drill" ; species name
+	ctxt "Trapano" ; species name
 	done
 	dw 24, 2828 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It puts rocks in"
-	next "holes in its palms"
-	next "and uses its"
+	ctxt "Infila rocce nei"
+	next "fori dei palmi e"
+	next "le spara coi"
 	done
 .page2
-	ctxt "muscles to shoot"
-	next "them. Geodude are"
-	next "rarely shot."
+	ctxt "muscoli. Di rado"
+	next "spara dei Geodude."
 	done

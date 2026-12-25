@@ -1,15 +1,14 @@
-	ctxt "Arm Thrust" ; species name
+	ctxt "Sberletese" ; species name
 	done
 	dw 23, 2538 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It loves to match"
-	next "power with big-"
-	next "bodied #mon. It"
+	ctxt "Ama misurarsi coi"
+	next "#mon di stazza."
 	done
 .page2
-	ctxt "can knock a truck"
-	next "flying with its"
-	next "arm thrusts."
+	ctxt "Le sue sberle fan-"
+	next "no volare perfino"
+	next "un camion."
 	done

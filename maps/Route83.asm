@@ -9,9 +9,9 @@ Route83HiddenItem:
 	db GOLD_TOKEN
 
 Route83DirectionsSign:
-	ctxt "<LEFT>  Mound Cave"
+	ctxt "<LEFT>  Grotta Mound"
 	next "<RIGHT>  Torenia City"
-	next "<LEFT><DOWN> Route 73"
+	next "<LEFT><DOWN> Percorso 73"
 	done
 
 Route83IslandSign:
@@ -19,20 +19,22 @@ Route83IslandSign:
 	done
 
 Route83BlockingDude:
-	ctxt "Hello!"
+	ctxt "Ciao!"
 
-	para "Sorry, I just HAVE"
-	line "to tie my shoes on"
-	cont "this very spot<...>"
+	para "Scusa, DEVO"
+	line "allacciarmi le"
+	cont "scarpe proprio"
+	cont "qui<...>"
 	done
 
 Route83_Trainer:
 	trainer EVENT_ROUTE_83_TRAINER_1, SCHOOLBOY, 3, .before_battle_text, .battle_won_text
 
-	ctxt "I like video games"
-	line "more than school."
+	ctxt "I videogiochi mi"
+	line "piacciono più"
+	cont "della scuola."
 
-	para "Hehe."
+	para "Ihih."
 	done
 
 .before_battle_text

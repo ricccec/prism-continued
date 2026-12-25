@@ -5,72 +5,76 @@ SaffronCity_MapScriptHeader:
 	db 0
 
 SaffronCityCitySign:
-	ctxt "Shining, Golden"
-	next "Land of Commerce"
+	ctxt "Splendente terra"
+	next "d'oro e commercio"
 	done
 
 SaffronCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Sabrina"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	nl   "Sabrina"
 	done
 
 SaffronCityDojoSign:
-	ctxt "Fighting Dojo"
+	ctxt "Dojo di Lotta"
 	nl   ""
-	next "Everybody"
-	next "welcome!"
+	next "Benvenuti"
+	next "a tutti!"
 	done
 
 SaffronCitySilphSign:
-	ctxt "Silph Co."
+	ctxt "Silph SpA"
 	nl   ""
-	next "Central"
-	next "Headquarters"
+	next "Sede"
+	next "centrale"
 	done
 
 SaffronCityMrPsychicSign:
-	ctxt "Mr. Psychic's"
-	next "House"
+	ctxt "Casa di"
+	next "Mr. Psychic"
 	done
 
 SaffronCityNPC1:
-	ctxt "People from Naljo"
-	line "are so wild and"
-	cont "exciting."
+	ctxt "La gente di Naljo"
+	line "è così vivace ed"
+	cont "esuberante."
 	done
 
 SaffronCityNPC2:
-	ctxt "A famous #mon"
-	line "Trainer recently"
-	cont "moved into town."
+	ctxt "Un famoso"
+	line "Allenatore di"
+	para "#mon si è"
+	line "appena trasferito"
+	cont "in città."
 
-	para "He used to be the"
-	line "Viridian City Gym"
-	cont "leader."
+	para "Era il"
+	line "Capopalestra di"
+	cont "Smeraldopoli."
 	done
 
 SaffronCityNPC3:
-	ctxt "Silph Co. has"
-	line "grown on me ever"
-	para "since they started"
-	line "being more"
-	para "environmentally"
-	line "friendly."
+	ctxt "La Silph SpA mi"
+	line "piace sempre di"
+	para "più da quando è"
+	line "diventata più"
+	para "attenta"
+	line "all'ambiente."
 	done
 
 SaffronCityNPC4:
-	ctxt "It's exciting to"
-	line "live in a big city"
-	cont "like this!"
+	ctxt "È emozionante"
+	line "vivere in una"
+	para "grande città come"
+	line "questa!"
 	done
 
 SaffronCityNPC5:
-	ctxt "For security"
-	line "reasons, they don't"
-	para "allow people who"
-	line "are from outside"
-	para "Kanto to leave the"
-	line "city."
+	ctxt "Per motivi di"
+	line "sicurezza, chi"
+	para "viene da fuori"
+	line "Kanto non può"
+	para "lasciare la"
+	line "città."
 	done
 
 SaffronCity_MapEventHeader:

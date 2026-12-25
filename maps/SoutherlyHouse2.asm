@@ -5,21 +5,20 @@ SoutherlyHouse2_MapScriptHeader:
 	db 0
 
 SoutherlyHouseNPC1:
-	ctxt "Welcome to Tunod!"
+	ctxt "Benvenuto a Tunod!"
 
-	para "Thanks to the new"
-	line "southern path,"
-	para "we're getting all"
-	line "sorts of new"
-	cont "visitors!"
+	para "Grazie al nuovo"
+	line "sentiero a sud,"
+	para "arrivano nuovi"
+	line "visitatori di"
+	cont "ogni tipo!"
 	done
 
 SoutherlyHouseNPC2:
-	ctxt "Have you been to"
-	line "Espo Clearing yet?"
-	para "There are a lot of"
-	line "Leafeon who live"
-	cont "there!"
+	ctxt "Hai già visto la"
+	line "Radura Espo?"
+	para "Ci vivono un sacco"
+	line "di Leafeon!"
 	done
 
 SoutherlyHouse2_MapEventHeader:: db 0, 0

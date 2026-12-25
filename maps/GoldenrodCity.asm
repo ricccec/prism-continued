@@ -15,133 +15,141 @@ GoldenrodCity_GoldToken:
 	db GOLD_TOKEN
 
 GoldenrodCity_GymSign:
-	ctxt "#mon Gym"
-	next "Leader: Whitney"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	next "Chiara"
 	nl   ""
-	next "The Incredibly"
-	next "Pretty Girl!"
+	next "La ragazza"
+	next "incredibilmente"
+	next "carina!"
 	done
 
 GoldenrodCity_CitySign:
-	ctxt "The Festive City"
-	next "of Opulent Charm"
+	ctxt "La città in festa"
+	next "dal fascino"
+	next "opulento"
 	done
 
 GoldenrodCity_CapeSign:
-	ctxt "<LEFT> Goldenrod Cape"
+	ctxt "<LEFT> Capo di"
+	next "  Fiordoropoli"
 	done
 
 GoldenrodCity_GameCornerSign:
-	ctxt "Goldenrod Game"
-	next "Corner"
+	ctxt "Sala Giochi di"
+	next "Fiordoropoli"
 	nl   ""
-	next "Your Playground!"
+	next "Il tuo parco"
+	next "giochi!"
 	done
 
 GoldenrodCity_UndergroundSign:
-	ctxt "Underground"
-	next "Entrance"
+	ctxt "Ingresso"
+	next "sotterranei"
 	done
 
 GoldenrodCityNPC1:
-	ctxt "This magnet train"
-	line "is amazing!"
+	ctxt "Il Magnetotreno è"
+	line "fantastico!"
 
-	para "It goes up moun-"
-	line "tains, under the"
-	para "ocean, and every-"
-	line "where between!"
+	para "Scala montagne,"
+	line "passa sotto"
+	para "l'oceano e va"
+	line "ovunque!"
 	done
 
 GoldenrodCityNPC2:
-	ctxt "I was sad when the"
-	line "department store"
-	cont "was destroyed."
+	ctxt "Che tristezza"
+	line "quando il centro"
+	para "commerciale è"
+	line "stato distrutto."
 
-	para "However, they're"
-	line "building a new"
-	cont "one!"
+	para "Però ne stanno"
+	line "costruendo uno"
+	cont "nuovo!"
 
-	para "The basement"
-	line "should be fine,"
-	para "but nobody has"
-	line "been down there in"
-	cont "years."
+	para "Il seminterrato"
+	line "dovrebbe essere"
+	para "intatto, ma non ci"
+	line "scende nessuno da"
+	cont "anni."
 	done
 
 GoldenrodCityNPC3:
-	ctxt "If your #mon is"
-	line "happy enough, a"
-	para "woman will teach"
-	line "it a special move."
+	ctxt "Se il tuo #mon"
+	line "è molto felice,"
+	para "una donna gli"
+	line "insegnerà una"
+	cont "mossa speciale."
 
-	para "Most #mon won't"
-	line "be able to learn"
-	para "that move from"
-	line "leveling up, or"
-	cont "even TMs!"
+	para "Pochi #mon"
+	line "possono impararla"
+	para "salendo di livello"
+	line "o con le MT!"
 	done
 
 GoldenrodCityNPC4:
-	ctxt "There used to be"
-	line "a Radio Tower."
+	ctxt "Qui c'era una"
+	line "Radiotorre."
 
-	para "DJ Ben was the"
-	line "coolest!"
+	para "DJ Ben era il più"
+	line "forte!"
 
-	para "I heard he'll start"
-	line "a new show when"
-	para "they rebuild the"
-	line "Radio Tower."
+	para "Pare che farà un"
+	line "nuovo programma"
+	para "quando ricostrui-"
+	line "ranno la"
+	cont "Radiotorre."
 
-	para "I can't wait!"
+	para "Non vedo l'ora!"
 	done
 
 GoldenrodCityNPC5:
-	ctxt "I remember when"
-	line "Team Rocket tried"
-	para "to take over the"
-	line "town."
+	ctxt "Ricordo quando il"
+	line "Team Rocket cercò"
+	para "di impadronirsi"
+	line "della città."
 
-	para "A child named Gold"
-	line "saved everybody."
+	para "Un ragazzo di nome"
+	line "Gold salvò tutti."
 	done
 
 GoldenrodCityNPC6:
-	ctxt "Not even an earth-"
-	line "quake can stop us."
+	ctxt "Nemmeno un terre-"
+	line "moto può fermarci."
 
-	para "No matter what"
-	line "happens, we will"
-	para "always stand tall"
-	line "and stay gold."
+	para "Qualunque cosa"
+	line "accada, resteremo"
+	para "sempre in piedi,"
+	line "splendenti come"
+	cont "l'oro."
 	done
 
 GoldenrodCityNPC7:
-	ctxt "I heard that, far"
-	line "away, a special"
-	para "ring will open a"
-	line "portal to another"
-	cont "dimension."
+	ctxt "Dicono che molto"
+	line "lontano un anello"
+	para "speciale apra un"
+	line "portale verso"
+	para "un'altra"
+	line "dimensione."
 
-	para "That would be so"
-	line "interesting to"
-	cont "visit!"
+	para "Sarebbe proprio"
+	line "interessante da"
+	cont "visitare!"
 	done
 
 GoldenrodCityGuard:
-	ctxt "I'm sorry. I can't"
-	line "allow you to pass"
-	para "unless you're a"
-	line "Johto citizen."
+	ctxt "Spiacente: puoi"
+	line "passare solo se"
+	para "vieni da"
+	line "Johto."
 
-	para "We've had to crack"
-	line "down on security,"
-	para "because rumor has"
-	line "it that a criminal"
-	para "from a faraway"
-	line "region is hiding"
-	cont "out here."
+	para "Abbiamo rafforzato"
+	line "la sicurezza:"
+	para "si dice che qui si"
+	line "nasconda un crimi-"
+	para "nale di una"
+	line "regione lontana."
 	done
 
 GoldenrodCity_MapEventHeader:: db 0, 0

@@ -6,13 +6,13 @@ Route85_MapScriptHeader:
 
 Route85DirectionsSign:
 	ctxt "<LEFT> Phacelia Town"
-	next "<RIGHT> Firelight"
-	nl   "  Caverns"
+	next "<RIGHT> Caverne"
+	nl   "  Firelight"
 	done
 
 Route85EntranceSign:
-	ctxt "Firelight Caverns"
-	next "Entrance"
+	ctxt "Caverne Firelight"
+	next "Entrata"
 	done
 
 Route85_Trainer_1:
@@ -27,35 +27,36 @@ Route85_Trainer_1:
 	jumptext .after_battle_not_undercover_text
 
 .before_battle_text
-	ctxt "Huh, so you're a"
+	ctxt "Eh? Sei dei"
 	line "Palette Patroller?"
 	done
 
 .battle_won_text
-	ctxt "I can't believe I"
-	line "lost to a Palette"
-	cont "Patroller!"
+	ctxt "Non ci credo, ho"
+	line "perso contro un"
+	para "Palette"
+	line "Patroller!"
 	done
 
 .after_battle_not_undercover_text
-	ctxt "I'm worn out after"
-	line "a battle with a"
-	cont "Palette Patroller!"
+	ctxt "La lotta con un"
+	line "Palette Patroller"
+	cont "mi ha sfinito!"
 	done
 
 .after_battle_undercover_text
-	ctxt "It seems like the"
-	line "purpose of your"
-	para "crew is only to"
-	line "waste time."
+	ctxt "Pare che lo scopo"
+	line "della tua banda"
+	para "sia solo perdere"
+	line "tempo."
 
 	para "<...>"
 
-	para "<...>Wait."
+	para "<...>Aspetta."
 
-	para "Then why are the"
-	line "cops looking for"
-	cont "you guys?"
+	para "E allora perché"
+	line "la polizia vi"
+	cont "sta cercando?"
 	done
 
 Route85_Trainer_2:
@@ -69,33 +70,33 @@ Route85_Trainer_2:
 	jumptext .after_battle_not_undercover_text
 
 .before_battle_text
-	ctxt "Are you looking"
-	line "for your buddy?"
+	ctxt "Stai cercando il"
+	line "tuo compare?"
 	done
 
 .battle_won_text
-	ctxt "Fine, I'll stay"
-	line "out of your way."
+	ctxt "Va bene, non ti"
+	line "intralcio più."
 	done
 
 .after_battle_not_undercover_text
-	ctxt "I'm scared of"
-	line "those Palette"
-	cont "Patrollers."
+	ctxt "Quei Palette"
+	line "Patroller mi"
+	cont "fanno paura."
 
-	para "I've heard that"
-	line "they do what they"
-	para "want without"
-	line "worrying about"
-	cont "consequences."
+	para "Ho sentito che"
+	line "fanno quel che"
+	para "vogliono senza"
+	line "pensare alle"
+	cont "conseguenze."
 	done
 
 .after_battle_undercover_text
-	ctxt "As long as it"
-	line "doesn't involve"
-	para "me, I won't be"
-	line "reporting your"
-	cont "shenanigans."
+	ctxt "Finché non mi"
+	line "riguarda, non"
+	para "denuncerò le"
+	line "vostre"
+	cont "marachelle."
 	done
 
 Route85Officer:
@@ -127,43 +128,44 @@ Route85Officer:
 	ret
 
 .officer_text
-	ctxt "Officer: Great"
-	line "job. I knew you"
-	cont "could do it."
+	ctxt "Agente: Ottimo"
+	line "lavoro. Sapevo"
+	cont "che ce l'avresti"
+	cont "fatta."
 	sdone
 
 .black_text
-	ctxt "Black: Why did I"
-	line "fall for that?"
+	ctxt "Black: Come ho"
+	line "fatto a cascarci?"
 	sdone
 
 .need_suit_back_text
-	ctxt "I'll need that"
-	line "suit back."
+	ctxt "Mi serve indietro"
+	line "quella divisa."
 	sdone
 
 .after_arrest_text
-	ctxt "The guard in front"
-	line "of the quarry's Gym"
-	para "will let you"
-	line "through now."
+	ctxt "La guardia davanti"
+	line "alla Palestra"
+	para "della cava ora ti"
+	line "farà passare."
 
-	para "Please also take"
-	line "this gift."
+	para "Accetta anche"
+	line "questo regalo."
 	sdone
 
 .after_giving_HM_text
-	ctxt "HM05 is Rock"
-	line "Smash."
+	ctxt "La MN05 è"
+	line "Spaccaroccia."
 
-	para "You'll be able to"
-	line "break loose rocks"
-	cont "with this."
+	para "Con questa potrai"
+	line "frantumare le"
+	cont "rocce friabili."
 
-	para "However, you'll"
-	line "need the city's"
-	para "badge before you"
-	line "can use this!"
+	para "Però ti servirà"
+	line "la Medaglia della"
+	para "città prima di"
+	line "poterla usare!"
 	done
 
 Route85PaletteBlack:
@@ -178,24 +180,25 @@ Route85PaletteBlack:
 	jumptext .text
 
 .text
-	ctxt "Hey."
+	ctxt "Ehi."
 
-	para "Just taking a"
-	line "smoke break."
+	para "Sto solo facendo"
+	line "una pausa."
 
 	para "<...>"
 
-	para "Oh, what?"
+	para "Eh? Come?"
 
-	para "You found our"
-	line "leader, really?"
+	para "Hai trovato il"
+	line "nostro capo,"
+	cont "davvero?"
 
-	para "Lead the way."
+	para "Fai strada."
 	done
 
 .already_following_text
-	ctxt "So, are we going"
-	line "or what?"
+	ctxt "Allora, andiamo"
+	line "o no?"
 	done
 
 Route85_MapEventHeader:: db 0, 0

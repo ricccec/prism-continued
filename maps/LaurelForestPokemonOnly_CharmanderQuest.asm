@@ -103,59 +103,61 @@ LaurelForestPokemonOnlyCharmander:
 	step_end
 
 .explanation_text
-	ctxt "Help!"
+	ctxt "Aiuto!"
 
-	para "Some very mean"
-	line "scientists dug for"
-	para "fossils here, and"
-	line "it's blocked me off"
-	cont "from my own house!"
+	para "Dei perfidi"
+	line "scienziati hanno"
+	para "scavato qui per i"
+	line "fossili e ora non"
+	para "posso tornare a"
+	line "casa mia!"
 
-	para "There has to be"
-	line "some way to get"
-	para "the water out of"
-	line "the way<...>?"
+	para "Ci sarà un modo"
+	line "per togliere di"
+	para "mezzo l'acqua<...>?"
 	done
 
 .first_rock_text
-	ctxt "Large rock?"
+	ctxt "Un macigno?"
 
-	para "That might work!"
+	para "Potrebbe"
+	line "funzionare!"
 
-	para "Push it over!"
+	para "Spingilo giù!"
 	sdone
 
 .second_rock_text
-	ctxt "Another rock!"
+	ctxt "Un altro macigno!"
 
-	para "Let's see if this"
-	line "will work<...>"
+	para "Vediamo se"
+	line "funziona<...>"
 	sdone
 
 .both_rocks_text
-	ctxt "Two large rocks?"
+	ctxt "Due macigni?"
 
-	para "That might work!"
+	para "Potrebbe"
+	line "funzionare!"
 
-	para "Push them both"
-	line "over!"
+	para "Spingili giù"
+	line "entrambi!"
 	sdone
 
 .need_another_rock_text
-	ctxt "Hmm<...> one rock isn't"
-	line "enough to block"
-	cont "off the water."
+	ctxt "Mmm<...> un macigno"
+	line "solo non basta a"
+	cont "bloccare l'acqua."
 
-	para "Maybe if we had"
-	line "another rock<...>"
+	para "Magari con un"
+	line "altro macigno<...>"
 	done
 
 .water_vanished_text
-	ctxt "Uh, wow, how did"
-	line "the water vanish"
-	cont "that fast?"
+	ctxt "Uh, wow, l'acqua"
+	line "è sparita così in"
+	cont "fretta?"
 
-	para "No matter. I'm"
-	line "coming back home,"
-	cont "mom and dad!"
+	para "Non importa: sto"
+	line "tornando a casa,"
+	cont "mamma e papà!"
 	sdone

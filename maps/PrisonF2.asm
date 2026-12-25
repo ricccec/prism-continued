@@ -137,10 +137,10 @@ PrisonF2Guard5:
 	jump PrisonF2_WarpToBelowFloor
 
 PrisonF2GuardTrap_Text_BeforeWarping:
-	ctxt "HALT!"
+	ctxt "ALT!"
 
-	para "You're not allowed"
-	line "up here."
+	para "Non puoi stare"
+	line "quassù."
 	sdone
 
 PrisonF2RoofCardGuard:
@@ -161,17 +161,17 @@ PrisonF2RoofCardGuard:
 	step_end
 
 .need_roof_card_text
-	ctxt "No one's allowed"
-	line "up here without a"
-	cont "special Roof Card."
+	ctxt "Quassù non entra"
+	line "nessuno senza la"
+	cont "Carta Tetto."
 	done
 
 .got_roof_card_text
-	ctxt "Well, it looks"
-	line "like you have the"
-	para "Roof Card, so I"
-	line "guess I'll let"
-	cont "you in."
+	ctxt "Beh, a quanto"
+	line "pare hai la"
+	para "Carta Tetto,"
+	line "quindi ti lascio"
+	cont "passare."
 	sdone
 
 PrisonF2_MapEventHeader:: db 0, 0

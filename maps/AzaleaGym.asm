@@ -5,98 +5,101 @@ AzaleaGym_MapScriptHeader:
 	db 0
 
 AzaleaGymSign:
-	ctxt "Azalea Town"
-	line "#mon Gym"
+	ctxt "Palestra #mon"
+	line "di Azalina"
 
-	para "Leader: Bugsy"
+	para "Capopalestra:"
+	line "Raffaello"
 	done
 
 AzaleaGym_Trainer_1:
 	trainer EVENT_AZALEA_GYM_TRAINER_1, LASS, 4, .before_battle_text, AzaleaGym_OhMyGoodnessText
 
-	ctxt "You really built a"
-	line "strong team."
+	ctxt "Hai messo su una"
+	line "bella squadra."
 
-	para "I admire that."
+	para "Ti ammiro."
 	done
 
 .before_battle_text
-	ctxt "There's no way we're"
-	line "letting you battle"
-	cont "the leader!"
+	ctxt "Non ti faremo"
+	line "mai sfidare il"
+	cont "Capopalestra!"
 	done
 
 AzaleaGym_Trainer_2:
 	trainer EVENT_AZALEA_GYM_TRAINER_2, BUG_CATCHER, 8, .before_battle_text, .battle_won_text
 
-	ctxt "I guess I'd better"
-	line "train a bit more!"
+	ctxt "Mi sa che devo"
+	line "allenarmi ancora!"
 	done
 
 .before_battle_text
-	ctxt "Bug #mon evolve"
-	line "young."
+	ctxt "I #mon di tipo"
+	line "Coleottero si"
+	cont "evolvono presto."
 
-	para "So they get"
-	line "stronger faster."
+	para "Così diventano"
+	line "forti prima."
 	done
 
 .battle_won_text
-	ctxt "However, just"
-	line "evolving isn't"
-	cont "enough!"
+	ctxt "Però evolversi"
+	line "non basta!"
 	done
 
 AzaleaGym_Trainer_3:
 	trainer EVENT_AZALEA_GYM_TRAINER_3, BUG_CATCHER, 7, .before_battle_text, .battle_won_text
 
-	ctxt "I met a cool girl"
-	line "who loves bug"
-	cont "#mon."
+	ctxt "Ho conosciuto una"
+	line "ragazza che adora"
+	cont "i tipi Coleottero."
 	done
 
 .before_battle_text
-	ctxt "Bug #mon are"
-	line "rad!"
+	ctxt "I tipi Coleottero"
+	line "spaccano!"
 
-	para "Here's the proof"
-	line "coming at ya!"
+	para "E ora ti arriva"
+	line "la prova!"
 	done
 
 .battle_won_text
-	ctxt "Well, you're tough,"
-	line "that's for sure."
+	ctxt "Beh, sei in gamba,"
+	line "non c'è dubbio."
 	done
 
 AzaleaGym_Trainer_4:
 	trainer EVENT_AZALEA_GYM_TRAINER_4, LASS, 5, .before_battle_text, AzaleaGym_OhMyGoodnessText
 
-	ctxt "I'm ashamed of my"
-	line "loss."
+	ctxt "Che vergogna,"
+	line "ho perso."
 	done
 
 .before_battle_text
-	ctxt "Wait!"
+	ctxt "Aspetta!"
 
-	para "Don't rush to"
-	line "Bugsy, battle us"
-	cont "first!"
+	para "Non correre da"
+	line "Raffaello: prima"
+	cont "sfida noi!"
 	done
 
 AzaleaGym_Trainer_5:
 	trainer EVENT_AZALEA_GYM_TRAINER_5, BUG_CATCHER, 9, .before_battle_text, .battle_won_text
 
-	ctxt "All we can do is"
-	line "grow and get"
-	cont "better as a team."
+	ctxt "Possiamo solo"
+	line "crescere e"
+	para "migliorare,"
+	line "come squadra."
 	done
 
 .before_battle_text
-	ctxt "I grew up with my"
-	line "#mon."
+	ctxt "Sono cresciuto"
+	line "coi miei #mon."
 
-	para "I couldn't imagine"
-	line "it any other way."
+	para "Non saprei"
+	line "immaginarmi"
+	cont "diversamente."
 	done
 
 .battle_won_text
@@ -127,82 +130,85 @@ AzaleaGymBugsy:
 	jumptext .after_giving_TM_text
 
 .before_battle_text
-	ctxt "I'm Bugsy."
+	ctxt "Sono Raffaello."
 
-	para "I never lose when"
-	line "it comes to bug"
-	cont "#mon!"
+	para "Coi #mon"
+	line "Coleottero non"
+	cont "perdo mai!"
 
-	para "You can consider"
-	line "me the authority"
-	cont "on bug #mon!"
+	para "Puoi considerarmi"
+	line "la massima"
+	para "autorità sui tipi"
+	line "Coleottero!"
 
-	para "I've learned a"
-	line "lot over the"
-	para "years - let me"
-	line "show you."
+	para "Ho imparato tanto"
+	line "negli anni:"
+	para "lascia che te lo"
+	line "dimostri."
 	sdone
 
 .battle_won_text
-	ctxt "You are amazing!"
+	ctxt "Incredibile!"
 
-	para "There will always"
-	line "be something new"
-	para "to learn about"
-	line "bug #mon!"
+	para "C'è sempre"
+	line "qualcosa di nuovo"
+	para "da imparare sui"
+	line "tipi Coleottero!"
 
-	para "Please take the"
-	line "Hive Badge!"
+	para "Prendi la"
+	line "Medaglia Alveare!"
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "Hive Badge."
+	ctxt "<PLAYER> riceve"
+	line "Medaglia Alveare."
 	done
 
 .before_giving_TM_text
-	ctxt "Please take this"
-	line "gift as well;"
-	cont "you deserve it."
+	ctxt "Accetta anche"
+	line "questo regalo:"
+	cont "te lo meriti."
 	sdone
 
 .after_giving_TM_text
-	ctxt "This bug TM works"
-	line "for all #mon"
-	cont "with horns."
+	ctxt "Questa MT"
+	line "Coleottero va bene"
+	para "per ogni #mon"
+	line "con le corna."
 
-	para "That way, even"
-	line "more #mon can"
-	para "harness the"
-	line "power of bugs!"
+	para "Così anche altri"
+	line "#mon potranno"
+	para "sfruttare il"
+	line "potere dei"
+	cont "Coleottero!"
 	done
 
 .after_battle_text
-	ctxt "Bug #mon are"
-	line "deep."
+	ctxt "I tipi Coleottero"
+	line "sono un mondo."
 
-	para "There's an"
-	line "endless amount"
+	para "Hanno infiniti"
+	line "misteri ancora"
 
-	para "of mysteries to"
-	line "be explored."
+	para "tutti da"
+	line "esplorare."
 	done
 
 AzaleaGymGuide:
-	ctxt "Yo, challenger!"
+	ctxt "Ehi, sfidante!"
 
-	para "Bugsy's knowledge"
-	line "of insect #mon"
-	cont "is enormous!"
+	para "Raffaello sa"
+	line "tutto sui #mon"
+	cont "Coleottero!"
 
-	para "Try taking them"
-	line "down with fire and"
-	cont "flying #mon!"
+	para "Prova a batterli"
+	line "con tipi Fuoco"
+	cont "e Volante!"
 	done
 
 AzaleaGym_OhMyGoodnessText:
 	; this is used by more than one trainer
-	ctxt "Oh my goodness<...>"
+	ctxt "Oh, santo cielo<...>"
 	done
 
 AzaleaGym_MapEventHeader:: db 0, 0

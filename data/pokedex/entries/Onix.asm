@@ -1,15 +1,15 @@
-	ctxt "Rock Snake" ; species name
+	ctxt "Serpesasso" ; species name
 	done
 	dw 88, 2100 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "As it digs through"
-	next "the ground, it"
-	next "absorbs many hard"
+	ctxt "Scavando nel"
+	next "terreno assorbe"
+	next "molti materiali"
 	done
 .page2
-	ctxt "objects. This is"
-	next "what makes its"
-	next "body so solid."
+	ctxt "duri. È questo a"
+	next "rendere il suo"
+	next "corpo così solido."
 	done

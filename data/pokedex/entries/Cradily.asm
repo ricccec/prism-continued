@@ -1,15 +1,15 @@
-	ctxt "Barnacle" ; species name
+	ctxt "Lepade" ; species name
 	done
 	dw 15, 604 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It lives in warm"
-	next "seas. Its heavy"
-	next "body weighs it"
+	ctxt "Vive nei mari cal-"
+	next "di. Il corpo pe-"
+	next "sante gli impedi-"
 	done
 .page2
-	ctxt "down so it won't"
-	next "get washed away in"
-	next "rough weather."
+	ctxt "sce di essere tra-"
+	next "scinato via dalle"
+	next "tempeste."
 	done

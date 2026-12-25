@@ -1,95 +1,99 @@
 BattleText::
 
 WildPokemonAppearedText::
-	ctxt "Wild <EMON>"
-	line "appeared!"
+	ctxt "Un <EMON>"
+	line "selvatico appare!"
 	prompt
 
 HookedPokemonAttackedText::
-	ctxt "The hooked"
-	line "<EMON>"
-	cont "attacked!"
+	ctxt "<EMON>"
+	line "preso all'amo"
+	cont "attacca!"
 	prompt
 
 PokemonFellFromTreeText::
-	ctxt "<EMON> fell"
-	line "out of the tree!"
+	ctxt "<EMON> cade"
+	line "dall'albero!"
 	prompt
 
 WantsToBattleText::
 	ctxt "<ENEMY>"
-	line "wants to battle!"
+	line "vuole lottare!"
 	prompt
 
 BattleText_WildFled::
-	ctxt "Wild <EMON>"
-	line "fled!"
+	ctxt "<EMON>"
+	line "selvatico fugge!"
 	prompt
 
 BattleText_EnemyFled::
-	ctxt "Enemy <EMON>"
-	line "fled!"
+	ctxt "<EMON> nemico"
+	line "fugge!"
 	prompt
 
 HurtByPoisonText::
-	ctxt "<USER>"
-	line "is hurt by poison!"
+	ctxt "Il veleno ferisce"
+	line "<USER>!"
 	prompt
 
 PoisonHealText::
 	ctxt "<USER>"
-	line "recovered with"
-	cont "Poison Heal!"
+	line "si cura con"
+	cont "Fondotossina!"
 	prompt
 
 HurtByBurnText::
-	ctxt "<USER>'s"
-	line "hurt by its burn!"
+	ctxt "<USER>"
+	line "soffre per la"
+	cont "scottatura!"
 	prompt
 
 LeechSeedSapsText::
-	ctxt "Leech Seed saps"
+	ctxt "Parassiseme drena"
 	line "<USER>!"
 	prompt
 
 LiquidOozeHurtsText::
-	ctxt "Leech Seed saps"
-	line "<USER>'s"
-	cont "Liquid Ooze!"
+	ctxt "Parassiseme drena"
+	line "la Melma di"
+	cont "<USER>!"
 	prompt
 
 HasANightmareText::
 	ctxt "<USER>"
-	line "has a Nightmare!"
+	line "è preda di un"
+	cont "Incubo!"
 	prompt
 
 HurtByCurseText::
-	ctxt "<USER>'s"
-	line "hurt by the Curse!"
+	ctxt "<USER>"
+	line "soffre per la"
+	cont "Maledizione!"
 	prompt
 
 SandstormHitsText::
-	ctxt "The Sandstorm hits"
-	line "<USER>!"
+	ctxt "La tempesta di"
+	line "sabbia colpisce"
+	cont "<USER>!"
 	prompt
 
 HailHitsText::
-	ctxt "The Hail bombards"
-	line "<USER>!"
+	ctxt "La grandine"
+	line "colpisce"
+	cont "<USER>!"
 	prompt
 
 PerishCountText::
-	ctxt "<USER>'s"
-	line "Perish count is @"
+	ctxt "Conto di"
+	line "<USER>: @"
 	deciram wd265, 1, 1
 	text "!"
 	prompt
 
 FinalChanceText::
-	ctxt "<USER>"
-	line "has @"
+	ctxt "<USER>:"
+	line "turni rimasti: @"
 	deciram wd265, 1, 1
-	ctxt " turn@"
 	start_asm
 	ld hl, .text
 	ld a, [wd265]
@@ -98,1212 +102,1240 @@ FinalChanceText::
 	inc hl
 	ret
 .text
-	text "s left!" ;do not compress!
+	text "!" ;do not compress!
 	prompt
 
 BattleText_TargetRecoveredWithItem::
 	ctxt "<TARGET>"
-	line "recovered with"
+	line "si cura con"
 	cont "<STRBF1>."
 	prompt
 
 BattleText_UserItemLetItMoveFirst::
-	ctxt "<USER>'s"
-	line "<STRBF1> let it"
-	cont "move first."
+	ctxt "<USER>"
+	line "agisce prima"
+	cont "grazie a"
+	cont "<STRBF1>."
 	prompt
 
 BattleText_UserRecoveredPPUsing::
 	ctxt "<USER>"
-	line "recovered PP using"
+	line "recupera PP con"
 	cont "<STRBF1>."
 	prompt
 
 BattleText_TargetWasHitByFutureSight::
 	ctxt "<TARGET>"
-	line "was hit by Future"
-	cont "Sight!"
+	line "è colpito da"
+	cont "Divinazione!"
 	prompt
 
 BattleText_SafeguardFaded::
-	ctxt "<USER>'s"
-	line "Safeguard faded!"
+	ctxt "La Salvaguardia"
+	line "di <USER>"
+	cont "svanisce!"
 	prompt
 
 BattleText_PkmnLightScreenFell::
-	ctxt "<STRBF1> #mon's"
-	line "Light Screen fell!"
+	ctxt "Schermoluce dei"
+	line "#mon di"
+	cont "<STRBF1>"
+	cont "svanisce!"
 	prompt
 
 BattleText_PkmnReflectFaded::
-	ctxt "<STRBF1> #mon's"
-	line "Reflect faded!"
+	ctxt "Riflesso dei"
+	line "#mon di"
+	cont "<STRBF1>"
+	cont "svanisce!"
 	prompt
 
 BattleText_RainContinuesToFall::
-	ctxt "Rain continues to"
-	line "fall."
+	ctxt "La pioggia"
+	line "continua a cadere."
 	prompt
 
 BattleText_TheSunlightIsStrong::
-	ctxt "The sunlight is"
-	line "strong."
+	ctxt "La luce del sole"
+	line "è intensa."
 	prompt
 
 BattleText_TheSandstormRages::
-	ctxt "The sandstorm"
-	line "rages."
+	ctxt "La tempesta di"
+	line "sabbia infuria."
 	prompt
 
 BattleText_HailContinuesToFall::
-	ctxt "Hail continues to"
-	line "fall."
+	ctxt "La grandine"
+	line "continua a cadere."
 	prompt
 
 BattleText_TheRainStopped::
-	ctxt "The rain stopped."
+	ctxt "Ha smesso di"
+	line "piovere."
 	prompt
 
 BattleText_TheSunlightFaded::
-	ctxt "The sunlight"
-	line "faded."
+	ctxt "La luce del sole"
+	line "svanisce."
 	prompt
 
 BattleText_TheSandstormSubsided::
-	ctxt "The sandstorm"
-	line "subsided."
+	ctxt "La tempesta di"
+	line "sabbia si placa."
 	prompt
 
 BattleText_TheHailStopped::
-	ctxt "The hail stopped."
+	ctxt "La grandine"
+	line "è cessata."
 	prompt
 
 
 BattleText_WildPkmnFainted::
-	ctxt "Wild <EMON>"
-	line "fainted!"
+	ctxt "<EMON>"
+	line "selvatico è"
+	cont "esausto!"
 	prompt
 
 BattleText_EnemyPkmnFainted::
-	ctxt "Enemy <EMON>"
-	line "fainted!"
+	ctxt "<EMON> nemico"
+	line "è esausto!"
 	prompt
 
 GotMoneyForWinningText::
-	text "<PLAYER> got ¥@"
+	text "<PLAYER>: ¥@"
 	deciram wBattleReward, 3, 6
 	ctxt ""
-	line "for winning!"
+	line "per la vittoria!"
 	prompt
 
 BattleText_EnemyWasDefeated::
-	ctxt "<ENEMY>"
-	line "was defeated!"
+	ctxt "Hai battuto"
+	line "<ENEMY>!"
 	prompt
 
 TiedAgainstText::
-	ctxt "Tied against"
+	ctxt "Pareggio contro"
 	line "<ENEMY>!"
 	prompt
 
 SentSomeToBankText::
-	text "<PLAYER> got ¥@"
+	text "<PLAYER>: ¥@"
 	deciram wBattleReward, 3, 6
 	ctxt ""
-	line "for winning!"
-	para "Sent some to the"
-	line "bank!"
+	line "per la vittoria!"
+	para "Una parte va in"
+	line "banca!"
 	prompt
 
 SentHalfToBankText::
-	ctxt "Sent half to the"
-	line "bank!"
+	ctxt "Metà va in banca!"
 	prompt
 
 SentAllToBankText::
-	ctxt "Sent all to the"
-	line "bank!"
+	ctxt "Tutto va in banca!"
 	prompt
 
 BattleText_PkmnFainted::
 	ctxt "<BMON>"
-	line "fainted!"
+	line "è esausto!"
 	prompt
 
 BattleText_UseNextMon::
-	ctxt "Use next #mon?"
+	ctxt "Usare il prossimo"
+	line "#mon?"
 	done
 
 LostAgainstText::
-	ctxt "Lost against"
+	ctxt "Hai perso contro"
 	line "<ENEMY>!"
 	prompt
 
 BattleText_EnemyIsAboutToUseWillPlayerChangePkmn::
 	ctxt "<ENEMY>"
-	line "is about to use"
+	line "sta per usare"
 	cont "<EMON>."
 
-	para "Will <PLAYER>"
-	line "change #mon?"
+	para "Vuoi cambiare"
+	line "#mon?"
 	done
 
 BattleText_EnemySentOut::
 	ctxt "<ENEMY>"
-	line "sent out"
+	line "manda in campo"
 	cont "<EMON>!"
 	done
 
 BattleText_TheresNoWillToBattle::
-	ctxt "There's no will"
-	line "to battle!"
+	ctxt "Non c'è voglia di"
+	line "lottare!"
 	prompt
 
 BattleText_AnEGGCantBattle::
-	ctxt "An egg can't"
-	line "battle!"
+	ctxt "Un uovo non può"
+	line "lottare!"
 	prompt
 
 BattleText_TheresNoEscapeFromTrainerBattle::
-	ctxt "No! There's no"
-	line "running from a"
-	cont "trainer battle!"
+	ctxt "No! Non si fugge"
+	line "da una lotta fra"
+	cont "Allenatori!"
 	prompt
 
 BattleText_GotAwaySafely::
-	ctxt "Got away safely!"
+	ctxt "Scampato pericolo!"
 	prompt
 
 BattleText_UserFledUsingItsStringBuffer1::
 	ctxt "<USER>"
-	line "fled using its"
+	line "fugge grazie a"
 	cont "<STRBF1>!"
 	prompt
 
 BattleText_CantEscape::
-	ctxt "Can't escape!"
+	ctxt "Fuga impossibile!"
 	prompt
 
 BattleText_UserHurtBySpikes::
-	ctxt "<USER>'s"
-	line "hurt by Spikes!"
+	ctxt "<USER>"
+	line "soffre per le"
+	cont "Punte!"
 	prompt
 
 RecoveredUsingText::
 	ctxt "<TARGET>"
-	line "recovered using a"
+	line "si cura con"
 	cont "<STRBF1>!"
 	prompt
 
 RecoveredUsingText2::
 	ctxt "<TARGET>"
-	line "recovered using an"
+	line "si cura con"
 	cont "<STRBF1>!"
 	prompt
 
 BattleText_BattleCantFightEagulou::
-	ctxt "You can't fight"
-	line "in Eagulou Park!"
+	ctxt "Vietato lottare"
+	line "a Eagulou Park!"
 	prompt
 
 BattleText_UsersStringBuffer1Activated::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	cont "activated!"
+	cont "si attiva!"
 	prompt
 
 BattleText_ItemsCantBeUsedHere::
-	ctxt "Items can't be"
-	line "used here."
+	ctxt "Qui non si possono"
+	line "usare strumenti."
 	prompt
 
 BattleText_PkmnIsAlreadyOut::
 	ctxt "<BMON>"
-	line "is already out."
+	line "è già in campo."
 	prompt
 
 BattleText_PkmnCantBeRecalled::
 	ctxt "<BMON>"
-	line "can't be recalled!"
+	line "non può rientrare!"
 	prompt
 
 BattleText_TheresNoPPLeftForThisMove::
-	ctxt "There's no PP left"
-	line "for this move!"
+	ctxt "Niente PP per"
+	line "questa mossa!"
 	prompt
 
 BattleText_TheMoveIsDisabled::
-	ctxt "The move is"
-	line "disabled!"
+	ctxt "La mossa è"
+	line "inibita!"
 	prompt
 
 BattleText_PkmnHasNoMovesLeft::
 	ctxt "<BMON>"
-	line "has no moves left!"
+	line "non ha più mosse!"
 	done
 
 BattleText_TargetsEncoreEnded::
-	ctxt "<TARGET>'s"
-	line "Encore ended!"
+	ctxt "<TARGET>:"
+	line "Ripeti termina!"
 	prompt
 
 BattleText_StringBuffer1GrewToLevel::
-	ctxt "<STRBF1> grew to"
-	line "level @"
+	ctxt "<STRBF1> sale al"
+	line "livello @"
 	deciram wCurPartyLevel, 1, 3
 	text "!"
 	done
 
 FastAsleepText::
 	ctxt "<USER>"
-	line "is fast asleep!"
+	line "sta dormendo!"
 	prompt
 
 WokeUpText::
 	ctxt "<USER>"
-	line "woke up!"
+	line "si sveglia!"
 	prompt
 
 WokeUpWithEarlyBirdText::
 	ctxt "<USER>"
-	line "woke up with"
-	cont "Early Bird!"
+	line "si sveglia con"
+	cont "Sveglialampo!"
 	prompt
 
 AllWokeUpText::
-	ctxt "All sleeping"
-	line "#mon woke up!"
+	ctxt "Tutti i #mon"
+	line "dormienti si"
+	cont "svegliano!"
 	prompt
 
 FrozenSolidText::
 	ctxt "<USER>"
-	line "is frozen solid!"
+	line "è congelato!"
 	prompt
 
 FlinchedText::
 	ctxt "<USER>"
-	line "flinched!"
+	line "tentenna!"
 	prompt
 
 MustRechargeText::
 	ctxt "<USER>"
-	line "must recharge!"
+	line "deve ricaricarsi!"
 	prompt
 
 DisabledNoMoreText::
-	ctxt "<USER>'s"
-	line "disabled no more!"
+	ctxt "<USER>"
+	line "non è più inibito!"
 	prompt
 
 IsConfusedText::
 	ctxt "<USER>"
-	line "is confused!"
+	line "è confuso!"
 	prompt
 
 IsFatiguedText::
 	ctxt "<USER>"
-	line "was confused"
-	cont "due to fatigue!"
+	line "è confuso per la"
+	cont "stanchezza!"
 	prompt
 
 HurtItselfText::
-	ctxt "It hurt itself in"
-	line "its confusion!"
+	ctxt "Si ferisce nella"
+	line "confusione!"
 	prompt
 
 ConfusedNoMoreText::
-	ctxt "<USER>'s"
-	line "confused no more!"
+	ctxt "<USER>"
+	line "non è più confuso!"
 	prompt
 
 AllConfusedNoMoreText::
-	ctxt "All #mon are no"
-	line "longer confused!"
+	ctxt "Nessun #mon è"
+	line "più confuso!"
 	prompt
 
 BecameConfusedText::
 	ctxt "<TARGET>"
-	line "became confused!"
+	line "è confuso!"
 	prompt
 
 BattleText_ItemHealedConfusion::
-	ctxt "A <STRBF1> rid"
-	line "<TARGET>"
-	cont "of its confusion."
+	ctxt "<STRBF1> cura"
+	line "la confusione di"
+	cont "<TARGET>."
 	prompt
 
 AlreadyConfusedText::
-	ctxt "<TARGET>'s"
-	line "already confused!"
+	ctxt "<TARGET>"
+	line "è già confuso!"
 	prompt
 
 BattleText_UsersHurtByStringBuffer1::
-	ctxt "<USER>'s"
-	line "hurt by"
+	ctxt "<USER>"
+	line "soffre per"
 	cont "<STRBF1>!"
 	prompt
 
 BattleText_UserWasReleasedFromStringBuffer1::
 	ctxt "<USER>"
-	line "was released from"
+	line "è libero da"
 	cont "<STRBF1>!"
 	prompt
 
 UsedBindText::
 	ctxt "<USER>"
-	line "used Bind on"
+	line "usa Legatutto su"
 	cont "<TARGET>!"
 	prompt
 
 WasTrappedText::
 	ctxt "<TARGET>"
-	line "was trapped!"
+	line "è intrappolato!"
 	prompt
 
 WrappedByText::
 	ctxt "<TARGET>"
-	line "was wrapped by"
+	line "è avvolto da"
 	cont "<USER>!"
 	prompt
 
 HungOnText::
 	ctxt "<TARGET>"
-	line "hung on with"
+	line "resiste grazie a"
 	cont "<STRBF1>!"
 	prompt
 
 EnduredText::
 	ctxt "<TARGET>"
-	line "endured the hit!"
+	line "resiste al colpo!"
 	prompt
 
 InLoveWithText::
 	ctxt "<USER>"
-	line "is in love with"
+	line "è innamorato di"
 	cont "<TARGET>!"
 	prompt
 
 InfatuationText::
-	ctxt "<USER>'s"
-	line "infatuation kept"
-	cont "it from attacking!"
+	ctxt "L'amore blocca"
+	line "<USER>!"
 	prompt
 
 AllCameToSensesText::
-	ctxt "All #mon came"
-	line "to their senses!"
+	ctxt "Tutti i #mon"
+	line "tornano in sé!"
 	prompt
 
 DisabledMoveText::
-	ctxt "<USER>'s"
-	line "<STRBF1> is"
-	cont "disabled!"
+	ctxt "<USER>:"
+	line "<STRBF1>"
+	cont "è inibita!"
 	prompt
 
 LoafingAroundText::
 	ctxt "<USER>"
-	line "is loafing around."
+	line "sta oziando."
 	prompt
 
 BeganToNapText::
-	ctxt "<BMON> began"
-	line "to nap!"
+	ctxt "<BMON>"
+	line "fa un pisolino!"
 	prompt
 
 WontObeyText::
-	ctxt "<BMON> won't"
-	line "obey!"
+	ctxt "<BMON>"
+	line "non obbedisce!"
 	prompt
 
 TurnedAwayText::
-	ctxt "<BMON> turned"
-	line "away!"
+	ctxt "<BMON>"
+	line "guarda altrove!"
 	prompt
 
 IgnoredOrdersText::
-	ctxt "<BMON> ignored"
-	line "orders!"
+	ctxt "<BMON>"
+	line "ignora gli ordini!"
 	prompt
 
 IgnoredSleepingText::
-	ctxt "<BMON> ignored"
-	line "orders<...> sleeping!"
+	ctxt "<BMON>"
+	line "ignora gli ordini"
+	cont "<...> dorme!"
 	prompt
 
 NoPPLeftText::
-	ctxt "But no PP is left"
-	line "for the move!"
+	ctxt "Ma non ci sono PP"
+	line "per la mossa!"
 	prompt
 
 HasNoPPLeftText::
 	ctxt "<USER>"
-	line "has no PP left for"
+	line "non ha PP per"
 	cont "<STRBF2>!"
 	prompt
 
 WentToSleepText::
 	ctxt "<USER>"
-	line "went to sleep!"
+	line "si addormenta!"
 	done
 
 RestedText::
 	ctxt "<USER>"
-	line "fell asleep and"
-	cont "became healthy!"
+	line "dorme e recupera"
+	cont "la salute!"
 	done
 
 RegainedHealthText::
 	ctxt "<USER>"
-	line "regained health!"
+	line "recupera salute!"
 	prompt
 
 AttackMissedText::
-	ctxt "<USER>'s"
-	line "attack missed!"
+	ctxt "L'attacco di"
+	line "<USER>"
+	cont "è mancato!"
 	prompt
 
 CrashedText::
 	ctxt "<USER>"
-	line "kept going and"
-	cont "crashed!"
+	line "continua e si"
+	cont "schianta!"
 	prompt
 
 UnaffectedText::
-	ctxt "<TARGET>'s"
-	line "unaffected!"
+	ctxt "Nessun effetto su"
+	line "<TARGET>!"
 	prompt
 
 DoesntAffectText::
-	ctxt "It doesn't affect"
+	ctxt "Non ha effetto su"
 	line "<TARGET>!"
 	prompt
 
 CriticalHitText::
-	ctxt "A critical hit!"
+	ctxt "Brutto colpo!"
 	prompt
 
 SuperEffectiveText::
-	ctxt "It's super-"
-	line "effective!"
+	ctxt "È superefficace!"
 	prompt
 
 NotVeryEffectiveText::
-	ctxt "It's not very"
-	line "effective<...>"
+	ctxt "Non è molto"
+	line "efficace<...>"
 	prompt
 
 TookDownWithItText::
 	ctxt "<TARGET>"
-	line "took down"
-	para "<USER>"
-	line "along with it!"
+	line "trascina con sé"
+	para "<USER>!"
 	prompt
 
 RageBuildingText::
-	ctxt "<USER>'s"
-	line "rage is building!"
+	ctxt "<USER>:"
+	line "la sua Ira cresce!"
 	prompt
 
 GotAnEncoreText::
 	ctxt "<TARGET>"
-	line "got an encore!"
+	line "deve ripetere la"
+	cont "mossa!"
 	prompt
 
 SharedPainText::
-	ctxt "The battlers"
-	line "shared pain!"
+	ctxt "Il dolore è"
+	line "condiviso!"
 	prompt
 
 TookAimText::
 	ctxt "<USER>"
-	line "took aim!"
+	line "prende la mira!"
 	prompt
 
 DestinyBondEffectText::
-	ctxt "<USER>'s"
-	line "trying to take its"
-	cont "opponent with it!"
+	ctxt "<USER>"
+	line "vuole portare con"
+	cont "sé l'avversario!"
 	prompt
 
 SpiteEffectText::
-	ctxt "<TARGET>'s"
-	line "<STRBF1> was"
-	cont "reduced by @"
+	ctxt "<TARGET>:"
+	line "<STRBF1>"
+	cont "ridotta di @"
 	deciram wd265, 1, 1
 	text "!"
 	prompt
 
 BellChimedText::
-	ctxt "A bell chimed!"
+	ctxt "Suona una campana!"
 	prompt
 
 FellAsleepText::
 	ctxt "<TARGET>"
-	line "fell asleep!"
+	line "si addormenta!"
 	prompt
 
 AbilitySleepText::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	para "caused"
-	line "<TARGET>"
-	cont "to fall asleep!"
+	para "addormenta"
+	line "<TARGET>!"
 	prompt
 
 AlreadyAsleepText::
-	ctxt "<TARGET>'s"
-	line "already asleep!"
+	ctxt "<TARGET>"
+	line "sta già dormendo!"
 	prompt
 
 WasPoisonedText::
 	ctxt "<TARGET>"
-	line "was poisoned!"
+	line "è avvelenato!"
 	prompt
 
 AbilityPoisonText::
-	ctxt "<TARGET>'s"
-	line "poisoned by"
+	ctxt "<TARGET>"
+	line "è avvelenato da"
 	cont "<STRBF1>!"
 	prompt
 
 BadlyPoisonedText::
-	ctxt "<TARGET>'s"
-	line "badly poisoned!"
+	ctxt "<TARGET>"
+	line "è iperavvelenato!"
 	prompt
 
 AlreadyPoisonedText::
-	ctxt "<TARGET>'s"
-	line "already poisoned!"
+	ctxt "<TARGET>"
+	line "è già avvelenato!"
 	prompt
 
 SuckedHealthText::
-	ctxt "Sucked health from"
+	ctxt "Assorbe energia a"
 	line "<TARGET>!"
 	prompt
 
 DreamEatenText::
-	ctxt "<TARGET>'s"
-	line "dream was eaten!"
+	ctxt "Il sogno di"
+	line "<TARGET>"
+	cont "è divorato!"
 	prompt
 
 WasBurnedText::
 	ctxt "<TARGET>"
-	line "was burned!"
+	line "è scottato!"
 	prompt
 
 AbilityBurnedText::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	para "burned"
+	para "scotta"
 	line "<TARGET>!"
 	prompt
 
 DefrostedOpponentText::
 	ctxt "<TARGET>"
-	line "was defrosted!"
+	line "è scongelato!"
 	prompt
 
 MagmaArmorThawText::
 	ctxt "<USER>"
-	line "thawed due to"
-	cont "Magma Armor!"
+	line "si scongela con"
+	cont "Magmascudo!"
 	prompt
 
 AlreadyBurnedText::
-	ctxt "<TARGET>'s"
-	line "already burned!"
+	ctxt "<TARGET>"
+	line "è già scottato!"
 	prompt
 
 WasFrozenText::
 	ctxt "<TARGET>"
-	line "was frozen solid!"
+	line "è congelato!"
 	prompt
 
 WontRiseAnymoreText::
-	ctxt "<USER>'s"
-	line "<STRBF2> won't"
-	cont "rise anymore!"
+	ctxt "<USER>:"
+	line "<STRBF2>"
+	cont "non sale più!"
 	prompt
 
 WontDropAnymoreText::
-	ctxt "<TARGET>'s"
-	line "<STRBF2> won't"
-	cont "drop anymore!"
+	ctxt "<TARGET>:"
+	line "<STRBF2>"
+	cont "non scende più!"
 	prompt
 
 FledFromBattleText::
 	ctxt "<USER>"
-	line "fled from battle!"
+	line "fugge dalla lotta!"
 	prompt
 
 FledInFearText::
 	ctxt "<TARGET>"
-	line "fled in fear!"
+	line "fugge impaurito!"
 	prompt
 
 BlownAwayText::
 	ctxt "<TARGET>"
-	line "was blown away!"
+	line "è spazzato via!"
 	prompt
 
 PlayerHitTimesText::
-	ctxt "Hit @"
+	ctxt "Colpito @"
 	deciram wPlayerDamageTaken, 1, 1
-	ctxt " times!"
+	ctxt " volte!"
 	prompt
 
 EnemyHitTimesText::
-	ctxt "Hit @"
+	ctxt "Colpito @"
 	deciram wEnemyDamageTaken, 1, 1
-	ctxt " times!"
+	ctxt " volte!"
 	prompt
 
 MistText::
-	ctxt "<USER>'s"
-	line "shrouded in mist!"
+	ctxt "<USER>"
+	line "si avvolge nella"
+	cont "Nebbia!"
 	prompt
 
 ProtectedByMistText::
-	ctxt "<TARGET>'s"
-	line "protected by mist."
+	ctxt "<TARGET>"
+	line "è protetto dalla"
+	cont "Nebbia."
 	prompt
 
 GettingPumpedText::
-	ctxt "<USER>'s"
-	line "getting pumped!"
+	ctxt "<USER>"
+	line "è su di giri!"
 	prompt
 
 RecoilText::
-	ctxt "<USER>'s"
-	line "hit with recoil!"
+	ctxt "<USER>"
+	line "subisce il"
+	cont "contraccolpo!"
 	prompt
 
 MadeSubstituteText::
 	ctxt "<USER>"
-	line "made a substitute!"
+	line "crea un Sostituto!"
 	prompt
 
 HasSubstituteText::
 	ctxt "<USER>"
-	line "has a substitute!"
+	line "ha un Sostituto!"
 	prompt
 
 TooWeakSubText::
-	ctxt "Too weak to make"
-	line "a substitute!"
+	ctxt "Troppo debole per"
+	line "un Sostituto!"
 	prompt
 
 SubTookDamageText::
-	ctxt "The substitute"
-	line "took damage for"
+	ctxt "Il Sostituto para"
+	line "il colpo per"
 	cont "<TARGET>!"
 	prompt
 
 SubFadedText::
-	ctxt "<TARGET>'s"
-	line "substitute faded!"
+	ctxt "Il Sostituto di"
+	line "<TARGET>"
+	cont "svanisce!"
 	prompt
 
 WasSeededText::
 	ctxt "<TARGET>"
-	line "was seeded!"
+	line "è infestato!"
 	prompt
 
 EndNightmaresLeechSeedText::
-	ctxt "Nightmares and"
-	line "seeds have been"
-	cont "eliminated!"
+	ctxt "Incubi e semi"
+	line "sono eliminati!"
 	prompt
 
 EvadedText::
 	ctxt "<TARGET>"
-	line "evaded the attack!"
+	line "evita l'attacco!"
 	prompt
 
 WasDisabledText::
-	ctxt "<TARGET>'s"
-	line "<STRBF1> was"
-	cont "disabled!"
+	ctxt "<TARGET>:"
+	line "<STRBF1>"
+	cont "è inibita!"
 	prompt
 
 EndWallsText::
-	ctxt "All barriers"
-	line "have vanished!"
+	ctxt "Tutte le barriere"
+	line "svaniscono!"
 	prompt
 
 TransformedTypeText::
 	ctxt "<USER>"
-	line "transformed into"
-	cont "the <STRBF1>-type!"
+	line "diventa di tipo"
+	cont "<STRBF1>!"
 	prompt
 
 EliminatedStatsText::
-	ctxt "All stat changes"
-	line "were eliminated!"
+	ctxt "Tutte le modifiche"
+	line "alle statistiche"
+	cont "sono annullate!"
 	prompt
 
 TransformedText::
 	ctxt "<USER>"
-	line "transformed into"
+	line "si trasforma in"
 	cont "<STRBF1>!"
 	prompt
 
 LightScreenEffectText::
-	ctxt "<USER>'s"
-	line "Sp. Def rose!"
+	ctxt "<USER>:"
+	line "la Dif.Sp. sale!"
 	prompt
 
 ReflectEffectText::
-	ctxt "<USER>'s"
-	line "Defense rose!"
+	ctxt "<USER>:"
+	line "la Difesa sale!"
 	prompt
 
 NothingHappenedText::
-	ctxt "But nothing"
-	line "happened."
+	ctxt "Ma non è successo"
+	line "niente."
 	prompt
 
 ButItFailedText::
-	ctxt "But it failed!"
+	ctxt "Ma ha fallito!"
 	prompt
 
 ItFailedText::
-	ctxt "It failed!"
+	ctxt "Ha fallito!"
 	prompt
 
 DidntAffect1Text::
-	ctxt "It didn't affect"
+	ctxt "Non ha effetto su"
 	line "<TARGET>!"
 	prompt
 
 HPIsFullText::
-	ctxt "<USER>'s"
-	line "HP is full!"
+	ctxt "<USER>:"
+	line "PS al massimo!"
 	prompt
 
 DraggedOutText::
 	ctxt "<USER>"
-	line "was dragged out!"
+	line "è trascinato in"
+	cont "campo!"
 	prompt
 
 ParalyzedText::
-	ctxt "<TARGET>'s"
-	line "paralyzed! Maybe"
-	cont "it can't attack!"
+	ctxt "<TARGET>"
+	line "è paralizzato!"
+	cont "Forse non"
+	cont "attaccherà!"
 	prompt
 
 PrzAbilityText::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	para "paralyzed"
+	para "paralizza"
 	line "<TARGET>!"
-	para "Maybe it can't"
-	line "attack!"
+	para "Forse non"
+	line "attaccherà!"
 	prompt
 
 FullyParalyzedText::
-	ctxt "<USER>'s"
-	line "fully paralyzed!"
+	ctxt "<USER>"
+	line "è paralizzato!"
+	cont "Non può muoversi!"
 	prompt
 
 AlreadyParalyzedText::
-	ctxt "<TARGET>'s"
-	line "already paralyzed!"
+	ctxt "<TARGET>"
+	line "è già paralizzato!"
 	prompt
 
 IsGuardingText::
-	ctxt "<USER>'s"
-	line "guarding itself!"
+	ctxt "<USER>"
+	line "si protegge!"
 	prompt
 
 ProtectedByText::
-	ctxt "<TARGET>'s"
-	line "protected by"
+	ctxt "<TARGET>"
+	line "è protetto da"
 	cont "<STRBF1>!"
 	prompt
 
 MirrorMoveFailedText::
-	ctxt "The Mirror Move"
-	next "failed!"
+	ctxt "Speculmossa"
+	next "fallisce!"
 	prompt
 
 StoleText::
 	ctxt "<USER>"
-	line "stole <STRBF1>"
-	cont "from its foe!"
+	line "ruba al nemico"
+	cont "<STRBF1>!"
 	prompt
 
 CantEscapeNowText::
 	ctxt "<TARGET>"
-	line "can't escape now!"
+	line "ora non può"
+	cont "fuggire!"
 	prompt
 
 StartedNightmareText::
 	ctxt "<TARGET>"
-	line "started to have a"
-	cont "nightmare!"
+	line "inizia ad avere"
+	cont "un incubo!"
 	prompt
 
 WasDefrostedText::
 	ctxt "<USER>"
-	line "was defrosted!"
+	line "è scongelato!"
 	prompt
 
 PutACurseText::
 	ctxt "<USER>"
-	line "cut its own HP and"
+	line "taglia i suoi PS e"
 
-	para "put a curse on"
+	para "maledice"
 	line "<TARGET>!"
 	prompt
 
 ProtectedItselfText::
 	ctxt "<USER>"
-	line "protected itself!"
+	line "si è protetto!"
 	prompt
 
 ProtectingItselfText::
-	ctxt "<TARGET>'s"
-	line "protecting itself!"
+	ctxt "<TARGET>"
+	line "si protegge!"
 	done
 
 SpikesText::
-	ctxt "Spikes scattered"
-	line "all around"
+	ctxt "Punte sparse"
+	line "intorno a"
 	cont "<TARGET>!"
 	prompt
 
 IdentifiedText::
 	ctxt "<USER>"
-	line "identified"
+	line "identifica"
 	cont "<TARGET>!"
 	prompt
 
 StartPerishText::
-	ctxt "Both #mon will"
-	line "faint in 3 turns!"
+	ctxt "Entrambi i #mon"
+	line "saranno esausti"
+	cont "in 3 turni!"
 	prompt
 
 SandstormBrewedText::
-	ctxt "A sandstorm"
-	line "brewed!"
+	ctxt "Si scatena una"
+	line "tempesta di"
+	cont "sabbia!"
 	prompt
 
 StartedToHailText::
-	ctxt "It started to"
-	line "hail!"
+	ctxt "Inizia a"
+	line "grandinare!"
 	prompt
 
 BracedItselfText::
 	ctxt "<USER>"
-	line "braced itself!"
+	line "si prepara"
+	cont "all'impatto!"
 	prompt
 
 FellInLoveText::
 	ctxt "<TARGET>"
-	line "fell in love!"
+	line "si innamora!"
 	prompt
 
 CuteCharmText::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	para "infatuated"
+	para "fa innamorare"
 	line "<TARGET>!"
 	prompt
 
 CoveredByVeilText::
-	ctxt "<USER>'s"
-	line "covered by a veil!"
+	ctxt "<USER>"
+	line "è avvolto da un"
+	cont "velo!"
 	prompt
 
 SafeguardProtectText::
 	ctxt "<TARGET>"
-	line "is protected by"
-	cont "Safeguard!"
+	line "è protetto da"
+	cont "Salvaguardia!"
 	prompt
 
 MagnitudeText::
-	ctxt "Magnitude @"
+	ctxt "Magnitudo @"
 	deciram wd265, 1, 1
 	text "!"
 	prompt
 
 ReleasedByText::
 	ctxt "<USER>"
-	line "was released by"
+	line "è liberato da"
 	cont "<TARGET>!"
 	prompt
 
 ShedLeechSeedText::
 	ctxt "<USER>"
-	line "shed Leech Seed!"
+	line "si libera di"
+	cont "Parassiseme!"
 	prompt
 
 BlewSpikesText::
 	ctxt "<USER>"
-	line "blew away Spikes!"
+	line "spazza via le"
+	cont "Punte!"
 	prompt
 
 DownpourText::
-	ctxt "A downpour"
-	line "started!"
+	ctxt "Inizia un"
+	line "acquazzone!"
 	prompt
 
 SunGotBrightText::
-	ctxt "The sunlight got"
-	line "bright!"
+	ctxt "La luce del sole"
+	line "si intensifica!"
 	prompt
 
 BellyDrumText::
 	ctxt "<USER>"
-	line "cut its HP and"
-	cont "maximized Attack!"
+	line "sacrifica PS e"
+	cont "porta l'Attacco"
+	cont "al massimo!"
 	prompt
 
 CopiedStatsText::
 	ctxt "<USER>"
-	line "copied the stat"
+	line "copia le modifiche"
 
-	para "changes of"
+	para "statistiche di"
 	line "<TARGET>!"
 	prompt
 
 ForesawAttackText::
 	ctxt "<USER>"
-	line "foresaw an attack!"
+	line "prevede un"
+	cont "attacco!"
 	prompt
 
 IgnoredOrders2Text::
 	ctxt "<USER>"
-	line "ignored orders!"
+	line "ignora gli ordini!"
 	prompt
 
 BattleText_LinkErrorBattleCanceled::
-	ctxt "Link error…"
+	ctxt "Errore di"
+	line "collegamento…"
 
-	para "The battle has"
-	line "been canceled…"
+	para "La lotta è stata"
+	line "annullata…"
 	prompt
 
 StartFinalChanceText::
 	ctxt "<USER>"
-	line "took its"
+	line "gioca la sua"
 	cont "Final Chance!"
 	prompt
 
 FinalChanceHealedText::
 	ctxt "<USER>"
-	line "was fully healed!"
+	line "si cura del tutto!"
 	prompt
 
 LavaPoolText::
-	ctxt "Lava pooled around"
+	ctxt "La lava circonda"
 	line "<TARGET>!"
 	prompt
 
 BattleText_UserBurnedByLavaPool::
-	ctxt "<USER>'s"
-	line "burned by"
+	ctxt "<USER>"
+	line "è scottato da"
 	cont "Lava Pool!"
 	prompt
 
 UserBecameTypeText::
 	ctxt "<USER>"
-	line "is now"
-	cont "<STRBF1>-type!"
+	line "ora è di tipo"
+	cont "<STRBF1>!"
 	prompt
 
 TargetBecameTypeText::
 	ctxt "<TARGET>"
-	line "is now"
-	cont "<STRBF1>-type!"
+	line "ora è di tipo"
+	cont "<STRBF1>!"
 	prompt
 
 UserBecameTypePartialText::
 	ctxt "<USER>"
-	line "is part"
-	cont "<STRBF1>-type!"
+	line "è in parte di"
+	cont "tipo <STRBF1>!"
 	prompt
 
 TargetBecameTypePartialText::
 	ctxt "<TARGET>"
-	line "is part"
-	cont "<STRBF1>-type!"
+	line "è in parte di"
+	cont "tipo <STRBF1>!"
 	prompt
 
 PrismSprayText::
-	ctxt "It became the"
-	line "<STRBF1>-type!"
+	ctxt "Diventa di tipo"
+	line "<STRBF1>!"
 	prompt
 
 HealedWithShellBellText::
 	ctxt "<USER>"
-	line "restored health"
-	cont "with Shell Bell!"
+	line "recupera PS con"
+	cont "Conchinella!"
 	prompt
 
 NaturePowerText::
-	ctxt "Nature Power"
-	line "turned into"
+	ctxt "Naturforza si"
+	line "trasforma in"
 	cont "<STRBF1>!"
 	prompt
 
 LiquidOozeText::
-	ctxt "It was hurt by"
-	line "<TARGET>'s"
-	cont "Liquid Ooze!"
+	ctxt "È ferito dalla"
+	line "Melma di"
+	cont "<TARGET>!"
 	prompt
 
 AbilityPreventsStatDownsText::
-	ctxt "<TARGET>'s"
+	ctxt "<TARGET>:"
 	line "<STRBF1>"
-	cont "prevents <STRBF2>"
-	cont "drops!"
+	cont "impedisce il calo"
+	cont "di <STRBF2>!"
 	prompt
 
 DroughtText::
-	ctxt "<USER>'s"
-	line "Drought intensi-"
-	cont "fied the sun's"
-	cont "rays!"
+	ctxt "<USER>:"
+	line "Siccità rende"
+	cont "intensa la luce"
+	cont "del sole!"
 	prompt
 
 DrizzleText::
-	ctxt "<USER>'s"
-	line "Drizzle started"
-	cont "a downpour!"
+	ctxt "<USER>:"
+	line "Piovischio causa"
+	cont "un acquazzone!"
 	prompt
 
 SandStreamText::
-	ctxt "<USER>'s"
-	line "Sand Stream"
-	cont "whipped up a"
-	cont "sandstorm!"
+	ctxt "<USER>:"
+	line "Sabbiafiume causa"
+	cont "una tempesta di"
+	cont "sabbia!"
 	prompt
 
 SnowWarningText::
-	ctxt "<USER>'s"
-	line "Snow Warning"
-	cont "caused a hail-"
-	cont "storm!"
+	ctxt "<USER>:"
+	line "Scendineve causa"
+	cont "una grandinata!"
 	prompt
 
 PressureText::
 	ctxt "<USER>"
-	line "is exerting its"
-	cont "Pressure!"
+	line "esercita la sua"
+	cont "Pressione!"
 	prompt
 
 AbilityStatDropText::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	para "cuts the opponent's"
-	line "<STRBF2>!"
+	para "riduce"
+	line "<STRBF2>"
+	cont "del nemico!"
 	prompt
 
 AbilityStatUpText::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	para "raised its"
+	para "aumenta"
 	line "<STRBF2>!"
 	prompt
 
 TraceText::
 	ctxt "<USER>"
-	line "traced"
-	para "<TARGET>'s"
-	line "<STRBF1>!"
+	line "copia"
+	para "<STRBF1> di"
+	line "<TARGET>!"
 	prompt
 
 ShedSkinText::
 	ctxt "<USER>"
-	line "recovered with"
-	cont "Shed Skin!"
+	line "si cura con Muta!"
 	prompt
 
 AbilityCantSleepText::
-	ctxt "<TARGET>'s"
+	ctxt "<TARGET>:"
 	line "<STRBF1>"
-	para "prevents sleep!"
+	para "previene il sonno!"
 	prompt
 
 InnerFocusText::
 	ctxt "<USER>"
-	line "won't flinch"
-	para "because of its"
-	line "Inner Focus!"
+	line "non tentenna"
+	para "grazie a"
+	line "Fuocodentro!"
 	prompt
 
 IceBodyText::
-	ctxt "<USER>'s"
-	line "healed by"
-	cont "Ice Body!"
+	ctxt "<USER>"
+	line "si cura con"
+	cont "Corpogelo!"
 	prompt
 
 FlashFireText::
-	ctxt "<TARGET>'s"
-	line "Flash Fire"
-	para "fuels its Fire-"
-	line "type moves!"
+	ctxt "<TARGET>:"
+	line "Fuocardore"
+	para "potenzia le mosse"
+	line "di tipo Fuoco!"
 	prompt
 
 BreaksTheMoldText::
 	ctxt "<USER>"
-	line "breaks the mold!"
+	line "infrange gli"
+	cont "schemi!"
 	prompt
 
 FriskText::
 	ctxt "<USER>"
-	line "frisked its foe"
+	line "fruga il nemico e"
 
-	para "and found one"
+	para "trova"
 	line "<STRBF1>!"
 	prompt
 
 AbilityHurtText::
-	ctxt "<USER>'s"
-	line "hurt by"
+	ctxt "<USER>"
+	line "è ferito da"
 	cont "<STRBF1>!"
 	prompt
 
 AbilityRestoreHPText::
-	ctxt "<USER>'s"
+	ctxt "<USER>:"
 	line "<STRBF1>"
-	cont "restored HP!"
+	cont "ripristina i PS!"
 	prompt
 
 AirLockText::
-	ctxt "The effects of"
-	line "weather vanished!"
+	ctxt "Gli effetti del"
+	line "meteo svaniscono!"
 	prompt
 
 BattleText_ForfeitChallenge::
-	ctxt "Forfeit the battle"
-	line "and end your chal-"
-	cont "lenge?"
+	ctxt "Vuoi arrenderti e"
+	line "terminare la"
+	cont "sfida?"
 	done
 
 BattleText_NoSwitchFinalChance::
-	ctxt "You can't switch"
-	line "out while under"
+	ctxt "Niente cambi"
+	line "durante la"
 	cont "Final Chance!"
 	prompt
 
 AbilityMakesMovesMissText::
 	ctxt "<TARGET>"
-	line "makes <STRBF2>"
-	para "moves miss with"
-	line "<STRBF1>!"
+	line "elude le mosse"
+	para "di tipo <STRBF2>"
+	line "con <STRBF1>!"
 	prompt
 
 MonPickedUpPickupItem::
-	ctxt "<STRBF2> picked"
-	line "up <STRBF1>!"
+	ctxt "<STRBF2>"
+	line "raccoglie"
+	cont "<STRBF1>!"
 	prompt
 
 PowerHerbText::
 	ctxt "<TARGET>"
-	line "became charged"
-	para "using its"
+	line "si carica subito"
+	para "grazie a"
 	line "<STRBF1>!"
 	prompt

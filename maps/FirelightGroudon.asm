@@ -23,35 +23,35 @@ FirelightGroudonStatue:
 	end
 
 .no_orb_text
-	ctxt "It appears to be"
-	line "a statue of a"
-	cont "fierce #mon."
+	ctxt "Sembra la statua"
+	line "di un #mon"
+	cont "feroce."
 
-	para "It's strangely"
-	line "holding out its"
-	cont "arms<...>"
+	para "Stranamente tende"
+	line "le braccia in"
+	cont "avanti<...>"
 
-	para "Maybe it's"
-	line "expecting a gift"
-	cont "from someone?"
+	para "Che si aspetti un"
+	line "regalo da"
+	cont "qualcuno?"
 	done
 
 .placed_orb_text
-	ctxt "Placed the Red"
-	line "Orb in the"
-	cont "statue's hands."
+	ctxt "Hai posato la"
+	line "Sfera Rossa tra le"
+	para "mani della"
+	line "statua."
 	sdone
 
 .groudon_wakes_up_text
-	ctxt "It started"
-	line "moving!"
+	ctxt "Si sta"
+	line "muovendo!"
 
-	para "This isn't a"
-	line "statue; it's a"
-	para "living #mon,"
-	line "and it looks like"
-	para "it's going to"
-	line "attack!"
+	para "Non è una statua:"
+	line "è un #mon"
+	para "vivo, e sembra"
+	line "sul punto di"
+	cont "attaccare!"
 	sdone
 
 FirelightGroudon_MapEventHeader:: db 0, 0

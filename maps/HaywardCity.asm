@@ -19,16 +19,17 @@ HaywardCity_GoldEgg:
 	db GOLD_EGG
 
 HaywardCityLabSign:
-	ctxt "Paleoseismology"
-	next "lab."
+	ctxt "Laboratorio di"
+	next "paleosismologia."
 	done
 
 HaywardCityIllegibleSign:
-	ctxt "This sign is full"
-	line "of graffiti."
+	ctxt "Il cartello è"
+	line "pieno di"
+	cont "graffiti."
 
-	para "It isn't readable"
-	line "anymore."
+	para "Non si legge"
+	line "più niente."
 	done
 
 HaywardCityMagnetTrainSign:
@@ -36,19 +37,20 @@ HaywardCityMagnetTrainSign:
 	done
 
 HaywardCityNPC1:
-	ctxt "I can't read that"
-	line "sign! I'm so mad!"
+	ctxt "Non riesco a"
+	line "leggere quel"
+	para "cartello! Che"
+	line "rabbia!"
 	done
 
 HaywardCityNPC2:
-	ctxt "This city sure has"
-	line "changed."
+	ctxt "Questa città è"
+	line "proprio cambiata."
 
-	para "I don't feel safe"
-	line "walking around"
-	para "town without a"
-	line "#mon to protect"
-	cont "me."
+	para "Non mi sento al"
+	line "sicuro in giro"
+	para "senza un #mon"
+	line "che mi protegga."
 	done
 
 HaywardCity_PaletteBlue:
@@ -83,96 +85,100 @@ HaywardCity_PaletteBlue:
 	jp ReplaceKrisSprite
 
 .before_battle_text
-	ctxt "Oh, it's you."
+	ctxt "Oh, sei tu."
 
-	para "I'm just reflecting"
-	line "on our history of"
-	cont "failure."
+	para "Stavo riflettendo"
+	line "sulla nostra"
+	para "storia di"
+	line "fallimenti."
 
-	para "To think it all"
-	line "started here, in"
-	cont "this city<...>"
+	para "E pensare che"
+	line "tutto è iniziato"
+	para "qui, in questa"
+	line "città<...>"
 
-	para "Before I came"
-	line "along, the mighty"
-	para "Red Patroller took"
-	line "over Team Rocket,"
-	para "until some kid"
-	line "named Brown put a"
-	cont "stop to that."
+	para "Prima di me, il"
+	line "grande Red"
+	para "Patroller prese"
+	line "il comando del"
+	para "Team Rocket, poi"
+	line "un certo Brown"
+	para "mise fine a"
+	line "tutto."
 
-	para "For the last half"
-	line "decade, he's been"
-	para "trying to pick up"
-	line "the pieces."
+	para "Da cinque anni"
+	line "lui cerca di"
+	para "raccogliere i"
+	line "pezzi."
 
-	para "But now, the rest"
-	line "of the Palette"
-	para "Patrollers want"
-	line "nothing to do with"
-	para "our ambitions, I"
-	line "guess. It's all up"
-	cont "to me."
+	para "Ma ora gli altri"
+	line "Palette Patroller"
+	para "non vogliono più"
+	line "saperne delle"
+	para "nostre ambizioni."
+	line "Tocca tutto a me."
 
-	para "Let me see if"
-	line "you're good enough"
-	para "to become an hono-"
-	line "rary patroller."
+	para "Vediamo se sei"
+	line "all'altezza di"
+	para "diventare un"
+	line "patroller"
+	cont "onorario."
 
-	para "My team has grown"
-	line "since last time."
+	para "La mia squadra è"
+	line "cresciuta"
+	para "dall'ultima"
+	line "volta."
 	done
 
 .battle_won_text
-	ctxt "Hey now, you have"
-	line "my respect."
+	ctxt "Ehi, hai tutto il"
+	line "mio rispetto."
 	done
 
 .put_on_suit_text
-	ctxt "Lookin' good!"
+	ctxt "Ti sta benissimo!"
 
-	para "The suit's on"
-	line "tight, so if you"
-	para "want to take it"
-	line "off, you'll have to"
-	para "visit the salon in"
-	line "Oxalis City."
+	para "La tuta è bella"
+	line "stretta: per"
+	para "toglierla dovrai"
+	line "andare al salone"
+	para "di Oxalis City."
 
-	para "However, I don't"
-	line "see why you'd want"
-	cont "to take it off!"
+	para "Ma non vedo"
+	line "perché dovresti"
+	cont "togliertela!"
 	done
 
 .offer_suit_text
-	ctxt "Now that you're an"
-	line "Honorary Palette"
-	cont "Patroller<...>"
+	ctxt "Ora che sei"
+	line "Palette Patroller"
+	cont "onorario<...>"
 
-	para "Would you like to"
-	line "wear our gear?"
+	para "Vuoi indossare la"
+	line "nostra divisa?"
 
-	para "You'll certainly"
-	line "look spiffy in the"
-	cont "span--"
+	para "Starai benissimo"
+	line "nello span--"
 
-	para "I mean, garb."
+	para "Cioè, nel"
+	line "completo."
 
-	para "Interested?"
+	para "Ti interessa?"
 	done
 
 .declined_text
-	ctxt "No big deal."
+	ctxt "Nessun problema."
 
-	para "I'll keep it handy"
-	line "in case you change"
-	cont "your mind later."
+	para "La tengo da parte"
+	line "nel caso tu"
+	cont "cambiassi idea."
 	done
 
 .already_wearing_suit_text
-	ctxt "Lookin' good!"
+	ctxt "Ti sta benissimo!"
 
-	para "It's like looking"
-	line "into a mirror!"
+	para "È come guardarsi"
+	line "allo specchio!"
 	done
 
 HaywardCity_MapEventHeader:: db 0, 0

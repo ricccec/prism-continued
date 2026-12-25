@@ -1,15 +1,15 @@
-	ctxt "Mushroom" ; species name
+	ctxt "Fungo" ; species name
 	done
 	dw 10, 295 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "When nothing's"
-	next "left to extract"
-	next "from the bug, the"
+	ctxt "Quando non c'è più"
+	next "nulla da estrarre"
+	next "dall'insetto, i"
 	done
 .page2
-	ctxt "mushrooms on its"
-	next "back leave spores"
-	next "on the bug's egg."
+	ctxt "funghi sul dorso"
+	next "lasciano spore"
+	next "sulle sue uova."
 	done

@@ -347,11 +347,11 @@ StatStrings:
 	dw .speed
 	dw .special
 
-.health  db "Health@"
-.attack  db "Attack@"
-.defense db "Defense@"
-.speed   db "Speed@"
-.special db "Special@"
+.health  db "La Salute@"
+.attack  db "L'Attacco@"
+.defense db "La Difesa@"
+.speed   db "La Velocità@"
+.special db "Lo Speciale@"
 
 GetStatExpRelativePointer:
 	ld a, [wCurItem]
@@ -1203,8 +1203,8 @@ Softboiled_MilkDrinkFunction:
 	jr .select
 
 .text
-	ctxt "That can't be used"
-	line "on this #mon."
+	ctxt "Non si può usare"
+	line "su questo #mon."
 	prompt
 
 EscapeRope:
@@ -1247,9 +1247,9 @@ UseRepel:
 	jp PrintText
 
 .text
-	ctxt "The Repel used"
-	line "earlier is still"
-	cont "in effect."
+	ctxt "Il Repellente di"
+	line "prima fa ancora"
+	cont "effetto."
 	prompt
 
 PokeDoll:
@@ -1329,7 +1329,7 @@ CoinCase:
 	jp MenuTextBoxWaitButton
 
 .text
-	ctxt "Coins:"
+	ctxt "Monete:"
 	line "@"
 	deciram wCoins, 2, 4
 	text ""
@@ -1429,18 +1429,18 @@ PPUP:
 	jr .loop
 
 .which_move
-	ctxt "Raise the PP of"
-	line "which move?"
+	ctxt "Aumentare i PP di"
+	line "quale mossa?"
 	done
 
 .increased
-	ctxt "<STRBF2>'s PP"
-	line "increased."
+	ctxt "I PP di <STRBF2>"
+	line "sono aumentati."
 	prompt
 
 .maxed
-	ctxt "<STRBF2>'s PP"
-	line "is maxed out."
+	ctxt "I PP di <STRBF2>"
+	line "sono già al max."
 	prompt
 
 RecoverPPItem:
@@ -1462,8 +1462,8 @@ RecoverPPItem:
 	ret
 
 .which_move
-	ctxt "Restore the PP of"
-	line "which move?"
+	ctxt "Recuperare i PP"
+	line "di quale mossa?"
 	done
 
 BattleRestorePP:
@@ -1486,7 +1486,7 @@ BattleRestorePP:
 	jp UseDisposableItem
 
 .text
-	ctxt "PP was restored."
+	ctxt "PP recuperati."
 	prompt
 
 .UpdateBattleMonPP
@@ -1744,35 +1744,35 @@ IronPickaxeItem:
 	dw .mode3
 
 .mode1
-	ctxt "Mining will only"
-	next "use the Iron"
-	next "Pickaxe."
+	ctxt "Lo scavo userà"
+	next "solo il Piccone"
+	next "di Ferro."
 	done
 
 .mode2
-	ctxt "Defaults to Mining"
-	next "Picks if Iron Pick"
-	next "is not charged up."
+	ctxt "Usa i Picconi se"
+	next "quello di Ferro è"
+	next "scarico."
 	done
 
 .mode3
-	ctxt "Mining will only"
-	next "use up Mining"
-	next "Picks."
+	ctxt "Lo scavo userà"
+	next "solo i Picconi"
+	next "da scavo."
 	done
 
 .current_mode
-	text "Mode @"
+	text "Modo @"
 	deciram wMiningPickaxeModePlusOne, 1, 1
 	db "@"
 
 .new_mode
-	text "Mode @"
+	text "Modo @"
 	deciram wMenuSelection, 1, 1
 	db "@"
 
 .current_charge
-	text "Charge:"
+	text "Carica:"
 	nl "@"
 	start_asm
 	ld a, [wIronPickaxeStepCount]
@@ -1785,7 +1785,7 @@ IronPickaxeItem:
 .continue
 	deciram wIronPickaxeStepCount, 1, 3
 	ctxt "/250"
-	nl "  steps"
+	nl "  passi"
 	done
 
 .print_space
@@ -1797,22 +1797,22 @@ IronPickaxeItem:
 	ret
 
 .choose_mode
-	ctxt "Please select the"
-	line "mining mode."
+	ctxt "Scegli il modo"
+	line "di scavo."
 	prompt
 
 .mode_changed
-	ctxt "Mining mode has"
-	line "been changed to"
-	cont "Mode @"
+	ctxt "Il modo di scavo"
+	line "ora è il"
+	cont "Modo @"
 	deciram wMenuSelection, 1, 1
 	text "."
 	prompt
 
 .mode_not_changed
-	ctxt "Mining mode has"
-	line "been kept as"
-	cont "Mode @"
+	ctxt "Il modo di scavo"
+	line "resta il"
+	cont "Modo @"
 	deciram wMiningPickaxeModePlusOne, 1, 1
 	text "."
 	prompt
@@ -1829,13 +1829,13 @@ HyperShareItem:
 	jp PrintText
 
 .disabled
-	ctxt "The Hyper Share"
-	line "has been disabled."
+	ctxt "Iper Condiv."
+	line "disattivata."
 	prompt
 
 .enabled
-	ctxt "The Hyper Share"
-	line "has been enabled."
+	ctxt "Iper Condiv."
+	line "attivata."
 	prompt
 
 BlueFluteEffect:
@@ -1980,8 +1980,8 @@ InBattleFlute_PrintCatchyTuneText:
 	jp PrintText
 
 .text
-	ctxt "Now, that's a"
-	line "catchy tune!"
+	ctxt "Che motivetto"
+	line "orecchiabile!"
 	prompt
 
 UsedFluteText:
@@ -1992,7 +1992,7 @@ UsedFluteText:
 	jp WaitSFX
 
 PlayedTheFluteText:
-	ctxt "Played the"
+	ctxt "Hai suonato:"
 	line "<STRBF2>."
 	prompt
 
@@ -2006,9 +2006,9 @@ EncounterRateFlute_NothingHappened:
 	ret
 
 .text
-	ctxt "The wild #mon"
-	line "were unaffected by"
-	cont "the flute's melody<...>"
+	ctxt "La melodia non ha"
+	line "avuto effetto sui"
+	cont "#mon selvatici<...>"
 	prompt
 
 BlackFluteEffect:
@@ -2046,25 +2046,25 @@ EncounterRateFlute_UseFlute:
 	jp PrintText
 
 .less_likely
-	ctxt "Wild #mon are"
-	line "less likely to"
-	cont "appear."
+	ctxt "I #mon selvatici"
+	line "appariranno meno"
+	cont "spesso."
 	prompt
 
 .more_likely
-	ctxt "Wild #mon are"
-	line "more likely to"
-	cont "appear."
+	ctxt "I #mon selvatici"
+	line "appariranno più"
+	cont "spesso."
 	prompt
 
 .cancel
-	ctxt "The effects of the"
-	line "<STRBF1> have"
-	cont "subsided."
+	ctxt "L'effetto di"
+	line "<STRBF1> è"
+	cont "svanito."
 
-	para "Wild #mon will"
-	line "now appear as"
-	cont "normal."
+	para "I #mon selvatici"
+	line "appariranno di"
+	cont "nuovo normalmente."
 	prompt
 
 Play_SFX_FULL_HEAL:
@@ -2081,8 +2081,8 @@ UseItemTextNoToss:
 	jp WaitPressAorB_BlinkCursor
 
 Text_UsedItem:
-	ctxt "<PLAYER> used the"
-	line "<STRBF2>."
+	ctxt "<PLAYER> usa"
+	line "<STRBF2>!"
 	done
 
 UseItemText:
@@ -2098,9 +2098,9 @@ Ball_BoxIsFullMessage:
 	jr ItemWasNotUsed
 
 .text
-	ctxt "The #mon Box"
-	line "is full. That"
-	cont "can't be used now."
+	ctxt "Il Box #mon è"
+	line "pieno. Ora non"
+	cont "si può usare."
 	prompt
 
 WontHaveAnyEffect_NotUsedMessage:
@@ -2116,8 +2116,8 @@ CantUseOnEggMessage:
 	jr CantUseItemMessage
 
 .text
-	ctxt "That can't be used"
-	line "on an egg."
+	ctxt "Non si può usare"
+	line "su un Uovo."
 	prompt
 
 ItemDoesNothing:
@@ -2136,8 +2136,8 @@ BelongsToSomeoneElseMessage:
 	jr CantUseItemMessage
 
 .text
-	ctxt "That belongs to"
-	line "someone else!"
+	ctxt "Appartiene a"
+	line "qualcun altro!"
 	prompt
 
 CyclingIsntAllowedMessage:
@@ -2145,8 +2145,8 @@ CyclingIsntAllowedMessage:
 	jr CantUseItemMessage
 
 .text
-	ctxt "Cycling isn't"
-	line "allowed here."
+	ctxt "Qui è vietato"
+	line "andare in bici."
 	prompt
 
 CantGetOnYourBikeMessage:
@@ -2154,18 +2154,18 @@ CantGetOnYourBikeMessage:
 	jr CantUseItemMessage
 
 .text
-	ctxt "Can't get on your"
-	line "<STRBF1> now."
+	ctxt "Ora non puoi usare"
+	line "<STRBF1>."
 	prompt
 
 Text_IsntTheTime::
-	ctxt "This isn't the"
-	line "time to use that!"
+	ctxt "Non è il momento"
+	line "di usarlo!"
 	prompt
 
 Text_WontHaveAnyEffect:
-	ctxt "It won't have any"
-	line "effect."
+	ctxt "Non avrebbe alcun"
+	line "effetto."
 	prompt
 
 LooksBitterMessage:
@@ -2173,7 +2173,7 @@ LooksBitterMessage:
 	jp PrintText
 
 .text
-	ctxt "It looks bitter<...>"
+	ctxt "Sembra amaro<...>"
 	prompt
 
 ApplyPPUp:
@@ -2383,10 +2383,10 @@ SootSackEffect:
 	jp MenuTextBoxWaitButton
 
 .text
-	ctxt "Holding @"
+	ctxt "Contiene @"
 	deciram wSootSackAsh, 2, 5
 	ctxt ""
-	line "grams of ash."
+	line "grammi di cenere."
 	done
 
 OrphanCardEffect:
@@ -2394,7 +2394,7 @@ OrphanCardEffect:
 	jp MenuTextBoxWaitButton
 
 .text
-	ctxt "Orphan Points:"
+	ctxt "Punti Orfano:"
 	line "@"
 	deciram wOrphanPoints, 2, 5
 	text ""
@@ -2405,7 +2405,7 @@ FossilCaseEffect:
 	jp MenuTextBoxWaitButton
 
 .text
-	ctxt "Fossils: @"
+	ctxt "Fossili: @"
 	deciram wFossilCaseCount, 1, 2
 	text ""
 	done

@@ -18,21 +18,20 @@ RuinsF5GrappleHookSpot:
 	closetextend
 
 .no_hook_text
-	ctxt "There's a hole in"
-	line "the ceiling."
+	ctxt "C'è un buco nel"
+	line "soffitto."
 
-	para "It would be quite"
-	line "the view if you"
-	para "could somehow"
-	line "get up there!"
+	para "Che vista sarebbe,"
+	line "se solo si"
+	para "potesse salire"
+	line "lassù!"
 	done
 
 .use_hook_text
-	ctxt "You have a"
-	line "Grapple Hook."
+	ctxt "Hai un Rampino."
 
-	para "Want to use it to"
-	line "get to the top?"
+	para "Vuoi usarlo per"
+	line "salire in cima?"
 	done
 
 RuinsF5Chest:
@@ -62,80 +61,81 @@ RuinsF5Chest:
 	endtext
 
 .empty_text
-	ctxt "It's empty."
+	ctxt "È vuoto."
 
-	para "No kidding,"
-	line "right?"
+	para "Strano, vero?"
 	done
 
 .locked_text
-	ctxt "The chest is"
-	line "locked."
+	ctxt "Il forziere è"
+	line "chiuso."
 
-	para "It looks like"
-	line "four items can"
-	cont "fit in front."
+	para "Sul davanti ci"
+	line "sono quattro"
+	cont "piccoli fori."
 
-	para "Could this be the"
-	line "way to unlock"
-	cont "this thing?"
+	para "Che sia questo il"
+	line "modo di aprirlo?"
 	done
 
 .placed_jewels_text
-	ctxt "Placed all four"
-	line "jewels inside of"
-	cont "the front holes."
+	ctxt "Hai messo tutte e"
+	line "quattro le gemme"
+	para "nei fori sul"
+	line "davanti."
 
-	para "They all fit"
-	line "perfectly!"
+	para "Combaciano alla"
+	line "perfezione!"
 
-	para "The chest was"
-	line "unlocked!"
+	para "Il forziere si è"
+	line "sbloccato!"
 	done
 
 .opened_text
-	ctxt "Inside is<...>"
+	ctxt "Dentro c'è<...>"
 
-	para "The Prism Jewel!"
+	para "La Gemma Prism!"
 	sdone
 
 RuinsF5_PatrollerGreen:
 	trainer EVENT_RUINS_F5_PALETTE_GREEN, PATROLLER, 14, .before_battle_text, .battle_won_text
 
-	ctxt "Look, I need to"
-	line "get paid, y'know."
+	ctxt "Senti, mi serve lo"
+	line "stipendio, sai."
 
-	para "Everyone needs to"
-	line "make a living<...>"
-	cont "somehow."
+	para "Tutti devono"
+	line "campare<...> in"
+	cont "qualche modo."
 	done
 
 .before_battle_text
-	ctxt "Could you just"
-	line "stop already?"
+	ctxt "La vuoi smettere,"
+	line "sì o no?"
 
-	para "We're looking for"
-	line "the shards of the"
-	cont "Turtle Guardian."
+	para "Cerchiamo i"
+	line "frammenti del"
+	cont "Guardiano"
+	cont "Tartaruga."
 
-	para "We'll be wealthy"
-	line "if we find them"
-	para "and deliver them"
-	line "to those"
-	cont "scientists!"
+	para "Se li troviamo e"
+	line "li consegniamo a"
+	para "quegli scienziati"
+	line "saremo ricchi!"
 
-	para "We've only found"
-	line "some worthless"
-	cont "jewels so far."
+	para "Finora abbiamo"
+	line "trovato solo"
+	para "gemme senza"
+	line "valore."
 
-	para "But you're not"
-	line "getting this one."
+	para "Ma questa non te"
+	line "la prendi."
 	done
 
 .battle_won_text
-	ctxt "Well, one man's"
-	line "trash is another"
-	cont "man's delusion."
+	ctxt "Beh, i rifiuti di"
+	line "uno sono le"
+	para "illusioni di un"
+	line "altro."
 	done
 
 RuinsF5_MapEventHeader:

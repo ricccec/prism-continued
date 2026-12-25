@@ -5,26 +5,26 @@ PhloxMart_MapScriptHeader:
 	db 0
 
 PhloxMartNPC1:
-	ctxt "Do you know where"
-	line "they sell ski gear"
-	cont "around here?"
+	ctxt "Sai dove vendono"
+	line "roba da sci da"
+	cont "queste parti?"
 
-	para "All mountain"
-	line "towns sell winter"
-	para "sports equipment,"
-	line "don't they?"
+	para "Nei paesi di"
+	line "montagna vendono"
+	para "tutti articoli per"
+	line "l'inverno, no?"
 	done
 
 PhloxMartNPC2:
-	ctxt "Did you know?"
+	ctxt "Lo sapevi?"
 
-	para "Max Repels used to"
-	line "work for only 250"
-	cont "steps."
+	para "Un tempo il"
+	line "Repell.Max durava"
+	cont "solo 250 passi."
 
-	para "They only started"
-	line "selling a 300-step"
-	cont "version recently."
+	para "La versione da 300"
+	line "passi è in vendita"
+	cont "da poco."
 	done
 
 PhloxMart_MapEventHeader:: db 0, 0

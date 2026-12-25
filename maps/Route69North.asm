@@ -6,39 +6,39 @@ Route69North_MapScriptHeader:
 
 Route69NorthDirectionsSign:
 	signpostheader 3
-	ctxt "Please stop tak-"
-	next "ing the signs."
+	ctxt "Smettetela di"
+	next "rubare i cartelli."
 	nl   ""
 	next "<UP> Heath Village"
-	next "<DOWN> Caper Ridge"
+	next "<DOWN> Cresta Caper"
 	done
 
 Route69NorthNPC_1:
-	ctxt "I used to live"
-	line "here."
+	ctxt "Una volta vivevo"
+	line "qui."
 
-	para "I still come by to"
-	line "water the garden."
+	para "Passo ancora ad"
+	line "annaffiare l'orto."
 
-	para "Back in the day, I"
-	line "would watch over"
-	cont "the docks there."
+	para "Ai tempi tenevo"
+	line "d'occhio quei"
+	cont "moli laggiù."
 
-	para "I would help the"
-	line "villagers haul in"
-	cont "their catch."
+	para "Aiutavo i paesani"
+	line "a tirare su il"
+	cont "pescato."
 
-	para "I miss those days<...>"
+	para "Che nostalgia<...>"
 	done
 
 Route69NorthNPC_2:
-	ctxt "I come here to be"
-	line "alone."
+	ctxt "Vengo qui per"
+	line "stare in pace."
 
 	para "<...>"
 
-	para "Please, leave me"
-	line "be."
+	para "Ti prego,"
+	line "lasciami stare."
 	done
 
 Route69North_MapEventHeader:

@@ -15,23 +15,22 @@ AzaleaKurtBallMakingTools:
 	farjump BallMakingScript
 
 AzaleaKurtKurt:
-	ctxt "Hello, I'm Kurt."
+	ctxt "Salve, sono Kurt."
 
-	para "Back in the days,"
-	line "I was making"
-	para "#balls day and"
-	line "night."
+	para "Ai miei tempi"
+	line "facevo # Ball"
+	cont "giorno e notte."
 
-	para "Now, however<...>"
+	para "Ora, invece<...>"
 
-	para "You can make one"
-	line "yourself, though."
+	para "Ma puoi fartene"
+	line "una da te."
 
-	para "The tools are on"
-	line "the table to your"
-	para "right. I'm sure"
-	line "you'll figure"
-	cont "it out."
+	para "Gli attrezzi sono"
+	line "sul tavolo qui a"
+	para "destra. Vedrai"
+	line "che te la"
+	cont "caverai."
 	done
 
 AzaleaKurtGranddaughter:
@@ -79,50 +78,48 @@ AzaleaKurtGranddaughter:
 	step_end
 
 .low_level_text
-	ctxt "Grandpa used to"
-	line "make #balls for"
-	para "people, until he"
-	line "got the arthritis."
+	ctxt "Il nonno faceva"
+	line "# Ball a tutti,"
+	para "finché non gli è"
+	line "venuta l'artrite."
 
-	para "Now he teaches"
-	line "people how to"
-	cont "make them."
+	para "Ora insegna agli"
+	line "altri come"
+	cont "costruirle."
 	done
 
 .before_unlocking_basement_text
-	ctxt "Wow, you're able"
-	line "to make Friend"
-	cont "Balls?"
+	ctxt "Wow, sai già fare"
+	line "le Friend Ball?"
 
-	para "I shouldn't show"
-	line "you this<...> but"
-	cont "follow me."
+	para "Non dovrei"
+	line "mostrartelo<...> ma"
+	cont "seguimi."
 	sdone
 
 .unlocked_basement_text
-	ctxt "In the basement,"
-	line "there's tools that"
-	para "will allow you to"
-	line "make some of the"
-	cont "rarest balls."
+	ctxt "In cantina ci"
+	line "sono attrezzi per"
+	para "costruire alcune"
+	line "delle Ball più"
+	cont "rare."
 
-	para "They're very hard"
-	line "to make, so you"
-	para "won't always"
-	line "succeed."
+	para "Sono difficili da"
+	line "fare: non sempre"
+	cont "ci riuscirai."
 
-	para "But, the more"
-	line "levels you gain,"
-	para "the easier it gets"
-	line "to make them."
+	para "Ma più sali di"
+	line "livello, più"
+	para "diventa facile"
+	line "costruirle."
 	done
 
 .already_unlocked_basement_text
-	ctxt "Maybe you can"
-	line "continue my"
-	cont "Grandpa's legacy."
+	ctxt "Magari potrai"
+	line "portare avanti"
+	cont "l'opera del nonno."
 
-	para "I believe in you!"
+	para "Io credo in te!"
 	done
 
 AzaleaKurt_MapEventHeader:: db 0, 0

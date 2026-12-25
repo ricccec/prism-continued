@@ -1,15 +1,15 @@
-	text "Fox" ; species name
+	text "Volpe" ; species name
 	done
 	dw 6, 99 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "As its body grows"
-	next "larger, its six"
-	next "warm tails become"
+	ctxt "Man mano che il"
+	next "corpo cresce, le"
+	next "sei calde code si"
 	done
 .page2
-	ctxt "more beautiful,"
-	next "with a more luxur-"
-	next "ious coat of fur."
+	ctxt "fanno più belle,"
+	next "con un manto di"
+	next "pelo più folto."
 	done

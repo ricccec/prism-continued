@@ -21,16 +21,17 @@ EagulouGymB1FChangeBlockArrayEntrySizeEnd:
 EagulouGymB1FChangeBlockArrayEnd:
 
 EagulouGymB1FGuide:
-	ctxt "This is pretty"
-	line "much an extension"
-	para "of Saxifrage"
-	line "Island."
+	ctxt "Questa è in"
+	line "pratica"
+	para "un'estensione"
+	line "dell'Isola"
+	cont "Saxifrage."
 
-	para "They got so filled"
-	line "up that they had"
-	para "to transfer some"
-	line "of their inmates"
-	cont "to this prison."
+	para "Era così piena che"
+	line "hanno dovuto"
+	para "trasferire alcuni"
+	line "detenuti in questa"
+	cont "prigione."
 	done
 
 EagulouGymB1FDoor1:
@@ -65,9 +66,9 @@ EagulouGymB1FDoor:
 	dw EVENT_EAGULOU_GYM_B1F_TRAINER_2
 
 .keys_wont_work_text:
-	ctxt "None of your keys"
-	line "will work on"
-	cont "this door."
+	ctxt "Nessuna delle tue"
+	line "chiavi apre"
+	cont "questa porta."
 	done
 
 EagulouGymB1F_Trainer_1:
@@ -88,30 +89,30 @@ EagulouGymB1F_Trainer_1:
 	closetextend
 
 .before_battle_text
-	ctxt "The spirit of Team"
-	line "Rocket shall live"
-	cont "on!"
+	ctxt "Lo spirito del"
+	line "Team Rocket"
+	cont "vivrà per sempre!"
 	done
 
 .battle_won_text
-	ctxt "Ouch, fine; I'll"
-	line "take a break."
+	ctxt "Ahi, va bene: mi"
+	line "prendo una pausa."
 	done
 
 .give_key_text
-	ctxt "If you want to"
-	line "annoy that"
-	para "pathetic Palette"
-	line "Patroller, then"
-	cont "take this key."
+	ctxt "Se vuoi dare"
+	line "fastidio a quella"
+	para "patetica Palette"
+	line "Patroller, prendi"
+	cont "questa chiave."
 	sdone
 
 .after_key_text
-	ctxt "I'm forever loyal"
-	line "to Giovanni."
+	ctxt "Sarò sempre fedele"
+	line "a Giovanni."
 
-	para "He'll return one"
-	line "day and reunite"
+	para "Un giorno tornerà"
+	line "e riunirà il"
 	cont "Team Rocket!"
 	done
 
@@ -133,27 +134,27 @@ EagulouGymB1F_Trainer_2:
 	closetextend
 
 .before_battle_text
-	ctxt "Can't blame a guy"
-	line "for trying to"
-	para "hijack a ship full"
-	line "of rare #mon."
+	ctxt "Che male c'è a"
+	line "provare a rubare"
+	para "una nave piena di"
+	line "#mon rari?"
 	done
 
 .battle_won_text
-	ctxt "Guess I gotta"
-	line "serve my time."
+	ctxt "Mi sa che devo"
+	line "scontare la pena."
 	done
 
 .give_key_text
-	ctxt "Well, here's the"
-	line "key to the Rocket"
-	cont "cage."
+	ctxt "Beh, ecco la"
+	line "chiave della cella"
+	cont "del Rocket."
 	sdone
 
 .after_key_text
-	ctxt "I'll be sentenced"
-	line "to life if I make"
-	cont "a run for it!"
+	ctxt "Se provo a"
+	line "scappare mi danno"
+	cont "l'ergastolo!"
 	done
 
 EagulouGymB1F_Trainer_3:
@@ -173,30 +174,32 @@ EagulouGymB1F_Trainer_3:
 	closetextend
 
 .before_battle_text
-	ctxt "This jail is so"
-	line "icky!"
+	ctxt "Questa prigione fa"
+	line "proprio schifo!"
 
-	para "I know, I'll refuse"
-	line "to eat and then"
-	cont "they'll let me go!"
+	para "Trovato: farò lo"
+	line "sciopero della"
+	para "fame e mi"
+	line "lasceranno andare!"
 	done
 
 .battle_won_text
-	ctxt "Come on, now; my"
-	line "boyfriend will"
-	para "not be happy to"
-	line "hear about this!"
+	ctxt "Ma dai! Il mio"
+	line "ragazzo non sarà"
+	para "contento quando lo"
+	line "saprà!"
 	done
 
 .give_key_text
-	ctxt "Go bother the"
-	line "warden, I'm tired"
-	cont "of you."
+	ctxt "Vai a scocciare il"
+	line "direttore, mi hai"
+	cont "stancato."
 	sdone
 
 .after_key_text
-	ctxt "Can you sneak me"
-	line "in some cupcakes?"
+	ctxt "Mi fai entrare di"
+	line "nascosto dei"
+	cont "pasticcini?"
 	done
 
 EagulouGymB1FLeader:
@@ -223,89 +226,89 @@ EagulouGymB1FLeader:
 	jumptext .after_TM_text
 
 .already_battled_text
-	ctxt "Never forget the"
-	line "special bond you"
-	para "hold with your"
+	ctxt "Non dimenticare"
+	line "mai il legame"
+	para "speciale coi tuoi"
 	line "#mon."
 	done
 
 .before_battle_text
-	ctxt "<...>My name's"
+	ctxt "<...>Mi chiamo"
 	line "Silver."
 
-	para "I'm the Warden and"
-	line "Gym Leader of"
+	para "Sono il direttore"
+	line "e Capopalestra di"
 	cont "Eagulou."
 
-	para "I used to believe"
-	line "that having strong"
-	para "#mon was the"
-	line "bottom line!"
+	para "Un tempo credevo"
+	line "che contassero"
+	para "solo i #mon"
+	line "forti!"
 
-	para "#mon may be"
-	line "considered weak,"
-	para "but the bond"
-	line "between a Trainer"
-	para "and a #mon"
-	line "has unlimited"
-	cont "potential!"
+	para "Un #mon può"
+	line "sembrare debole,"
+	para "ma il legame tra"
+	line "un Allenatore e"
+	para "un #mon ha un"
+	line "potenziale"
+	cont "illimitato!"
 
-	para "Be patient, and"
-	line "your #mon will"
-	para "become your"
-	line "greatest allies!"
+	para "Abbi pazienza e i"
+	line "tuoi #mon"
+	para "diventeranno i"
+	line "tuoi più grandi"
+	cont "alleati!"
 
 	para "<PLAYER>!"
 
-	para "I challenge you!"
+	para "Ti sfido!"
 	sdone
 
 .battle_won_text
-	ctxt "<...>That's"
-	line "impressive."
+	ctxt "<...>Notevole."
 
-	para "You share a strong"
-	line "bond with your"
-	cont "team!"
+	para "Hai un legame"
+	line "forte con la tua"
+	cont "squadra!"
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "Star Badge!"
+	ctxt "<PLAYER> ottiene"
+	line "la Medaglia"
+	cont "Stella!"
 	done
 
 .after_badge_text
-	ctxt "<...>I think you're"
-	line "worthy of this."
+	ctxt "<...>Penso che te"
+	line "la meriti."
 
-	para "I earned this"
-	line "several years ago"
-	para "from Sprout Tower's"
-	line "wise Elder."
+	para "L'ho ricevuta anni"
+	line "fa dal saggio"
+	para "Anziano della"
+	line "Torre Sprout."
 
-	para "I understood his"
-	line "advice several"
-	cont "years later:"
-	para "#mon are not"
-	line "tools of war."
+	para "Ho capito il suo"
+	line "consiglio solo"
+	cont "anni dopo:"
+	para "i #mon non"
+	line "sono armi."
 	sdone
 
 .after_TM_text
-	ctxt "<...>This TM is"
-	line "called Flash."
+	ctxt "<...>Questa MT si"
+	line "chiama Flash."
 
-	para "It's not a popular"
-	line "TM, but it will"
-	para "light up dark"
-	line "places & lower"
-	para "the accuracy of"
-	line "the foe during"
-	cont "battles."
+	para "Non è una MT molto"
+	line "amata, ma illumina"
+	para "i luoghi bui e in"
+	line "lotta riduce la"
+	para "precisione del"
+	line "nemico."
 	done
 
 EagulouGymB1F_Text_NoSpace:
-	ctxt "Free up some"
-	line "space, will ya?!"
+	ctxt "Libera un po' di"
+	line "spazio, ti va?!"
 	done
 
 EagulouGymB1F_MapEventHeader:: db 0, 0

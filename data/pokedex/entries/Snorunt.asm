@@ -1,15 +1,14 @@
-	ctxt "Snow Hat" ; species name
+	ctxt "Cappelneve" ; species name
 	done
 	dw 7, 168 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It is said that"
-	next "several Snorunt"
-	next "gather under giant"
+	ctxt "Si dice che vari"
+	next "Snorunt vivano in"
+	next "armonia, riuniti"
 	done
 .page2
-	ctxt "leaves and live"
-	next "together in"
-	next "harmony."
+	ctxt "sotto foglie"
+	next "gigantesche."
 	done

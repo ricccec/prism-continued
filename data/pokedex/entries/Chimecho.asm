@@ -1,15 +1,15 @@
-	ctxt "Wind Chime" ; species name
+	ctxt "Vencampana" ; species name
 	done
 	dw 6, 10 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its cries echo"
-	next "inside its hollow"
-	next "body to emerge as"
+	ctxt "I suoi versi"
+	next "echeggiano nel"
+	next "corpo cavo e ne"
 	done
 .page2
-	ctxt "beautiful notes"
-	next "for startling and"
-	next "repelling foes."
+	ctxt "escono note che"
+	next "spaventano e re-"
+	next "spingono i nemici."
 	done

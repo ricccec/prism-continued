@@ -5,17 +5,17 @@ OwsauriMart_MapScriptHeader:
 	db 0
 
 OwsauriMartNPC1:
-	ctxt "Lucky Punch only"
-	line "works on one"
+	ctxt "Fortunpugno fun-"
+	line "ziona solo su un"
 	cont "#mon!"
 	done
 
 OwsauriMartNPC2:
-	ctxt "Shiny Stones can"
-	line "evolve certain"
-	para "#mon, and they"
-	line "can also be used"
-	cont "to make rings."
+	ctxt "Le Pietrabrillo"
+	line "fanno evolvere"
+	para "certi #mon, e"
+	line "servono anche per"
+	cont "fare anelli."
 	done
 
 OwsauriMart_MapEventHeader:: db 0, 0

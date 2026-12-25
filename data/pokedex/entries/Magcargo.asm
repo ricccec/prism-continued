@@ -4,12 +4,11 @@
 
 	db .page2 - .page1
 .page1
-	ctxt "Its body is as hot"
-	next "as lava and is"
-	next "always billowing."
+	ctxt "Il suo corpo è"
+	next "caldo come lava e"
+	next "fuma di continuo."
 	done
 .page2
-	ctxt "Flames will"
-	next "occasionally burst"
-	next "from its shell."
+	ctxt "A volte dal guscio"
+	next "sprizzano fiamme."
 	done

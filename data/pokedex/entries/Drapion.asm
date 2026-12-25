@@ -1,15 +1,15 @@
-	ctxt "Scorpion" ; species name
+	ctxt "Scorpiaccio" ; species name
 	done
 	dw 13, 615 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It has the power"
-	next "in its clawed arms"
-	next "to make scrap of a"
+	ctxt "Le sue braccia ar-"
+	next "tigliate possono"
+	next "demolire un'auto."
 	done
 .page2
-	ctxt "car. The tips of"
-	next "its claws release"
-	next "poison."
+	ctxt "Le punte delle"
+	next "chele rilasciano"
+	next "veleno."
 	done

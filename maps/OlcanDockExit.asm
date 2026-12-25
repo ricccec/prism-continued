@@ -11,15 +11,16 @@ OlcanDockExit_MapScriptHeader:
 	return
 
 OlcanDockExitShoelaces:
-	ctxt "I need to tie my"
-	line "shoelaces, and I"
-	para "need to do it"
-	line "right here."
+	ctxt "Devo allacciarmi"
+	line "le scarpe, e devo"
+	para "farlo proprio"
+	line "qui."
 
-	para "Something tells me"
-	line "that, if I don't,"
-	para "something really"
-	line "bad will happen."
+	para "Qualcosa mi dice"
+	line "che, se non lo"
+	para "faccio, succederà"
+	line "qualcosa di"
+	cont "brutto."
 	done
 
 OlcanDockExit_MapEventHeader:: db 0, 0

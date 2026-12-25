@@ -5,89 +5,89 @@ MoragaGym_MapScriptHeader:
 	db 0
 
 MoragaGymSign:
-	ctxt "Moraga Town"
-	line "#mon Gym"
+	ctxt "Palestra #mon"
+	line "di Moraga Town"
 
-	para "Leader: Lois"
+	para "Capopalestra: Lois"
 	done
 
 MoragaGym_Trainer_1:
 	trainer EVENT_MORAGA_GYM_TRAINER_1, TEACHER, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Lois has a twin"
-	line "sister who's also"
-	para "a Gym Leader, but"
-	line "she lives in"
-	cont "Kanto."
+	ctxt "Lois ha una"
+	line "gemella, anche lei"
+	para "Capopalestra, ma"
+	line "vive a Kanto."
 
-	para "I can't remember"
-	line "her name<...> is it"
-	cont "Erin?"
+	para "Come si chiama?"
+	line "Non ricordo<...>"
+	cont "Erin, forse?"
 	done
 
 .before_battle_text
-	ctxt "Did you know Lois"
-	line "has a twin?"
+	ctxt "Sapevi che Lois ha"
+	line "una gemella?"
 	done
 
 .battle_won_text
-	ctxt "I only asked a"
-	line "question!"
+	ctxt "Era solo una"
+	line "domanda!"
 	done
 
 MoragaGym_Trainer_2:
 	trainer EVENT_MORAGA_GYM_TRAINER_2, LASS, 8, .before_battle_text, .battle_won_text
 
-	ctxt "I'm really shy"
-	line "about newcomers."
+	ctxt "Coi nuovi arrivati"
+	line "sono molto timida."
 	done
 
 .before_battle_text
-	ctxt "You're not ready"
-	line "for Lois."
+	ctxt "Non sei"
+	line "all'altezza di"
+	cont "Lois."
 	done
 
 .battle_won_text
-	ctxt "Perhaps you are."
+	ctxt "O forse sì."
 	done
 
 MoragaGym_Trainer_3:
 	trainer EVENT_MORAGA_GYM_TRAINER_3, COOLTRAINERM, 5, .before_battle_text, .battle_won_text
 
-	ctxt "They don't let"
-	line "just any guy hang"
-	cont "out here."
+	ctxt "Qui non fanno"
+	line "entrare un tizio"
+	cont "qualsiasi."
 
-	para "Only the best is"
-	line "allowed to chill."
+	para "Solo i migliori"
+	line "si rilassano qui."
 	done
 
 .before_battle_text
-	ctxt "I'm a cool dude"
-	line "that loves hanging"
-	cont "with the girls!"
+	ctxt "Sono un tipo alla"
+	line "moda e adoro stare"
+	cont "con le ragazze!"
 	done
 
 .battle_won_text
-	ctxt "Josiah, forgive"
-	line "me!"
+	ctxt "Josiah,"
+	line "perdonami!"
 	done
 
 MoragaGym_Trainer_4:
 	trainer EVENT_MORAGA_GYM_TRAINER_4, LASS, 7, .before_battle_text, .battle_won_text
 
-	ctxt "I want to be a Gym"
-	line "Leader just like"
-	cont "her one day!"
+	ctxt "Un giorno sarò"
+	line "una Capopalestra"
+	cont "come lei!"
 	done
 
 .before_battle_text
-	ctxt "Lois is so"
-	line "inspiring!"
+	ctxt "Lois è una vera"
+	line "ispirazione!"
 	done
 
 .battle_won_text
-	ctxt "Whoops!"
+	ctxt "Ops!"
 	done
 
 MoragaGymLeader:
@@ -115,56 +115,60 @@ MoragaGymLeader:
 	jumptext .after_TM_text
 
 .after_getting_badge_text
-	ctxt "Best of luck on"
-	line "getting the Rijon"
-	cont "badges."
+	ctxt "In bocca al lupo"
+	line "per le Medaglie"
+	cont "di Rijon."
 	done
 
 .before_battle_text
-	ctxt "Ahhh<...> hello."
+	ctxt "Ahhh<...> ciao."
 
-	para "I'm just so happy<...>"
+	para "Sono così"
+	line "felice<...>"
 
-	para "My garden smells"
-	line "wonderful."
+	para "Il mio giardino ha"
+	line "un profumo"
+	cont "meraviglioso."
 
-	para "Oh, yes, sorry. I'm"
-	line "Lois, the Gym"
-	para "leader of this"
-	line "place."
+	para "Oh, già, scusa."
+	line "Sono Lois, la"
+	para "Capopalestra di"
+	line "questo posto."
 
-	para "I suppose you want"
-	line "to battle?"
+	para "Immagino tu voglia"
+	line "lottare?"
 
-	para "Wonderful!"
+	para "Magnifico!"
 	sdone
 
 .battle_won_text
-	ctxt "So much bliss out"
-	line "of that battle!"
+	ctxt "Che gioia mi ha"
+	line "dato questa lotta!"
 
-	para "You have earned"
-	line "this badge!"
+	para "Questa Medaglia è"
+	line "tutta tua!"
 	done
 
 .received_badge_text
-	ctxt "<PLAYER> received"
-	line "Sprout Badge."
+	ctxt "<PLAYER> riceve"
+	line "la Medaglia"
+	cont "Germoglio."
 	done
 
 .before_TM_text
-	ctxt "You've earned this"
-	line "TM too."
+	ctxt "Anche questa MT è"
+	line "tua di diritto."
 	sdone
 
 .after_TM_text
-	ctxt "TM19 is Giga"
-	line "Drain!"
+	ctxt "La MT19 è"
+	line "Gigassorbim.!"
 
-	para "Your #mon will"
-	line "recover half of"
-	para "the damage it"
-	line "deals to its foe."
+	para "Il tuo #mon"
+	line "recupererà metà"
+	para "dei danni che"
+	line "infligge al"
+	cont "nemico."
 	done
 
 MoragaGym_MapEventHeader:: db 0, 0

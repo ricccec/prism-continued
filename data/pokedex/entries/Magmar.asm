@@ -1,15 +1,14 @@
-	ctxt "Spitfire" ; species name
+	ctxt "Sputafuoco" ; species name
 	done
 	dw 13, 445 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It moves more"
-	next "frequently in hot"
-	next "areas. It can heal"
+	ctxt "È più attivo nei"
+	next "luoghi caldi. Cura"
+	next "le proprie ferite"
 	done
 .page2
-	ctxt "itself by dipping"
-	next "its wound into"
+	ctxt "immergendole nella"
 	next "lava."
 	done

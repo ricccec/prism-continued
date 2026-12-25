@@ -1,15 +1,15 @@
-	ctxt "Beckon" ; species name
+	ctxt "Ipnosguardo" ; species name
 	done
 	dw 16, 306 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its body is"
-	next "hollow. It is said"
-	next "that those who"
+	ctxt "Il suo corpo è"
+	next "cavo. Si dice che"
+	next "chi vi guarda"
 	done
 .page2
-	ctxt "look into its body"
-	next "are sucked into"
-	next "the void."
+	ctxt "dentro venga ri-"
+	next "succhiato nel"
+	next "vuoto."
 	done

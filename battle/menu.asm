@@ -27,14 +27,14 @@ BattleMenuHeader:
 	dbw BANK(.menudata2), 0
 
 .strings
-	db "Fight@"
+	db "Lotta@"
 	db "<PKMN>@"
-	db "Pack@"
-	db "Run@"
+	db "Borsa@"
+	db "Fuga@"
 
 PokemonOnlyModeBattleMenuHeader:
 	db $40 ; flags
-	db 12, 07 ; start coords
+	db 12, 04 ; start coords
 	db 17, 19 ; end coords
 	dw .menudata2
 	db 1 ; default option
@@ -42,12 +42,12 @@ PokemonOnlyModeBattleMenuHeader:
 .menudata2
 	db $81 ; flags
 	dn 2, 2 ; rows, columns
-	db 6 ; spacing
+	db 7 ; spacing
 	dba .strings
 	dbw BANK(.menudata2), 0
 
 .strings
-	db "Fight@"
-	db "Team@"
-	db "Guard@"
-	db "Run@"
+	db "Lotta@"
+	db "Squadra@"
+	db "Difesa@"
+	db "Fuga@"

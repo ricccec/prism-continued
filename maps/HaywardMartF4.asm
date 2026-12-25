@@ -5,13 +5,13 @@ HaywardMartF4_MapScriptHeader:
 	db 0
 
 HaywardMartF4NPC:
-	ctxt "I'm so thankful"
-	line "that they sell"
-	cont "Repels here."
+	ctxt "Per fortuna qui"
+	line "vendono i"
+	cont "Repellenti."
 
-	para "I never go into"
-	line "caves without"
-	cont "them!"
+	para "Non entro mai in"
+	line "una grotta"
+	cont "senza!"
 	done
 
 HaywardMartF4_MapEventHeader:: db 0, 0

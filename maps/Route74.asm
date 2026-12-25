@@ -25,18 +25,18 @@ Route74IslandSignWest:
 Route74_Trainer_1:
 	trainer EVENT_ROUTE_74_TRAINER_1, SAILOR, 1, .before_battle_text, .battle_won_text
 
-	ctxt "I've traveled all"
-	line "over the world"
-	cont "with my #mon."
+	ctxt "Ho girato tutto il"
+	line "mondo coi miei"
+	cont "#mon."
 
-	para "In my opinion,"
-	line "Alola is the most"
-	cont "relaxing region!"
+	para "Per me Alola è la"
+	line "regione più"
+	cont "rilassante!"
 	done
 
 .before_battle_text
-	ctxt "I'm ready for a"
-	line "real battle!"
+	ctxt "Sono pronto per"
+	line "una vera lotta!"
 	done
 
 .battle_won_text
@@ -46,83 +46,82 @@ Route74_Trainer_1:
 Route74_Trainer_2:
 	trainer EVENT_ROUTE_74_TRAINER_2, POKEFANM, 2, .before_battle_text, .battle_won_text
 
-	ctxt "I'm not the only"
-	line "Pikachu maniac in"
-	cont "the Naljo region."
+	ctxt "Non sono l'unico"
+	line "fanatico di"
+	cont "Pikachu a Naljo."
 
-	para "But!"
+	para "Però!"
 
-	para "None of them have"
-	line "as much passion"
-	cont "as I do!"
+	para "Nessuno ha la mia"
+	line "stessa passione!"
 	done
 
 .before_battle_text
-	ctxt "Haha!"
+	ctxt "Ahah!"
 
-	para "Time to show off"
-	line "my Pikachu!"
+	para "Ora ti mostro il"
+	line "mio Pikachu!"
 	done
 
 .battle_won_text
-	text "Feh!"
+	text "Bah!"
 	done
 
 Route74_Trainer_3:
 	trainer EVENT_ROUTE_74_TRAINER_3, POKEFANF, 1, .before_battle_text, .battle_won_text
 
-	ctxt "Baby #mon are"
-	line "so adorable!"
+	ctxt "I cuccioli #mon"
+	line "sono adorabili!"
 	done
 
 .before_battle_text
-	ctxt "How cute are your"
-	line "#mon? Show me!"
+	ctxt "Fammi vedere"
+	line "quanto sono carini"
+	cont "i tuoi #mon!"
 	done
 
 .battle_won_text
-	ctxt "I don't mind"
-	line "losing, really<...>"
+	ctxt "Non mi pesa"
+	line "perdere, davvero<...>"
 	done
 
 Route74_Trainer_4:
 	trainer EVENT_ROUTE_74_TRAINER_4, PSYCHIC_T, 1, .before_battle_text, .battle_won_text
 
-	ctxt "No #mon is"
-	line "truly the same."
+	ctxt "Nessun #mon è"
+	line "uguale a un altro."
 
-	para "Every single one"
-	line "has its own"
-	cont "individual traits."
+	para "Ognuno ha le sue"
+	line "peculiarità."
 	done
 
 .before_battle_text
-	ctxt "I want to take a"
-	line "look at your"
-	cont "#mon party."
+	ctxt "Voglio dare"
+	line "un'occhiata alla"
+	cont "tua squadra."
 	done
 
 .battle_won_text
-	ctxt "Wow, your #mon"
-	line "are talented!"
+	ctxt "Wow, che talento,"
+	line "i tuoi #mon!"
 	done
 
 Route74_NPC_1:
-	ctxt "For years this was"
-	line "a ferry crossing."
+	ctxt "Per anni qui c'era"
+	line "un traghetto."
 
-	para "Then they built"
-	line "this land bridge."
+	para "Poi hanno fatto"
+	line "questa passerella."
 
-	para "It's convenient,"
-	line "sure. But what"
-	para "about the family"
-	line "who ran the ferry"
-	cont "service?"
+	para "Comodo, certo. Ma"
+	line "la famiglia che"
+	para "gestiva il"
+	line "traghetto, che"
+	cont "fine ha fatto?"
 
-	para "Society never"
-	line "thinks about the"
-	cont "little people<...>"
+	para "La società non"
+	line "pensa mai alla"
+	cont "povera gente<...>"
 	done
 
 Route74_MapEventHeader:: db 0, 0

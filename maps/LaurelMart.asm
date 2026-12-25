@@ -5,14 +5,14 @@ LaurelMart_MapScriptHeader:
 	db 0
 
 LaurelMartNPC:
-	ctxt "You can find Gold"
-	line "Tokens in most"
-	para "places, but only"
-	line "one for each area."
+	ctxt "I Gettoni Oro"
+	line "si trovano quasi"
+	para "ovunque, ma uno"
+	line "solo per zona."
 
-	para "One here in Laurel"
-	line "City, one in Route"
-	cont "75, and so on."
+	para "Uno qui a Laurel"
+	line "City, uno sul"
+	cont "Percorso 75, ecc."
 	done
 
 LaurelMart_MapEventHeader:: db 0, 0

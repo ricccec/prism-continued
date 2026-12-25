@@ -1,10 +1,10 @@
-	ctxt "Blast" ; species name
+	ctxt "Esplosivo" ; species name
 	done
 	dw 16, 680 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "When launching"
+	ctxt "Quando lancia"
 	next "@"
 	start_asm
 	ld a, [wOptions2]
@@ -14,15 +14,15 @@
 	ld hl, .imperial_entry
 	ret
 .metric_entry
-	ctxt "2,000 degree C"
-	next "fireballs, its"
+	ctxt "palle di fuoco a"
+	next "2.000 gradi C, il"
 	done
 .imperial_entry
-	ctxt "3,600 degree F"
-	next "fireballs, its"
+	ctxt "palle di fuoco a"
+	next "3.600 gradi F, il"
 	done
 .page2
-	ctxt "body takes on a"
-	next "whitish hue from"
-	next "the intense heat."
+	ctxt "suo corpo diventa"
+	next "biancastro per il"
+	next "calore intenso."
 	done

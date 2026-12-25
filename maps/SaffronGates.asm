@@ -5,13 +5,15 @@ SaffronGates_MapScriptHeader:
 	db 0
 
 SaffronGatesGuard:
-	ctxt "Sorry, nobody is"
-	line "allowed past this"
-	cont "point for now."
+	ctxt "Spiacente, per ora"
+	line "nessuno può"
+	para "passare oltre"
+	line "questo punto."
 
-	para "Feel free to enjoy"
-	line "everything Saffron"
-	cont "City has to offer!"
+	para "Goditi pure tutto"
+	line "ciò che"
+	para "Zafferanopoli ha"
+	line "da offrire!"
 	done
 
 SaffronGates_MapEventHeader:

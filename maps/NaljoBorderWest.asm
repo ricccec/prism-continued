@@ -5,22 +5,24 @@ NaljoBorderWest_MapScriptHeader:
 	db 0
 
 NaljoBorderWestNPC1:
-	ctxt "Many Trainers try"
-	line "to sneak by."
+	ctxt "Molti Allenatori"
+	line "provano a passare"
+	cont "di nascosto."
 
-	para "We've really had"
-	line "to beef up"
-	cont "security here."
+	para "Abbiamo dovuto"
+	line "rinforzare la"
+	cont "sicurezza."
 	done
 
 NaljoBorderWestNPC2:
-	ctxt "Only the best of"
-	line "the best have a"
-	para "chance to compete"
-	line "in Rijon's League!"
+	ctxt "Solo i migliori"
+	line "dei migliori"
+	para "possono gareggiare"
+	line "nella Lega di"
+	cont "Rijon!"
 
-	para "Don't take it for"
-	line "granted!"
+	para "Non darlo per"
+	line "scontato!"
 	done
 
 NaljoBorderWestBadgeCheck:
@@ -51,41 +53,40 @@ NaljoBorderWestBadgeCheck:
 	step_end
 
 .initial_call_text
-	ctxt "Hang on there."
+	ctxt "Fermati un attimo."
 	sdone
 
 .badge_check_description_text
-	ctxt "I can only allow"
-	line "you to use the"
-	para "warp to the Rijon"
-	line "League if you have"
-	para "at least eight"
-	line "badges."
+	ctxt "Posso lasciarti"
+	line "usare il"
+	para "teletrasporto per"
+	line "la Lega Rijon"
+	para "solo se hai"
+	line "almeno otto"
+	cont "Medaglie."
 	sdone
 
 .got_all_badges_text
-	ctxt "Spectacular!"
+	ctxt "Spettacolare!"
 
-	para "You've collected"
-	line "all of the Naljo"
-	cont "Badges."
+	para "Hai raccolto"
+	line "tutte le Medaglie"
+	cont "di Naljo."
 	done
 
 .allowed_to_enter_text
-	ctxt "You are permitted"
-	line "to enter."
+	ctxt "Puoi passare."
 	done
 
 .not_enough_badges_text
-	ctxt "Sorry, looks like"
-	line "you don't have"
-	cont "enough."
+	ctxt "Spiacente, non ne"
+	line "hai abbastanza."
 	done
 
 .come_back_text
-	ctxt "Come back when"
-	line "you've collected"
-	cont "eight of them."
+	ctxt "Torna quando ne"
+	line "avrai raccolte"
+	cont "otto."
 	sdone
 
 NaljoBorderWest_MapEventHeader:

@@ -1,15 +1,15 @@
-	ctxt "Rock Skin" ; species name
+	ctxt "Peldisasso" ; species name
 	done
 	dw 6, 720 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Born deep under-"
-	next "ground, this"
-	next "#mon becomes a"
+	ctxt "Nato nelle pro-"
+	next "fondità del suolo,"
+	next "questo #mon si"
 	done
 .page2
-	ctxt "pupa after eating"
-	next "enough dirt to"
-	next "make a mountain."
+	ctxt "impupa dopo aver"
+	next "mangiato terra"
+	next "quanto un monte."
 	done

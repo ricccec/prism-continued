@@ -5,8 +5,8 @@ Route52GateUnderground_MapScriptHeader:
 	db 0
 
 Route52GateUndergroundNPC:
-	ctxt "Get out of my"
-	line "house!"
+	ctxt "Fuori da casa"
+	line "mia!"
 	done
 
 Route52GateUnderground_MapEventHeader:

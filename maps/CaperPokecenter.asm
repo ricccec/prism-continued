@@ -5,20 +5,21 @@ CaperPokecenter_MapScriptHeader:
 	db 0
 
 CaperPokecenterNPC1:
-	ctxt "I wish I could"
-	line "meet Prof. Ilk."
+	ctxt "Vorrei tanto"
+	line "conoscere il"
+	cont "Prof. Ilk."
 
-	para "He's always busy"
-	line "with his work<...>"
+	para "È sempre immerso"
+	line "nel suo lavoro<...>"
 	done
 
 CaperPokecenterNPC2:
-	ctxt "#mon Centers"
-	line "are great!"
+	ctxt "I Centri #mon"
+	line "sono fantastici!"
 
-	para "They heal your"
-	line "#mon in no"
-	cont "time at all!"
+	para "Curano i tuoi"
+	line "#mon in un"
+	cont "batter d'occhio!"
 	done
 
 CaperPokecenter_MapEventHeader:: db 0, 0

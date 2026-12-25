@@ -5,9 +5,9 @@ GoldenrodUndergroundEntryB_MapScriptHeader:
 	db 0
 
 GoldenrodUndergroundEntryBNPC:
-	ctxt "Those Trainers"
-	line "down there can be"
-	cont "unruly."
+	ctxt "Gli Allenatori"
+	line "là sotto sono"
+	cont "turbolenti."
 	done
 
 GoldenrodUndergroundEntryB_MapEventHeader:: db 0, 0

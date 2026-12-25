@@ -69,80 +69,80 @@ NameRater:
 	jr .done
 
 .intro_text
-	ctxt "Hello, hello! I'm"
-	line "the Name Rater."
+	ctxt "Salve, salve! Sono"
+	line "l'Esperto di nomi."
 
-	para "I rate the names"
-	line "of #mon."
+	para "Valuto i nomi"
+	line "dei #mon."
 
-	para "Would you like me"
-	line "to rate names?"
+	para "Vuoi che valuti"
+	line "qualche nome?"
 	done
 
 .select_mon_text
-	ctxt "Which #mon's"
-	line "nickname should I"
-	cont "rate for you?"
+	ctxt "Di quale #mon"
+	line "devo valutare il"
+	cont "soprannome?"
 	prompt
 
 .offer_name_change_text
-	ctxt "Hm<...> <STRBF1><...>"
-	line "That's a fairly"
-	cont "decent name."
+	ctxt "Mmm<...> <STRBF1><...>"
+	line "Non è affatto"
+	cont "un brutto nome."
 
-	para "But, how about a"
-	line "slightly better"
-	cont "nickname?"
+	para "Ma che ne dici di"
+	line "un soprannome"
+	cont "migliore?"
 
-	para "Want me to give it"
-	line "a better name?"
+	para "Vuoi che gliene"
+	line "dia uno migliore?"
 	done
 
 .ask_new_name_text
-	ctxt "All right. What"
-	line "name should we"
-	cont "give it, then?"
+	ctxt "Bene. Allora che"
+	line "nome gli diamo?"
 	prompt
 
 .confirm_new_name_text
-	ctxt "All right. This"
-	line "#mon is now"
-	cont "named <STRBF1>."
+	ctxt "Bene. Ora questo"
+	line "#mon si chiama"
+	cont "<STRBF1>."
 	prompt
 
 .after_renaming_text
-	ctxt "That's a better"
-	line "name than before!"
+	ctxt "È un nome migliore"
+	line "di prima!"
 
-	para "Well done!"
+	para "Ottima scelta!"
 	done
 
 .same_name_text
-	ctxt "It might look the"
-	line "same as before,"
-	para "but this new name"
-	line "is much better!"
+	ctxt "Sembra uguale a"
+	line "prima,"
+	para "ma questo nuovo"
+	line "nome è molto"
+	cont "meglio!"
 
-	para "Well done!"
+	para "Ottima scelta!"
 	done
 
 .egg_text
-	ctxt "Whoa… That's just"
-	line "an egg."
+	ctxt "Uau… Ma è solo"
+	line "un Uovo."
 	done
 
 .traded_text
-	ctxt "Hm<...> <STRBF1>?"
-	line "What a great name!"
-	cont "It's perfect."
+	ctxt "Mmm<...> <STRBF1>?"
+	line "Che gran nome!"
+	cont "È perfetto."
 
-	para "Treat <STRBF1>"
-	line "with loving care."
+	para "Tratta <STRBF1>"
+	line "con tanto amore."
 	done
 
 .cancel_text
-	ctxt "OK, then. Come"
-	line "again sometime."
+	ctxt "Va bene. Torna"
+	line "quando vuoi."
 	done
 
 NameRaterCopyPartyPokemonToTemp:

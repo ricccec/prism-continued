@@ -11,52 +11,59 @@ ToreniaCity_MapScriptHeader:
 	return
 
 ToreniaCityGymSign:
-	ctxt "#mon Gym"
-	next "Leader: Edison"
+	ctxt "Palestra #mon"
+	next "Capopalestra:"
+	next "Edison"
 	done
 
 ToreniaCityCitySign:
-	ctxt "The region's"
-	next "youngest city"
+	ctxt "La città più"
+	next "giovane della"
+	next "regione"
 	done
 
 ToreniaCityPachisiSign:
-	ctxt "Pachisi Hall"
+	ctxt "Sala Pachisi"
 	done
 
 ToreniaCityNPC1:
-	ctxt "The Pachisi board"
-	line "is so much fun!"
+	ctxt "Il tabellone"
+	line "Pachisi è uno"
+	cont "spasso!"
 
-	para "I actually caught"
-	line "a new #mon"
-	cont "there recently!"
+	para "Di recente ci ho"
+	line "pure catturato un"
+	cont "nuovo #mon!"
 	done
 
 ToreniaCityNPC2:
-	ctxt "Living here at a"
-	line "time like this<...>"
+	ctxt "Vivere qui in un"
+	line "momento simile<...>"
 
-	para "It's like being a"
-	line "part of history."
+	para "È come far parte"
+	line "della storia."
 	done
 
 ToreniaCityNPC3:
-	ctxt "Last time I spoke"
-	line "to the Gym Leader,"
-	para "he said he wished"
-	line "he could dream."
+	ctxt "L'ultima volta che"
+	line "ho parlato col"
+	para "Capopalestra, mi"
+	line "ha detto che"
+	para "vorrebbe poter"
+	line "sognare."
 
-	para "What's the big deal"
-	line "about dreaming?"
+	para "Cosa ci sarà di"
+	line "tanto bello nei"
+	cont "sogni?"
 
-	para "Dreams scare me."
+	para "A me fanno paura."
 	done
 
 ToreniaCityNPC4:
-	ctxt "This city is gonna"
-	line "be huge once the"
-	cont "expansion is done."
+	ctxt "Questa città sarà"
+	line "enorme quando"
+	para "l'espansione sarà"
+	line "finita."
 	done
 
 ToreniaCity_MapEventHeader:

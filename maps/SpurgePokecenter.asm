@@ -5,28 +5,29 @@ SpurgePokecenter_MapScriptHeader:
 	db 0
 
 SpurgePokecenterNPC1:
-	ctxt "Oh, it's you again!"
+	ctxt "Oh, di nuovo tu!"
 
-	para "It's me, the talk"
-	line "of the town!"
+	para "Sono io, quello di"
+	line "cui parlano tutti!"
 
-	para "You know, the guy"
-	line "who blew up the"
-	cont "rocks in the cave!"
+	para "Sai, il tizio che"
+	line "ha fatto saltare"
+	para "le rocce nella"
+	line "grotta!"
 
-	para "I think that"
-	line "explosion might"
-	para "have shifted"
-	line "various parts of"
-	cont "the cave<...>"
+	para "Secondo me"
+	line "quell'esplosione"
+	para "ha spostato"
+	line "diverse parti"
+	cont "della grotta<...>"
 	done
 
 SpurgePokecenterNPC2:
-	ctxt "I'm too scared to"
-	line "go outside."
+	ctxt "Ho troppa paura"
+	line "per uscire."
 
-	para "Who knows what"
-	line "happens out there<...>"
+	para "Chissà cosa"
+	line "succede là fuori<...>"
 	done
 
 SpurgePokecenter_MapEventHeader:

@@ -9,57 +9,57 @@ Route63HiddenItem:
 	db GOLD_TOKEN
 
 Route63DirectionsSign:
-	ctxt "Moraward Path"
+	ctxt "Sentiero Moraward"
 	next "<LEFT> Hayward City"
-	next "<RIGHT> Silk Tunnel"
+	next "<RIGHT> Tunnel Silk"
 	done
 
 Route63_Trainer_1:
 	trainer EVENT_ROUTE_63_TRAINER_1, BUG_CATCHER, 10, .before_battle_text, .battle_won_text
 
-	ctxt "Bugs are super"
-	line "effective against"
-	cont "Psychic and Dark."
+	ctxt "Il tipo Coleottero"
+	line "è superefficace su"
+	cont "Psico e Buio."
 
-	para "Cool, huh?"
+	para "Forte, eh?"
 	done
 
 .before_battle_text
-	ctxt "Time for my swarm"
-	line "of bugs to attack!"
+	ctxt "All'attacco, mio"
+	line "sciame di insetti!"
 	done
 
 .battle_won_text
-	ctxt "You didn't even"
-	line "use bug spray!"
+	ctxt "E senza nemmeno"
+	line "l'insetticida!"
 	done
 
 Route63_Trainer_2:
 	trainer EVENT_ROUTE_63_TRAINER_2, LASS, 6, .before_battle_text, .battle_won_text
 
-	ctxt "That tunnel is"
-	line "called Silk Tunnel"
-	para "because it used to"
-	line "be the biggest"
-	para "source of wild"
-	line "Caterpie."
+	ctxt "Si chiama Tunnel"
+	line "Silk perché un"
+	para "tempo era la"
+	line "maggior fonte di"
+	para "Caterpie"
+	line "selvatici."
 
-	para "They all held silk"
-	line "that people used"
-	cont "to make clothes."
+	para "Producevano tutti"
+	line "seta, usata per"
+	cont "fare vestiti."
 
-	para "Enjoyed your"
-	line "history lesson?"
+	para "Ti è piaciuta la"
+	line "lezione di storia?"
 	done
 
 .before_battle_text
-	ctxt "I know why that"
-	line "tunnel is called"
-	cont "Silk Tunnel!"
+	ctxt "So perché quel"
+	line "tunnel si chiama"
+	cont "Tunnel Silk!"
 	done
 
 .battle_won_text
-	ctxt "Curious?"
+	ctxt "Curiosità, eh?"
 	done
 
 Route63_MapEventHeader:: db 0, 0

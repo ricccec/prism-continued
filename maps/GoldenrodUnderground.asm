@@ -5,128 +5,131 @@ GoldenrodUnderground_MapScriptHeader:
 	db 0
 
 GoldenrodUnderground_NoEntrySign:
-	ctxt "NO ENTRY BEYOND"
-	line "THIS POINT"
+	ctxt "VIETATO ANDARE"
+	line "OLTRE QUESTO"
+	cont "PUNTO"
 	done
 
 GoldenrodUnderground_Trainer_1:
 	trainer EVENT_GOLDENROD_UNDERGROUND_TRAINER_1, SUPER_NERD, 6, .before_battle_text, .defeated_text
 
-	ctxt "You're trying to"
-	line "complete the Naljo"
-	cont "Dex?"
+	ctxt "Vuoi completare il"
+	line "Dex di Naljo?"
 
-	para "Wow, that's a very"
-	line "ambitious goal!"
+	para "Wow, che obiettivo"
+	line "ambizioso!"
 	done
 
 .before_battle_text
-	ctxt "I want to see your"
-	line "rare #mon!"
+	ctxt "Voglio vedere i"
+	line "tuoi #mon rari!"
 	done
 
 .defeated_text
-	ctxt "No reason to get"
-	line "mad!"
+	ctxt "Non c'è motivo di"
+	line "arrabbiarsi!"
 	done
 
 GoldenrodUnderground_Trainer_2:
 	trainer EVENT_GOLDENROD_UNDERGROUND_TRAINER_2, OFFICER, 2, .before_battle_text, .defeated_text
 
-	ctxt "Keep the battles"
-	line "civilized, or else"
-	para "I'll seal this"
-	line "place off."
+	ctxt "Lotte civili, mi"
+	line "raccomando, o"
+	para "sigillo questo"
+	line "posto."
 
-	para "You want that on"
-	line "your conscience?"
+	para "Lo vuoi sulla"
+	line "coscienza?"
 	done
 
 .before_battle_text
-	ctxt "I don't recognize"
-	line "you."
+	ctxt "Non ti ho mai"
+	line "visto da queste"
+	cont "parti."
 
-	para "I hope you're not"
-	line "causing any"
-	cont "trouble."
+	para "Spero che tu non"
+	line "stia creando"
+	cont "problemi."
 	done
 
 .defeated_text
-	ctxt "Ah, well."
+	ctxt "Ah, beh."
 	done
 
 GoldenrodUnderground_Trainer_3:
 	trainer EVENT_GOLDENROD_UNDERGROUND_TRAINER_3, SUPER_NERD, 7, .before_battle_text, .defeated_text
 
-	ctxt "You can play five"
-	line "games at the Game"
-	cont "Corner!"
+	ctxt "Alla Sala Giochi"
+	line "puoi provare"
+	para "cinque giochi"
+	line "diversi!"
 	done
 
 .before_battle_text
-	ctxt "Have you been to"
-	line "the new Game"
-	cont "Corner?"
+	ctxt "Hai già visto la"
+	line "nuova Sala"
+	cont "Giochi?"
 	done
 
 .defeated_text
-	ctxt "I only asked a"
-	line "question!"
+	ctxt "Ho solo fatto una"
+	line "domanda!"
 	done
 
 GoldenrodUnderground_Trainer_4:
 	trainer EVENT_GOLDENROD_UNDERGROUND_TRAINER_4, POKEMANIAC, 4, .before_battle_text, .battle_won_text
 
-	ctxt "Are you making a"
-	line "#dex? Here's a"
-	cont "hot tip."
+	ctxt "Stai facendo il"
+	line "#dex? Ecco un"
+	cont "consiglio d'oro."
 
-	para "Try visiting other"
-	line "regions via the"
-	cont "Magnet Train."
+	para "Visita altre"
+	line "regioni con il"
+	cont "Magnetotreno."
 
-	para "I hear Naljo is"
-	line "chock-full of rare"
-	cont "#mon!"
+	para "Pare che Naljo"
+	line "sia piena di"
+	cont "#mon rari!"
 	done
 
 .before_battle_text
-	ctxt "I think you have"
-	line "some rare #mon"
-	cont "with you."
+	ctxt "Secondo me hai"
+	line "dei #mon rari"
+	cont "con te."
 
-	para "Let me see them!"
+	para "Fammeli vedere!"
 	done
 
 .battle_won_text
-	ctxt "Gaah! I lost!"
-	line "That makes me mad!"
+	ctxt "Gaah! Ho perso!"
+	line "Che rabbia!"
 	done
 
 GoldenrodUnderground_Trainer_5:
 	trainer EVENT_GOLDENROD_UNDERGROUND_TRAINER_5, BURGLAR, 4, .before_battle_text, .battle_won_text
 
-	ctxt "This abandoned"
-	line "spot has been my"
-	cont "hideout for ages."
+	ctxt "Questo posto"
+	line "abbandonato è il"
+	para "mio covo da una"
+	line "vita."
 
-	para "Now some kids"
-	line "start showing up"
-	cont "to beat me?"
+	para "E ora arrivano"
+	line "ragazzini a"
+	cont "picchiarmi?"
 
-	para "Can't a guy get"
-	line "some privacy?"
+	para "Non c'è più"
+	line "privacy?"
 	done
 
 .before_battle_text
 	ctxt "!"
 
-	para "Who<...>!?"
+	para "Chi<...>!?"
 	done
 
 .battle_won_text
-	ctxt "Mercy!"
-	line "Have it your way!"
+	ctxt "Pietà!"
+	line "Come vuoi tu!"
 	done
 
 GoldenrodUnderground_YoungerHaircutBrother:
@@ -167,49 +170,49 @@ GoldenrodUnderground_YoungerHaircutBrother:
 	db SUNDAY, WEDNESDAY, FRIDAY, -1
 
 .welcome_text
-	ctxt "Welcome to the"
-	line "#mon Salon!"
+	ctxt "Benvenuti al"
+	line "Salone #mon!"
 
-	para "I'm the younger"
-	line "and less expensive"
-	cont "of the two Haircut"
-	cont "Brothers."
+	para "Sono il più"
+	line "giovane e meno"
+	cont "caro dei fratelli"
+	cont "parrucchieri."
 
-	para "I'll spiff up your"
-	line "#mon for just"
+	para "Sistemo il tuo"
+	line "#mon per soli"
 	cont "¥300."
 
-	para "So? How about it?"
+	para "Allora? Che dici?"
 	done
 
 .not_enough_money_text
-	ctxt "Sorry, you need"
-	line "more money."
+	ctxt "Mi spiace, ti"
+	line "servono più soldi."
 	done
 
 .select_mon_text
-	ctxt "OK, which #mon"
-	line "should I do?"
+	ctxt "OK, quale #mon"
+	line "devo sistemare?"
 	done
 
 .already_cut_hair_text
-	ctxt "My shift's over for"
-	line "the day."
+	ctxt "Il mio turno è"
+	line "finito per oggi."
 	done
 
 .declined_text
 	ctxt "No?"
-	line "How sad."
+	line "Che tristezza."
 	done
 
 .go_text
-	ctxt "OK! I'll make it"
-	line "look cool!"
+	ctxt "OK! Lo renderò"
+	line "uno schianto!"
 	sdone
 
 .done_text
-	ctxt "There we go!"
-	line "All done!"
+	ctxt "Ecco qua!"
+	line "Fatto!"
 	sdone
 
 GoldenrodUnderground_OlderHaircutBrother:
@@ -259,76 +262,79 @@ GoldenrodUnderground_HaircutBrothers_Finish:
 
 .little_happier
 	text_from_ram wStringBuffer1
-	ctxt " looks a"
-	line "little happier."
+	ctxt " sembra"
+	line "un po' più"
+	cont "felice."
 	done
 
 .happy
 	text_from_ram wStringBuffer1
-	ctxt " looks"
-	line "happy."
+	ctxt " sembra"
+	line "felice."
 	done
 
 .delighted
 	text_from_ram wStringBuffer1
-	ctxt " looks"
-	line "delighted!"
+	ctxt " sembra"
+	line "raggiante!"
 	done
 
 GoldenrodUnderground_OlderHaircutBrother_Workdays:
 	db TUESDAY, THURSDAY, SATURDAY, -1
 
 GoldenrodUnderground_OlderHaircutBrother_WelcomeText:
-	ctxt "Welcome!"
+	ctxt "Benvenuti!"
 
-	para "I run the #mon"
-	line "Salon!"
+	para "Gestisco il"
+	line "Salone #mon!"
 
-	para "I'm the older and"
-	line "better of the two"
-	cont "Haircut Brothers."
+	para "Sono il maggiore"
+	line "e più bravo dei"
+	cont "fratelli"
+	cont "parrucchieri."
 
-	para "I can make your"
-	line "#mon beautiful"
-	cont "for just ¥500."
+	para "Faccio bello il"
+	line "tuo #mon per"
+	cont "soli ¥500."
 
-	para "Would you like me"
-	line "to do that?"
+	para "Vuoi che me ne"
+	line "occupi?"
 	done
 
 GoldenrodUnderground_OlderHaircutBrother_NeedMoreMoneyText:
-	ctxt "You'll need more"
-	line "money than that."
+	ctxt "Ti servono più"
+	line "soldi di così."
 	done
 
 GoldenrodUnderground_OlderHaircutBrother_WhichMonText:
-	ctxt "Which #mon"
-	line "should I work on?"
+	ctxt "Di quale #mon"
+	line "devo occuparmi?"
 	done
 
 GoldenrodUnderground_OlderHaircutBrother_ShiftOverText:
-	ctxt "I do only one"
-	line "haircut a day."
+	ctxt "Faccio solo un"
+	line "taglio al giorno."
 
-	para "I'm done for today."
+	para "Per oggi ho"
+	line "chiuso."
 	done
 
 GoldenrodUnderground_OlderHaircutBrother_DeclinedText:
-	ctxt "Is that right?"
-	line "That's a shame!"
+	ctxt "Ah sì?"
+	line "Che peccato!"
 	done
 
 GoldenrodUnderground_OlderHaircutBrother_LetsGoText:
-	ctxt "OK! Watch it"
-	line "become beautiful!"
+	ctxt "OK! Guarda come"
+	line "diventa bello!"
 	sdone
 
 GoldenrodUnderground_OlderHaircutBrother_DoneText:
-	ctxt "There! All done!"
+	ctxt "Ecco! Finito!"
 	sdone
 
 GoldenrodUnderground_HaircutBrothers_NotTodayText:
-	ctxt "I don't work today."
+	ctxt "Oggi non lavoro."
 	done
 
 GoldenrodUnderground_MapEventHeader:: db 0, 0

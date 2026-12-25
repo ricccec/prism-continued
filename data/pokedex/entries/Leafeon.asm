@@ -1,15 +1,15 @@
-	ctxt "Verdant" ; species name
+	ctxt "Rigoglioso" ; species name
 	done
 	dw 10, 255 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "It basically does"
-	next "not fight. With"
-	next "cells similar to"
+	ctxt "In genere non"
+	next "lotta. Con cellule"
+	next "simili a quelle"
 	done
 .page2
-	ctxt "those of plants,"
-	next "it can perform"
-	next "photosynthesis."
+	ctxt "delle piante, può"
+	next "fare la"
+	next "fotosintesi."
 	done

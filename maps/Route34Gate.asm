@@ -31,7 +31,7 @@ Route34Gate_CyclingRoadBikeCheck2:
 	end
 
 .Route34GateHaltText:
-	ctxt "Halt!"
+	ctxt "Alt!"
 	sdone
 
 Route34Gate_CyclingRoadBikeCheck_PlayerWalksToGuard2:
@@ -69,19 +69,20 @@ Route34GateNPC:
 	closetextend
 
 .give_TM_text
-	ctxt "Oh, honey. You're"
-	line "not from Johto?"
+	ctxt "Oh, tesoro. Non"
+	line "vieni da Johto?"
 
-	para "I have a TM that"
-	line "you can take as"
-	cont "a welcome gift."
+	para "Ho una MT per te,"
+	line "come regalo di"
+	cont "benvenuto."
 	sdone
 
 .after_giving_TM_text
-	ctxt "TM88 is Signal"
-	line "Beam, my"
-	para "Butterfree's"
-	line "favorite move!"
+	ctxt "La MT88 è"
+	line "Segnoraggio, la"
+	para "mossa preferita"
+	line "del mio"
+	cont "Butterfree!"
 	done
 
 Route34GateButterfree:

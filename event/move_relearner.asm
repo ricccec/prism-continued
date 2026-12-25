@@ -71,53 +71,55 @@ MoveRelearner:
 	jr .exit
 
 .IntroText
-	ctxt "Ah! You have a"
-	line "Heart Scale!"
+	ctxt "Ah! Hai una"
+	line "Squama Cuore!"
 
-	para "Shall I help your"
-	line "#mon remember a"
-	cont "move?"
+	para "Vuoi che aiuti il"
+	line "tuo #mon a"
+	cont "ricordare una"
+	cont "mossa?"
 	done
 
 .WhichMonText
-	ctxt "Excellent! Which"
-	line "#mon should"
-	cont "remember a move?"
+	ctxt "Ottimo! Quale"
+	line "#mon deve"
+	cont "ricordare una"
+	cont "mossa?"
 	done
 
 .WhichMoveText
-	ctxt "Which move should"
-	line "it remember?"
+	ctxt "Quale mossa deve"
+	line "ricordare?"
 	done
 
 .HandedOverOneHeartScaleText
-	ctxt "<PLAYER> handed"
-	line "over one Heart"
-	cont "Scale."
+	ctxt "<PLAYER> consegna"
+	line "una Squama Cuore."
 	done
 
 .ComeAgainText
-	ctxt "If you come back"
-	line "with a Heart"
-	para "Scale, I'll help"
-	line "your #mon"
-	cont "remember moves."
+	ctxt "Se torni con una"
+	line "Squama Cuore,"
+	para "ti aiuterò a far"
+	line "ricordare le"
+	cont "mosse al tuo"
+	cont "#mon."
 	done
 
 .EggText
-	ctxt "An Egg can't learn"
-	line "moves!"
+	ctxt "Un Uovo non può"
+	line "imparare mosse!"
 	done
 
 .NotMonText
-	ctxt "What?! That's not a"
-	line "#mon!"
+	ctxt "Cosa?! Quello non"
+	line "è un #mon!"
 	done
 
 .NoMovesToLearnText
-	ctxt "This #mon can't"
-	line "learn any moves"
-	cont "from me."
+	ctxt "Questo #mon"
+	line "non può imparare"
+	cont "mosse da me."
 	done
 
 GetRelearnableMoves:
@@ -360,20 +362,20 @@ ChooseMoveToLearn:
 
 .Types
 	db "Norm@"
-	db "Figh@"
-	db " Fly@"
-	db "Pois@"
-	db "Grnd@"
-	db "Rock@"
-	db "Bird@"
-	db " Bug@"
-	db "Ghst@"
-	db " Stl@"
-	db " Fry@"
+	db "Lott@"
+	db " Vol@"
+	db "Vele@"
+	db "Terr@"
+	db "Rocc@"
+	db "Ucc.@"
+	db " Col@"
+	db "Spet@"
+	db "Acc.@"
+	db "Foll@"
 
 	db " Gas@"
-	db "Wind@"
-	db " Snd@"
+	db "Vent@"
+	db "Suon@"
 	db " Tri@"
 	db "Prsm@"
 	db "Tp16@"
@@ -381,16 +383,16 @@ ChooseMoveToLearn:
 	db "Tp18@"
 	db "Crse@"
 
-	db "Fire@"
-	db "Watr@"
-	db "Gras@"
-	db "Elec@"
-	db "Psyc@"
-	db " Ice@"
-	db "Drgn@"
-	db "Dark@"
+	db "Fuoc@"
+	db "Acqu@"
+	db "Erba@"
+	db "Elet@"
+	db "Psic@"
+	db "Ghia@"
+	db "Drag@"
+	db "Buio@"
 .Classes
-	db "Phys@"
+	db "Fis.@"
 	db "Spec@"
 	db "Stat@"
 

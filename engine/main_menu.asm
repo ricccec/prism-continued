@@ -52,9 +52,9 @@ MainMenu:
 	dw .Strings
 
 .Strings
-	db "Continue@"
-	db "New Game@"
-	db "Options@"
+	db "Continua@"
+	db "Nuova partita@"
+	db "Opzioni@"
 	db "Debug options@"
 
 .DoMenuChoice
@@ -136,7 +136,7 @@ ENDC
 	ld de, .debug_build_string
 	jp PlaceText
 .version_string
-	ctxt "version @"
+	ctxt "versione @"
 	db "0" + VERSION_MAJOR
 	db "."
 	db "0" + VERSION_MINOR / 10
@@ -247,7 +247,7 @@ MainMenu_PrintCurrentTimeAndDay:
 	jp PlaceText
 
 .TimeNotSet
-	ctxt "Time not set"
+	ctxt "Ora non impostata"
 	done
 
 PlaceWeekday:
@@ -262,13 +262,13 @@ PlaceWeekday:
 	ret
 
 .Days
-	db "Sun"
-	db "Mon"
-	db "Tue"
-	db "Wed"
-	db "Thu"
-	db "Fri"
-	db "Sat"
+	db "Dom"
+	db "Lun"
+	db "Mar"
+	db "Mer"
+	db "Gio"
+	db "Ven"
+	db "Sab"
 
 MainMenu_PrintDate:
 	push bc
@@ -312,15 +312,15 @@ PlaceMonthName:
 	ret
 
 .MonthStrings
-	db "Jan"
+	db "Gen"
 	db "Feb"
 	db "Mar"
 	db "Apr"
-	db "May"
-	db "Jun"
-	db "Jul"
-	db "Aug"
-	db "Sep"
-	db "Oct"
+	db "Mag"
+	db "Giu"
+	db "Lug"
+	db "Ago"
+	db "Set"
+	db "Ott"
 	db "Nov"
-	db "Dec"
+	db "Dic"

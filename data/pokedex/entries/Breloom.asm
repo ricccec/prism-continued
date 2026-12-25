@@ -1,15 +1,15 @@
-	ctxt "Mushroom" ; species name
+	ctxt "Fungo" ; species name
 	done
 	dw 12, 392 ; height, weight
 
 	db .page2 - .page1
 .page1
-	ctxt "Its short arms"
-	next "stretch when it"
-	next "throws punches."
+	ctxt "Le corte braccia"
+	next "si allungano"
+	next "quando sferra"
 	done
 .page2
-	ctxt "Its technique is"
-	next "equal to that of"
-	next "pro boxers."
+	ctxt "pugni. La tecnica"
+	next "è pari a quella"
+	next "di un vero pugile."
 	done

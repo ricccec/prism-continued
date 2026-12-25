@@ -34,8 +34,8 @@ TimeCapsuleMachine:
 	end
 
 TimeCapsulePlayerNPC:
-	ctxt "Your friend is"
-	line "ready."
+	ctxt "Il tuo amico è"
+	line "pronto."
 	done
 
 TimeCapsule_MapEventHeader:

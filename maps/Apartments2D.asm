@@ -16,38 +16,39 @@ Apartments2DNPC:
 	closetextend
 
 .give_TM_text
-	ctxt "The world is"
-	line "experiencing a"
-	cont "constant change."
+	ctxt "Il mondo è in"
+	line "continuo"
+	cont "cambiamento."
 
-	para "Technology keeps"
-	line "growing without"
-	cont "signs of decline."
+	para "La tecnologia"
+	line "cresce e non"
+	para "accenna a"
+	line "fermarsi."
 
-	para "Therefore, I must"
-	line "get rid of this TM"
-	para "to work against"
-	line "the current trend."
+	para "Quindi devo"
+	line "liberarmi di"
+	para "questa MT, per"
+	line "andare contro"
+	cont "corrente."
 
-	para "I also need to"
-	line "make some room in"
-	cont "my apartment<...>"
+	para "E poi devo fare"
+	line "spazio nel mio"
+	cont "appartamento<...>"
 	sdone
 
 .after_giving_TM_text
-	ctxt "TM67 is called Tri"
-	line "Attack."
+	ctxt "La MT67 è"
+	line "Tripletta."
 
-	para "Its type is a"
-	line "combination of"
-	para "Fire, Ice and"
-	line "Electric."
+	para "Il suo tipo unisce"
+	line "Fuoco, Ghiaccio"
+	cont "ed Elettro."
 
-	para "It also has a"
-	line "chance of burning,"
-	para "freezing or"
-	line "paralyzing your"
-	cont "opponent."
+	para "Può anche"
+	line "scottare,"
+	para "congelare o"
+	line "paralizzare"
+	cont "il nemico."
 	done
 
 Apartments2D_MapEventHeader:: db 0, 0

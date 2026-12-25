@@ -19,62 +19,64 @@ FirelightPalletPathB1FNobu:
 	dw .only_mon
 
 .intro_text
-	ctxt "Young one, please!"
-	line "Can you help?"
+	ctxt "Ti prego, mi"
+	line "aiuti?"
 
 	para "<...>ugh."
 
-	para "I can't move<...>"
+	para "Non riesco a"
+	line "muovermi<...>"
 
-	para "My friend possess-"
-	line "es a strong body,"
-	cont "made of steel."
+	para "Il mio amico ha un"
+	line "corpo robusto,"
+	cont "fatto d'acciaio."
 
-	para "He'd be able to"
-	line "carry me home."
+	para "Lui potrebbe"
+	line "portarmi a casa."
 
-	para "Please, could you"
-	line "bring him here?"
+	para "Ti prego, puoi"
+	line "condurlo qui?"
 
-	para "He's currently at"
-	line "our home on Route"
-	para "80, likely taking"
-	line "a rest."
+	para "Ora è a casa"
+	line "nostra sul"
+	para "Percorso 80,"
+	line "starà riposando."
 
-	para "Please hurry!"
+	para "Fai presto!"
 	done
 
 .found_aggron_text
-	ctxt "Did you manage to"
-	line "find my friend?"
+	ctxt "Hai trovato il mio"
+	line "amico?"
 
 	para "<...>"
 
-	para "Thank goodness!"
+	para "Grazie al cielo!"
 	sdone
 
 .not_aggron
 	jumptext .not_aggron_text
 
 .not_aggron_text
-	ctxt "It's unwise to"
-	line "tease an old man."
+	ctxt "Non è saggio"
+	line "burlarsi di un"
+	cont "vecchio."
 	done
 
 .only_mon
 	jumptext .only_mon_text
 
 .only_mon_text
-	ctxt "Even though I'm in"
-	line "pain right now, I"
-	para "know that it could"
-	line "be dangerous to be"
-	para "in this cave"
-	line "without a #mon."
+	ctxt "Anche se sto"
+	line "soffrendo, so che"
+	para "stare in questa"
+	line "grotta senza"
+	para "#mon è"
+	line "pericoloso."
 
-	para "Bring some more"
-	line "#mon with you"
-	cont "and come back."
+	para "Porta con te altri"
+	line "#mon e poi"
+	cont "torna qui."
 	done
 
 .gave_back_aggron
@@ -115,49 +117,46 @@ FirelightPalletPathB1FNobu:
 	step_end
 
 .give_back_aggron_text
-	ctxt "Thank you; my"
-	line "friend will now"
-	cont "return me home."
+	ctxt "Grazie: ora il mio"
+	line "amico mi riporterà"
+	cont "a casa."
 
-	para "However, I still"
-	line "need your help."
+	para "Ma ho ancora"
+	line "bisogno di te."
 
-	para "At the end of this"
-	line "tunnel lie the"
-	para "resting grounds of"
-	line "a powerful Naljo"
-	cont "guardian."
+	para "In fondo a questo"
+	line "tunnel riposa un"
+	para "potente guardiano"
+	line "di Naljo."
 
-	para "Fools wearing"
-	line "traditional Naljo"
-	para "garbs are trying"
-	line "to revive it!"
+	para "Dei folli in abiti"
+	line "tradizionali di"
+	para "Naljo stanno"
+	line "cercando di"
+	cont "risvegliarlo!"
 
-	para "They desire to"
-	line "awaken the Naljo"
-	para "Guardians, in"
-	line "order to bring"
-	para "Naljo back to what"
-	line "it used to be"
-	para "hundreds of years"
-	line "ago."
+	para "Vogliono destare i"
+	line "Guardiani di Naljo"
+	para "per riportare la"
+	line "regione a com'era"
+	para "centinaia di anni"
+	line "fa."
 
-	para "They don't know"
-	line "that the Guardians"
-	para "will kill everyone"
-	line "in Naljo who"
-	para "doesn't possess the"
-	line "bloodline of the"
-	para "first Naljo"
-	line "generation."
+	para "Non sanno che i"
+	line "Guardiani"
+	para "uccideranno"
+	line "chiunque a Naljo"
+	para "non discenda dalla"
+	line "prima generazione"
+	cont "di Naljo."
 
-	para "Innocent people"
-	line "and #mon will"
-	para "all perish if it"
-	line "wakes up!"
+	para "Se si sveglia,"
+	line "periranno persone"
+	para "e #mon"
+	line "innocenti!"
 
-	para "Please, stop them"
-	line "at all costs!"
+	para "Ti prego, fermali"
+	line "a ogni costo!"
 	sdone
 
 FirelightPalletPathB1F_MapEventHeader:: db 0, 0

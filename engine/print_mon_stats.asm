@@ -30,9 +30,9 @@ PrintTempMonStats:
 	ret
 
 .StatNames
-	text "Attack"
-	next "Defense"
-	next "Sp. Atk"
-	next "Sp. Def"
-	next "Speed"
+	text "Attacco"
+	next "Difesa"
+	next "Att.Sp."
+	next "Dif.Sp."
+	next "Velocità"
 	done

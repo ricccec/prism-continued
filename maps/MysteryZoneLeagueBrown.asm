@@ -40,47 +40,48 @@ MysteryZoneBrownBattle:
 .before_battle_text
 	ctxt "Wow!"
 
-	para "We don't see many"
-	line "visitors."
+	para "Non vediamo molti"
+	line "visitatori."
 
-	para "Are you confused?"
+	para "Ti sembra tutto"
+	line "strano?"
 
-	para "<...><PLAYER>, is it?"
+	para "<...><PLAYER>, giusto?"
 
-	para "Well, this is the"
-	line "Mystery League."
+	para "Ecco, questa è la"
+	line "Lega Misteriosa."
 
-	para "I, along with the"
-	line "help of two other"
-	para "famous trainers,"
-	line "created this"
-	cont "secret league."
+	para "Io, con l'aiuto"
+	line "di altri due"
+	para "Allenatori famosi,"
+	line "ho creato questa"
+	cont "lega segreta."
 
-	para "My name is Brown,"
-	line "and it's a pleasure"
-	cont "to meet you."
+	para "Mi chiamo Brown,"
+	line "ed è un piacere"
+	cont "conoscerti."
 
-	para "If you want to"
-	line "become a member of"
-	para "our league, you"
-	line "must defeat all"
-	para "three of us in a"
-	line "#mon Battle."
+	para "Se vuoi entrare a"
+	line "far parte della"
+	para "nostra lega, devi"
+	line "battere tutti e"
+	para "tre noi in una"
+	line "lotta #mon."
 
-	para "Let's begin!"
+	para "Cominciamo!"
 	sdone
 
 .battle_won_text
-	ctxt "Incredible!"
+	ctxt "Incredibile!"
 	done
 
 .defeated_text
-	ctxt "That was something"
-	line "else!"
+	ctxt "È stato"
+	line "pazzesco!"
 
-	para "Let's see if you"
-	line "can handle what's"
-	cont "up ahead!"
+	para "Vediamo se ce la"
+	line "fai con quel che"
+	cont "ti aspetta!"
 	done
 
 MysteryZoneBrownKillBridge:
