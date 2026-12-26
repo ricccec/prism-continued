@@ -11,7 +11,7 @@ FarawayIslandMew:
 	cry MEW
 	setlasttalked 255
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_MEW
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_MEW
 	loadwildmon MEW, 50
 	startbattle
 	reloadmapafterbattle

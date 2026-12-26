@@ -41,11 +41,11 @@ RijonLeagueLance_Lance:
 	checkcode VAR_BADGES
 	;reset un-caught legendary spawns if player has all badges
 	sif =, 20, then
-		writebyte EVENTMONRESPAWN_ARTICUNO
+		writebyte RESPAWNABLE_MON_ARTICUNO
 .loop
 		callasm RespawnMonFromScript
 		addvar 1
-		if_less_than NUM_EVENTMONRESPAWNS, .loop
+		if_less_than NUM_RESPAWNABLE_MONS, .loop
 	sendif
 	special HealParty
 	wait 30

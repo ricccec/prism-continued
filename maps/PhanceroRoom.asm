@@ -14,7 +14,7 @@ PhanceroNPC:
 	setlasttalked 255
 	loadwildmon PHANCERO, 70
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_PHANCERO
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_PHANCERO
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle

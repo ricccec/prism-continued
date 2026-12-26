@@ -597,8 +597,8 @@ CheckEncounterRoamMon:
 	ld [wCurPartyLevel], a
 	ld a, BATTLETYPE_ROAMING
 	ld [wBattleType], a
-	ld a, EVENTMONRESPAWN_VARANEOUS ; hardcode
-	ld [wRespawnableEventMonBaseIndex], a
+	ld a, RESPAWNABLE_MON_VARANEOUS ; hardcode
+	ld [wRespawnableMon], a
 	pop hl
 	scf
 	ret

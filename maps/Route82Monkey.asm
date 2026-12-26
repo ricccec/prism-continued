@@ -18,7 +18,7 @@ Route82MonkeyFambaco:
 	cry FAMBACO
 	setlasttalked 255
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_FAMBACO
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_FAMBACO
 	loadwildmon FAMBACO, 50
 	startbattle
 	reloadmapafterbattle

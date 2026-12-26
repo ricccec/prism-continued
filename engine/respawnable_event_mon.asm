@@ -1,5 +1,5 @@
 ; Input:
-;   hScriptVar: any one of EVENTMONRESPAWN_<mon>
+;   hScriptVar: any one of RESPAWNABLE_MON_<mon>
 ;
 ; Output:
 ;   a: 1 if the mon has been caught, 0 otherwise
@@ -16,7 +16,7 @@ CheckRespawnableMonCaughtFromScript::
 ; Makes the mon encounterable again, unless it has been caught.
 ;
 ; Input:
-;   hScriptVar: any one of EVENTMONRESPAWN_<mon>
+;   hScriptVar: any one of RESPAWNABLE_MON_<mon>
 ;
 ; Clobbers: a, bc, de, hl
 RespawnMonFromScript::
@@ -28,7 +28,7 @@ RespawnMonFromScript::
 	ret nz
 ; Respawn roaming Varaneous
 	ldh a, [hScriptVar]
-	cp EVENTMONRESPAWN_VARANEOUS
+	cp RESPAWNABLE_MON_VARANEOUS
 	jp nz, .has_sprite
 	jpba InitRoamVaraneous
 .has_sprite
@@ -47,7 +47,7 @@ RespawnMonFromScript::
 	
 ; Input:
 ;   b: RESET_FLAG, SET_FLAG or CHECK_FLAG
-;   c: any one of EVENTMONRESPAWN_<mon>
+;   c: any one of RESPAWNABLE_MON_<mon>
 ;
 ; Output (CHECK_FLAG only):
 ;   z: set if the flag is clear, reset if it's set
@@ -74,7 +74,7 @@ CaughtEventFlags:
 	dw EVENT_CAUGHT_RAIWATO
 	dw EVENT_CAUGHT_VARANEOUS
 	dw EVENT_CAUGHT_MEW
-assert (@ - CaughtEventFlags) / 2 == NUM_EVENTMONRESPAWNS - 1
+assert (@ - CaughtEventFlags) / 2 == NUM_RESPAWNABLE_MONS - 1
 
 MonHiddenEventFlags:
 	dw EVENT_PHANCERO
@@ -86,4 +86,4 @@ MonHiddenEventFlags:
 	dw EVENT_RAIWATO_HIDDEN
 	dw -1				; Varaneous
 	dw EVENT_MEW_HIDDEN
-assert (@ - MonHiddenEventFlags) / 2 == NUM_EVENTMONRESPAWNS - 1
+assert (@ - MonHiddenEventFlags) / 2 == NUM_RESPAWNABLE_MONS - 1

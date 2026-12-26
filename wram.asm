@@ -1351,7 +1351,7 @@ wGameTimerPause:: ; cfbc
 ; bit 0
 	ds 1
 
-wRespawnableEventMonBaseIndex::
+wRespawnableMon::
 	ds 1
 
 wDisableJoypad::

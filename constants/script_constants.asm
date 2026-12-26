@@ -21,7 +21,8 @@ LAST_TALKED EQU -2
 	const VAR_BOXSPACE         ; 0f
 	const VAR_XCOORD           ; 10
 	const VAR_YCOORD           ; 11
-	const VAR_EVENTMONRESPAWN  ; 12
+; Written before a respawnable mon's battle, with one of RESPAWNABLE_MON_*. Catching the mon sets its EVENT_CAUGHT_* flag
+	const VAR_RESPAWNABLE_MON  ; 12
 NUM_VARS EQU const_value
 
 RETVAR_STRBUF2 EQU (0 << 6)

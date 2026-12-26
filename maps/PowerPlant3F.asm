@@ -11,7 +11,7 @@ PowerPlant3FZapdos:
 	cry ZAPDOS
 	setlasttalked 255
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_ZAPDOS
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_ZAPDOS
 	loadwildmon ZAPDOS, 50
 	startbattle
 	reloadmapafterbattle

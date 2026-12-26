@@ -11,7 +11,7 @@ AcquaMinesLibabeel:
 	cry LIBABEEL
 	setlasttalked 255
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_LIBABEEL
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_LIBABEEL
 	loadwildmon LIBABEEL, 50
 	startbattle
 	reloadmapafterbattle

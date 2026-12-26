@@ -15,7 +15,7 @@ SenecaCavernsB2FArticuno:
 	cry ARTICUNO
 	setlasttalked 255
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_ARTICUNO
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_ARTICUNO
 	loadwildmon ARTICUNO, 50
 	startbattle
 	reloadmapafterbattle

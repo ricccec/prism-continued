@@ -11,7 +11,7 @@ MtEmberMoltres:
 	cry MOLTRES
 	setlasttalked 255
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_MOLTRES
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_MOLTRES
 	loadwildmon MOLTRES, 50
 	startbattle
 	reloadmapafterbattle

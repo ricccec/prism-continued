@@ -187,14 +187,14 @@ ItemBall:
 	ld hl, wBattleResult
 	set 6, [hl]
 .not_celebi
-	ld a, [wRespawnableEventMonBaseIndex]
+	ld a, [wRespawnableMon]
 	and a
 	jr z, .notRespawnableEventMon
 	ld b, SET_FLAG
 	ld c, a
 	call DoRespawnableEventMonFlagAction
 	xor a
-	ld [wRespawnableEventMonBaseIndex], a
+	ld [wRespawnableMon], a
 .notRespawnableEventMon
 
 	ld a, [wPartyCount]

@@ -46,7 +46,7 @@ _GetVarAction::
 	dwb .BoxFreeSpace,                  RETVAR_EXECUTE
 	dwb wXCoord,                        RETVAR_STRBUF2
 	dwb wYCoord,                        RETVAR_STRBUF2
-	dwb wRespawnableEventMonBaseIndex,  RETVAR_ADDR_DE
+	dwb wRespawnableMon,                RETVAR_ADDR_DE
 
 .CountCaughtMons
 ; Caught mons.

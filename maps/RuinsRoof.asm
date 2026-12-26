@@ -10,7 +10,7 @@ RuinsRoofRaiwato:
 	cry RAIWATO
 	setlasttalked 255
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_EVENTMONRESPAWN, EVENTMONRESPAWN_RAIWATO
+	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_RAIWATO
 	loadwildmon RAIWATO, 50
 	startbattle
 	reloadmapafterbattle
