@@ -65,7 +65,6 @@ DoRespawnableEventMonFlagAction:
 	predef_jump EventFlagAction
 
 CaughtEventFlags:
-	dw EVENT_CAUGHT_PHANCERO
 	dw EVENT_CAUGHT_ARTICUNO
 	dw EVENT_CAUGHT_ZAPDOS
 	dw EVENT_CAUGHT_MOLTRES
@@ -77,7 +76,6 @@ CaughtEventFlags:
 assert (@ - CaughtEventFlags) / 2 == NUM_RESPAWNABLE_MONS - 1
 
 MonHiddenEventFlags:
-	dw EVENT_PHANCERO
 	dw EVENT_ARTICUNO_HIDDEN
 	dw EVENT_ZAPDOS_HIDDEN
 	dw EVENT_MOLTRES_HIDDEN

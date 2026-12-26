@@ -15,7 +15,7 @@ HauntedMansionBasement_MapScriptHeader:
 	checkevent EVENT_HAUNTED_MANSION_BASEMENT_DOOR_3
 	sif true
 		changeblock 14, 12, $18
-	checkevent EVENT_PHANCERO
+	checkevent EVENT_PHANCERO_PORTAL_CLOSED
 	sif false
 		changeblock 12, 10, $7f
 	return
@@ -79,7 +79,7 @@ HauntedMansionBasementPhanceroBoulder:
 	text_jump FarText_BreakableRock_HasHM
 
 PhanceroPortal:
-	checkevent EVENT_PHANCERO
+	checkevent EVENT_PHANCERO_PORTAL_CLOSED
 	sif true
 		end
 	playsound SFX_WARP_TO

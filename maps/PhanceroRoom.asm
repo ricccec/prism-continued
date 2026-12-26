@@ -14,11 +14,10 @@ PhanceroNPC:
 	setlasttalked 255
 	loadwildmon PHANCERO, 70
 	writecode VAR_BATTLETYPE, BATTLETYPE_NORMAL
-	writecode VAR_RESPAWNABLE_MON, RESPAWNABLE_MON_PHANCERO
 	startbattle
 	dontrestartmapmusic
 	reloadmapafterbattle
-	setevent EVENT_PHANCERO
+	setevent EVENT_PHANCERO_PORTAL_CLOSED
 	disappear 7
 	playsound SFX_WARP_TO
 	applymovement PLAYER, .warp_from
