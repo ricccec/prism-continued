@@ -221,7 +221,7 @@ MyTrainer_1:
 ```asm
 giveitem  <ITEM_*>[, qty]     ; default qty 1
 takeitem  <ITEM_*>[, qty]
-verbosegiveitem <ITEM_*>[, qty]   ; giveitem + "received X" message + pocket-full handling
+verbosegiveitem <ITEM_*>[, qty]   ; giveitem + "received X" message + pocket-full handling; doesn't wait at the end, so follow with `waitbutton` before more text
 givemoney <account>, <amount>
 takemoney <account>, <amount>
 givecoins <n>
