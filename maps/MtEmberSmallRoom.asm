@@ -115,18 +115,18 @@ MtEmberSmallRoomNPC:
 	sdone
 
 .intro_text
-	ctxt "Hey kid, remember"
+	ctxt "Hey, kid! Remember"
 	line "me?"
 
-	para "I'm trying to get"
+	para "I'm tryin' to get"
 	line "to Kindle Road."
 
-	para "This rock is very"
+	para "This rock's pretty"
 	line "hard, though."
 	sdone
 
 .road_is_blocked_text
-	ctxt "I'm sorry, kid"
+	ctxt "Sorry, kid, but"
 	line "there's no way"
 
 	para "to get to the"
@@ -145,21 +145,21 @@ MtEmberSmallRoomNPC:
 	line "changes things<...>"
 
 	para "Matter of fact, I"
-	line "still have one"
+	line "still got one"
 
-	para "dynamite stick from"
-	line "the last time we"
-	cont "met."
+	para "stick o' dynamite"
+	line "from the last time"
+	cont "we met."
 
 	para "Let's blow this"
-	line "place out!"
+	line "place up!"
 	sdone
 
 .dynamite_fight
 	ctxt "Well, that was"
 	line "fun!"
 
-	para "Before you go to"
+	para "Before you head to"
 	line "Kindle Road<...>"
 
 	para "How about a good"
@@ -167,15 +167,16 @@ MtEmberSmallRoomNPC:
 	sdone
 
 .dynamite_lost_text
-	ctxt "Woah!"
+	ctxt "Whoa!"
 	done
 
 .dynamite_leaves
 	ctxt "You're a good"
 	line "trainer, kid."
 
-	para "Come visit me and"
-	line "wife in Kin Island!"
+	para "Come visit me 'n"
+	line "wife on Kin"
+	cont "Island!"
 	sdone
 
 .dynamite_walks_away
