@@ -1358,20 +1358,20 @@
 	const EVENT_MT_EMBER_GATEWAY_RIVAL
 	const skip
 	const skip
+	const skip	; 1360
 	const skip
 	const skip
 	const skip
 	const skip
+	const skip	; 1365
 	const skip
 	const skip
 	const skip
 	const skip
+	const skip	; 1370
 	const skip
 	const skip
-	const skip
-	const skip
-	const skip
-	const EVENT_MET_CELIO
+	const EVENT_MET_CELIO	; 1373
 	const skip
 	const skip
 	const skip
