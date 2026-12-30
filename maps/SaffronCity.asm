@@ -73,6 +73,110 @@ SaffronCityNPC5:
 	line "city."
 	done
 
+SaffronCitySilphWorker:
+	faceplayer
+	showtext .generic_opening_text
+	checkevent EVENT_SEEKING_OUT_SILPH_WORKER
+	sif false
+		end
+	setevent EVENT_CREATED_MASTERBALL
+	showemote EMOTE_SHOCK, 7, 32
+	showtext .back_to_work_text
+; Warp to Blue's office
+	warp SILPH_CO, 8, 41
+	spriteface PLAYER, UP
+	spriteface SILPH_CO_BLUE_FIRST_FLOOR, RIGHT
+	showtext .blue_meets_worker_text
+	applymovement SILPH_CO_BLUE_FIRST_FLOOR, .blue_approaches_worker
+	spriteface SILPH_CO_BLUE_FIRST_FLOOR, RIGHT
+	playwaitsfx SFX_SPIDER_WEB
+	playwaitsfx SFX_MORNING_SUN
+	playwaitsfx SFX_BALL_POOF
+	playwaitsfx SFX_RAGE
+	playwaitsfx SFX_GIGA_DRAIN
+	playwaitsfx SFX_MILK_DRINK
+	playwaitsfx SFX_TITLE_SCREEN_ENTRANCE
+	spriteface SILPH_CO_BLUE_FIRST_FLOOR, RIGHT
+	spriteface SILPH_CO_WORKER, LEFT
+	playsound SFX_MASTER_BALL
+	showtext .created_master_ball_text
+	spriteface PLAYER, LEFT
+	applymovement SILPH_CO_BLUE_FIRST_FLOOR, .move_to_player
+	spriteface SILPH_CO_BLUE_FIRST_FLOOR, RIGHT
+	opentext
+	verbosegiveitem MASTER_BALL, 1
+	jumptext .interested_in_battle_text
+
+.blue_approaches_worker
+	slow_step_right
+	step_end
+
+.move_to_player
+	slow_step_down
+	slow_step_down
+	step_end
+
+.generic_opening_text
+	ctxt "Nice to get some"
+	line "fresh air!"
+	sdone
+
+.back_to_work_text
+	ctxt "What, Mr. Oak"
+	line "wants me back on"
+	cont "the clock?!"
+
+	para "I'm sorry, let's run"
+	line "before it's too"
+	cont "late!"
+	sdone
+
+.blue_meets_worker_text
+	ctxt "I got here as fast"
+	line "as I could, boss."
+
+	para "Mr. Oak: Yes, yes;"
+	line "well, finish up"
+	cont "your task."
+	sdone
+
+.created_master_ball_text
+	ctxt "Mr. Oak: Good job!"
+
+	para "<PLAYER>!"
+
+	para "Thank you for"
+	line "witnessing a very"
+	para "important event in"
+	line "Silph Co. history!"
+
+	para "The Master Ball -"
+	line "it will catch any"
+	para "#mon without"
+	line "fail!"
+
+	para "Since I like you,"
+	line "<PLAYER>, I'll let"
+	para "you have our very"
+	line "first retail"
+	cont "Master Ball!"
+	sdone
+
+.interested_in_battle_text
+	ctxt "Are you also"
+	line "interested in a"
+	cont "#mon battle?"
+
+	para "I guess I could;"
+	line "I'm kind of rusty,"
+	para "but I suppose I"
+	line "could."
+
+	para "Talk to me"
+	line "whenever you want"
+	cont "a battle."
+	done
+
 SaffronCity_MapEventHeader:
 	;filler
 	db 0, 0
@@ -109,9 +213,10 @@ SaffronCity_MapEventHeader:
 	signpost 13, 13, SIGNPOST_JUMPSTD, magnettrainsign
 
 	;people-events
-	db 5
+	db 6
 	person_event SPRITE_POKEFAN_M, 30, 19, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 8 + PAL_OW_BROWN, PERSONTYPE_TEXTFP, 0, SaffronCityNPC1, -1
 	person_event SPRITE_FISHER, 39, 29, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 8 + PAL_OW_GREEN, PERSONTYPE_TEXTFP, 0, SaffronCityNPC2, -1
 	person_event SPRITE_COOLTRAINER_F, 32, 36, SPRITEMOVEDATA_WALK_LEFT_RIGHT, 0, 0, -1, -1, 0, PERSONTYPE_TEXTFP, 0, SaffronCityNPC3, -1
 	person_event SPRITE_FISHER, 15, 25, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 8 + PAL_OW_GREEN, PERSONTYPE_TEXTFP, 0, SaffronCityNPC4, -1
 	person_event SPRITE_YOUNGSTER, 22, 35, SPRITEMOVEDATA_WANDER, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SaffronCityNPC5, -1
+	person_event SPRITE_YOUNGSTER, 27, 21, SPRITEMOVEDATA_WALK_UP_DOWN, 0, 0, -1, -1, 8 + PAL_OW_RED, PERSONTYPE_SCRIPT, 0, SaffronCitySilphWorker, EVENT_CREATED_MASTERBALL

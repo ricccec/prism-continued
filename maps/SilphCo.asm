@@ -4,6 +4,11 @@ SilphCo_MapScriptHeader:
  ;callback count
 	db 0
 
+DEF SILPH_CO_BLUE_ENTRANCE			EQU 6
+DEF SILPH_CO_SECURITY_OFFICER		EQU 7
+DEF SILPH_CO_WORKER					EQU 8
+DEF SILPH_CO_BLUE_FIRST_FLOOR		EQU 4
+
 SilphCoWorker:
 	ctxt "Slacking off is"
 	line "bad. I love work!"
@@ -27,13 +32,13 @@ SilphCoReceptionist:
 	showtext .first_welcome_text
 	spriteface PLAYER, RIGHT
 	showemote EMOTE_SHOCK, PLAYER, 32
-	appear 6
-	applymovement 6, .blue_appears
-	spriteface 6, LEFT
+	appear SILPH_CO_BLUE_ENTRANCE
+	applymovement SILPH_CO_BLUE_ENTRANCE, .blue_appears
+	spriteface SILPH_CO_BLUE_ENTRANCE, LEFT
 	showtext .blue_introduction_text
-	disappear 7
-	follow 6, PLAYER
-	applymovement 6, .blue_chases_after_employee
+	disappear SILPH_CO_SECURITY_OFFICER
+	follow SILPH_CO_BLUE_ENTRANCE, PLAYER
+	applymovement SILPH_CO_BLUE_ENTRANCE, .blue_chases_after_employee
 	stopfollow
 	warpfacing UP, SILPH_CO, 7, 39
 	clearevent EVENT_BLUE_ON_FIRST_FLOOR
@@ -41,7 +46,7 @@ SilphCoReceptionist:
 	showemote EMOTE_QUESTION, 4, 32
 	spriteface PLAYER, LEFT
 	spriteface 4, RIGHT
-	jumptext .after_employee_runs_away_text
+	jumptext .find_celio_text
 
 .blue_appears
 	step_left
@@ -151,7 +156,7 @@ SilphCoReceptionist:
 	line "ball, and<...>"
 	sdone
 
-.after_employee_runs_away_text
+.find_celio_text
 	ctxt "Wait<...> this isn't"
 	line "right."
 
@@ -183,12 +188,29 @@ SilphCoReceptionist:
 SilphCoBlue:
 	faceplayer
 	opentext
+; Blue beaten?
 	checkevent EVENT_WON_AGAINST_BLUE
 	sif true
 		jumptext .already_battled_text
+; Masterball created?
+	checkevent EVENT_CREATED_MASTERBALL
+	iftrue .blueWantsToBattle
+; Seeking out Silph worker?
+	checkevent EVENT_SEEKING_OUT_SILPH_WORKER
+	sif true
+		jumptext .please_find_guy_text
+; Celio already met?
 	checkevent EVENT_MET_CELIO
 	sif false
-		jumptext .please_find_guy_text
+		jumptext .please_find_celio_text
+; Blue asks you to find employee
+	setevent EVENT_SEEKING_OUT_SILPH_WORKER
+	writetext .blue_shock
+	showemote EMOTE_SHOCK, 4, 32
+	writetext .after_meeting_celio
+	jumptext .please_find_guy_text
+
+.blueWantsToBattle
 	writetext .want_to_battle_text
 	yesorno
 	sif false
@@ -205,33 +227,52 @@ SilphCoBlue:
 	setevent EVENT_WON_AGAINST_BLUE
 	jumptext .after_battle_text
 
-.already_battled_text
-	ctxt "Thank you again"
-	line "for that great"
-	cont "battle!"
+.please_find_celio_text
+	ctxt "Please meet my"
+	line "friend on One"
+	cont "Island."
+	
+	para "He's the only one"
+	line "who can fix this!"
+	done
 
-	para "I need to refine"
-	line "my skills."
+.blue_shock
+	ctxt "<PLAYER>, have"
+	line "you<...>"
+	sdone
 
-	para "I've always wanted"
-	line "to visit Alola's"
-	cont "battle tree."
+.after_meeting_celio
+	ctxt "That's it! That's"
+	line "the missing chip!"
 
-	para "I'd be able to"
-	line "practice against"
-	para "all sorts of"
-	line "trainers there!"
+	para "Now we have"
+	line "everything we need"
+	para "to build the first"
+	line "Master Ball!"
+
+	para "<...>"
+
+	para "One last thing,"
+	line "though."
+	sdone
+
+.please_find_guy_text
+	ctxt "The guy in charge"
+	line "of the project is"
+	cont "out on his break."
+
+	para "I'm sorry, but"
+	line "could you please"
+	cont "go look for him?"
+
+	para "He's probably"
+	line "somewhere in"
+	cont "Saffron City."
 	done
 
 .want_to_battle_text
 	ctxt "Oh, hey, are you"
 	line "up for a battle?"
-	done
-
-.please_find_guy_text
-	ctxt "Please find my"
-	line "friend. This needs"
-	cont "to be finished!"
 	done
 
 .before_battle_text
@@ -275,6 +316,24 @@ SilphCoBlue:
 	line "handle it."
 	done
 
+.already_battled_text
+	ctxt "Thank you again"
+	line "for that great"
+	cont "battle!"
+
+	para "I need to refine"
+	line "my skills."
+
+	para "I've always wanted"
+	line "to visit Alola's"
+	cont "battle tree."
+
+	para "I'd be able to"
+	line "practice against"
+	para "all sorts of"
+	line "trainers there!"
+	done
+
 SilphCo_MapEventHeader:
 	;filler
 	db 0, 0
@@ -296,11 +355,12 @@ SilphCo_MapEventHeader:
 	db 0
 
 	;people-events
-	db 6
+	db 7
 	person_event SPRITE_OFFICER, 6, 15, $2, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoBasementGuard, EVENT_WON_AGAINST_BLUE
 	person_event SPRITE_OFFICER, 32, 13, $3, 0, 0, -1, -1, 8 + PAL_OW_BLUE, PERSONTYPE_TEXTFP, 0, SilphCoSecurityOfficer, -1
 	person_event SPRITE_BLUE, 39, 6, $7, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, SilphCoBlue, -1
 	person_event SPRITE_RECEPTIONIST, 2, 3, $6, 0, 0, -1, -1, 8 + PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, SilphCoReceptionist, -1
 	person_event SPRITE_BLUE, 3, 9, $6, 0, 0, -1, -1, PAL_OW_BLUE, PERSONTYPE_SCRIPT, 0, ObjectEvent, EVENT_NOT | EVENT_BLUE_ON_FIRST_FLOOR
 	person_event SPRITE_OFFICER,  1, 14, $2, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoSecurityOfficer, EVENT_MET_BLUE
+	person_event SPRITE_YOUNGSTER, 39, 8, $7, 0, 0, -1, -1, PAL_OW_RED, PERSONTYPE_TEXTFP, 0, SilphCoWorker, EVENT_NOT | EVENT_CREATED_MASTERBALL
 	
