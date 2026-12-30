@@ -120,6 +120,7 @@ closetext                    ; close textbox, unlock player
 yesorno                      ; yes/no prompt; sets carry on "yes"
 repeattext                    ; re-display the last writetext'd text (e.g. after yesorno "no")
 
+showtext <ptr>                ; opentext + writetext + closetext; no waitbutton, so end the text with `prompt` or `sdone`
 jumptext <ptr>                ; opentext + writetext + waitbutton + closetext + end, all-in-one
 jumptextfaceplayer <ptr>      ; same as jumptext, but faceplayer first
 farjumptext <ptr>             ; jumptext but text pointer is in a different bank (dba)
@@ -141,7 +142,7 @@ para "New paragraph"     ; start a fresh paragraph (clears the box)
 next "..."                ; move down a line without scrolling
 scroll "..."              ; autoscroll to the next line, no button press needed
 done                       ; end the text box
-sdone                      ; like done, but with a cursorless prompt
+sdone                      ; like done, but waits for a button press before the next command
 prompt                     ; prompt to end textbox, expects another event next (e.g. yesorno)
 ```
 
@@ -267,3 +268,26 @@ random [<max>]                ; random byte into hScriptVar
   **engine flags** (`ENGINE_*`, badges/fly points/etc) — different constant
   namespaces, easy to typo one for the other.
 - `return` (not `sreturn`) is the command that returns from a `scall`.
+- `callasmf` overwrites `hScriptVar` with whatever the routine leaves in `a`.
+  Use `callasm` if the routine returns nothing.
+- `special X` and `callasm X` both call asm from a script. `special` is 2 bytes
+  per call site plus a one-off 3-byte `add_special` entry in
+  `engine/specials.asm`; `callasm` is 4 bytes and needs no entry. Prefer
+  `callasm` for a single call site, `special` for several.
+- `loadarray` takes its 0-based entry index from `hScriptVar` at the moment it
+  runs; the argument of `readarray*` is the offset within that entry.
+- Text terminators: `done` ends the text without waiting, so the next command
+  runs immediately; `sdone` waits for A/B first. Use `sdone` when a movement or
+  menu follows the line.
+- An object with `SPRITEMOVEDATA_STANDING_*` snaps back to its initial facing
+  after `step_end`. `spriteface` after the movement does not stick once the
+  script ends; pick the movement type for the facing you want to keep.
+- To move the player without turning them (e.g. being shoved backwards), wrap
+  the steps in `fix_facing` / `remove_fixed_facing`.
+- `playsound` right before `warp`/`warpfacing` gets cut off. Put `waitsfx`
+  between them.
+- Custom menus: `loadmenudata <header>` + `verticalmenu` + `closewindow` leave
+  `hScriptVar` at 1..N for the chosen option and 0 for B. Header is `db $40`,
+  start `y, x`, end `y, x`, `dw <options>`, default; options are `db $80`,
+  count, then `@`-terminated strings. `menuanonjumptable` / `anonjumptable`
+  index with the same numbering (entry 0 is cancel) and never return.
