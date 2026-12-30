@@ -167,14 +167,14 @@ SilphCoReceptionist:
 
 	para "I'm sorry, but<...>"
 
-	para "Well, the person"
-	line "in charge of the"
+	para "The person in"
+	line "charge of the"
 
 	para "project is a good"
 	line "friend of mine."
 
-	para "He lives in One"
-	line "Island, south of "
+	para "He lives on One"
+	line "Island, south of"
 	cont "Mt. Ember."
 
 	para "Can you please"

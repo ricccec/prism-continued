@@ -105,6 +105,7 @@ SaffronCitySilphWorker:
 	spriteface SILPH_CO_BLUE_FIRST_FLOOR, RIGHT
 	opentext
 	verbosegiveitem MASTER_BALL, 1
+	waitbutton
 	jumptext .interested_in_battle_text
 
 .blue_approaches_worker
