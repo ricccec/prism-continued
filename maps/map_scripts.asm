@@ -451,6 +451,7 @@ INCLUDE "maps/MtEmberGateway.asm"
 INCLUDE "maps/KindleRoad.asm"
 INCLUDE "maps/OneIsland.asm"
 INCLUDE "maps/TreasureBeach.asm"
+INCLUDE "maps/SilphCo.asm"
 
 SECTION "Map Scripts small 1", ROMX
 INCLUDE "maps/RuinsF3.asm"
@@ -460,7 +461,6 @@ SECTION "Map Scripts small 2", ROMX
 INCLUDE "maps/GoldenrodGameCorner.asm"
 INCLUDE "maps/GoldenrodHappinessMoveTeacher.asm"
 INCLUDE "maps/SaffronPokecenter.asm"
-INCLUDE "maps/SilphCo.asm"
 INCLUDE "maps/AcquaPhloxEntrance.asm"
 INCLUDE "maps/Route77Jewelers.asm"
 INCLUDE "maps/Apartments1B.asm"
