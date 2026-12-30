@@ -4,6 +4,17 @@ Pokémon Prism is a mod of the Generation II game Pokémon Crystal. It is based 
 
 This is an unofficial personal fork of Pokémon Prism. RainbowDevs continues to develop the original — the last public release was v0.95 build 254 (August 2023) — but I wanted a space to explore and extend the game on my own. **This is not affiliated with or endorsed by RainbowDevs**.
 
+## Screenshots
+
+> [!IMPORTANT]
+> The new areas and quests are still a work in progress. The ROM is not yet ready for a complete playthrough.
+
+![mr-oak](screenshots/mr-oak.png)
+![dynamite-guy](screenshots/dynamite-guy.png)
+![mt-ember-west](screenshots/mt-ember-west.png)
+![ember-south](screenshots/ember-south.png)
+![route-52](screenshots/route-52.png)
+
 ## Documentation
 
 The `docs/` directory contains in-depth technical documentation built alongside development:
