@@ -21,7 +21,8 @@
 
 ```bash
 # Homebrew dependencies
-brew install libpng pkg-config bison
+brew install python3 libpng pkg-config bison
+pip3 install pypng
 
 # Clone and build (use a user-writable path — see note below)
 git clone --depth 1 --branch v0.7.0 https://github.com/gbdev/rgbds.git ~/rgbds-0.7.0
@@ -66,6 +67,28 @@ Output files after `make nodebug`:
 - `pokeprism_nodebug.gbc` — the playable 2MB ROM
 - `pokeprism_nodebug.sym` — symbol table (useful for debugging in emulators)
 - `pokeprism_nodebug.map` — linker map
+
+### Tip: skip retyping `RGBDS=`
+
+The Makefile reads `RGBDS` from the environment, so export it once in your shell profile
+(`~/.zshrc` or `~/.bashrc`) and every build picks it up automatically:
+
+```bash
+export RGBDS="$HOME/rgbds-0.7.0/"
+```
+
+After that, plain `make nodebug` (and `make prism`, `make gbs`, …) just work.
+
+The build prints a flood of harmless `-Wobsolete` deprecation warnings, which can bury real
+errors. A handy shell alias to surface only the errors:
+
+```bash
+# build, showing only the actual errors
+alias prism-errors='make nodebug 2>&1 | grep -E ": (error|fatal):|^make: \*\*\*"'
+```
+
+RGBDS formats errors as `file.asm(line): error: message`, so the pattern matches on `: error:`
+rather than at line start. `make: ***` lines are included to catch build-system failures.
 
 ---
 
